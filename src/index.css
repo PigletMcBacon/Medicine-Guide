@@ -1,0 +1,197 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    font-family: 'IBM Plex Sans Thai', 'Inter', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+/* Clinical Markdown Typography */
+.clinical-prose {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: rgb(30 41 59);
+}
+
+.dark .clinical-prose {
+  color: rgb(226 232 240);
+}
+
+.clinical-prose h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+  color: rgb(15 23 42);
+}
+
+.dark .clinical-prose h3 {
+  color: rgb(248 250 252);
+}
+
+.clinical-prose h4 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-top: 1rem;
+  margin-bottom: 0.35rem;
+  color: rgb(15 118 110);
+}
+
+.dark .clinical-prose h4 {
+  color: rgb(94 234 212);
+}
+
+.clinical-prose p {
+  margin-bottom: 0.75rem;
+}
+
+.clinical-prose ul,
+.clinical-prose ol {
+  margin-bottom: 0.85rem;
+  padding-left: 1.35rem;
+}
+
+.clinical-prose ul {
+  list-style-type: disc;
+}
+
+.clinical-prose ol {
+  list-style-type: decimal;
+}
+
+.clinical-prose li {
+  margin-bottom: 0.35rem;
+}
+
+.clinical-prose li > ul {
+  margin-top: 0.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.clinical-prose strong {
+  font-weight: 600;
+  color: rgb(15 23 42);
+}
+
+.dark .clinical-prose strong {
+  color: rgb(248 250 252);
+}
+
+.clinical-prose code {
+  font-size: 0.85em;
+  background-color: rgb(241 245 249);
+  color: rgb(15 118 110);
+  padding: 0.12rem 0.35rem;
+  border-radius: 0.3rem;
+}
+
+.dark .clinical-prose code {
+  background-color: rgb(30 41 59);
+  color: rgb(94 234 212);
+}
+
+.clinical-prose blockquote {
+  border-left: 3px solid rgb(13 148 136);
+  background-color: rgb(240 253 250);
+  padding: 0.75rem 1rem;
+  border-radius: 0 0.5rem 0.5rem 0;
+  margin: 0.9rem 0;
+  font-size: 0.92rem;
+}
+
+.dark .clinical-prose blockquote {
+  background-color: rgb(19 78 74 / 0.25);
+  border-left-color: rgb(45 212 191);
+}
+
+.clinical-prose .table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 0.9rem 0;
+  border-radius: 0.75rem;
+  border: 1px solid rgb(226 232 240);
+}
+
+.dark .clinical-prose .table-wrap {
+  border-color: rgb(51 65 85);
+}
+
+.clinical-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  text-align: left;
+}
+
+.clinical-prose thead {
+  background-color: rgb(248 250 252);
+}
+
+.dark .clinical-prose thead {
+  background-color: rgb(30 41 59);
+}
+
+.clinical-prose th {
+  padding: 0.65rem 0.85rem;
+  font-weight: 600;
+  color: rgb(15 23 42);
+  border-bottom: 1px solid rgb(226 232 240);
+  white-space: nowrap;
+}
+
+.dark .clinical-prose th {
+  color: rgb(241 245 249);
+  border-bottom-color: rgb(51 65 85);
+}
+
+.clinical-prose td {
+  padding: 0.65rem 0.85rem;
+  border-bottom: 1px solid rgb(241 245 249);
+  vertical-align: top;
+}
+
+.dark .clinical-prose td {
+  border-bottom-color: rgb(30 41 59);
+}
+
+.clinical-prose tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.clinical-prose tbody tr:hover {
+  background-color: rgb(248 250 252 / 0.7);
+}
+
+.dark .clinical-prose tbody tr:hover {
+  background-color: rgb(30 41 59 / 0.45);
+}
+
+/* Hide native scrollbar on compact pill strips */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Red Flag Box Override */
+.clinical-prose-danger blockquote {
+  border-left-color: rgb(220 38 38);
+  background-color: rgb(254 242 242);
+}
+
+.dark .clinical-prose-danger blockquote {
+  border-left-color: rgb(248 113 113);
+  background-color: rgb(127 29 29 / 0.3);
+}

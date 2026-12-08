@@ -1,0 +1,79 @@
+---
+id: {{id}}
+slug: {{slug}}
+title: "{{title}}"
+titleTh: "{{titleTh}}"
+specialty: {{specialty}}
+aliases: ["{{title}}", "{{titleTh}}"]
+setting: ["ER", "IPD"]
+urgency: urgent
+guidelineOrg: "{{guidelineOrg}}"
+guidelineYear: {{guidelineYear}}
+thaiCpg: ""
+thaiCpgYear: {{guidelineYear}}
+lastReviewed: "{{lastReviewed}}"
+nextReviewDue: "{{nextReviewDue}}"
+status: draft
+calculators: []
+drugs: []
+labs: []
+symptoms: []
+summary: "สรุปสั้น 1-2 บรรทัดสำหรับแสดงในการ์ดค้นหา"
+changelog:
+  - year: {{guidelineYear}}
+    summary: "สร้างสรุปเริ่มต้นตาม {{guidelineOrg}} {{guidelineYear}}"
+references:
+  - title: "{{guidelineOrg}} Clinical Practice Guideline"
+    org: "{{guidelineOrg}}"
+    year: {{guidelineYear}}
+---
+
+## Red Flags & Immediate Stabilization
+
+- **Airway / Breathing / Circulation**: ระบุภาวะวิกฤตที่ต้องจัดการใน 5–10 นาทีแรก
+- **Do Not Miss**: ภาวะแทรกซ้อนหรือข้อห้ามสำคัญ
+
+## Diagnostic Criteria & Differential Diagnosis
+
+### เกณฑ์การวินิจฉัย
+- ระบุเกณฑ์หลักจาก Guideline ปีล่าสุด
+
+### Differential Diagnosis ที่ต้องแยกออก
+| โรคที่คล้ายกัน | จุดแยกสำคัญทางคลินิก / Lab |
+|---|---|
+| ตัวอย่างโรค A | ลักษณะเฉพาะ |
+
+## Lab & Imaging Workup
+
+- [ ] **CBC, BUN/Cr, Electrolytes** — ประเมิน baseline organ function และเกลือแร่
+- [ ] **Specific Diagnostic Lab** — ระบุจุดแปลผลและ cutoff สำคัญ
+- [ ] **Imaging** — ระบุข้อบ่งชี้และสิ่งที่ต้องมองหา
+
+## Treatment & Practical Order Set
+
+### Initial Management & Order Set
+| รายการยา / หัตถการ | ขนาดยา (Adult) | การปรับขนาดยา / หมายเหตุ รพ.ไทย |
+|---|---|---|
+| First-line drug | Dose, route, frequency | Renal / Hepatic adjustment |
+
+### Monitoring
+- ระบุพารามิเตอร์และความถี่ที่ต้องติดตามบนวอร์ด
+
+## Disposition & Follow-up
+
+- **ICU / Critical Care**: เกณฑ์การรับไว้ใน ICU
+- **General Ward (IPD)**: เกณฑ์การ Admit
+- **Discharge & Follow-up**: เกณฑ์กลับบ้าน, ยากลับบ้าน และนัดติดตาม
+
+## What's New & Changelog
+
+- **{{guidelineYear}} ({{guidelineOrg}})**: สรุปประเด็นสำคัญที่เปลี่ยนแปลงจากฉบับก่อนหน้า
+
+## Thai CPG & Local Context
+
+- จุดต่างหรือแนวทางประยุกต์ใช้ในบริบท รพ.ไทย (ยาในบัญชียาหลัก, หน่วย Lab, โรคเฉพาะถิ่น)
+
+## Clinical Pearls & Pitfalls
+
+- **Pearl**: ทริคจำง่ายและข้อคิดทางคลินิกสำหรับ Extern / Intern
+- **Pitfall**: ความผิดพลาดที่เจอบ่อยตอนอยู่เวรและวิธีเลี่ยง
