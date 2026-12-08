@@ -26,11 +26,26 @@ references:
   - title: "Clinical Practice Guideline on Diagnosis and Treatment of Hyponatraemia (ESE / ESICM / ERA-EDTA)"
     org: "ESE / ERA-EDTA"
     year: 2014
-    url: "https://academic.oup.com/ejendo"
-  - title: "SALSA Trial & Contemporary Management of Severe Hyponatremia (NEJM / JAMA Reviews)"
-    org: "US / International Expert Panel"
-    year: 2024
-    url: "https://www.nejm.org/"
+    url: "https://pubmed.ncbi.nlm.nih.gov/24569125/"
+  - title: "SALSA Trial: Risk of Overcorrection in Rapid Intermittent Bolus vs Slow Continuous Infusion of Hypertonic Saline"
+    org: "JAMA Internal Medicine"
+    year: 2021
+    url: "https://pubmed.ncbi.nlm.nih.gov/33104159/"
+sources:
+  - id: ese-era-hyponatremia
+    label: "ESE / ERA-EDTA"
+    org: "ESE / ESICM / ERA-EDTA"
+    year: 2014
+    title: "Clinical Practice Guideline on Diagnosis and Treatment of Hyponatraemia"
+    url: "https://pubmed.ncbi.nlm.nih.gov/24569125/"
+    region: international
+  - id: salsa-trial
+    label: "SALSA Trial (JAMA IM)"
+    org: "JAMA Internal Medicine"
+    year: 2021
+    title: "Rapid Intermittent Bolus vs Slow Continuous Infusion of Hypertonic Saline (SALSA)"
+    url: "https://pubmed.ncbi.nlm.nih.gov/33104159/"
+    region: international
 ---
 
 ## Red Flags & Immediate Stabilization
@@ -76,7 +91,8 @@ references:
 |---|---|---|
 | **Severe Symptoms** (ชัก, ซึม, อาเจียนพุ่ง, โคม่า) | **3% NaCl 100–150 mL IV over 10–20 min** (ซ้ำได้อีก 1–2 ครั้งใน 1 ชม. จน Na⁺ ขึ้น 4–6 mEq/L หรืออาการหยุด) | **หยุดดันเพิ่มเมื่อขึ้นครบ 4–6 mEq/L!** แล้วเจาะ Na⁺ q2–4h เพื่อไม่ให้เกิน 8 mEq/L ใน 24 ชม. |
 | **Hypovolemic Hyponatremia** (เช่น ขาดน้ำ / Thiazide) | หยุด Thiazide + ให้ **0.9% NaCl** ช้าๆ เพื่อคืนสารน้ำ | **ระวัง Auto-correction!** เมื่อสารน้ำเต็ม ADH จะปิดทันทีและ Na⁺ จะพุ่งเร็วมาก → เตรียม D5W/DDAVP! |
-| **Euvolemic (SIADH — ไม่มีอาการรุนแรง)** | 1. **จำกัดน้ำ (Fluid Restriction < 800–1,000 mL/day)** *(ได้ผลดีเมื่อ Furst ratio `(UNa+UK)/PNa < 0.5`)*<br>2. **เพิ่ม Solute**: กินโปรตีน/เกลือ (**NaCl tablet 1–3 g TID** คู่ **Furosemide 20 mg OD–BID** หาก UOsm > 500) หรือ **Oral Urea 15–30 g/day**<br>3. รักษาต้นเหตุ (หยุดยา SSRI, รักษาปอดอักเสบ/มะเร็ง) | **ห้ามให้ 0.9% NaCl ใน SIADH ที่ UOsm > 300–500!** เพราะไตจะขับเกลือทิ้งแต่เก็บน้ำไว้ ทำให้ **Na⁺ ยิ่งตกต่ำกว่าเดิม (Desalination)!** |
+| **Euvolemic (SIADH — Step 1)** | **จำกัดน้ำ (Fluid Restriction < 800–1,000 mL/day)** + รักษาต้นเหตุ (หยุด SSRI / รักษาปอดบวม) | ได้ผลดีเมื่อ Furst ratio `(UNa+UK)/PNa < 0.5`; **ห้ามให้ 0.9% NaCl ใน SIADH ที่ UOsm > 300–500!** (Na⁺ ยิ่งตก!) |
+| **Euvolemic (SIADH — Step 2)** | **NaCl tablet 1–3 g TID + Furosemide 20 mg OD–BID** (หาก UOsm > 500) หรือ **Oral Urea 15–30 g/day** | เพิ่ม solute ให้ไตขับน้ำฟรีออกได้มากขึ้น |
 | **Hypervolemic (HF / Cirrhosis)** | **จำกัดน้ำ** (< 1 L/day) + **Loop Diuretic (Furosemide)** + รักษาโรคหลัก | หลีกเลี่ยง 0.9% NaCl |
 | **สงสัย Adrenal Insufficiency** | **Hydrocortisone 100 mg IV** stat → 50 mg IV q6–8h | หลังได้ Steroid จะเกิด Water Diuresis เร็วมาก → เฝ้าระวัง Na⁺ พุ่ง! |
 

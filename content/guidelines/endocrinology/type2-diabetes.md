@@ -26,10 +26,26 @@ references:
   - title: "Standards of Care in Diabetes — 2026"
     org: "American Diabetes Association (ADA)"
     year: 2026
-    url: "https://diabetesjournals.org/care"
+    url: "https://diabetesjournals.org/care/issue/49/Supplement_1"
   - title: "แนวทางเวชปฏิบัติสำหรับโรคเบาหวาน พ.ศ. 2566"
     org: "สมาคมโรคเบาหวานแห่งประเทศไทย"
     year: 2023
+    url: "https://www.dmthai.org/"
+sources:
+  - id: ada-2026
+    label: "ADA 2026"
+    org: "American Diabetes Association"
+    year: 2026
+    title: "Standards of Care in Diabetes — 2026"
+    url: "https://diabetesjournals.org/care/issue/49/Supplement_1"
+    region: international
+  - id: dmthai-2023
+    label: "Thai DM CPG 2023"
+    org: "สมาคมโรคเบาหวานแห่งประเทศไทย"
+    year: 2023
+    title: "แนวทางเวชปฏิบัติสำหรับโรคเบาหวาน พ.ศ. 2566"
+    url: "https://www.dmthai.org/"
+    region: thai
 ---
 
 ## Red Flags & Immediate Stabilization

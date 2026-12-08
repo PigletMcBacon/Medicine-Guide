@@ -28,11 +28,26 @@ references:
   - title: "Global Strategy for the Diagnosis, Management, and Prevention of Chronic Obstructive Pulmonary Disease: 2026 Report"
     org: "GOLD"
     year: 2026
-    url: "https://goldcopd.org/"
+    url: "https://goldcopd.org/2026-gold-report/"
   - title: "Global Strategy for the Diagnosis, Management, and Prevention of COPD: 2025 Report"
     org: "GOLD"
     year: 2025
-    url: "https://goldcopd.org/"
+    url: "https://goldcopd.org/2025-gold-report/"
+sources:
+  - id: gold-2026
+    label: "GOLD 2026"
+    org: "Global Initiative for Chronic Obstructive Lung Disease"
+    year: 2026
+    title: "Global Strategy for the Diagnosis, Management, and Prevention of COPD (2026 Report)"
+    url: "https://goldcopd.org/2026-gold-report/"
+    region: international
+  - id: gold-2025
+    label: "GOLD 2025"
+    org: "GOLD"
+    year: 2025
+    title: "GOLD 2025 Report"
+    url: "https://goldcopd.org/2025-gold-report/"
+    region: international
 ---
 
 ## Red Flags & Immediate Stabilization
@@ -76,8 +91,10 @@ references:
 | รายการยา / หัตถการ | ขนาดยาและวิธีให้ | หมายเหตุสำคัญ |
 |---|---|---|
 | **Short-Acting Bronchodilators (SABA + SAMA)** | **Berodual NB** (Fenoterol + Ipratropium) หรือ **Salbutamol 2.5 mg + Ipratropium 0.5 mg NB** q20min × 3 doses → จากนั้น **q4–6h** *(ขับด้วยอากาศหรือ O₂ 6–8 L/min ช่วงสั้นๆ ระวัง hypercapnia!)* | พ่นแบบ MDI + Spacer ได้ผลเท่า Nebulizer ในผู้ป่วยที่ร่วมมือดี |
-| **Systemic Corticosteroid** *(GOLD Standard — สั้นแค่ 5 วัน!)* | **Prednisolone 40 mg PO OD × 5 วัน** *(เท่ากับ IV ในผู้ป่วยที่กินได้!)*<br>หากกินไม่ได้/วิกฤต: **Hydrocortisone 100 mg IV q6–8h** หรือ **Methylprednisolone 40 mg IV OD** → เปลี่ยนเป็น PO รวม **5 วัน** | **ให้เพียง 5 วัน** (REDUCE trial — ได้ผลเท่า 14 วันแต่ผลข้างเคียงน้อยกว่ามาก! ไม่ต้อง taper) |
-| **Antibiotics** *(เฉพาะเมื่อมีข้อบ่งชี้!)* | **เกณฑ์ Anthonisen**: มีครบ 3 ข้อ (หอบเพิ่ม + เสมหะเพิ่ม + **เสมหะขุ่น/เขียว**), หรือมี 2 ข้อโดย **ต้องมีเสมหะขุ่น/เขียว**, หรือต้องใช้ **NIV / Intubation**<br>- **ไม่เสี่ยง Pseudomonas**: **Amox-Clav 875/125 mg PO BID** หรือ **Azithromycin 500 mg OD** หรือ **Doxycycline 100 mg BID** (IPD: **Ceftriaxone 1–2 g IV OD**)<br>- **เสี่ยง Pseudomonas** (FEV₁ < 30%, Bronchiectasis, ได้ ATB บ่อย): **Pip-Tazo / Cefepime / Levofloxacin** | ระยะเวลา **5 วัน** (ไม่จำเป็นต้องให้ยาปฏิชีวนะใน AECOPD ที่เสมหะใสและไม่ต้องใช้เครื่องช่วยหายใจ!) |
+| **Systemic Steroid (PO — กินได้)** | **Prednisolone 40 mg PO OD × 5 วัน** *(ประสิทธิภาพเท่า IV! ไม่ต้อง taper)* | REDUCE trial ยืนยันให้สั้นแค่ 5 วันลดผลข้างเคียงและได้ผลเท่า 14 วัน |
+| **Systemic Steroid (IV — วิกฤต/กินไม่ได้)** | **Hydrocortisone 100 mg IV q6–8h** หรือ **Methylprednisolone 40 mg IV OD** | เปลี่ยนเป็น PO เมื่อกินได้ รวมระยะเวลารักษา **5 วัน** |
+| **Antibiotics (ไม่เสี่ยง Pseudomonas)** | **Amox-Clav 875/125 mg PO BID** หรือ **Azithromycin 500 mg OD** หรือ **Doxycycline 100 mg BID** *(IPD: Ceftriaxone 1–2 g IV OD)* | ให้ **5 วัน** เมื่อเข้าเกณฑ์ Anthonisen (มีเสมหะขุ่น/เขียวร่วมด้วย) หรือต้องใช้ NIV/ETT |
+| **Antibiotics (เสี่ยง Pseudomonas)** | **Pip-Tazo 4.5 g IV q6h** หรือ **Cefepime 2 g IV q8h** หรือ **Levofloxacin 750 mg OD** | เลือกเมื่อ FEV₁ < 30%, Bronchiectasis, หรือได้ ATB บ่อย; นาน **5 วัน** |
 | **BiPAP (NIV)** | เริ่ม **IPAP 10–12 / EPAP 4–5 cmH₂O** (ปรับ IPAP ขึ้นตาม Vt/CO₂ clearance) | ติดตาม ABG ที่ 1–2 ชม. |
 | **DVT Prophylaxis** | **Enoxaparin 40 mg SC OD** (ปรับตาม CrCl) หรือ IPC | ผู้ป่วย COPD ที่ Admit มีความเสี่ยง VTE สูง |
 

@@ -26,7 +26,22 @@ references:
   - title: "2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care (Adult ACLS)"
     org: "AHA / Circulation"
     year: 2025
-    url: "https://cpr.heart.org/"
+    url: "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines"
+sources:
+  - id: aha-acls-2025
+    label: "AHA ACLS 2025"
+    org: "American Heart Association"
+    year: 2025
+    title: "2025 AHA Guidelines for CPR and Emergency Cardiovascular Care (Adult ACLS)"
+    url: "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines"
+    region: international
+  - id: trc-th
+    label: "Thai Resuscitation Council"
+    org: "TRC (คณะกรรมการมาตรฐานการช่วยชีวิต)"
+    year: 2023
+    title: "Thai Resuscitation Council ACLS Recommendations"
+    url: "https://www.thaiheart.org/"
+    region: thai
 ---
 
 ## Red Flags & Immediate Stabilization
@@ -57,7 +72,8 @@ references:
 | **Narrow (`< 0.12s`) + Regular** | **SVT (AVNRT / AVRT)**, Atrial Flutter (2:1 block, HR ~150!) | **Modified Valsalva Maneuver** → **Adenosine 6 mg → 12 mg** rapid IV push |
 | **Narrow (`< 0.12s`) + Irregular** | **Atrial Fibrillation (AFib)**, MAT, AFlutter variable block | Rate control (**Metoprolol / Diltiazem**; หรือ **Digoxin/Amiodarone** ใน HFrEF) |
 | **Wide (`≥ 0.12s`) + Regular** | **Monomorphic VT (80%+!)**, SVT with aberrancy | **IV Amiodarone 150 mg** (หรือ **Procainamide**) ± Synchronized Cardioversion |
-| **Wide (`≥ 0.12s`) + Irregular** | **Torsades de Pointes** (Prolonged QTc), **Pre-excited AFib (WPW!)**, Polymorphic VT | - **Torsades**: **IV MgSO₄ 2 g** + Overdrive pacing/Isoproterenol<br>- **WPW AFib**: **Synchronized Cardioversion** หรือ **Procainamide** *(ห้าม AV nodal blockers!)* |
+| **Wide (`≥ 0.12s`) + Irregular (Long QTc)** | **Torsades de Pointes** (Polymorphic VT) | **IV MgSO₄ 2 g** + หยุดยาที่ยืด QTc + Overdrive pacing / Isoproterenol |
+| **Wide (`≥ 0.12s`) + Irregular (WPW)** | **Pre-excited AFib (WPW)** | **Synchronized Cardioversion** หรือ **Procainamide** *(ห้าม AV nodal blockers!)* |
 
 ## Lab & Imaging Workup
 
@@ -74,14 +90,18 @@ references:
 |---|---|---|---|
 | **1** | **Atropine IV** | **1.0 mg IV bolus** ซ้ำทุก **3–5 นาที** (**max 3.0 mg**) | ได้ผลดีใน Sinus bradycardia / Mobitz I (AV node); **มักไม่ได้ผลใน Mobitz II / 3rd-degree AV block (Infratodal)** และ **ห้ามใช้ในผู้ป่วยปลูกถ่ายหัวใจ!** |
 | **2 (หาก Atropine ไม่ได้ผล — ห้ามรอช้า!)** | **Transcutaneous Pacing (TCP)** | ติด Pads → ตั้ง Rate **70–80 bpm** → เพิ่มกระแสไฟ (mA) จนเห็น **Electrical Capture** และ **ต้องคลำ Pulse (Mechanical Capture) ยืนยันเสมอ!** | ให้ **Analgesia/Sedation** (เช่น Fentanyl/Midazolam ขนาดน้อย) เพราะ TCP เจ็บมาก! |
-| **2 (ทางเลือก / ระหว่างเตรียม TCP)** | **Epinephrine IV Drip** หรือ **Dopamine IV Drip** | - **Epinephrine**: **2–10 mcg/min** IV titrate<br>- **Dopamine**: **5–20 mcg/kg/min** IV titrate | ระหว่างนี้เตรียมปรึกษา Cardiology ใส่ **Transvenous Pacemaker (TVP)**! |
+| **2 (ทางเลือก / ระหว่างเตรียม TCP)** | **Epinephrine IV Drip** | **2–10 mcg/min** IV titrate | ระหว่างนี้เตรียมปรึกษา Cardiology ใส่ **Transvenous Pacemaker (TVP)**! |
+| **2 (ทางเลือก / ระหว่างเตรียม TCP)** | **Dopamine IV Drip** | **5–20 mcg/kg/min** IV titrate | ระวัง Tachyarrhythmia; เตรียมปรึกษาใส่ **Transvenous Pacemaker (TVP)**! |
 
 ### 2. Stable Tachycardia Order Set (AHA ACLS 2025)
-| จังหวะหัวใจ | การรักษาและขนาดยา (Adult) | เทคนิคสำคัญบนหน้างาน |
-|---|---|---|
-| **Stable Regular Narrow (SVT)** | 1. **Modified Valsalva Maneuver** *(REVERT Trial — หยุด SVT ได้ถึง ~43%!)*: เป่า Syringe 10 mL นาน 15 วิ ในท่านั่ง → **เอนนอนราบทันที + ยกขาสูง 45° นาน 15 วิ**<br>2. **Adenosine**: **6 mg Rapid IV push** (เส้นใหญ่ใกล้หัวใจ + **3-way flush NSS 20 mL ทันที!**) → หากไม่หายใน 1–2 นาที ให้ **12 mg** *(ซ้ำ 12 mg ได้อีกครั้ง)*<br>3. หากยังไม่หาย → IV Diltiazem / Verapamil / Metoprolol | **เตือนคนไข้ก่อนฉีด Adenosine!** ว่าจะรู้สึก "แน่นอก ใจหวิว เหมือนจะวูบ" แค่ 5–10 วินาที (Half-life < 10 วิ); **ลดขนาดเริ่มเป็น 3 mg** หากให้ทาง Central line หรือได้ Dipyridamole/Carbamazepine; ระวังใน Severe Asthma! |
-| **Stable Regular Wide (Monomorphic VT)** | - **Amiodarone**: **150 mg IV over 10 min** (ซ้ำได้หาก VT กลับมา) → **1 mg/min × 6 ชม.** → 0.5 mg/min × 18 ชม.<br>- หรือ **Procainamide**: 20–50 mg/min (max 17 mg/kg — เลี่ยงใน QTc ยาว/HFrEF)<br>- หากดื้อยา → **Elective Synchronized Cardioversion** | **หากผู้ป่วยเปลี่ยนเป็น Unstable หรือคลำชีพจรไม่ได้ (Pulseless VT) → ช็อกไฟฟ้าทันที!** |
-| **Torsades de Pointes (Polymorphic VT + Long QTc)** | **50% MgSO₄ 2 g IV over 5–15 min** + หยุดยาที่ทำให้ QTc ยาว (Amiodarone, Macrolide, Quinolone, Haloperidol, Ondansetron) + ดัน K⁺ > 4.0 | **ห้ามให้ Amiodarone ใน Torsades de Pointes!** (ยิ่งยืด QTc ให้แย่ลง!) |
+| จังหวะหัวใจ | ยา / หัตถการ | ขนาดยาและวิธีให้ (Adult) | เทคนิคและข้อควรระวังบนหน้างาน |
+|---|---|---|---|
+| **Stable SVT (Step 1)** | **Modified Valsalva Maneuver** | เป่า Syringe 10 mL นาน 15 วิ (ท่านั่ง) → เอนนอนราบทันที + ยกขา 45° นาน 15 วิ | REVERT Trial หยุด SVT ได้ถึง ~43% ทำได้ฟรีและปลอดภัยก่อนเปิดยา |
+| **Stable SVT (Step 2)** | **Adenosine** | **6 mg Rapid IV push** → หากไม่หายใน 1–2 นาที ให้ **12 mg** (ซ้ำ 12 mg ได้ 1 ครั้ง) | ฉีดเส้นใหญ่ใกล้หัวใจ + 3-way flush NSS 20 mL ทันที; เตือนอาการแน่นอก 5–10 วิ; ลดเริ่ม 3 mg หากให้ Central line; ระวังใน Severe Asthma |
+| **Stable SVT (Step 3)** | **Diltiazem / Verapamil / Metoprolol IV** | ให้เมื่อ Adenosine ไม่ได้ผล (เฉพาะ Narrow Regular SVT เท่านั้น) | ห้ามใช้หากสงสัย WPW หรือ Wide-complex tachycardia |
+| **Stable Monomorphic VT** | **Amiodarone IV** | **150 mg IV over 10 min** → 1 mg/min × 6 ชม. → 0.5 mg/min × 18 ชม. | ซ้ำ 150 mg ได้หาก VT กลับมา; หากเปลี่ยนเป็น Unstable ให้ Synchronized Cardioversion ทันที |
+| **Stable Monomorphic VT (ทางเลือก)** | **Procainamide IV** | **20–50 mg/min** (max 17 mg/kg) → Maintenance 1–4 mg/min | หลีกเลี่ยงใน QTc ยาว หรือ HFrEF; หากดื้อยาให้ Elective Synchronized Cardioversion |
+| **Torsades de Pointes (Long QTc)** | **50% Magnesium Sulfate (MgSO₄)** | **2 g IV over 5–15 min** + ดัน K⁺ > 4.0 + หยุดยาที่ยืด QTc | **ห้ามให้ Amiodarone ใน Torsades de Pointes!** (ยิ่งยืด QTc ให้แย่ลง!) |
 
 ## Disposition & Follow-up
 

@@ -28,11 +28,26 @@ references:
   - title: "Global Strategy for Asthma Management and Prevention (GINA 2026 Update)"
     org: "GINA"
     year: 2026
-    url: "https://ginasthma.org/"
+    url: "https://ginasthma.org/reports/"
   - title: "Global Strategy for Asthma Management and Prevention (GINA 2025)"
     org: "GINA"
     year: 2025
-    url: "https://ginasthma.org/"
+    url: "https://ginasthma.org/reports/"
+sources:
+  - id: gina-2026
+    label: "GINA 2026"
+    org: "Global Initiative for Asthma"
+    year: 2026
+    title: "Global Strategy for Asthma Management and Prevention (GINA 2026 Report)"
+    url: "https://ginasthma.org/reports/"
+    region: international
+  - id: tac-th
+    label: "Thai Asthma Council"
+    org: "สมาคมสภาองค์กรโรคหืดแห่งประเทศไทย"
+    year: 2023
+    title: "แนวทางการวินิจฉัยและรักษาโรคหืดในประเทศไทย"
+    url: "https://www.tac.or.th/"
+    region: thai
 ---
 
 ## Red Flags & Immediate Stabilization
@@ -71,9 +86,11 @@ references:
 ### 1. Acute Asthma Exacerbation Order Set (GINA 2026)
 | ลำดับ | รายการยา | ขนาดยา (Adult) | หมายเหตุสำคัญ |
 |---|---|---|---|
-| **1. SABA (Conservative — GINA 2026)** | **Salbutamol MDI + Spacer** *(Preferred ใน Mild–Mod)* หรือ **Salbutamol NB** | - **MDI + Spacer**: **4–10 puffs** ทุก 20 นาทีในชั่วโมงแรก (จากนั้นปรับลดตามอาการ)<br>- **Nebulizer**: **2.5–5 mg** q20min × 3 doses ในชั่วโมงแรก (หลีกเลี่ยงการพ่น continuous เกินจำเป็นเพื่อเลี่ยง Lactic Acidosis!) | ประเมินซ้ำหลังชั่วโมงแรก หากดีขึ้นให้ห่างเป็น q2–4h |
-| **2. SAMA (เพิ่มใน Moderate–Severe)** | **Ipratropium bromide** | **0.5 mg NB** (หรือ 4–8 puffs MDI) ทุก 20 นาที × **3 doses เฉพาะในชั่วโมงแรก** *(นิยมใช้ Berodual NB ในไทย)* | ช่วยลดอัตรา Admit ใน Moderate–Severe Asthma (ไม่มีประโยชน์หากให้ต่อเนื่องหลังพ้น ER) |
-| **3. Systemic Steroid (≤ 1 ชม.!)** | **Prednisolone PO** *(เท่ากับ IV หากกินได้!)* หรือ **Hydrocortisone IV** | - **Prednisolone 40–50 mg PO OD × 5–7 วัน** (ไม่ต้อง taper!)<br>- หากกินไม่ได้/วิกฤต: **Hydrocortisone 100 mg IV q6h** หรือ **Methylprednisolone 40–60 mg IV q12h** | ลดอัตราการ Admit และป้องกันการกำเริบซ้ำอย่างชัดเจน |
+| **1a. SABA (Mild–Mod — Preferred)** | **Salbutamol MDI + Spacer** | **4–10 puffs** ทุก 20 นาทีในชั่วโมงแรก (จากนั้นห่างเป็น q2–4h) | ประเมินซ้ำหลังชั่วโมงแรก; ลดขนาดพ่นเกินจำเป็นเพื่อเลี่ยง Lactic Acidosis (GINA 2026) |
+| **1b. SABA (Severe / พ่น MDI ไม่ไหว)** | **Salbutamol Nebulizer** | **2.5–5 mg NB** q20min × 3 doses ในชั่วโมงแรก | หลีกเลี่ยงการพ่น continuous เกินจำเป็นเพื่อลด SABA-induced Lactic Acidosis และ Hypokalemia |
+| **2. SAMA (เพิ่มใน Moderate–Severe)** | **Ipratropium bromide** | **0.5 mg NB** (หรือ 4–8 puffs MDI) ทุก 20 นาที × **3 doses เฉพาะชั่วโมงแรก** *(นิยมใช้ Berodual NB ในไทย)* | ช่วยลดอัตรา Admit ใน Moderate–Severe Asthma (ไม่มีประโยชน์หากให้ต่อเนื่องหลังพ้น ER) |
+| **3a. Systemic Steroid (PO — กินได้)** | **Prednisolone PO** *(ประสิทธิภาพเท่า IV!)* | **40–50 mg PO OD × 5–7 วัน** (ให้ภายใน ≤ 1 ชม. ไม่ต้อง taper) | ลดอัตราการ Admit และป้องกันการกำเริบซ้ำชัดเจน |
+| **3b. Systemic Steroid (IV — วิกฤต/กินไม่ได้)** | **Hydrocortisone IV** หรือ **Methylprednisolone IV** | **Hydrocortisone 100 mg IV q6h** หรือ **Methylprednisolone 40–60 mg IV q12h** | สลับเป็น Oral Prednisolone เมื่อพ้นวิกฤตและกินได้ รวม 5–7 วัน |
 | **4. Severe / Refractory Asthma** | **Magnesium Sulfate (MgSO₄) IV** | **2 g IV infusion ใน 20 นาที** *(ให้ครั้งเดียวเมื่อไม่ดีขึ้นหลังพ่นยาใน 1 ชม. แรก หรือ PEF < 25–30%)* | ช่วยขยายหลอดลมและลดอัตรา Admit (ระวังความดันตก/ร้อนวูบวาบ) |
 | **5. ไม่แนะนำ (Avoid!)** | Routine Antibiotics, Sedatives, Aminophylline | **ห้ามให้ Sedative!** และ **ไม่ให้ยาปฏิชีวนะ** เว้นมีหลักฐาน Pneumonia/ติดเชื้อแบคทีเรียชัด | IV Aminophylline พิษสูงและไม่ได้ดีกว่า SABA |
 

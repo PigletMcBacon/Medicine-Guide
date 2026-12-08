@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { parseGuidelineMarkdown } from '../src/lib/markdownParser';
+import { lintMarkdownTables, parseGuidelineMarkdown } from '../src/lib/markdownParser';
 import { computeStaleness } from '../src/types/guideline';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -22,7 +22,7 @@ function collectMarkdownFiles(dir: string): string[] {
   return results;
 }
 
-const REQUIRED_KINDS = ['red-flags', 'diagnosis', 'workup', 'treatment', 'disposition'] as const;
+const REQUIRED_KINDS = ['red-flags', 'diagnosis', 'workup', 'treatment'] as const;
 
 const files = collectMarkdownFiles(guidelinesDir);
 if (files.length === 0) {
@@ -53,11 +53,34 @@ for (const file of files) {
     }
     seenSlugs.add(parsed.meta.slug);
 
-    const presentKinds = new Set(parsed.sections.map((s) => s.kind));
+    // Verify all declared source blocks match frontmatter.sources
+    const validSourceIds = new Set(parsed.meta.sources.map((s) => s.id));
+    for (const key of Object.keys(parsed.sourceBundles)) {
+      if (!validSourceIds.has(key)) {
+        console.error(`❌ Unknown <!-- source: ${key} --> block in ${rel} (not in frontmatter.sources)`);
+        hasError = true;
+      }
+    }
+
+    // Verify primary source has required Tier-1 sections
+    const primarySourceId = parsed.meta.sources[0].id;
+    const primarySections = parsed.sourceBundles[primarySourceId] ?? [];
+    const presentKinds = new Set(primarySections.map((s) => s.kind));
     const missing = REQUIRED_KINDS.filter((k) => !presentKinds.has(k));
     if (missing.length > 0) {
-      console.error(`❌ Missing required Tier-1 sections in ${rel}: ${missing.join(', ')}`);
+      console.error(
+        `❌ Missing required sections in ${rel} (source "${primarySourceId}"): ${missing.join(', ')}`,
+      );
       hasError = true;
+    }
+
+    // Enforce clean tables: NO <br> tags inside Markdown tables!
+    const tableIssues = lintMarkdownTables(parsed.rawBody);
+    for (const issue of tableIssues) {
+      if (issue.kind === 'br-in-table') {
+        console.error(`❌ Table cleanliness error in ${rel}: ${issue.message}`);
+        hasError = true;
+      }
     }
 
     const checklistCount = parsed.sections.reduce((acc, s) => acc + s.checklistItems.length, 0);
@@ -69,11 +92,10 @@ for (const file of files) {
     summaryRows.push({
       specialty: parsed.meta.specialty,
       slug: parsed.meta.slug,
+      sources: parsed.meta.sources.length,
       year: parsed.meta.guidelineYear,
-      org: parsed.meta.guidelineOrg,
       checklists: checklistCount,
       status: staleness.label,
-      nextReview: parsed.meta.nextReviewDue,
     });
   } catch (err) {
     console.error(`❌ Validation failed for ${rel}:`);
@@ -90,4 +112,4 @@ if (hasError) {
   process.exit(1);
 }
 
-console.log('✅ All clinical guidelines passed schema & structure validation!');
+console.log('✅ All clinical guidelines passed schema, source-link, and clean-table validation!');

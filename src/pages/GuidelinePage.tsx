@@ -6,11 +6,13 @@ import {
   Bookmark,
   BookOpen,
   Calculator,
+  CheckCircle2,
   CheckSquare,
-  ChevronDown,
-  ChevronRight,
   ExternalLink,
   FlaskConical,
+  GitCompareArrows,
+  Globe,
+  Layers,
   Pill,
   RotateCcw,
   Sparkles,
@@ -27,6 +29,8 @@ import { CalculatorWidget } from '../components/CalculatorWidget';
 import { WardNotesDrawer } from '../components/WardNotesDrawer';
 import type { WardNoteEntry } from '../hooks/useLocalStore';
 
+type CategoryTab = 'red-flags' | 'diagnosis' | 'workup' | 'management' | 'updates' | 'all';
+
 function SectionIcon({ kind }: { kind: GuidelineSection['kind'] }) {
   switch (kind) {
     case 'red-flags':
@@ -36,12 +40,23 @@ function SectionIcon({ kind }: { kind: GuidelineSection['kind'] }) {
     case 'workup':
       return <FlaskConical className="h-5 w-5 text-sky-600 dark:text-sky-400" />;
     case 'treatment':
+    case 'disposition':
       return <Pill className="h-5 w-5 text-emerald-600 dark:text-emerald-400" />;
     case 'whats-new':
       return <Sparkles className="h-5 w-5 text-amber-600 dark:text-amber-400" />;
+    case 'comparison':
+      return <GitCompareArrows className="h-5 w-5 text-indigo-600 dark:text-indigo-400" />;
     default:
       return <BookOpen className="h-5 w-5 text-indigo-600 dark:text-indigo-400" />;
   }
+}
+
+function mapKindToTab(kind: GuidelineSection['kind']): Exclude<CategoryTab, 'all'> {
+  if (kind === 'red-flags') return 'red-flags';
+  if (kind === 'diagnosis') return 'diagnosis';
+  if (kind === 'workup') return 'workup';
+  if (kind === 'treatment' || kind === 'disposition') return 'management';
+  return 'updates';
 }
 
 export function GuidelinePage({
@@ -67,24 +82,27 @@ export function GuidelinePage({
     [guidelines, slug],
   );
 
+  // Active Guideline Source ID (or 'comparison')
+  const [activeSourceId, setActiveSourceId] = useState<string>('');
+  // Active Clinical Category Tab
+  const [activeTab, setActiveTab] = useState<CategoryTab>('diagnosis');
   // Per-case transient interactive checklist state
   const [checkedIds, setCheckedIds] = useState<Record<string, boolean>>({});
-  // Collapsible Tier-2 accordions
-  const [openAccordions, setOpenAccordions] = useState<Record<string, boolean>>({});
   // Contextual calculator drawer
   const [activeCalc, setActiveCalc] = useState<CalculatorId | null>(null);
   // Personal ward notes drawer
   const [noteOpen, setNoteOpen] = useState(false);
 
   useEffect(() => {
-    if (slug) {
+    if (guideline && slug) {
       onVisit(slug);
+      setActiveSourceId(guideline.meta.sources[0]?.id ?? '');
+      setActiveTab('red-flags');
       setCheckedIds({});
-      setOpenAccordions({});
       setActiveCalc(null);
       window.scrollTo({ top: 0 });
     }
-  }, [slug, onVisit]);
+  }, [slug, guideline, onVisit]);
 
   if (!guideline) {
     return (
@@ -97,32 +115,126 @@ export function GuidelinePage({
     );
   }
 
-  const { meta, sections } = guideline;
+  const { meta, sourceBundles, comparisonSections } = guideline;
   const spec = SPECIALTY_MAP[meta.specialty];
   const bookmarked = isBookmarked(meta.slug);
-  const wardSections = sections.filter((s) => s.tier === 'ward');
-  const reviewSections = sections.filter((s) => s.tier === 'review');
+
+  const switchableSources = meta.sources.filter((s) => (sourceBundles[s.id]?.length ?? 0) > 0);
+  const effectiveSwitchSources = switchableSources.length > 0 ? switchableSources : meta.sources;
+
+  const currentSourceId =
+    activeSourceId === 'comparison'
+      ? 'comparison'
+      : effectiveSwitchSources.some((s) => s.id === activeSourceId)
+        ? activeSourceId
+        : effectiveSwitchSources[0].id;
+
+  const activeSourceObj =
+    currentSourceId === 'comparison'
+      ? null
+      : meta.sources.find((s) => s.id === currentSourceId) ?? meta.sources[0];
+
+  const activeSections =
+    currentSourceId === 'comparison'
+      ? comparisonSections
+      : sourceBundles[currentSourceId] ?? [];
 
   const linkedCalculators = meta.calculators
     .map((id) => CALCULATOR_LIST.find((c) => c.id === id))
     .filter((c): c is (typeof CALCULATOR_LIST)[number] => Boolean(c));
 
-  const totalChecklistItems = sections.reduce((sum, s) => sum + s.checklistItems.length, 0);
-  const checkedCount = Object.values(checkedIds).filter(Boolean).length;
+  const sectionsByTab = useMemo(() => {
+    const groups: Record<Exclude<CategoryTab, 'all'>, GuidelineSection[]> = {
+      'red-flags': [],
+      diagnosis: [],
+      workup: [],
+      management: [],
+      updates: [],
+    };
+    for (const sec of activeSections) {
+      groups[mapKindToTab(sec.kind)].push(sec);
+    }
+    return groups;
+  }, [activeSections]);
+
+  // Checklist totals for the active source
+  const workupChecklistCount = sectionsByTab.workup.reduce(
+    (sum, s) => sum + s.checklistItems.length,
+    0,
+  );
+  const workupCheckedCount = sectionsByTab.workup.reduce(
+    (sum, s) => sum + s.checklistItems.filter((item) => checkedIds[item.id]).length,
+    0,
+  );
+
+  // Ensure activeTab has content when switching source (fallback gracefully)
+  const effectiveTab: CategoryTab =
+    currentSourceId === 'comparison'
+      ? 'all'
+      : activeTab === 'all' || sectionsByTab[activeTab].length > 0
+        ? activeTab
+        : (['red-flags', 'diagnosis', 'workup', 'management', 'updates'] as const).find(
+            (t) => sectionsByTab[t].length > 0,
+          ) ?? 'all';
+
+  const visibleSections =
+    effectiveTab === 'all' ? activeSections : sectionsByTab[effectiveTab];
 
   const toggleCheck = (id: string) => {
     setCheckedIds((prev) => ({ ...prev, [id]: !prev[id] }));
   };
 
-  const toggleAccordion = (id: string) => {
-    setOpenAccordions((prev) => ({ ...prev, [id]: !prev[id] }));
-  };
-
   const existingNote = notes[meta.slug];
+  const hasMultipleSources = effectiveSwitchSources.length > 1 || comparisonSections.length > 0;
+
+  const categoryTabs: Array<{
+    id: Exclude<CategoryTab, 'all'>;
+    label: string;
+    icon: typeof AlertTriangle;
+    activeClass: string;
+    badge?: string;
+  }> = [
+    {
+      id: 'red-flags',
+      label: 'Red Flags',
+      icon: AlertTriangle,
+      activeClass:
+        'border-rose-500 bg-rose-50 text-rose-800 dark:border-rose-500 dark:bg-rose-950/60 dark:text-rose-200',
+    },
+    {
+      id: 'diagnosis',
+      label: 'Diagnosis',
+      icon: Stethoscope,
+      activeClass:
+        'border-teal-600 bg-teal-50 text-teal-800 dark:border-teal-500 dark:bg-teal-950/60 dark:text-teal-200',
+    },
+    {
+      id: 'workup',
+      label: 'Lab & Workup',
+      icon: FlaskConical,
+      activeClass:
+        'border-sky-600 bg-sky-50 text-sky-800 dark:border-sky-500 dark:bg-sky-950/60 dark:text-sky-200',
+      badge: workupChecklistCount > 0 ? `${workupCheckedCount}/${workupChecklistCount}` : undefined,
+    },
+    {
+      id: 'management',
+      label: 'Management',
+      icon: Pill,
+      activeClass:
+        'border-emerald-600 bg-emerald-50 text-emerald-800 dark:border-emerald-500 dark:bg-emerald-950/60 dark:text-emerald-200',
+    },
+    {
+      id: 'updates',
+      label: 'Pearls & Updates',
+      icon: Sparkles,
+      activeClass:
+        'border-amber-500 bg-amber-50 text-amber-800 dark:border-amber-500 dark:bg-amber-950/60 dark:text-amber-200',
+    },
+  ];
 
   return (
-    <div className="space-y-6 pb-8">
-      {/* Breadcrumb */}
+    <div className="space-y-5 pb-10">
+      {/* Breadcrumb & Quick Actions */}
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div className="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
           <Link to="/" className="inline-flex items-center gap-1 hover:text-teal-700 dark:hover:text-teal-400">
@@ -167,7 +279,7 @@ export function GuidelinePage({
         </div>
       </div>
 
-      {/* Header Metadata Card */}
+      {/* Disease Header Card */}
       <header className="rounded-3xl border border-slate-200 bg-white p-5 shadow-xs sm:p-6 dark:border-slate-800 dark:bg-slate-900">
         <div className="flex flex-wrap items-center gap-2">
           <span className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${spec.badgeBg} ${spec.badgeText}`}>
@@ -189,38 +301,16 @@ export function GuidelinePage({
           {meta.title}
         </h1>
         <p className="mt-1 text-base font-medium text-teal-700 dark:text-teal-400">{meta.titleTh}</p>
-        <p className="mt-2.5 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+        <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
           {meta.summary}
         </p>
 
-        {/* Guideline Version Metadata Strip */}
-        <div className="mt-4 grid gap-2 rounded-2xl bg-slate-50 p-3.5 text-xs sm:grid-cols-3 dark:bg-slate-950/60">
-          <div>
-            <div className="text-slate-400">Primary Guideline</div>
-            <div className="font-semibold text-slate-800 dark:text-slate-200">
-              {meta.guidelineOrg} ({meta.guidelineYear})
-            </div>
-          </div>
-          <div>
-            <div className="text-slate-400">Thai CPG / Context</div>
-            <div className="font-semibold text-slate-800 dark:text-slate-200">
-              {meta.thaiCpg ? `${meta.thaiCpg}${meta.thaiCpgYear ? ` (${meta.thaiCpgYear})` : ''}` : 'ประยุกต์ใช้ตามบริบท รพ.ไทย'}
-            </div>
-          </div>
-          <div>
-            <div className="text-slate-400">ทบทวนล่าสุด / รอบถัดไป</div>
-            <div className="font-mono font-semibold text-slate-800 dark:text-slate-200">
-              {meta.lastReviewed} → {meta.nextReviewDue}
-            </div>
-          </div>
-        </div>
-
-        {/* Linked Contextual Calculators Bar */}
+        {/* Linked Calculators Bar */}
         {linkedCalculators.length > 0 && (
-          <div className="mt-4 flex flex-wrap items-center gap-2 border-t border-slate-100 pt-4 dark:border-slate-800">
+          <div className="mt-4 flex flex-wrap items-center gap-2 border-t border-slate-100 pt-3.5 dark:border-slate-800">
             <span className="inline-flex items-center gap-1 text-xs font-semibold text-slate-500 dark:text-slate-400">
               <Calculator className="h-3.5 w-3.5 text-teal-600 dark:text-teal-400" />
-              เครื่องคิดเลขที่เกี่ยวข้อง:
+              Calculators:
             </span>
             {linkedCalculators.map((calc) => (
               <button
@@ -237,7 +327,7 @@ export function GuidelinePage({
         )}
       </header>
 
-      {/* Personal Note Preview Banner if user wrote a note */}
+      {/* Personal Note Banner */}
       {existingNote && (
         <div className="flex items-start justify-between gap-3 rounded-2xl border border-indigo-200 bg-indigo-50/70 p-4 dark:border-indigo-900/70 dark:bg-indigo-950/30">
           <div className="min-w-0 flex-1">
@@ -259,51 +349,152 @@ export function GuidelinePage({
         </div>
       )}
 
-      {/* Quick Jump Pills (TOC) */}
-      <nav
-        aria-label="สารบัญด่วน"
-        className="no-scrollbar flex gap-2 overflow-x-auto pb-1 md:flex-wrap md:overflow-visible"
-      >
-        {wardSections.map((sec) => (
+      {/* 1. GUIDELINE SOURCE SWITCHER (when >1 guideline exists) */}
+      {hasMultipleSources && (
+        <section
+          aria-label="เลือกฉบับ Guideline"
+          className="rounded-2xl border border-slate-200 bg-white p-3.5 shadow-xs dark:border-slate-800 dark:bg-slate-900"
+        >
+          <div className="mb-2 flex items-center justify-between gap-2">
+            <span className="inline-flex items-center gap-1.5 text-xs font-bold text-slate-700 dark:text-slate-300">
+              <BookOpen className="h-3.5 w-3.5 text-teal-600 dark:text-teal-400" />
+              เลือกฉบับ Guideline (แยกเนื้อหา Diag / Lab / Management ไม่ปนกัน)
+            </span>
+            <span className="text-[11px] text-slate-400">{meta.sources.length} แหล่งอ้างอิง</span>
+          </div>
+          <div className="flex flex-wrap gap-2">
+            {effectiveSwitchSources.map((src) => {
+              const isSelected = currentSourceId === src.id;
+              return (
+                <button
+                  key={src.id}
+                  type="button"
+                  onClick={() => setActiveSourceId(src.id)}
+                  className={`inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-2 text-xs font-bold transition ${
+                    isSelected
+                      ? 'border-teal-600 bg-teal-600 text-white shadow-xs'
+                      : 'border-slate-200 bg-slate-50 text-slate-700 hover:border-teal-400 hover:bg-white dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200'
+                  }`}
+                >
+                  <Globe className="h-3.5 w-3.5 opacity-80" />
+                  {src.label}
+                  {src.region === 'thai' && (
+                    <span
+                      className={`rounded px-1.5 py-0.2 text-[10px] ${
+                        isSelected
+                          ? 'bg-white/20 text-white'
+                          : 'bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300'
+                      }`}
+                    >
+                      TH
+                    </span>
+                  )}
+                </button>
+              );
+            })}
+
+            {comparisonSections.length > 0 && (
+              <button
+                type="button"
+                onClick={() => setActiveSourceId('comparison')}
+                className={`inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-2 text-xs font-bold transition ${
+                  currentSourceId === 'comparison'
+                    ? 'border-indigo-600 bg-indigo-600 text-white shadow-xs'
+                    : 'border-indigo-200 bg-indigo-50/70 text-indigo-800 hover:bg-indigo-100 dark:border-indigo-800 dark:bg-indigo-950/50 dark:text-indigo-200'
+                }`}
+              >
+                <GitCompareArrows className="h-3.5 w-3.5" />
+                เทียบจุดต่าง
+              </button>
+            )}
+          </div>
+        </section>
+      )}
+
+      {/* 2. PROMINENT DIRECT VERIFICATION BANNER (Always visible for manual cross-checking!) */}
+      {activeSourceObj && (
+        <div className="flex flex-col gap-3 rounded-2xl border border-teal-200/80 bg-teal-50/60 p-4 sm:flex-row sm:items-center sm:justify-between dark:border-teal-900/70 dark:bg-teal-950/30">
+          <div className="min-w-0 flex-1">
+            <div className="flex flex-wrap items-center gap-2 text-[11px] font-bold tracking-wide text-teal-800 uppercase dark:text-teal-300">
+              <CheckCircle2 className="h-3.5 w-3.5 shrink-0" />
+              <span>กำลังแสดงข้อมูลจาก: {activeSourceObj.org} ({activeSourceObj.year})</span>
+              <span className="font-mono font-normal opacity-75">• Reviewed {meta.lastReviewed}</span>
+            </div>
+            <p className="mt-1 text-xs font-semibold text-slate-800 dark:text-slate-100">
+              {activeSourceObj.title}
+            </p>
+          </div>
           <a
-            key={sec.id}
-            href={`#sec-${sec.id}`}
-            onClick={(e) => {
-              e.preventDefault();
-              document.getElementById(`sec-${sec.id}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            }}
-            className={`shrink-0 rounded-full border px-3 py-1.5 text-xs font-semibold transition ${
-              sec.kind === 'red-flags'
-                ? 'border-rose-200 bg-rose-50 text-rose-700 hover:bg-rose-100 dark:border-rose-900 dark:bg-rose-950/50 dark:text-rose-300'
-                : 'border-slate-200 bg-white text-slate-700 hover:border-teal-500 hover:text-teal-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300'
+            href={activeSourceObj.url}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-xl bg-teal-700 px-3.5 py-2 text-xs font-semibold text-white shadow-xs transition hover:bg-teal-800 dark:bg-teal-600 dark:hover:bg-teal-500"
+          >
+            เปิดอ่านต้นฉบับ (Verify)
+            <ExternalLink className="h-3.5 w-3.5" />
+          </a>
+        </div>
+      )}
+
+      {/* 3. CLEAN CATEGORY TAB BAR (Diagnosis / Lab / Management Separated!) */}
+      {currentSourceId !== 'comparison' && (
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-3 dark:border-slate-800">
+          <div className="no-scrollbar flex flex-1 gap-1.5 overflow-x-auto sm:flex-wrap sm:overflow-visible">
+            {categoryTabs
+              .filter((tab) => sectionsByTab[tab.id].length > 0)
+              .map((tab) => {
+                const Icon = tab.icon;
+                const isActive = effectiveTab === tab.id;
+                return (
+                  <button
+                    key={tab.id}
+                    type="button"
+                    onClick={() => setActiveTab(tab.id)}
+                    className={`inline-flex shrink-0 items-center gap-1.5 rounded-xl border px-3 py-2 text-xs font-bold transition ${
+                      isActive
+                        ? tab.activeClass
+                        : 'border-slate-200 bg-white text-slate-600 hover:border-slate-300 hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:bg-slate-800'
+                    }`}
+                  >
+                    <Icon className="h-3.5 w-3.5" />
+                    {tab.label}
+                    {tab.badge && (
+                      <span className="rounded-md bg-white/80 px-1.5 py-0.2 font-mono text-[10px] font-bold text-slate-700 dark:bg-slate-950/70 dark:text-slate-200">
+                        {tab.badge}
+                      </span>
+                    )}
+                  </button>
+                );
+              })}
+          </div>
+
+          <button
+            type="button"
+            onClick={() => setActiveTab(effectiveTab === 'all' ? 'red-flags' : 'all')}
+            className={`inline-flex shrink-0 items-center gap-1.5 rounded-xl border px-3 py-2 text-xs font-semibold transition ${
+              effectiveTab === 'all'
+                ? 'border-slate-800 bg-slate-800 text-white dark:border-slate-200 dark:bg-slate-200 dark:text-slate-900'
+                : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300'
             }`}
           >
-            {sec.heading}
-          </a>
-        ))}
-        <a
-          href="#tier2-review"
-          onClick={(e) => {
-            e.preventDefault();
-            document.getElementById('tier2-review')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-          }}
-          className="shrink-0 rounded-full border border-amber-200 bg-amber-50 px-3 py-1.5 text-xs font-semibold text-amber-800 hover:bg-amber-100 dark:border-amber-900 dark:bg-amber-950/50 dark:text-amber-300"
-        >
-          What's New & Pearls
-        </a>
-      </nav>
+            <Layers className="h-3.5 w-3.5" />
+            {effectiveTab === 'all' ? 'ดูทีละแท็บ' : 'แสดงทั้งหมด'}
+          </button>
+        </div>
+      )}
 
-      {/* TIER 1: WARD-FIRST SECTIONS */}
+      {/* 4. ACTIVE SECTIONS CONTENT */}
       <div className="space-y-5">
-        {wardSections.map((sec) => {
+        {visibleSections.map((sec) => {
           const isDanger = sec.kind === 'red-flags';
           const hasChecklist = sec.checklistItems.length > 0;
+          const secChecked = sec.checklistItems.filter((item) => checkedIds[item.id]).length;
 
           return (
             <section
               key={sec.id}
               id={`sec-${sec.id}`}
-              className={`scroll-mt-20 rounded-2xl border p-5 shadow-xs sm:p-6 ${
+              className={`rounded-2xl border p-5 shadow-xs sm:p-6 ${
                 isDanger
                   ? 'border-rose-300 bg-rose-50/60 dark:border-rose-900/80 dark:bg-rose-950/25'
                   : 'border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900'
@@ -323,15 +514,21 @@ export function GuidelinePage({
                   </h2>
                 </div>
 
-                {hasChecklist && totalChecklistItems > 0 && (
+                {hasChecklist && (
                   <div className="flex items-center gap-2">
-                    <span className="rounded-full bg-teal-50 px-2.5 py-1 font-mono text-xs font-semibold text-teal-700 dark:bg-teal-950/70 dark:text-teal-300">
-                      Checked {checkedCount}/{totalChecklistItems}
+                    <span className="rounded-full bg-sky-50 px-2.5 py-1 font-mono text-xs font-semibold text-sky-700 dark:bg-sky-950/70 dark:text-sky-300">
+                      Checked {secChecked}/{sec.checklistItems.length}
                     </span>
-                    {checkedCount > 0 && (
+                    {secChecked > 0 && (
                       <button
                         type="button"
-                        onClick={() => setCheckedIds({})}
+                        onClick={() => {
+                          setCheckedIds((prev) => {
+                            const next = { ...prev };
+                            for (const item of sec.checklistItems) delete next[item.id];
+                            return next;
+                          });
+                        }}
                         className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-2.5 py-1 text-xs font-semibold text-slate-600 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300"
                       >
                         <RotateCcw className="h-3 w-3" />
@@ -392,129 +589,94 @@ export function GuidelinePage({
         })}
       </div>
 
-      {/* TIER 2: COLLAPSIBLE REVIEW, UPDATES & REFERENCES */}
-      <div id="tier2-review" className="scroll-mt-20 space-y-3 pt-2">
-        <div className="flex items-center justify-between">
-          <h2 className="text-sm font-bold tracking-wider text-slate-500 uppercase dark:text-slate-400">
-            Tier 2 — Review, Updates & Local Context (กดเพื่อขยายอ่าน)
-          </h2>
-          <button
-            type="button"
-            onClick={() => {
-              const allOpen = reviewSections.every((s) => openAccordions[s.id]);
-              const next: Record<string, boolean> = {};
-              for (const s of reviewSections) next[s.id] = !allOpen;
-              next['references'] = !allOpen;
-              setOpenAccordions(next);
-            }}
-            className="text-xs font-semibold text-teal-700 hover:underline dark:text-teal-400"
-          >
-            {reviewSections.every((s) => openAccordions[s.id]) ? 'พับทั้งหมด' : 'ขยายทั้งหมด'}
-          </button>
-        </div>
-
-        {/* Changelog highlight pills from frontmatter */}
-        {meta.changelog.length > 0 && (
-          <div className="rounded-2xl border border-amber-200/80 bg-amber-50/50 p-4 dark:border-amber-900/60 dark:bg-amber-950/20">
-            <div className="mb-2 flex items-center gap-1.5 text-xs font-bold text-amber-800 dark:text-amber-300">
-              <Sparkles className="h-4 w-4" />
-              ไฮไลต์การเปลี่ยนแปลง (Version Changelog)
-            </div>
-            <ul className="space-y-1.5 text-xs text-amber-950 dark:text-amber-100">
-              {meta.changelog.map((c, idx) => (
-                <li key={idx} className="flex items-start gap-2">
-                  <span className="mt-0.5 shrink-0 rounded bg-amber-200/80 px-1.5 py-0.5 font-mono text-[10px] font-bold text-amber-900 dark:bg-amber-900 dark:text-amber-200">
-                    {c.year}
-                  </span>
-                  <span className="leading-relaxed">{c.summary}</span>
-                </li>
-              ))}
-            </ul>
+      {/* Changelog Highlight (shown in Updates or All tab) */}
+      {(effectiveTab === 'updates' || effectiveTab === 'all') && meta.changelog.length > 0 && (
+        <div className="rounded-2xl border border-amber-200/80 bg-amber-50/50 p-4 dark:border-amber-900/60 dark:bg-amber-950/20">
+          <div className="mb-2 flex items-center gap-1.5 text-xs font-bold text-amber-800 dark:text-amber-300">
+            <Sparkles className="h-4 w-4" />
+            Version Changelog
           </div>
-        )}
+          <ul className="space-y-1.5 text-xs text-amber-950 dark:text-amber-100">
+            {meta.changelog.map((c, idx) => (
+              <li key={idx} className="flex items-start gap-2">
+                <span className="mt-0.5 shrink-0 rounded bg-amber-200/80 px-1.5 py-0.5 font-mono text-[10px] font-bold text-amber-900 dark:bg-amber-900 dark:text-amber-200">
+                  {c.year}
+                </span>
+                <span className="leading-relaxed">{c.summary}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
 
-        {reviewSections.map((sec) => {
-          const isOpen = Boolean(openAccordions[sec.id]);
-          return (
-            <div
-              key={sec.id}
-              className="overflow-hidden rounded-2xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900"
+      {/* 5. ALWAYS-VISIBLE PRIMARY SOURCES & MANUAL VERIFICATION FOOTER */}
+      <section className="rounded-2xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900">
+        <div className="mb-3 flex items-center justify-between gap-2">
+          <h3 className="flex items-center gap-2 text-sm font-bold text-slate-900 dark:text-slate-100">
+            <BookOpen className="h-4 w-4 text-teal-600 dark:text-teal-400" />
+            แหล่งที่มาและลิงก์ตรวจสอบต้นฉบับ (Primary Guidelines & References)
+          </h3>
+          <span className="font-mono text-[11px] text-slate-400">
+            Next review: {meta.nextReviewDue}
+          </span>
+        </div>
+
+        <ul className="space-y-2.5 text-xs">
+          {meta.sources.map((src) => (
+            <li
+              key={src.id}
+              className="flex flex-col gap-2 rounded-xl border border-slate-100 bg-slate-50/70 p-3 sm:flex-row sm:items-center sm:justify-between dark:border-slate-800 dark:bg-slate-950/50"
             >
-              <button
-                type="button"
-                onClick={() => toggleAccordion(sec.id)}
-                className="flex w-full items-center justify-between gap-3 px-5 py-4 text-left transition hover:bg-slate-50 dark:hover:bg-slate-800/60"
-              >
-                <div className="flex items-center gap-2.5">
-                  <SectionIcon kind={sec.kind} />
-                  <span className="text-sm font-bold text-slate-900 dark:text-slate-100">
-                    {sec.heading}
+              <div className="min-w-0">
+                <div className="flex flex-wrap items-center gap-1.5">
+                  <span className="rounded bg-teal-100 px-1.5 py-0.5 font-mono text-[10px] font-bold text-teal-800 dark:bg-teal-950 dark:text-teal-300">
+                    {src.label}
+                  </span>
+                  <span className="font-semibold text-slate-900 dark:text-slate-100">
+                    {src.title}
                   </span>
                 </div>
-                {isOpen ? (
-                  <ChevronDown className="h-4 w-4 text-slate-400" />
-                ) : (
-                  <ChevronRight className="h-4 w-4 text-slate-400" />
-                )}
-              </button>
-              {isOpen && (
-                <div className="border-t border-slate-100 px-5 py-4 dark:border-slate-800">
-                  <MarkdownRenderer markdown={sec.markdown} />
+                <div className="mt-0.5 text-[11px] text-slate-500 dark:text-slate-400">
+                  {src.org} • {src.year}
                 </div>
-              )}
-            </div>
-          );
-        })}
+              </div>
+              <a
+                href={src.url}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex shrink-0 items-center gap-1 rounded-lg border border-teal-200 bg-white px-2.5 py-1.5 text-[11px] font-semibold text-teal-700 transition hover:bg-teal-50 dark:border-teal-800 dark:bg-slate-900 dark:text-teal-300"
+              >
+                ตรวจสอบต้นฉบับ
+                <ExternalLink className="h-3 w-3" />
+              </a>
+            </li>
+          ))}
 
-        {/* References Accordion */}
-        <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
-          <button
-            type="button"
-            onClick={() => toggleAccordion('references')}
-            className="flex w-full items-center justify-between gap-3 px-5 py-4 text-left transition hover:bg-slate-50 dark:hover:bg-slate-800/60"
-          >
-            <div className="flex items-center gap-2.5">
-              <BookOpen className="h-5 w-5 text-slate-500" />
-              <span className="text-sm font-bold text-slate-900 dark:text-slate-100">
-                References & Primary Guidelines ({meta.references.length})
-              </span>
-            </div>
-            {openAccordions['references'] ? (
-              <ChevronDown className="h-4 w-4 text-slate-400" />
-            ) : (
-              <ChevronRight className="h-4 w-4 text-slate-400" />
-            )}
-          </button>
-          {openAccordions['references'] && (
-            <div className="border-t border-slate-100 px-5 py-4 dark:border-slate-800">
-              <ul className="space-y-2.5 text-xs">
-                {meta.references.map((ref, idx) => (
-                  <li key={idx} className="flex items-start justify-between gap-3">
-                    <div>
-                      <span className="font-semibold text-slate-900 dark:text-slate-100">
-                        {ref.title}
-                      </span>
-                      <span className="ml-1.5 text-slate-500 dark:text-slate-400">
-                        — {ref.org} ({ref.year})
-                      </span>
-                    </div>
-                    {ref.url && (
-                      <a
-                        href={ref.url}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="inline-flex shrink-0 items-center gap-1 font-semibold text-teal-600 hover:underline dark:text-teal-400"
-                      >
-                        Link <ExternalLink className="h-3 w-3" />
-                      </a>
-                    )}
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
-        </div>
-      </div>
+          {meta.references.map((ref, idx) => (
+            <li
+              key={`ref-${idx}`}
+              className="flex flex-col gap-1.5 rounded-xl px-3 py-2 text-slate-600 sm:flex-row sm:items-center sm:justify-between dark:text-slate-300"
+            >
+              <div>
+                <span className="font-medium text-slate-800 dark:text-slate-200">{ref.title}</span>
+                <span className="ml-1.5 text-[11px] text-slate-400">
+                  — {ref.org} ({ref.year})
+                </span>
+              </div>
+              {ref.url && (
+                <a
+                  href={ref.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex shrink-0 items-center gap-1 font-semibold text-teal-600 hover:underline dark:text-teal-400"
+                >
+                  Open Link <ExternalLink className="h-3 w-3" />
+                </a>
+              )}
+            </li>
+          ))}
+        </ul>
+      </section>
 
       {/* Contextual Calculator Slide-Over Drawer */}
       {activeCalc && (

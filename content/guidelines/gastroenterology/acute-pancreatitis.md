@@ -26,11 +26,26 @@ references:
   - title: "American College of Gastroenterology Guidelines: Management of Acute Pancreatitis"
     org: "ACG"
     year: 2024
-    url: "https://journals.lww.com/ajg"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38857482/"
   - title: "WATERFALL Trial: Aggressive or Moderate Fluid Resuscitation in Acute Pancreatitis"
     org: "NEJM"
     year: 2022
-    url: "https://www.nejm.org/"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36103415/"
+sources:
+  - id: acg-2024
+    label: "ACG 2024"
+    org: "American College of Gastroenterology"
+    year: 2024
+    title: "ACG Clinical Guideline: Management of Acute Pancreatitis (2024)"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38857482/"
+    region: international
+  - id: waterfall-2022
+    label: "WATERFALL Trial (NEJM)"
+    org: "New England Journal of Medicine"
+    year: 2022
+    title: "Aggressive or Moderate Fluid Resuscitation in Acute Pancreatitis"
+    url: "https://pubmed.ncbi.nlm.nih.gov/36103415/"
+    region: international
 ---
 
 ## Red Flags & Immediate Stabilization
@@ -80,9 +95,12 @@ references:
 | ด้านการดูแล | คำแนะนำตาม 2024 ACG Guideline | สิ่งที่ห้ามทำ (Pitfalls) |
 |---|---|---|
 | **Pain Control** | **IV Opioids** (**Fentanyl** / **Morphine** — ใช้ได้ปลอดภัย! ไม่ต้องกลัวเรื่อง Sphincter of Oddi spasm ในทางคลินิก) คู่กับ **Paracetamol** *(เลี่ยง NSAIDs หากมี AKI)* | อย่าปล่อยให้ผู้ป่วยปวดท้องรุนแรง เพราะความปวดกระตุ้น sympathetic & tachycardia |
-| **Nutrition (Early Oral Feeding!)** | ใน Mild Acute Pancreatitis: **เริ่มกินอาหารไขมันต่ำ (Low-fat solid diet) ทันทีใน 24–48 ชม.** เมื่อปวดลดลงและไม่อาเจียน (**ไม่ต้องรอให้ Lipase ลงหรือต้องเริ่มจากน้ำใส!**)<br>หากกินไม่ได้ใน 3–5 วัน → ให้ **Enteral Nutrition (NG/NJ tube)** เหนือกว่า TPN! | **เลิกสั่ง NPO ยาว 5–7 วัน!** การกินเร็วช่วยลด Bacterial translocation และลด Infected necrosis! |
-| **Antibiotics** | **ห้ามให้ Prophylactic Antibiotics!** ใน Acute Pancreatitis (แม้จะมี **Sterile Necrosis** หรือไข้จาก SIRS!)<br>ให้เฉพาะเมื่อมี **Confirmed/Suspected Infected Necrosis** (เช่น มีฟองแก๊สใน CT, อาการทรุดลงหลังวันที่ 7–10) → ใช้ **Meropenem** (แทรกซึมเนื้อตับอ่อนดี!) หรือมี **Cholangitis / แหล่งติดเชื้ออื่น** | การให้ยาปฏิชีวนะพร่ำเพรื่อเพิ่มความเสี่ยง Fungal infection และเชื้อดื้อยา |
-| **ERCP & Cholecystectomy** | - **ERCP ภายใน 24 ชม.**: ทำเฉพาะเมื่อมี **Acute Cholangitis** หรือ **Persistent CBD obstruction** เท่านั้น!<br>- **Laparoscopic Cholecystectomy**: ใน Mild Gallstone Pancreatitis **ควรผ่าตัดเอาถุงน้ำดีออกใน Admission เดียวกัน!** (ลดการกลับมาเป็นซ้ำได้มาก!) | ไม่ต้องทำ Urgent ERCP ใน Gallstone pancreatitis ที่ไม่มี Cholangitis! |
+| **Nutrition (Mild — กินได้)** | **Low-fat solid oral diet ภายใน 24–48 ชม.** เมื่อปวดลดลงและไม่อาเจียน (ไม่ต้องรอ Lipase ลงหรือเริ่มจากน้ำใส) | **เลิกสั่ง NPO ยาว 5–7 วัน!** การกินเร็วช่วยลด Bacterial translocation และ Infected necrosis |
+| **Nutrition (กินไม่ได้ > 3–5 วัน)** | **Enteral Nutrition (NG / NJ tube)** เหนือกว่า TPN | เลี่ยง TPN ยกเว้นมีข้อห้ามทางลำไส้ (Ileus รุนแรง / Bowel ischemia) |
+| **Antibiotics (Sterile Necrosis)** | **ห้ามให้ Prophylactic Antibiotics!** แม้มี Sterile Necrosis หรือไข้จาก SIRS | การให้ยาปฏิชีวนะพร่ำเพรื่อเพิ่มความเสี่ยงเชื้อราและเชื้อดื้อยา |
+| **Antibiotics (Infected Necrosis / Cholangitis)** | ให้ **Meropenem** (แทรกซึมเนื้อตับอ่อนดี) เมื่อมีฟองแก๊สใน CT, อาการทรุดลงหลังวันที่ 7–10 หรือมี Cholangitis ร่วม | เจาะ Hemoculture ก่อนเริ่มยาเสมอ |
+| **ERCP (ภายใน 24 ชม.)** | ทำเฉพาะเมื่อมี **Acute Cholangitis** หรือ **Persistent CBD obstruction** เท่านั้น | ไม่ต้องทำ Urgent ERCP ใน Gallstone pancreatitis ที่ไม่มี Cholangitis |
+| **Cholecystectomy** | ใน Mild Gallstone Pancreatitis ควรทำ **Laparoscopic Cholecystectomy ใน Admission เดียวกัน** | ลดอัตราการกลับมาเป็นตับอ่อนอักเสบซ้ำอย่างมีนัยสำคัญ |
 | **Hypertriglyceridemia-Induced (TG > 1,000)** | **Regular Insulin IV drip** (`0.1–0.3 unit/kg/hr` + Dextrose กันน้ำตาลตก) เพื่อกระตุ้น LPL ลด TG สู่ **< 500 mg/dL** (หรือ Plasmapheresis หากวิกฤตมาก) | อย่าลืมให้ Fibrate / คุมเบาหวานระยะยาวหลังหาย |
 
 ## Disposition & Follow-up

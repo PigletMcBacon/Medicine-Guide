@@ -26,11 +26,26 @@ references:
   - title: "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock: 2026"
     org: "SCCM / ESICM"
     year: 2026
-    url: "https://www.sccm.org/"
+    url: "https://www.sccm.org/Clinical-Resources/Guidelines/Guidelines/Surviving-Sepsis-Guidelines"
   - title: "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021"
     org: "SCCM / ESICM"
     year: 2021
-    url: "https://www.esicm.org/"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34599691/"
+sources:
+  - id: ssc-2026
+    label: "SSC 2026"
+    org: "SCCM / ESICM (Surviving Sepsis Campaign)"
+    year: 2026
+    title: "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026"
+    url: "https://www.sccm.org/Clinical-Resources/Guidelines/Guidelines/Surviving-Sepsis-Guidelines"
+    region: international
+  - id: ssc-2021
+    label: "SSC 2021 (PubMed)"
+    org: "SCCM / ESICM"
+    year: 2021
+    title: "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34599691/"
+    region: international
 ---
 
 ## Red Flags & Immediate Stabilization
@@ -84,7 +99,7 @@ references:
 ### 2. Hemodynamic Support & Adjunctive Therapy
 | รายการ | ขนาดยา / เป้าหมาย | ข้อควรระวัง |
 |---|---|---|
-| **1st-line Vasopressor: Norepinephrine** | 0.05–0.5+ mcg/kg/min IV titrate<br>*(สูตรไทยนิยม: 4 mg in D5W 100 mL = 40 mcg/mL หรือ 8 mg in 100 mL)* | **Target MAP**: **≥ 65 mmHg** *(ผู้สูงอายุ **≥ 65 ปี** SSC 2026 พิจารณา **MAP 60–65 mmHg** เพื่อลด arrhythmia/ischemia)* |
+| **1st-line Vasopressor: Norepinephrine** | 0.05–0.5+ mcg/kg/min IV titrate *(สูตรไทย: 4 mg in D5W 100 mL = 40 mcg/mL)* | **Target MAP ≥ 65 mmHg** *(อายุ ≥ 65 ปี พิจารณา **60–65 mmHg** เพื่อลด arrhythmia/ischemia — SSC 2026)* |
 | **2nd-line Vasopressor: Vasopressin** | **0.03 units/min** fixed dose | เริ่มเมื่อ Norepinephrine ขึ้นถึง **0.25–0.5 mcg/kg/min** แล้วยังไม่ได้เป้า MAP |
 | **Refractory Shock Steroid** | **Hydrocortisone 200 mg/day IV** (50 mg IV q6h หรือ continuous infusion) | เริ่มเมื่อต้องการ Norepinephrine ≥ 0.25 mcg/kg/min นาน ≥ 4 ชม. |
 | **Active De-resuscitation (SSC 2026)** | หยุดสารน้ำส่วนเกิน + พิจารณา Diuretic (Furosemide) หรือ Ultrafiltration | ทำเมื่อพ้นระยะช็อกและ hemodynamic คงที่แล้ว เพื่อลด fluid overload และเวลาใส่เครื่องช่วยหายใจ |

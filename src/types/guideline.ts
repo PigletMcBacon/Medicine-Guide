@@ -44,7 +44,7 @@ export const SPECIALTIES: SpecialtyMeta[] = [
     nameEn: 'Pulmonology & Critical Care',
     nameTh: 'ระบบทางเดินหายใจและเวชบำบัดวิกฤต',
     shortName: 'Pulmo / ICU',
-    descriptionTh: 'CAP/HAP, Asthma, COPD Exacerbation, ARDS, PE',
+    descriptionTh: 'CAP, HAP/VAP, COPD (GOLD), Asthma (GINA), PE & DVT',
     accentHex: '#0284c7',
     icon: 'Wind',
     badgeBg: 'bg-sky-50 dark:bg-sky-950/50',
@@ -55,7 +55,7 @@ export const SPECIALTIES: SpecialtyMeta[] = [
     nameEn: 'Infectious Diseases & Tropical',
     nameTh: 'โรคติดเชื้อและอายุรศาสตร์เขตร้อน',
     shortName: 'ID / Tropical',
-    descriptionTh: 'Sepsis, Dengue, Melioidosis, Leptospirosis, Meningitis, TB',
+    descriptionTh: 'Sepsis, HIV, TB, Dengue, Melioidosis, Leptospirosis, UTI, CNS',
     accentHex: '#059669',
     icon: 'ShieldAlert',
     badgeBg: 'bg-emerald-50 dark:bg-emerald-950/50',
@@ -66,7 +66,7 @@ export const SPECIALTIES: SpecialtyMeta[] = [
     nameEn: 'Endocrinology & Metabolism',
     nameTh: 'ต่อมไร้ท่อและเมแทบอลิซึม',
     shortName: 'Endo',
-    descriptionTh: 'DKA/HHS, Thyroid Storm, Adrenal Crisis, Hypoglycemia, DM',
+    descriptionTh: 'DKA/HHS, Type 2 DM, Thyroid Storm, Adrenal Crisis',
     accentHex: '#d97706',
     icon: 'Activity',
     badgeBg: 'bg-amber-50 dark:bg-amber-950/50',
@@ -77,7 +77,7 @@ export const SPECIALTIES: SpecialtyMeta[] = [
     nameEn: 'Nephrology & Electrolytes',
     nameTh: 'โรคไตและสมดุลเกลือแร่',
     shortName: 'Nephro',
-    descriptionTh: 'AKI/AKD, Hyperkalemia, Hyponatremia, Acid-Base, CKD',
+    descriptionTh: 'AKI, Hyperkalemia, Hypokalemia, Hyponatremia, Ca/Mg, CKD',
     accentHex: '#0d9488',
     icon: 'Droplets',
     badgeBg: 'bg-teal-50 dark:bg-teal-950/50',
@@ -88,7 +88,7 @@ export const SPECIALTIES: SpecialtyMeta[] = [
     nameEn: 'Gastroenterology & Hepatology',
     nameTh: 'ระบบทางเดินอาหารและตับ',
     shortName: 'GI / Hepato',
-    descriptionTh: 'Acute UGIB, Cirrhosis, SBP, Hepatic Encephalopathy, Pancreatitis',
+    descriptionTh: 'Acute UGIB, SBP, Hepatic Encephalopathy, Acute Pancreatitis',
     accentHex: '#ea580c',
     icon: 'Flame',
     badgeBg: 'bg-orange-50 dark:bg-orange-950/50',
@@ -99,7 +99,7 @@ export const SPECIALTIES: SpecialtyMeta[] = [
     nameEn: 'Hematology & Oncology',
     nameTh: 'โลหิตวิทยาและมะเร็งวิทยา',
     shortName: 'Hemato / Onco',
-    descriptionTh: 'Febrile Neutropenia, Anemia, DIC, TTP, TLS, Transfusion',
+    descriptionTh: 'Febrile Neutropenia, Anemia, Transfusion, DIC, ITP, TTP/HIT',
     accentHex: '#9333ea',
     icon: 'Microscope',
     badgeBg: 'bg-purple-50 dark:bg-purple-950/50',
@@ -110,7 +110,7 @@ export const SPECIALTIES: SpecialtyMeta[] = [
     nameEn: 'Neurology',
     nameTh: 'ประสาทวิทยา',
     shortName: 'Neuro',
-    descriptionTh: 'Acute Ischemic Stroke, Status Epilepticus, ICH, GBS, MG Crisis',
+    descriptionTh: 'Acute Ischemic Stroke, Hemorrhagic Stroke (ICH), Status Epilepticus',
     accentHex: '#4f46e5',
     icon: 'Brain',
     badgeBg: 'bg-indigo-50 dark:bg-indigo-950/50',
@@ -121,7 +121,7 @@ export const SPECIALTIES: SpecialtyMeta[] = [
     nameEn: 'Rheumatology & Immunology',
     nameTh: 'โรคข้อและรูมาติสซั่ม',
     shortName: 'Rheumato',
-    descriptionTh: 'Septic Arthritis, Gout/CPPD, SLE Flare, Vasculitis',
+    descriptionTh: 'Gout, Septic Arthritis, SLE & Lupus Nephritis',
     accentHex: '#db2777',
     icon: 'Bone',
     badgeBg: 'bg-pink-50 dark:bg-pink-950/50',
@@ -132,7 +132,7 @@ export const SPECIALTIES: SpecialtyMeta[] = [
     nameEn: 'Medical Emergencies & Toxicology',
     nameTh: 'ภาวะฉุกเฉินทางอายุรกรรมและพิษวิทยา',
     shortName: 'ER / Tox',
-    descriptionTh: 'Anaphylaxis, Paracetamol/OP Poisoning, Snakebite, ACLS',
+    descriptionTh: 'Anaphylaxis, Paracetamol Overdose, Organophosphate Poisoning',
     accentHex: '#dc2626',
     icon: 'Siren',
     badgeBg: 'bg-red-50 dark:bg-red-950/50',
@@ -167,6 +167,18 @@ export const ReferenceEntrySchema = z.object({
   url: z.string().url().optional(),
 });
 
+export const GuidelineSourceSchema = z.object({
+  id: z.string().min(2).regex(/^[a-z0-9-]+$/),
+  label: z.string().min(2),
+  org: z.string().min(2),
+  year: z.number().int().min(2000).max(2100),
+  title: z.string().min(3),
+  url: z.string().url(),
+  region: z.enum(['international', 'thai']).default('international'),
+});
+
+export type GuidelineSource = z.infer<typeof GuidelineSourceSchema>;
+
 export const GuidelineFrontmatterSchema = z.object({
   id: z.string().min(2).regex(/^[a-z0-9-]+$/),
   slug: z.string().min(2).regex(/^[a-z0-9-]+$/),
@@ -188,8 +200,9 @@ export const GuidelineFrontmatterSchema = z.object({
   labs: z.array(z.string()).default([]),
   symptoms: z.array(z.string()).default([]),
   summary: z.string().min(10),
+  sources: z.array(GuidelineSourceSchema).min(1),
   changelog: z.array(ChangelogEntrySchema).default([]),
-  references: z.array(ReferenceEntrySchema).min(1),
+  references: z.array(ReferenceEntrySchema).default([]),
 });
 
 export type GuidelineFrontmatter = z.infer<typeof GuidelineFrontmatterSchema>;
@@ -200,20 +213,24 @@ export interface ChecklistItem {
   subtext?: string;
 }
 
+export type SectionKind =
+  | 'red-flags'
+  | 'diagnosis'
+  | 'workup'
+  | 'treatment'
+  | 'disposition'
+  | 'whats-new'
+  | 'thai-cpg'
+  | 'pearls'
+  | 'comparison'
+  | 'other';
+
 export interface GuidelineSection {
   id: string;
   heading: string;
+  sourceId: string;
   tier: 'ward' | 'review';
-  kind:
-    | 'red-flags'
-    | 'diagnosis'
-    | 'workup'
-    | 'treatment'
-    | 'disposition'
-    | 'whats-new'
-    | 'thai-cpg'
-    | 'pearls'
-    | 'other';
+  kind: SectionKind;
   markdown: string;
   checklistItems: ChecklistItem[];
 }
@@ -221,6 +238,8 @@ export interface GuidelineSection {
 export interface ParsedGuideline {
   meta: GuidelineFrontmatter;
   sections: GuidelineSection[];
+  sourceBundles: Record<string, GuidelineSection[]>;
+  comparisonSections: GuidelineSection[];
   rawBody: string;
   plainText: string;
   filePath: string;

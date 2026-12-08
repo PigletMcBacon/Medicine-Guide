@@ -26,11 +26,26 @@ references:
   - title: "Management of Adults With Hospital-acquired and Ventilator-associated Pneumonia (IDSA/ATS)"
     org: "IDSA / ATS"
     year: 2016
-    url: "https://www.idsociety.org/"
+    url: "https://pubmed.ncbi.nlm.nih.gov/27418577/"
   - title: "IDSA 2024 Guidance on the Treatment of Antimicrobial Resistant Gram-Negative Infections (CRAB, CRE, DTR-P. aeruginosa)"
     org: "IDSA"
     year: 2024
-    url: "https://www.idsociety.org/"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39108079/"
+sources:
+  - id: idsa-amr-2024
+    label: "IDSA 2024 AMR"
+    org: "Infectious Diseases Society of America"
+    year: 2024
+    title: "IDSA 2024 Guidance on the Treatment of Antimicrobial Resistant Gram-Negative Infections"
+    url: "https://pubmed.ncbi.nlm.nih.gov/39108079/"
+    region: international
+  - id: idsa-ats-hap-vap
+    label: "IDSA/ATS HAP/VAP"
+    org: "IDSA / ATS"
+    year: 2016
+    title: "Management of Adults With Hospital-Acquired and Ventilator-Associated Pneumonia"
+    url: "https://pubmed.ncbi.nlm.nih.gov/27418577/"
+    region: international
 ---
 
 ## Red Flags & Immediate Stabilization
@@ -68,11 +83,13 @@ references:
 ## Treatment & Practical Order Set
 
 ### 1. Empirical IV Antibiotic Selection (Adult — ปรับตามความเสี่ยง MDR & Local Antibiogram)
-| กลุ่มผู้ป่วย | สูตร Empirical IV Antibiotic | หมายเหตุสำคัญ |
-|---|---|---|
-| **HAP ไม่มีปัจจัยเสี่ยงตายสูง / ไม่ได้ IV ATB ใน 90 วัน** | เลือก **1 ตัว** (คลุม *P. aeruginosa* + MSSA):<br>- **Piperacillin-Tazobactam 4.5 g IV q6h**<br>- **Cefepime 2 g IV q8h**<br>- **Meropenem 1 g IV q8h** (หากความชุก ESBL สูง) | ให้แบบ **Extended Infusion (3–4 ชม.)** หลัง loading dose แรก |
-| **VAP หรือ HAP เสี่ยงสูง (Septic Shock / ได้ IV ATB ใน 90 วัน / อยู่ ICU นาน)** | **Anti-pseudomonal Beta-lactam** (Meropenem / Pip-Tazo / Cefepime)<br>**+** *(พิจารณา Double GNB coverage หากช็อก/เสี่ยง MDR สูง)*: **Amikacin 15–20 mg/kg IV OD** หรือ **Levofloxacin 750 mg IV OD** *(หรือ **Colistin** หาก ICU ไทยมี CRAB ชุกมาก!)*<br>**+ MRSA Coverage** (หากเสี่ยง MRSA): **Vancomycin** หรือ **Linezolid** | **หยุดตัวที่ 2 (Amikacin/FQ) และ Vancomycin ทันทีใน 48–72 ชม.** หากผลเพาะเชื้อไม่พบ MDR/MRSA! |
-| **MRSA Coverage (เฉพาะเมื่อมีความเสี่ยง)** | **Vancomycin 25–30 mg/kg IV load → 15–20 mg/kg q8–12h** (เป้า AUC/MIC 400–600)<br>หรือ **Linezolid 600 mg IV q12h** *(แทรกซึมเนื้อปอดดีกว่าและไม่เป็นพิษต่อไต!)* | เลือก **Linezolid** ในผู้ป่วยที่มี AKI หรือไตเสื่อมอยู่เดิม |
+| กลุ่มผู้ป่วย | ยาหลัก (Anti-Pseudomonal / MRSA) | ขนาดยาและวิธีให้ | หมายเหตุสำคัญ |
+|---|---|---|---|
+| **HAP เสี่ยงต่ำ (No Shock / No IV ATB 90d)** | **Piperacillin-Tazobactam** หรือ **Cefepime** | **Pip-Tazo 4.5 g IV q6h** หรือ **Cefepime 2 g IV q8h** | ให้แบบ Extended Infusion (3–4 ชม.) หลัง loading dose แรก |
+| **HAP เสี่ยง ESBL สูง** | **Meropenem** | **1 g IV q8h** (Extended infusion 3 ชม.) | คลุมทั้ง *P. aeruginosa* และ ESBL ใน รพ.ไทย |
+| **VAP / HAP เสี่ยงสูง (Double GNB เสริมในช็อก)** | **Amikacin** หรือ **Levofloxacin** *(หรือ **Colistin** หาก ICU มี CRAB ชุก)* | **Amikacin 15–20 mg/kg IV OD** หรือ **Levofloxacin 750 mg IV OD** | ใช้คู่ Anti-pseudomonal Beta-lactam; **หยุดตัวที่ 2 ใน 48–72 ชม.** หากไม่พบ MDR |
+| **MRSA Coverage (เสี่ยง MRSA — ไตปกติ)** | **Vancomycin IV** | **25–30 mg/kg IV load** → **15–20 mg/kg q8–12h** (เป้า AUC/MIC 400–600) | หยุดภายใน 48–72 ชม. หากผล ETA/Hemoculture ไม่พบ MRSA |
+| **MRSA Coverage (มี AKI / ไตเสื่อม)** | **Linezolid IV** | **600 mg IV q12h** | แทรกซึมเนื้อปอดดีกว่าและไม่เป็นพิษต่อไต |
 
 ### 2. การจัดการเชื้อดื้อยาที่พบบ่อยใน ICU ไทย (IDSA 2024 AMR Guidance)
 | เชื้อดื้อยา (Confirmed Culture) | แนวทางการรักษาหลัก (บริบทไทย) |

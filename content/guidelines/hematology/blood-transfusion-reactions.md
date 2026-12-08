@@ -26,11 +26,33 @@ references:
   - title: "Red Blood Cell Transfusion: 2023 AABB International Guidelines"
     org: "AABB / JAMA"
     year: 2023
-    url: "https://jamanetwork.com/"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37824153/"
   - title: "Platelet Transfusion: 2025 AABB and ICTMG International Clinical Practice Guidelines"
     org: "AABB / ICTMG / JAMA"
     year: 2025
-    url: "https://jamanetwork.com/"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40440268/"
+sources:
+  - id: aabb-2025-plt
+    label: "AABB 2025 Platelet"
+    org: "AABB / ICTMG / JAMA"
+    year: 2025
+    title: "Platelet Transfusion: 2025 AABB and ICTMG International Clinical Practice Guidelines"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40440268/"
+    region: international
+  - id: aabb-2023-rbc
+    label: "AABB 2023 RBC"
+    org: "AABB / JAMA"
+    year: 2023
+    title: "Red Blood Cell Transfusion: 2023 AABB International Guidelines"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37824153/"
+    region: international
+  - id: trc-nbc-th
+    label: "สภากาชาดไทย"
+    org: "ศูนย์บริการโลหิตแห่งชาติ สภากาชาดไทย"
+    year: 2023
+    title: "แนวทางการใช้โลหิตและส่วนประกอบโลหิตอย่างเหมาะสม"
+    url: "https://blooddonationthai.com/"
+    region: thai
 ---
 
 ## Red Flags & Immediate Stabilization
@@ -52,7 +74,8 @@ references:
 | **3. TACO (Fluid Overload)** *(พบบ่อยสุดที่ทำให้ตาย!)* | หอบเหนื่อย SpO₂ ตก ภายใน 6–12 ชม. + **BP สูง, JVP โป่ง, ขาบวม**, ประวัติผู้สูงอายุ/HF/CKD | **BNP สูงมาก**, CXR: Cardiomegaly + Pulmonary edema, ตอบสนองดีต่อ Diuretic | นั่งห้อยขา + O₂/NIV + **IV Furosemide 20–40 mg** (ให้เลือดครั้งต่อไปช้าลง 3–4 ชม./ถุง!) |
 | **4. TRALI (Acute Lung Injury)** | หอบเหนื่อยรุนแรง SpO₂ ตก **ภายใน ≤ 6 ชม.** + **BP มักปกติหรือต่ำ (Hypotension)**, ไม่มี JVP โป่ง, อาจมีไข้ | **CXR: Bilateral white-out (Non-cardiogenic pulmonary edema)**, BNP ไม่สูง, **ไม่ดีขึ้นด้วย Diuretic!** | O₂ / **Intubation + Lung-protective ventilation** + Supportive (**ห้ามให้ Diuretic ในคนช็อก!**) + แจ้งธนาคารเลือดกันผู้บริจาค! |
 | **5. Anaphylaxis** | เกิดในไม่กี่นาที: ผื่นลมพิษ, ปากบวม, **Wheezing/Stridor, Hypotension** (มักเกิดใน IgA deficiency) | มีอาการทางเดินหายใจหรือความดันตก | **Adrenaline 1:1,000 (0.3–0.5 mg) IM ทันที!** + NSS + O₂ (ครั้งต่อไปใช้ Washed RBC!) |
-| **6. FNHTR vs Mild Allergic** | - **FNHTR**: ไข้ขึ้น ≥ 1°C/หนาวสั่นเล็กน้อย **V/S ปกติ ไม่มี hemolysis**<br>- **Mild Allergic**: **ผื่นลมพิษ/คันเท่านั้น** ไม่มีไข้ ไม่มีหอบ BP ปกติ | แยก AHTR/Sepsis ออกแล้ว! | - **FNHTR**: หยุดเลือดถุงนี้ + Paracetamol (ครั้งหน้าขอ **Leukoreduced / LPRC**!)<br>- **Mild Allergic**: พักเลือด + **CPM 10 mg IV / Cetirizine PO** → หากผื่นยุบใน 30 นาที **สามารถเปิดให้เลือดถุงเดิมต่อได้!** *(ชนิดเดียวที่ให้ต่อได้!)* |
+| **6a. FNHTR (Febrile Non-Hemolytic)** | ไข้ขึ้น ≥ 1°C หรือหนาวสั่นเล็กน้อย V/S ปกติ ไม่มี hemolysis | แยก AHTR และ Sepsis ออกแล้ว (DAT ลบ) | หยุดเลือดถุงนี้ + Paracetamol (ครั้งหน้าสั่ง **Leukoreduced / LPRC**) |
+| **6b. Mild Allergic (Urticaria เฉพาะผิวหนัง)** | ผื่นลมพิษ/คันเท่านั้น ไม่มีไข้ ไม่มีหอบ BP ปกติ | ไม่มีอาการทางเดินหายใจหรือความดันตก | พักเลือด + **CPM 10 mg IV / Cetirizine PO** → หากผื่นยุบใน 30 นาที **เปิดให้เลือดถุงเดิมต่อได้!** *(ชนิดเดียวที่ให้ต่อได้!)* |
 
 ## Lab & Imaging Workup
 
@@ -66,12 +89,14 @@ references:
 ## Treatment & Practical Order Set
 
 ### เกณฑ์การสั่งส่วนประกอบโลหิตที่ถูกต้อง (AABB 2023/2025 & สภากาชาดไทย)
-| ส่วนประกอบโลหิต | ข้อบ่งชี้ (Threshold) | ขนาดสั่ง & ผลคาดหวัง (Adult) |
-|---|---|---|
-| **PRC / LPRC** *(Leukoreduced ลด FNHTR/Alloimmunization)* | - ทั่วไปคงที่: **Hb < 7.0 g/dL**<br>- ACS / ผ่าตัดหัวใจ-กระดูก: **Hb < 8.0 g/dL**<br>- Active massive bleeding: ตามอาการ! | สั่งทีละ **1 unit** หยดใน 2–4 ชม. (≤ 4 ชม./ถุง)<br>**1 unit เพิ่ม Hb ~1 g/dL (Hct ~3%)** |
-| **Platelet (LPPC / SDP)** *(AABB 2025!)* | - Prophylaxis (ไขกระดูกฝ่อ/คีโม): **Plt < 10,000**<br>- ก่อนใส่ Central line: **Plt < 20,000**<br>- Active bleeding / ก่อนผ่าตัดใหญ่ / LP: **Plt < 50,000**<br>- ผ่าตัดสมอง/ตา: **Plt < 100,000**<br>*(**ห้ามให้ Prophylactic ใน Dengue, ITP, TTP, HIT!**)* | **1 unit SDP** (หรือ **LPPC 1 pool / PC 4–6 units**) เพิ่ม Plt **~30,000–50,000** |
-| **FFP (Fresh Frozen Plasma)** | Active bleeding + **INR > 1.5–2.0** (หรือ Massive transfusion, แก้ Warfarin เมื่อไม่มี PCC, ทำ Plasmapheresis ใน TTP)<br>*(**ห้ามสั่ง FFP แค่เพื่อแก้ INR 1.8 ในคนไข้ตับแข็งที่ไม่มีเลือดออกหรือก่อนเจาะท้อง!**)* | **10–15 mL/kg** (~3–4 units) |
-| **Cryoprecipitate** | Active bleeding + **Fibrinogen < 100–150 mg/dL** (เช่น DIC, Massive bleeding, ICH หลัง rt-PA) | **10 units** เพิ่ม Fibrinogen ~70–100 mg/dL |
+| ส่วนประกอบโลหิต | ข้อบ่งชี้ (Threshold) | ขนาดสั่ง & ผลคาดหวัง (Adult) | ข้อควรระวังสำคัญ |
+|---|---|---|---|
+| **PRC / LPRC (ผู้ป่วยทั่วไป)** | **Hb < 7.0 g/dL** (ในผู้ป่วยอาการคงที่) | ทีละ **1 unit** หยดใน 2–4 ชม. (1 unit เพิ่ม Hb ~1 g/dL / Hct ~3%) | เลือก **LPRC** ในคนไข้ที่รับเลือดบ่อย/เคยเกิด FNHTR |
+| **PRC / LPRC (ACS / ผ่าตัดใหญ่)** | **Hb < 8.0 g/dL** (ACS, ผ่าตัดหัวใจ/กระดูก) หรือ Active massive bleeding | ทีละ **1 unit** แล้วประเมินซ้ำ (ห้ามเกิน 4 ชม./ถุง) | ระวัง TACO ในผู้สูงอายุ/HF/CKD |
+| **Platelet (Prophylaxis / หัตถการเล็ก)** | **Plt < 10,000** (ไขกระดูกฝ่อ/คีโม) หรือ **< 20,000** (ก่อนใส่ Central line) | **1 unit SDP** หรือ **LPPC 1 pool** (เพิ่ม Plt ~30,000–50,000) | **ห้ามให้ Prophylactic ใน Dengue, ITP, TTP, HIT!** |
+| **Platelet (Bleeding / ผ่าตัดใหญ่)** | **Plt < 50,000** (Active bleeding, ผ่าตัดใหญ่, LP) หรือ **< 100,000** (สมอง/ตา) | **1 unit SDP** หรือ **LPPC 1 pool / PC 4–6 units** | เก็บอุณหภูมิห้องจึงเสี่ยง Bacterial contamination สูงสุด |
+| **FFP (Fresh Frozen Plasma)** | Active bleeding + **INR > 1.5–2.0** หรือ Massive transfusion / Plasmapheresis | **10–15 mL/kg** (~3–4 units) | **ห้ามสั่ง FFP แก้ INR 1.8 ในคนไข้ตับแข็งที่ไม่มีเลือดออกหรือก่อนเจาะท้อง!** |
+| **Cryoprecipitate** | Active bleeding + **Fibrinogen < 100–150 mg/dL** (DIC, Massive bleed, ICH หลัง rt-PA) | **10 units** (เพิ่ม Fibrinogen ~70–100 mg/dL) | ให้ซ้ำหาก Fibrinogen ยังต่ำกว่าเป้าหมาย |
 
 ## Disposition & Follow-up
 

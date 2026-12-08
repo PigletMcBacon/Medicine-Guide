@@ -26,10 +26,26 @@ references:
   - title: "WHO Consolidated Guidelines on Tuberculosis: Module 4 — Drug-Susceptible & Drug-Resistant TB Treatment"
     org: "WHO"
     year: 2024
-    url: "https://www.who.int/"
+    url: "https://www.who.int/publications/i/item/9789240048126"
   - title: "แนวทางการควบคุมวัณโรคประเทศไทย พ.ศ. 2564–2567 (NTP Thailand)"
     org: "กองวัณโรค กรมควบคุมโรค กระทรวงสาธารณสุข"
     year: 2024
+    url: "https://www.tbthailand.org/"
+sources:
+  - id: who-tb-2024
+    label: "WHO TB Module 4"
+    org: "World Health Organization"
+    year: 2024
+    title: "WHO Consolidated Guidelines on Tuberculosis: Module 4 — Treatment"
+    url: "https://www.who.int/publications/i/item/9789240048126"
+    region: international
+  - id: thai-ntp-2024
+    label: "Thai NTP 2024"
+    org: "กองวัณโรค กรมควบคุมโรค"
+    year: 2024
+    title: "แนวทางการควบคุมวัณโรคประเทศไทย (NTP Guidelines)"
+    url: "https://www.tbthailand.org/"
+    region: thai
 ---
 
 ## Red Flags & Immediate Stabilization

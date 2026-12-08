@@ -26,11 +26,26 @@ references:
   - title: "NCCN Clinical Practice Guidelines in Oncology: Prevention and Treatment of Cancer-Related Infections"
     org: "NCCN"
     year: 2025
-    url: "https://www.nccn.org/"
+    url: "https://www.nccn.org/guidelines/guidelines-detail?category=3&id=1457"
   - title: "Outpatient Management of Fever and Neutropenia in Adults Treated for Malignancy (ASCO/IDSA Update)"
     org: "ASCO / IDSA"
     year: 2018
-    url: "https://www.idsociety.org/"
+    url: "https://pubmed.ncbi.nlm.nih.gov/29461916/"
+sources:
+  - id: nccn-fn-2025
+    label: "NCCN 2025 FN"
+    org: "National Comprehensive Cancer Network"
+    year: 2025
+    title: "NCCN Guidelines: Prevention and Treatment of Cancer-Related Infections"
+    url: "https://www.nccn.org/guidelines/guidelines-detail?category=3&id=1457"
+    region: international
+  - id: idsa-asco-fn
+    label: "ASCO / IDSA FN"
+    org: "ASCO / IDSA"
+    year: 2018
+    title: "Outpatient Management of Fever and Neutropenia in Adults Treated for Malignancy"
+    url: "https://pubmed.ncbi.nlm.nih.gov/29461916/"
+    region: international
 ---
 
 ## Red Flags & Immediate Stabilization

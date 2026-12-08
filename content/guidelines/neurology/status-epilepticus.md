@@ -26,11 +26,26 @@ references:
   - title: "Evidence-Based Guideline: Treatment of Convulsive Status Epilepticus in Children and Adults"
     org: "American Epilepsy Society (AES)"
     year: 2016
-    url: "https://aesnet.org/"
-  - title: "ESETT Trial (Established Status Epilepticus Treatment Trial) & Neurocritical Care Society SE Updates"
-    org: "NEJM / NCS"
-    year: 2024
-    url: "https://www.neurocriticalcare.org/"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26900382/"
+  - title: "ESETT Trial: Randomized Trial of Three Anticonvulsant Medications for Status Epilepticus"
+    org: "NEJM"
+    year: 2019
+    url: "https://pubmed.ncbi.nlm.nih.gov/31774955/"
+sources:
+  - id: aes-se
+    label: "AES Guideline"
+    org: "American Epilepsy Society"
+    year: 2016
+    title: "Evidence-Based Guideline: Treatment of Convulsive Status Epilepticus in Children and Adults"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26900382/"
+    region: international
+  - id: esett-2019
+    label: "ESETT Trial (NEJM)"
+    org: "New England Journal of Medicine"
+    year: 2019
+    title: "Randomized Trial of Three Anticonvulsant Medications for Status Epilepticus (ESETT)"
+    url: "https://pubmed.ncbi.nlm.nih.gov/31774955/"
+    region: international
 ---
 
 ## Red Flags & Immediate Stabilization
@@ -64,11 +79,16 @@ references:
 ## Treatment & Practical Order Set
 
 ### Stepwise Time-Critical Protocol (AES / ESETT)
-| ระยะเวลา | ยาและขนาดยาที่ถูกต้อง (Adult) | ข้อควรระวัง / บริบท รพ.ไทย |
-|---|---|---|
-| **Stage 1: นาทีที่ 5–20 (First-Line: Benzodiazepine — ต้อง Full Dose!)** | เลือก **1 ตัว**:<br>- **ไม่มีเส้น IV**: **Midazolam 10 mg IM** (น้ำหนัก <40 kg ใช้ 5 mg IM) *(เร็วและได้ผลดีมาก!)*<br>- **มีเส้น IV**: **Diazepam 10 mg IV** ช้าๆ (2–5 mg/min) *(นิยมสุดในไทย — ซ้ำได้อีก 1 ครั้งใน 5 นาที รวม max 20 mg)* หรือ **Lorazepam 4 mg IV** (ซ้ำได้ 1 ครั้ง) | **เตรียม Bag-Valve-Mask & Suction ไว้ข้างเตียงเสมอ** (เฝ้าระวัง Respiratory depression / Hypotension) |
-| **Stage 2: นาทีที่ 20–40 (Second-Line: Urgent Control — สตาร์ททันทีหากยังไม่หยุด หรือให้ต่อหลัง BZD เพื่อกันชักซ้ำ!)** | เลือก **1 ตัว** (ประสิทธิภาพเท่ากัน ~45–47% ตาม ESETT Trial):<br>- **Levetiracetam (Keppra)** *(Preferred บนวอร์ด — ปลอดภัยสุด!)*: **60 mg/kg IV** (ทั่วไป **3,000–4,500 mg**, max 4,500 mg) หยดใน 15 นาที<br>- **Sodium Valproate (Depakine)**: **40 mg/kg IV** (max 3,000 mg) หยดใน 10–15 นาที *(**ห้ามใช้ในหญิงวัยเจริญพันธุ์/ตั้งครรภ์ หรือโรคตับรุนแรง!**)*<br>- **Phenytoin (Dilantin)** *(มีทุก รพ.ไทย)*: **20 mg/kg IV** (max 1,500 mg) ผสม **NSS เท่านั้น!** หยด **ช้าๆ ≤ 50 mg/min** (25 mg/min ในผู้สูงอายุ/โรคหัวใจ) | **Phenytoin Alert**: ห้ามผสมใน D5W (ตกตะกอน!), ต้องติด ECG + BP monitor (เสี่ยง Arrhythmia / Hypotension / Purple glove syndrome!) |
-| **Stage 3: นาทีที่ 40+ (Refractory SE — ICU + Intubation!)** | **ใส่ท่อช่วยหายใจ + Continuous IV Anesthetic Infusion** + Continuous EEG:<br>- **Midazolam IV**: Load 0.2 mg/kg → **0.05–2 mg/kg/hr**<br>- **Propofol IV**: Load 1–2 mg/kg → **20–200 mcg/kg/min** *(ระวัง PRIS หากให้ขนาดสูงนาน > 48 ชม.!)*<br>- หรือ **Ketamine** / **Pentobarbital** | ต้องให้คู่กับ Maintenance AED และประสานส่งต่อ ICU ที่มี Continuous EEG |
+| ระยะเวลา | ยา (เลือก 1 ตัวต่อขั้น) | ขนาดยาที่ถูกต้อง (Adult) | ข้อควรระวัง / บริบท รพ.ไทย |
+|---|---|---|---|
+| **Stage 1 (5–20 นาที — ไม่มีเส้น IV)** | **Midazolam IM** | **10 mg IM** *(นน. < 40 kg ใช้ 5 mg IM)* | เร็วและได้ผลดีมาก (RAMPART); เตรียม BVM + Suction ข้างเตียงเสมอ |
+| **Stage 1 (5–20 นาที — มีเส้น IV)** | **Diazepam IV** *(นิยมสุดในไทย)* | **10 mg IV ช้าๆ** (2–5 mg/min; ซ้ำได้ 1 ครั้งใน 5 นาที max 20 mg) | เฝ้าระวัง Respiratory depression / Hypotension |
+| **Stage 1 (5–20 นาที — มีเส้น IV)** | **Lorazepam IV** *(หากมี)* | **4 mg IV** (ซ้ำได้ 1 ครั้งใน 5 นาที) | ออกฤทธิ์คุมชักยาวกว่า Diazepam |
+| **Stage 2 (20–40 นาที — Preferred)** | **Levetiracetam (Keppra)** | **60 mg/kg IV** *(3,000–4,500 mg, max 4,500 mg)* หยดใน 15 นาที | ปลอดภัยสุด ไม่กดหัวใจ/ความดัน ไม่ตีกับยาอื่น (ESETT ~47%) |
+| **Stage 2 (20–40 นาที — ทางเลือก)** | **Sodium Valproate (Depakine)** | **40 mg/kg IV** *(max 3,000 mg)* หยดใน 10–15 นาที | **ห้ามใช้ในหญิงวัยเจริญพันธุ์/ตั้งครรภ์ หรือโรคตับรุนแรง!** |
+| **Stage 2 (20–40 นาที — มีทุก รพ.)** | **Phenytoin (Dilantin)** | **20 mg/kg IV** *(max 1,500 mg)* ผสม **NSS เท่านั้น!** หยด **≤ 50 mg/min** | **ห้ามผสม D5W!** ติด ECG + BP monitor (เสี่ยง Arrhythmia / Hypotension / Purple glove); หยด ≤ 25 mg/min ในผู้สูงอายุ |
+| **Stage 3 (40+ นาที — Refractory SE)** | **Midazolam IV Infusion** *(ICU + ETT)* | Load **0.2 mg/kg** → **0.05–2 mg/kg/hr** | ใส่ท่อช่วยหายใจ + Continuous EEG + ให้คู่ Maintenance AED |
+| **Stage 3 (40+ นาที — Refractory SE)** | **Propofol IV Infusion** *(ICU + ETT)* | Load **1–2 mg/kg** → **20–200 mcg/kg/min** | ระวัง Propofol Infusion Syndrome (PRIS) หากให้ขนาดสูง > 48 ชม.; ทางเลือกอื่นคือ Ketamine / Pentobarbital |
 
 ## Disposition & Follow-up
 

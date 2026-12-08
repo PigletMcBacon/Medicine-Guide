@@ -26,11 +26,26 @@ references:
   - title: "IDSA 2025 Clinical Practice Guideline for the Management and Treatment of Complicated Urinary Tract Infections (cUTIs)"
     org: "IDSA"
     year: 2025
-    url: "https://www.idsociety.org/"
+    url: "https://www.idsociety.org/practice-guideline/complicated-urinary-tract-infections/"
   - title: "IDSA Clinical Practice Guideline for the Management of Asymptomatic Bacteriuria"
     org: "IDSA"
     year: 2019
-    url: "https://www.idsociety.org/"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30895288/"
+sources:
+  - id: idsa-cuti-2025
+    label: "IDSA 2025 cUTI"
+    org: "Infectious Diseases Society of America"
+    year: 2025
+    title: "IDSA 2025 Clinical Practice Guideline for the Management and Treatment of Complicated UTIs"
+    url: "https://www.idsociety.org/practice-guideline/complicated-urinary-tract-infections/"
+    region: international
+  - id: idsa-asb-2019
+    label: "IDSA ASB Guideline"
+    org: "IDSA"
+    year: 2019
+    title: "Clinical Practice Guideline for the Management of Asymptomatic Bacteriuria"
+    url: "https://pubmed.ncbi.nlm.nih.gov/30895288/"
+    region: international
 ---
 
 ## Red Flags & Immediate Stabilization
@@ -67,10 +82,13 @@ references:
 | **ทางเลือกในไทย** | **Amox-Clav 875/125 mg BID × 5–7 วัน** หรือ **Cefixime / Cefdinir × 5–7 วัน** | **อัตรา *E. coli* ดื้อ Ciprofloxacin และ TMP-SMX ในไทยสูงมาก (>30–50%)** จึงไม่ควรใช้เป็น empirical first-line ใน cystitis! |
 
 ### 2. Acute Pyelonephritis & Complicated UTI (IDSA 2025 — แบ่งตาม Sepsis!)
-| ความรุนแรง | สูตร Empirical Antibiotic (Adult) | ระยะเวลารักษา (IDSA 2025 Update!) |
-|---|---|---|
-| **Non-Sepsis cUTI / Pyelonephritis (OPD / IPD อาการคงที่)** | - **IPD**: **Ceftriaxone 1–2 g IV OD** *(หากมีประวัติเคยติด ESBL ใน 3–6 เดือน → พิจารณา **Ertapenem 1 g IV OD**)*<br>- **OPD (กินได้ ไม่อาเจียน)**: ฉีด **Ceftriaxone 1 g IV/IM 1 เข็ม** แล้วต่อ **Cefixime 200 mg BID** หรือ **Amox-Clav** (หรือ **Ciprofloxacin 500 mg BID / Levofloxacin 750 mg OD** เฉพาะเมื่อทราบว่าเชื้อไว!) | **IDSA 2025 (Short Course!)**:<br>- **Fluoroquinolone**: **5–7 วัน**<br>- **Beta-lactam / Non-FQ**: **7 วัน**<br>*(ใช้ได้แม้มี Gram-negative bacteremia ร่วมหากอาการดีขึ้นชัด!)* |
-| **cUTI with Sepsis / Septic Shock / CAUTI / เสี่ยง ESBL-Pseudomonas สูง** | **Meropenem 1 g IV q8h** หรือ **Piperacillin-Tazobactam 4.5 g IV q6h** หรือ **Cefepime 2 g IV q8h** *(+ Amikacin 1 dose หากช็อกรุนแรง)* | **De-escalate เป็นยากิน/ยาแคบลงทันทีเมื่อผล Urine C/S ออก!**<br>**ข้อยกเว้น (ผู้ชายที่สงสัย Acute Bacterial Prostatitis)**: ให้ยาว **10–14 วัน**! |
+| ความรุนแรง / กลุ่มผู้ป่วย | สูตร Empirical Antibiotic (Adult) | ระยะเวลารักษา (IDSA 2025) | ข้อควรระวังสำคัญ |
+|---|---|---|---|
+| **Non-Sepsis IPD (ไม่มีเสี่ยง ESBL)** | **Ceftriaxone 1–2 g IV OD** *(De-escalate เป็น PO เมื่อไข้ลง)* | **7 วัน** (Non-FQ) หรือ **5–7 วัน** (FQ) | ใช้ได้แม้มี Gram-negative bacteremia ร่วมหากอาการดีขึ้นชัด |
+| **Non-Sepsis IPD (มีเสี่ยง ESBL 3–6 เดือน)** | **Ertapenem 1 g IV OD** | **7 วัน** (ปรับตามผล C/S) | ไม่คลุม *Pseudomonas* — ตรวจผล C/S เพื่อ De-escalate |
+| **Non-Sepsis OPD (กินได้ ไม่อาเจียน)** | **Ceftriaxone 1 g IV/IM 1 เข็ม** → ต่อ **Cefixime 200 mg BID** หรือ **Amox-Clav** *(หรือ FQ หากไว)* | **7 วัน** (Beta-lactam) หรือ **5–7 วัน** (FQ) | ต้องส่ง Urine C/S ก่อนเริ่มยาทุกรายและนัดดูผล |
+| **cUTI with Sepsis / Septic Shock / CAUTI** | **Meropenem 1 g IV q8h** หรือ **Pip-Tazo 4.5 g IV q6h** หรือ **Cefepime 2 g IV q8h** | **7 วัน** (De-escalate ตาม C/S ทันที) | พิจารณาเสริม Amikacin 1 dose หากช็อกรุนแรง |
+| **ผู้ชายที่สงสัย Acute Bacterial Prostatitis** | **Ceftriaxone / Carbapenem IV** → Step-down เป็น FQ หรือ TMP-SMX ที่ไวและเข้าต่อมลูกหมากได้ดี | **10–14 วัน** *(ข้อยกเว้นไม่ใช้ Short course!)* | หลีกเลี่ยงการนวดต่อมลูกหมากแรงๆ (เสี่ยง Bacteremia) |
 
 ## Disposition & Follow-up
 

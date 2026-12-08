@@ -26,11 +26,26 @@ references:
   - title: "2019 ESC Guidelines for the Diagnosis and Management of Acute Pulmonary Embolism (with Contemporary VTE Updates)"
     org: "ESC / ERS"
     year: 2024
-    url: "https://academic.oup.com/eurheartj"
+    url: "https://pubmed.ncbi.nlm.nih.gov/31504429/"
   - title: "Antithrombotic Therapy for VTE Disease: Second Update of the CHEST Guideline"
     org: "CHEST"
     year: 2021
-    url: "https://journal.chestnet.org/"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34352278/"
+sources:
+  - id: esc-pe-2019
+    label: "ESC / ERS PE"
+    org: "European Society of Cardiology / ERS"
+    year: 2019
+    title: "2019 ESC Guidelines for the Diagnosis and Management of Acute Pulmonary Embolism"
+    url: "https://pubmed.ncbi.nlm.nih.gov/31504429/"
+    region: international
+  - id: chest-vte-2021
+    label: "CHEST VTE Guideline"
+    org: "CHEST"
+    year: 2021
+    title: "Antithrombotic Therapy for VTE Disease: Second Update of the CHEST Guideline"
+    url: "https://pubmed.ncbi.nlm.nih.gov/34352278/"
+    region: international
 ---
 
 ## Red Flags & Immediate Stabilization

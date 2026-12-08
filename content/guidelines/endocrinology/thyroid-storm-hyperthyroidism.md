@@ -26,10 +26,26 @@ references:
   - title: "American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis"
     org: "ATA"
     year: 2016
-    url: "https://www.thyroid.org/"
+    url: "https://pubmed.ncbi.nlm.nih.gov/27521067/"
   - title: "Japan Thyroid Association (JTA) Guidelines for the Management of Thyroid Storm"
     org: "JTA / Endocrine Journal"
     year: 2024
+    url: "https://pubmed.ncbi.nlm.nih.gov/27746415/"
+sources:
+  - id: ata-hyperthyroidism
+    label: "ATA Hyperthyroidism"
+    org: "American Thyroid Association"
+    year: 2016
+    title: "ATA Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis"
+    url: "https://pubmed.ncbi.nlm.nih.gov/27521067/"
+    region: international
+  - id: jta-storm
+    label: "JTA Thyroid Storm"
+    org: "Japan Thyroid Association"
+    year: 2024
+    title: "Guidelines for the Management of Thyroid Storm (JTA / JATS)"
+    url: "https://pubmed.ncbi.nlm.nih.gov/27746415/"
+    region: international
 ---
 
 ## Red Flags & Immediate Stabilization
@@ -68,8 +84,10 @@ references:
 ### 1. Thyroid Storm Order Set — จำง่าย "5 B's" (Adult — ICU!)
 | ลำดับ | ยา (กลไก) | ขนาดยาใน Thyroid Storm (Adult) | ข้อควรระวังสำคัญ |
 |---|---|---|---|
-| **1. Block Synthesis** *(ให้ก่อนเป็นตัวแรก!)* | **PTU (Propylthiouracil)** *(Preferred ใน Storm — บล็อก T4→T3 ด้วย!)*<br>*(หรือ **Methimazole 20 mg PO/NG q4–6h** หากไม่มี PTU/ตับอักเสบ)* | **PTU 500–1,000 mg PO/NG loading** → **250 mg PO/NG q4h** | หากกินไม่ได้และใส่ NG ไม่ได้ → ให้ทาง **Rectal enema/suppository** ได้! |
-| **2. Block Beta-Receptor** | **Propranolol** *(บล็อก T4→T3 ด้วย!)*<br>*(หรือ **Esmolol IV drip** หากมี Heart Failure/Asthma เพื่อปรับ/หยุดได้เร็ว!)* | **Propranolol 60–80 mg PO/NG q4–6h** *(หรือ 1–2 mg IV ช้าๆ q10–15min)* | **ระวังอย่างยิ่งในผู้ป่วย Severe HFrEF/Cardiogenic Shock!** (Propranolol อาจทำให้ช็อกทรุดหนัก → เลือก **Esmolol** short-acting IV แทน!) |
+| **1. Block Synthesis (Preferred)** | **PTU (Propylthiouracil)** *(บล็อกทั้งสร้างและ T4→T3)* | **500–1,000 mg PO/NG loading** → **250 mg PO/NG q4h** | ให้ก่อน Iodine ≥ 1 ชม.; หากกินไม่ได้และใส่ NG ไม่ได้ ให้ทาง Rectal enema ได้ |
+| **1. Block Synthesis (ทางเลือก)** | **Methimazole (MMI)** *(หากไม่มี PTU / ตับอักเสบ)* | **20 mg PO/NG q4–6h** | ใช้แทนเมื่อไม่มี PTU แต่ไม่บล็อก T4→T3 โดยตรง |
+| **2. Block Beta-Receptor (ทั่วไป)** | **Propranolol** *(บล็อก T4→T3 ด้วย)* | **60–80 mg PO/NG q4–6h** *(หรือ 1–2 mg IV ช้าๆ q10–15min)* | ระวังอย่างยิ่งในผู้ป่วย Severe HFrEF / Cardiogenic Shock หรือ Severe Asthma |
+| **2. Block Beta-Receptor (HFrEF / Asthma)** | **Esmolol IV Drip** *(Ultra-short-acting)* | **250–500 mcg/kg IV load** → **50–100 mcg/kg/min IV drip** | ปรับขนาดและหยุดได้เร็วหากความดันตกหรือหลอดลมตีบ |
 | **3. Block Release** *(**รอ ≥ 1 ชม. หลัง PTU!**)* | **Lugol's Solution (5%)** *(นิยมในไทย)* หรือ **SSKI** | **Lugol's solution 8–10 drops PO/NG q8h** *(หรือ SSKI 5 drops q6h)* × 5–7 วัน | **ห้ามให้ก่อน PTU/MMI อย่างน้อย 1 ชั่วโมงเด็ดขาด!** |
 | **4. Block T4→T3 & Relative AI** | **Hydrocortisone IV** *(หรือ Dexamethasone 2 mg IV q6h)* | **Hydrocortisone 300 mg IV load** → **100 mg IV q8h** | ลดอัตราตาย + บล็อก T4→T3 + ครอบคลุม Relative Adrenal Insufficiency |
 | **5. Block Enterohepatic & Supportive** | **Cholestyramine 4 g PO/NG q6h** (เสริมในรายดื้อยา) + **Paracetamol** + IV Fluid + รักษาต้นเหตุกระตุ้น (ATB หากติดเชื้อ!) | แก้ไขภาวะขาดน้ำและเกลือแร่ | **ห้ามให้ Aspirin!** |

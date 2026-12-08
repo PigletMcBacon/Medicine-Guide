@@ -17,8 +17,8 @@
 
 /* Clinical Markdown Typography */
 .clinical-prose {
-  font-size: 0.95rem;
-  line-height: 1.7;
+  font-size: 0.94rem;
+  line-height: 1.72;
   color: rgb(30 41 59);
 }
 
@@ -27,11 +27,15 @@
 }
 
 .clinical-prose h3 {
-  font-size: 1.05rem;
+  font-size: 1.02rem;
   font-weight: 700;
-  margin-top: 1.25rem;
-  margin-bottom: 0.5rem;
+  margin-top: 1.35rem;
+  margin-bottom: 0.6rem;
   color: rgb(15 23 42);
+}
+
+.clinical-prose h3:first-child {
+  margin-top: 0;
 }
 
 .dark .clinical-prose h3 {
@@ -39,10 +43,10 @@
 }
 
 .clinical-prose h4 {
-  font-size: 0.95rem;
+  font-size: 0.94rem;
   font-weight: 600;
   margin-top: 1rem;
-  margin-bottom: 0.35rem;
+  margin-bottom: 0.4rem;
   color: rgb(15 118 110);
 }
 
@@ -56,7 +60,7 @@
 
 .clinical-prose ul,
 .clinical-prose ol {
-  margin-bottom: 0.85rem;
+  margin-bottom: 0.9rem;
   padding-left: 1.35rem;
 }
 
@@ -69,7 +73,7 @@
 }
 
 .clinical-prose li {
-  margin-bottom: 0.35rem;
+  margin-bottom: 0.4rem;
 }
 
 .clinical-prose li > ul {
@@ -87,11 +91,11 @@
 }
 
 .clinical-prose code {
-  font-size: 0.85em;
+  font-size: 0.84em;
   background-color: rgb(241 245 249);
   color: rgb(15 118 110);
-  padding: 0.12rem 0.35rem;
-  border-radius: 0.3rem;
+  padding: 0.12rem 0.38rem;
+  border-radius: 0.35rem;
 }
 
 .dark .clinical-prose code {
@@ -102,10 +106,10 @@
 .clinical-prose blockquote {
   border-left: 3px solid rgb(13 148 136);
   background-color: rgb(240 253 250);
-  padding: 0.75rem 1rem;
-  border-radius: 0 0.5rem 0.5rem 0;
-  margin: 0.9rem 0;
-  font-size: 0.92rem;
+  padding: 0.8rem 1rem;
+  border-radius: 0 0.65rem 0.65rem 0;
+  margin: 1rem 0;
+  font-size: 0.9rem;
 }
 
 .dark .clinical-prose blockquote {
@@ -113,22 +117,26 @@
   border-left-color: rgb(45 212 191);
 }
 
+/* Clean Clinical Tables (Desktop & Tablet) */
 .clinical-prose .table-wrap {
   width: 100%;
   overflow-x: auto;
-  margin: 0.9rem 0;
-  border-radius: 0.75rem;
+  margin: 1rem 0 1.25rem;
+  border-radius: 0.85rem;
   border: 1px solid rgb(226 232 240);
+  background-color: rgb(255 255 255);
 }
 
 .dark .clinical-prose .table-wrap {
-  border-color: rgb(51 65 85);
+  border-color: rgb(51 65 85 / 0.85);
+  background-color: rgb(15 23 42 / 0.6);
 }
 
 .clinical-prose table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 0.875rem;
+  font-size: 0.865rem;
+  line-height: 1.55;
   text-align: left;
 }
 
@@ -137,42 +145,140 @@
 }
 
 .dark .clinical-prose thead {
-  background-color: rgb(30 41 59);
+  background-color: rgb(30 41 59 / 0.85);
 }
 
 .clinical-prose th {
-  padding: 0.65rem 0.85rem;
-  font-weight: 600;
-  color: rgb(15 23 42);
+  padding: 0.75rem 1rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: rgb(71 85 105);
   border-bottom: 1px solid rgb(226 232 240);
-  white-space: nowrap;
 }
 
 .dark .clinical-prose th {
-  color: rgb(241 245 249);
+  color: rgb(148 163 184);
   border-bottom-color: rgb(51 65 85);
 }
 
 .clinical-prose td {
-  padding: 0.65rem 0.85rem;
+  padding: 0.8rem 1rem;
   border-bottom: 1px solid rgb(241 245 249);
   vertical-align: top;
 }
 
 .dark .clinical-prose td {
-  border-bottom-color: rgb(30 41 59);
+  border-bottom-color: rgb(30 41 59 / 0.9);
+}
+
+.clinical-prose tbody td:first-child {
+  font-weight: 600;
+  color: rgb(15 23 42);
+}
+
+.dark .clinical-prose tbody td:first-child {
+  color: rgb(248 250 252);
 }
 
 .clinical-prose tbody tr:last-child td {
   border-bottom: none;
 }
 
+.clinical-prose tbody tr:nth-child(even) {
+  background-color: rgb(248 250 252 / 0.45);
+}
+
+.dark .clinical-prose tbody tr:nth-child(even) {
+  background-color: rgb(30 41 59 / 0.22);
+}
+
 .clinical-prose tbody tr:hover {
-  background-color: rgb(248 250 252 / 0.7);
+  background-color: rgb(240 253 250 / 0.65);
 }
 
 .dark .clinical-prose tbody tr:hover {
-  background-color: rgb(30 41 59 / 0.45);
+  background-color: rgb(19 78 74 / 0.18);
+}
+
+/* Mobile Responsive Auto-Card Tables (< 640px) */
+@media (max-width: 639px) {
+  .clinical-prose .table-wrap.table-card-mobile {
+    border: none;
+    background: transparent;
+    overflow: visible;
+    border-radius: 0;
+  }
+
+  .clinical-prose .table-wrap.table-card-mobile table,
+  .clinical-prose .table-wrap.table-card-mobile tbody {
+    display: block;
+    width: 100%;
+  }
+
+  .clinical-prose .table-wrap.table-card-mobile thead {
+    display: none;
+  }
+
+  .clinical-prose .table-wrap.table-card-mobile tbody tr {
+    display: block;
+    margin-bottom: 0.75rem;
+    border-radius: 0.9rem;
+    border: 1px solid rgb(226 232 240);
+    background-color: rgb(255 255 255);
+    padding: 0.85rem 0.95rem;
+    box-shadow: 0 1px 2px rgb(15 23 42 / 0.04);
+  }
+
+  .dark .clinical-prose .table-wrap.table-card-mobile tbody tr {
+    border-color: rgb(51 65 85);
+    background-color: rgb(15 23 42 / 0.85);
+  }
+
+  .clinical-prose .table-wrap.table-card-mobile tbody td {
+    display: block;
+    padding: 0.35rem 0;
+    border-bottom: 1px dashed rgb(226 232 240 / 0.8);
+  }
+
+  .dark .clinical-prose .table-wrap.table-card-mobile tbody td {
+    border-bottom-color: rgb(51 65 85 / 0.7);
+  }
+
+  .clinical-prose .table-wrap.table-card-mobile tbody td:first-child {
+    font-size: 0.95rem;
+    padding-top: 0;
+    padding-bottom: 0.5rem;
+    margin-bottom: 0.25rem;
+    border-bottom: 1px solid rgb(226 232 240);
+    color: rgb(15 118 110);
+  }
+
+  .dark .clinical-prose .table-wrap.table-card-mobile tbody td:first-child {
+    border-bottom-color: rgb(51 65 85);
+    color: rgb(94 234 212);
+  }
+
+  .clinical-prose .table-wrap.table-card-mobile tbody td:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .clinical-prose .table-wrap.table-card-mobile tbody td:not(:first-child)::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: rgb(100 116 139);
+    margin-bottom: 0.15rem;
+  }
+
+  .dark .clinical-prose .table-wrap.table-card-mobile tbody td:not(:first-child)::before {
+    color: rgb(148 163 184);
+  }
 }
 
 /* Hide native scrollbar on compact pill strips */

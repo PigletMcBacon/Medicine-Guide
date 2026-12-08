@@ -26,10 +26,26 @@ references:
   - title: "Guidelines for the Prevention and Treatment of Opportunistic Infections in Adults and Adolescents With HIV"
     org: "NIH / CDC / HIVMA / IDSA"
     year: 2025
-    url: "https://clinicalinfo.hiv.gov/"
+    url: "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/whats-new"
   - title: "Thailand National Guidelines on HIV/AIDS Treatment and Prevention"
     org: "Department of Disease Control, Thailand"
     year: 2024
+    url: "https://hivhub.ddc.moph.go.th/"
+sources:
+  - id: nih-oi-2025
+    label: "NIH / IDSA OI 2025"
+    org: "NIH / CDC / HIVMA / IDSA"
+    year: 2025
+    title: "Guidelines for the Prevention and Treatment of Opportunistic Infections in Adults and Adolescents With HIV"
+    url: "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/whats-new"
+    region: international
+  - id: thai-hiv-2024
+    label: "Thai HIV CPG 2024"
+    org: "กรมควบคุมโรค กระทรวงสาธารณสุข"
+    year: 2024
+    title: "แนวทางการตรวจรักษาและป้องกันการติดเชื้อเอชไอวี ประเทศไทย"
+    url: "https://hivhub.ddc.moph.go.th/"
+    region: thai
 ---
 
 ## Red Flags & Immediate Stabilization
@@ -42,11 +58,13 @@ references:
 ## Diagnostic Criteria & Differential Diagnosis
 
 ### แนวทางคิดหาสาเหตุ HIV-Associated Pneumonia ตามระดับ CD4
-| ระดับ CD4 | เชื้อก่อโรคหลักที่ต้องนึกถึง (บริบทประเทศไทย) | ลักษณะเด่นทางคลินิก & CXR |
+| ระดับ CD4 | เชื้อก่อโรคหลัก (บริบทประเทศไทย) | ลักษณะเด่นทางคลินิก & CXR |
 |---|---|---|
-| **ทุกระดับ CD4** | **1. Bacterial Pneumonia** (*S. pneumoniae, H. influenzae, S. aureus*)<br>**2. Pulmonary Tuberculosis (TB)** | - **Bacterial**: ไข้สูงเฉียบพลัน ไอมีเสมหะขุ่น, Focal consolidation<br>- **TB (CD4 สูง)**: Upper lobe cavitary; **(CD4 ต่ำ)**: Diffuse/Miliary/Hilar lymphadenopathy หรือ CXR เกือบปกติ! |
-| **CD4 < 200 cells/µL** | **Pneumocystis Pneumonia (PCP / PJP)** | อาการค่อยเป็นค่อยไป (1–4 สัปดาห์): **ไอแห้ง, ไข้ต่ำ, หอบเหนื่อยมากโดยเฉพาะเวลาเดิน (Exercise-induced desaturation!)**, ฟังปอดมักเกือบปกติ!, **LDH สูง**, CXR พบ **Bilateral perihilar interstitial / ground-glass opacities** *(เสี่ยง Pneumothorax!)* |
-| **CD4 < 100 cells/µL** | **Cryptococcosis, *Talaromyces marneffei* (ไทย!), Histoplasmosis, CMV, MAC** | - ***T. marneffei*** (ภาคเหนือ/อีสาน): ไข้, ตับม้ามโต, ซีด, **ตุ่มผิวหนังบุ๋มกลาง (Umbilicated papules)**<br>- **Cryptococcosis**: ปวดหัวเรื้อรัง, Serum CrAg (+), Pulmonary nodules |
+| **ทุกระดับ CD4 (Bacterial)** | **Bacterial Pneumonia** (*S. pneumoniae, H. influenzae, S. aureus*) | ไข้สูงเฉียบพลัน ไอมีเสมหะขุ่น, Focal consolidation บน CXR |
+| **ทุกระดับ CD4 (TB)** | **Pulmonary Tuberculosis (TB)** | CD4 สูง: Upper lobe cavitary; CD4 ต่ำ: Diffuse / Miliary / Hilar lymphadenopathy หรือ CXR เกือบปกติ |
+| **CD4 < 200 cells/µL** | **Pneumocystis Pneumonia (PCP / PJP)** | ไอแห้ง ไข้ต่ำ หอบเหนื่อยมากเวลาเดิน (Exercise desaturation), ฟังปอดมักเกือบปกติ, LDH สูง, CXR Bilateral perihilar ground-glass |
+| **CD4 < 100 (Talaromycosis)** | ***Talaromyces marneffei*** *(พบบ่อยภาคเหนือ/อีสาน)*, Histoplasmosis, MAC | ไข้ ตับม้ามโต ซีด **ตุ่มผิวหนังบุ๋มกลาง (Umbilicated papules)** |
+| **CD4 < 100 (Cryptococcosis)** | ***Cryptococcus neoformans*** / CMV | ปวดหัวเรื้อรัง, **Serum CrAg (+)**, Pulmonary nodules หรือ Meningitis |
 
 ## Lab & Imaging Workup
 
@@ -62,11 +80,13 @@ references:
 ## Treatment & Practical Order Set
 
 ### 1. Pneumocystis Pneumonia (PCP) — ระยะเวลารักษา **21 วัน**
-| รายการ | ขนาดยา (Adult) | ข้อควรระวัง / หมายเหตุ |
-|---|---|---|
-| **First-Line: TMP-SMX (Co-trimoxazole)** | **15–20 mg/kg/day (คิดตามส่วน TMP)** แบ่งให้ **q6–8h IV** (Moderate–Severe) หรือ **PO** (Mild)<br>*(ตัวอย่างผู้ใหญ่ 60 kg: Bactrim DS [160/800] = 2 เม็ด PO q8h; หรือ IV TMP 300 mg q8h)* | **ปรับขนาดเมื่อ CrCl < 30**! เฝ้าระวัง: **Hyperkalemia**, ผื่นแพ้ยา (พบได้ถึง 30–50% ใน HIV!), Cytopenia, ภาวะ Cr สูงปลอม (TMP บล็อก tubular secretion ของ Cr) |
-| **Adjunctive Steroid (ต้องให้เมื่อ `PaO₂ < 70` หรือ `A-a ≥ 35`!)** | **Prednisolone 40 mg PO BID × 5 วัน** → **40 mg OD × 5 วัน** → **20 mg OD × 11 วัน** *(รวม 21 วัน)*<br>*(หากกินไม่ได้: IV Methylprednisolone 75% ของขนาด Prednisolone)* | **ลดอัตราตายเกือบครึ่งหนึ่งใน Moderate–Severe PCP!** |
-| **Alternative (แพ้ Sulfa รุนแรง / ดื้อยา)** | **Clindamycin 600 mg IV/PO q8h + Primaquine 30 mg base PO OD** × 21 วัน *(ต้องเช็ก G6PD ก่อนให้ Primaquine!)* | หรือ Atovaquone (Mild–Mod) / IV Pentamidine (พิษสูง) |
+| รายการ | ขนาดยา (Adult) | วิธีให้ / ระยะเวลา | ข้อควรระวังสำคัญ |
+|---|---|---|---|
+| **First-Line: TMP-SMX (Moderate–Severe)** | **15–20 mg/kg/day (ส่วน TMP)** *(เช่น 60 kg ≈ IV TMP 300 mg q8h)* | IV แบ่ง q6–8h × **21 วัน** (สลับ PO เมื่ออาการดีขึ้น) | **ปรับขนาดเมื่อ CrCl < 30**; ระวัง Hyperkalemia, ผื่นแพ้ยา, Cytopenia, Cr ขึ้นปลอม |
+| **First-Line: TMP-SMX (Mild)** | **Bactrim DS (160/800) 2 เม็ด** (ตาม นน. 15–20 mg/kg/day TMP) | PO q8h × **21 วัน** | เฝ้าระวังผื่นแพ้ยา (พบ 30–50% ใน HIV) และ K⁺ สูง |
+| **Adjunctive Steroid (PO)** | **Prednisolone 40 mg BID × 5d → 40 mg OD × 5d → 20 mg OD × 11d** | ให้เมื่อ **`PaO₂ < 70` หรือ `A-a ≥ 35`** ภายใน ≤ 72 ชม. | ลดอัตราตายเกือบครึ่งใน Moderate–Severe PCP |
+| **Adjunctive Steroid (IV — กินไม่ได้)** | **Methylprednisolone IV** (75% ของขนาด Prednisolone) | IV ตามลำดับ taper รวม 21 วัน | ให้ก่อนหรือพร้อม TMP-SMX โดสแรก 15–30 นาที |
+| **Alternative (แพ้ Sulfa / ดื้อยา)** | **Clindamycin 600 mg + Primaquine 30 mg base** | Clinda IV/PO q8h + Primaquine PO OD × 21 วัน | **ต้องตรวจ G6PD ก่อนให้ Primaquine!** (หรือใช้ Atovaquone / Pentamidine) |
 
 ### 2. Core HIV OIs ที่ Intern พบบ่อยคู่กันบนวอร์ด
 | โรคติดเชื้อฉวยโอกาส | สูตรยามาตรฐาน (Adult) | หมายเหตุสำคัญ |

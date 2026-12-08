@@ -26,11 +26,26 @@ references:
   - title: "AGA Clinical Practice Guidelines on the Gastrointestinal Evaluation of Iron Deficiency Anemia"
     org: "AGA"
     year: 2020
-    url: "https://gastro.org/"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32810434/"
   - title: "AABB International Guidelines on Red Blood Cell Transfusion"
     org: "AABB / JAMA"
     year: 2023
-    url: "https://jamanetwork.com/"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37824153/"
+sources:
+  - id: aga-ida-2020
+    label: "AGA IDA Guideline"
+    org: "American Gastroenterological Association"
+    year: 2020
+    title: "AGA Clinical Practice Guidelines on the Gastrointestinal Evaluation of Iron Deficiency Anemia"
+    url: "https://pubmed.ncbi.nlm.nih.gov/32810434/"
+    region: international
+  - id: aabb-2023
+    label: "AABB 2023 Transfusion"
+    org: "AABB / JAMA"
+    year: 2023
+    title: "Red Blood Cell Transfusion: 2023 AABB International Guidelines"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37824153/"
+    region: international
 ---
 
 ## Red Flags & Immediate Stabilization
@@ -46,9 +61,12 @@ references:
 ### 1. Approach ตาม MCV + Reticulocyte Count (ดู Peripheral Blood Smear ทุกราย!)
 | กลุ่ม MCV | สาเหตุสำคัญที่พบบ่อยในไทย | จุดตรวจแยกสำคัญ |
 |---|---|---|
-| **Microcytic (`MCV < 80 fL`)** | 1. **Iron Deficiency Anemia (IDA)**<br>2. **Thalassemia / Hb E** *(พบบ่อยสุดในไทย!)*<br>3. Anemia of Chronic Disease (ACD/Inflammation)<br>4. Sideroblastic anemia | - **IDA**: **Ferritin < 30 ng/mL** *(หรือ < 100 ในภาวะอักเสบ/CKD/HF)*, **RDW สูง**, Pencil cells, Plt อาจสูง!<br>- **Thalassemia Trait**: **RBC count สูง (>5 ล้าน)**, **Mentzer Index (`MCV/RBC`) < 13**, RDW ปกติ, Target cells → ส่ง **OF/DCIP + Hb Typing**! |
-| **Normocytic (`MCV 80–100 fL`)** | **แยกด้วย Reticulocyte Count (RPI)**:<br>- **RPI ≥ 2 (ไขกระดูกตอบสนองดี)**: Acute blood loss, **Hemolysis** (AIHA, G6PD, MAHA, Hb H crisis)<br>- **RPI < 2 (ไขกระดูกสร้างน้อย)**: CKD (ขาด EPO), ACD, Early IDA, Bone marrow infiltration / Aplastic anemia | - **Hemolysis**: **Indirect Bili สูง, LDH สูง, Haptoglobin ต่ำ**, Polychromasia, Spherocytes (AIHA → ส่ง **DAT/Direct Coombs!**), Bite cells (G6PD!), Schistocytes (TTP/DIC!) |
-| **Macrocytic (`MCV > 100 fL`)** | - **Megaloblastic** (**Hypersegmented Neutrophils ≥5 lobes**, Oval macrocytes): **Vitamin B12 Deficiency** (ผู้สูงอายุ/Metformin/มังสวิรัติ/ตัดกระเพาะ) & **Folate Deficiency**<br>- **Non-megaloblastic**: Alcohol, โรคตับ, Hypothyroidism, ยา (AZT, Hydroxyurea, MTX), MDS | - **B12 < 200 pg/mL** *(หากอยู่ 200–300 ส่ง MMA/Homocysteine)*; ตรวจอาการทางระบบประสาท (ชา/เสีย Vibration & Proprioception — Subacute Combined Degeneration!) |
+| **Microcytic (`MCV < 80 fL`) — IDA** | **Iron Deficiency Anemia** (GI bleeding, ประจำเดือนมาก) | **Ferritin < 30 ng/mL** *(หรือ < 100 ในภาวะอักเสบ/CKD/HF)*, **RDW สูง**, Pencil cells, Plt อาจสูง |
+| **Microcytic (`MCV < 80 fL`) — Thalassemia** | **Thalassemia / Hb E** *(พบบ่อยสุดในไทย!)*, ACD | **RBC > 5 ล้าน**, **Mentzer Index (`MCV/RBC`) < 13**, RDW ปกติ, Target cells → ส่ง **OF/DCIP + Hb Typing** |
+| **Normocytic (`MCV 80–100 fL`) — RPI ≥ 2** | Acute blood loss, **Hemolysis** (AIHA, G6PD, MAHA, Hb H crisis) | **Indirect Bili สูง, LDH สูง, Haptoglobin ต่ำ**, Polychromasia, Spherocytes (ส่ง DAT), Bite cells (G6PD), Schistocytes (TTP/DIC) |
+| **Normocytic (`MCV 80–100 fL`) — RPI < 2** | CKD (ขาด EPO), ACD, Early IDA, Bone marrow infiltration / Aplastic anemia | ตรวจ Cr/eGFR, Ferritin/TSAT, และพิจารณา Bone marrow study หากมี Pancytopenia/Blasts |
+| **Macrocytic (`MCV > 100 fL`) — Megaloblastic** | **Vitamin B12 Deficiency** (สูงอายุ/Metformin/มังสวิรัติ) & **Folate Deficiency** | **Hypersegmented Neutrophils (≥5 lobes)**, Oval macrocytes, **B12 < 200 pg/mL** (เช็กอาการชา/เสีย Vibration) |
+| **Macrocytic (`MCV > 100 fL`) — Non-megaloblastic** | Alcohol, โรคตับ, Hypothyroidism, ยา (AZT, Hydroxyurea, MTX), MDS | ส่ง LFT, TSH และทบทวนประวัติสุรา/ยาประจำ |
 
 ## Lab & Imaging Workup
 
@@ -65,7 +83,7 @@ references:
 ### 1. Iron Deficiency Anemia (IDA) — กินวันเว้นวันได้ผลดีกว่า!
 | รูปแบบ | ขนาดยาและวิธีให้ (Adult) | หมายเหตุสำคัญ |
 |---|---|---|
-| **Oral Iron** *(First-Line)* | **Ferrous Fumarate 200 mg** (ธาตุเหล็ก 65 mg) หรือ **Ferrous Sulfate 300 mg** (ธาตุเหล็ก 60 mg): **1 เม็ด PO วันละ 1 ครั้ง หรือ วันเว้นวัน (Alternate-day dosing)** *(ตอนท้องว่าง ± Vitamin C)* | การกินวันเว้นวันช่วยไม่ให้ **Hepcidin** พุ่งขึ้น จึงดูดซึมได้ดีขึ้นและลดอาการคลื่นไส้/ท้องผูก/อุจจาระดำ!<br>**ต้องกินต่ออีก 3–6 เดือนหลัง Hb ปกติ** เพื่อเติม Ferritin store (เป้า Ferritin > 50–100)! |
+| **Oral Iron** *(First-Line)* | **Ferrous Fumarate 200 mg** (ธาตุเหล็ก 65 mg) หรือ **Ferrous Sulfate 300 mg** (ธาตุเหล็ก 60 mg): **1 เม็ด PO วันละ 1 ครั้ง หรือ วันเว้นวัน (Alternate-day dosing)** *(ตอนท้องว่าง ± Vitamin C)* | กินวันเว้นวันช่วยไม่ให้ Hepcidin พุ่ง ดูดซึมดีขึ้นและลดคลื่นไส้/ท้องผูก; **ต้องกินต่ออีก 3–6 เดือนหลัง Hb ปกติ** เพื่อเติม Ferritin store (เป้า > 50–100) |
 | **IV Iron** *(Iron Sucrose / Ferric Carboxymaltose)* | ใช้เมื่อ: กินไม่ได้/แพ้ทางเดินอาหาร, ดูดซึมไม่ได้ (ตัดกระเพาะ/IBD), CKD/Heart Failure, หรือต้องเพิ่ม Hb เร็ว | คำนวณ Iron deficit (Ganzoni formula); เฝ้าระวังปฏิกิริยาแพ้ขณะหยดยา |
 
 ### 2. Megaloblastic Anemia & Thalassemia

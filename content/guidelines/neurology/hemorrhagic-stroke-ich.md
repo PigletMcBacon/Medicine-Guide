@@ -26,11 +26,37 @@ references:
   - title: "2022 AHA/ASA Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage"
     org: "AHA / ASA"
     year: 2022
-    url: "https://www.stroke.org/"
-  - title: "ENRICH Trial (Minimally Invasive Removal of Intracerebral Hemorrhage) & INTERACT3 Care Bundle"
-    org: "NEJM / Lancet"
+    url: "https://pubmed.ncbi.nlm.nih.gov/35579034/"
+  - title: "INTERACT3: The Third Intensive Care Bundle with Blood Pressure Reduction in Acute Cerebral Haemorrhage Trial"
+    org: "The Lancet"
+    year: 2023
+    url: "https://pubmed.ncbi.nlm.nih.gov/37245475/"
+  - title: "ENRICH Trial: Early Minimally Invasive Removal of Intracerebral Hemorrhage"
+    org: "NEJM"
     year: 2024
-    url: "https://www.heart.org/"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38598795/"
+sources:
+  - id: aha-ich-2022
+    label: "AHA/ASA 2022 ICH"
+    org: "American Heart Association / ASA"
+    year: 2022
+    title: "2022 AHA/ASA Guideline for the Management of Spontaneous Intracerebral Hemorrhage"
+    url: "https://pubmed.ncbi.nlm.nih.gov/35579034/"
+    region: international
+  - id: interact3-2023
+    label: "INTERACT3 (Lancet)"
+    org: "The Lancet"
+    year: 2023
+    title: "INTERACT3 Care Bundle in Acute Intracerebral Hemorrhage"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37245475/"
+    region: international
+  - id: enrich-2024
+    label: "ENRICH Trial (NEJM)"
+    org: "New England Journal of Medicine"
+    year: 2024
+    title: "Early Minimally Invasive Removal of Intracerebral Hemorrhage (ENRICH)"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38598795/"
+    region: international
 ---
 
 ## Red Flags & Immediate Stabilization
@@ -72,7 +98,8 @@ references:
 |---|---|---|
 | **Nicardipine IV** *(First-line ในไทย)* | เริ่ม **5 mg/hr** ปรับเพิ่มทีละ 2.5 mg/hr ทุก 5–15 นาที (max 15 mg/hr) | เป้า **SBP 130–140 mmHg** อย่างนุ่มนวลใน 1 ชม. (**ห้ามตก < 130 mmHg!**) |
 | **Labetalol IV** | 10–20 mg IV bolus q10min (หรือ drip 0.5–2 mg/min) | ระวัง Bradycardia / Asthma / ADHF |
-| **Hyperosmolar Therapy (เมื่อมี High ICP / Herniation)** | - **20% Mannitol**: **0.5–1 g/kg IV** over 20 min (ซ้ำ q6h; ระวัง Hypotension & เช็ก Serum Osm < 320)<br>- **3% NaCl**: **150–250 mL IV** over 15–20 min (เช็ก Na⁺ q4–6h เป้า 145–155) | **ห้ามให้ Corticosteroid (Dexamethasone) ใน Spontaneous ICH!** (เพิ่มติดเชื้อและไม่ลดสมองบวมจาก ICH!) |
+| **20% Mannitol (High ICP / Herniation)** | **0.5–1 g/kg IV over 20 min** (ซ้ำ q6h) | ระวัง Hypotension & เช็ก Serum Osm < 320; **ห้ามให้ Dexamethasone ใน Spontaneous ICH!** |
+| **3% NaCl (High ICP / Herniation)** | **150–250 mL IV over 15–20 min** | เช็ก Na⁺ q4–6h เป้า 145–155 mEq/L; เหมาะกว่า Mannitol หาก BP ปริ่มๆ |
 
 ### 2. Anticoagulant & Antiplatelet Reversal (ทำทันที — อย่ารอ!)
 | ยาที่ผู้ป่วยกินอยู่ | แนวทาง Reversal ทันที (Adult) | หมายเหตุบริบท รพ.ไทย |

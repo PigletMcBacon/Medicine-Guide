@@ -26,10 +26,26 @@ references:
   - title: "แนวทางการวินิจฉัยและดูแลรักษาผู้ป่วยโรคไข้เลือดออก (ฉบับปรับปรุง)"
     org: "กรมการแพทย์ กระทรวงสาธารณสุข (Thailand DMS)"
     year: 2023
+    url: "https://www.dms.go.th/"
   - title: "WHO Guidelines for Clinical Management of Dengue and Severe Dengue"
     org: "WHO"
     year: 2024
-    url: "https://www.who.int/"
+    url: "https://www.who.int/health-topics/dengue-and-severe-dengue"
+sources:
+  - id: thai-dms-dengue
+    label: "กรมการแพทย์ (ไทย)"
+    org: "กรมการแพทย์ กระทรวงสาธารณสุข"
+    year: 2023
+    title: "แนวทางการวินิจฉัยและดูแลรักษาผู้ป่วยโรคไข้เลือดออก (ประเทศไทย)"
+    url: "https://www.dms.go.th/"
+    region: thai
+  - id: who-dengue-2024
+    label: "WHO Dengue"
+    org: "World Health Organization"
+    year: 2024
+    title: "WHO Guidelines for Clinical Management of Dengue and Severe Dengue"
+    url: "https://www.who.int/health-topics/dengue-and-severe-dengue"
+    region: international
 ---
 
 ## Red Flags & Immediate Stabilization

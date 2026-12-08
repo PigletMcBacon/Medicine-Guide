@@ -27,6 +27,21 @@ references:
     org: "KDIGO / Kidney International"
     year: 2024
     url: "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
+sources:
+  - id: kdigo-ckd-2024
+    label: "KDIGO 2024 CKD"
+    org: "KDIGO / Kidney International"
+    year: 2024
+    title: "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38490803/"
+    region: international
+  - id: kdigo-ckd-portal
+    label: "KDIGO Official Portal"
+    org: "KDIGO"
+    year: 2024
+    title: "KDIGO CKD Evaluation and Management Resource Center"
+    url: "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
+    region: international
 ---
 
 ## Red Flags & Immediate Stabilization
@@ -64,12 +79,13 @@ references:
 ## Treatment & Practical Order Set
 
 ### 1. 4 เสาหลักชะลอไตเสื่อมและลดอัตราตายหัวใจ (KDIGO 2024)
-| เสาหลัก | ยาและข้อบ่งชี้ (Adult) | ข้อควรระวัง / การติดตาม |
-|---|---|---|
-| **1. RAS Inhibitor (ACEi หรือ ARB — ห้ามใช้คู่กัน!)** | **Enalapril / Lisinopril / Losartan / Irbesartan** (ปรับขึ้นถึงขนาดสูงสุดที่ทนได้!)<br>ข้อบ่งชี้: CKD ที่มี **UACR ≥ 30** (เบาหวาน) หรือ **UACR ≥ 300** (ไม่เป็นเบาหวาน) หรือมีความดันสูง | เจาะ **Cr + K⁺ ใน 2–4 สัปดาห์**: ยอมรับ **SCr ขึ้นได้ถึง ≤ 30%** (Hemodynamic effect — ไม่ต้องหยุดยา!); หาก K⁺ สูงเล็กน้อยให้คุมอาหาร/ให้ยาขับปัสสาวะ/K⁺ binder แทนการรีบหยุด RASi! |
-| **2. SGLT2 Inhibitor (Class 1A — ทั้ง DM และ Non-DM!)** | **Dapagliflozin 10 mg OD** หรือ **Empagliflozin 10 mg OD**<br>ข้อบ่งชี้ (KDIGO 2024): CKD ที่ **eGFR ≥ 20** ร่วมกับ **T2DM**, หรือ **UACR ≥ 200**, หรือ **Heart Failure** *(และแนะนำได้ใน eGFR 20–45 แม้ UACR < 200)* | **เมื่อเริ่มยาแล้ว สามารถกินต่อเนื่องได้แม้ eGFR จะลดลง < 20** จนกว่าจะเริ่มฟอกไต! (ยอมรับ eGFR dip แรก 10–30% ได้เช่นกัน) |
-| **3. Non-Steroidal MRA (Finerenone)** | **Finerenone 10–20 mg PO OD** (ใน T2DM + CKD ที่มี **eGFR ≥ 25**, **K⁺ ปกติ** และ **UACR ≥ 30** แม้ได้ RASi + SGLT2i แล้ว) | ติดตาม K⁺ ที่ 4 สัปดาห์ *(+ พิจารณา **Semaglutide** ใน T2DM+CKD ตาม FLOW trial!)* |
-| **4. Cardiovascular & BP Protection** | - **BP Target (KDIGO 2024)**: **SBP < 120 mmHg** *(ด้วย Standardized office BP หากผู้ป่วยทนได้ ไม่หน้ามืด/ล้ม!)*<br>- **Statin**: ผู้ป่วย CKD อายุ **≥ 50 ปีทุกราย** (ที่ยังไม่ฟอกไต) ควรได้ **Statin ± Ezetimibe** (เช่น Atorvastatin 20–40 mg OD) | การเสียชีวิตอันดับ 1 ของผู้ป่วย CKD คือ **โรคหัวใจและหลอดเลือด** ไม่ใช่ไตวาย! |
+| เสาหลัก | ยาและขนาด (Adult) | ข้อบ่งชี้ (KDIGO 2024) | ข้อควรระวัง / การติดตาม |
+|---|---|---|---|
+| **1. RAS Inhibitor (ห้ามใช้ ACEi คู่ ARB!)** | **Enalapril / Lisinopril / Losartan / Irbesartan** (ปรับถึงขนาดสูงสุดที่ทนได้) | CKD ที่มี **UACR ≥ 30** (เบาหวาน) หรือ **UACR ≥ 300** (ไม่เป็นเบาหวาน) หรือ HTN | เจาะ Cr + K⁺ ใน 2–4 สัปดาห์; ยอมรับ **SCr ขึ้น ≤ 30%**; หาก K⁺ สูงเล็กน้อยให้คุมอาหาร/ขับปัสสาวะ/K⁺ binder แทนการรีบหยุด |
+| **2. SGLT2 Inhibitor (Class 1A)** | **Dapagliflozin 10 mg OD** หรือ **Empagliflozin 10 mg OD** | **eGFR ≥ 20** ร่วมกับ T2DM, หรือ **UACR ≥ 200**, หรือ Heart Failure *(แนะนำได้ใน eGFR 20–45 แม้ UACR < 200)* | เริ่มแล้ว **กินต่อเนื่องได้แม้ eGFR < 20** จนกว่าจะฟอกไต; ยอมรับ eGFR dip แรก 10–30% ได้ |
+| **3. Non-Steroidal MRA** | **Finerenone 10–20 mg PO OD** | T2DM + CKD ที่มี **eGFR ≥ 25**, K⁺ ปกติ และ **UACR ≥ 30** แม้ได้ RASi + SGLT2i แล้ว | ติดตาม K⁺ ที่ 4 สัปดาห์ *(+ พิจารณา **Semaglutide** ตาม FLOW trial)* |
+| **4a. BP Target** | ควบคุมความดันโลหิต (**Standardized Office BP**) | เป้า **SBP < 120 mmHg** หากผู้ป่วยทนได้ดี (ไม่หน้ามืด/หกล้ม) | ปรับเป้าสูงขึ้นในผู้สูงอายุเปราะบางหรือมี Orthostatic hypotension |
+| **4b. Statin (CV Protection)** | **Atorvastatin 20–40 mg OD** *(± Ezetimibe)* | ผู้ป่วย CKD อายุ **≥ 50 ปีทุกราย** ที่ยังไม่ฟอกไต | การเสียชีวิตอันดับ 1 ของผู้ป่วย CKD คือโรคหัวใจและหลอดเลือด |
 
 ### 2. การจัดการภาวะแทรกซ้อนของ CKD (G3b–G5) & การคุมอาหาร
 | ภาวะแทรกซ้อน | แนวทางการดูแลบนวอร์ด / OPD |

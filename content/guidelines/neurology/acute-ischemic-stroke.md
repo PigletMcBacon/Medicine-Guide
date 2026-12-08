@@ -7,7 +7,7 @@ specialty: neurology
 aliases: ["AIS", "Stroke", "CVA", "Fast Track", "rt-PA", "Alteplase", "Tenecteplase", "EVT", "อัมพฤกษ์", "อัมพาต", "ปากเบี้ยว", "แขนขาอ่อนแรง"]
 setting: ["ER", "IPD", "ICU"]
 urgency: emergency
-guidelineOrg: "AHA / ASA"
+guidelineOrg: "AHA/ASA 2026 • Thai Stroke Society"
 guidelineYear: 2026
 thaiCpg: "Thai Stroke Society Acute Ischemic Stroke CPG"
 thaiCpgYear: 2023
@@ -16,97 +16,102 @@ nextReviewDue: "2027-12-08"
 status: current
 calculators: ["cha2ds2-va", "crcl"]
 drugs: ["Tenecteplase (TNK)", "Alteplase (rt-PA)", "Aspirin", "Clopidogrel", "Nicardipine", "Labetalol", "Atorvastatin"]
-labs: ["Non-contrast CT Brain", "CTA Head & Neck", "DTX (Blood Glucose)", "CBC + Platelet", "PT/INR, aPTT", "12-lead ECG", "Electrolytes", "Troponin"]
-symptoms: ["hemiparesis", "aphasia", "facial droop", "แขนขาอ่อนแรงครึ่งซีก", "ปากเบี้ยว", "พูดไม่ชัด", "ตามัวเฉียบพลัน", "เดินเซ"]
-summary: "แนวทาง Stroke Fast Track (Door-to-CT ≤20 นาที), การให้ IV Thrombolysis (Alteplase / Tenecteplase ภายใน 4.5 ชม.), เกณฑ์ Disabling vs Nondisabling, การคุม BP และการส่ง Mechanical Thrombectomy ตาม 2026 AHA/ASA Guideline"
-changelog:
-  - year: 2026
-    summary: "AHA/ASA 2026 Acute Ischemic Stroke Guideline (แทนฉบับ 2018/2019): รับรอง Tenecteplase (TNK) เทียบเท่า Alteplase เป็น Class I ใน 4.5 ชม., ย้ำหลัก 'Treat disabling deficits ไม่ยึดติดเลข NIHSS ต่ำ', แนะนำ DAPT ใน minor nondisabling stroke แทน IVT, ขยายเกณฑ์ EVT (รวม Large core และ Basilar occlusion) และเพิ่มแนวทาง Pediatric Stroke ครั้งแรก"
-references:
-  - title: "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke"
+labs: ["Non-Contrast CT Brain (≤20 min)", "CTA Head & Neck", "DTX (STAT!)", "CBC + Platelet", "PT/INR & aPTT", "12-Lead ECG", "Electrolytes & Troponin"]
+symptoms: ["hemiparesis", "aphasia", "facial droop", "แขนขาอ่อนแรงครึ่งซีก", "ปากเบี้ยว", "พูดไม่ชัด", "เดินเซ"]
+summary: "แนวทาง Stroke Fast Track แยกชัดเจนระหว่าง AHA/ASA 2026 (Tenecteplase Class I, Disabling vs Nondisabling, ขยาย EVT Large Core) กับ Thai Stroke Fast Track (Tele-stroke & Drip-and-Ship)"
+sources:
+  - id: aha-asa-2026-ais
+    label: "AHA/ASA 2026"
     org: "AHA / ASA"
     year: 2026
-    url: "https://www.stroke.org/"
-  - title: "Thai Stroke Society Clinical Practice Guidelines for Ischemic Stroke"
-    org: "Thai Stroke Society"
+    title: "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke"
+    url: "https://www.ahajournals.org/journal/str"
+    region: international
+  - id: thai-stroke-2023
+    label: "Thai Stroke Society"
+    org: "สมาคมโรคหลอดเลือดสมองไทย (Thai Stroke Society)"
     year: 2023
+    title: "แนวทางการรักษาโรคหลอดเลือดสมองตีบหรืออุดตันสำหรับแพทย์ (Thai Stroke Society)"
+    url: "https://thaistrokesociety.org/"
+    region: thai
+changelog:
+  - year: 2026
+    summary: "AHA/ASA 2026 แทนฉบับ 2018/2019: รับรอง Tenecteplase (0.25 mg/kg) Class I เทียบเท่า Alteplase ใน 4.5 ชม., ย้ำหลัก 'Treat disabling deficits ไม่ยึดเลข NIHSS ต่ำ', แนะนำ DAPT ใน minor nondisabling stroke และขยายเกณฑ์ EVT รวม Large core / Basilar occlusion"
+references: []
 ---
+
+<!-- source: aha-asa-2026-ais -->
 
 ## Red Flags & Immediate Stabilization
 
-- **Activate Stroke Fast Track ทันที!** (เป้าหมาย: Door-to-CT ≤ 20 นาที, Door-to-Needle ≤ 45–60 นาที)
-- **เช็ก 2 อย่างแรกก่อนทำทุกอย่าง**:
-  1. **Last Known Well (LKW) Time**: เวลาสุดท้ายที่ผู้ป่วยยังปกติดี (ไม่ใช่เวลาที่ญาติมาเจอ!)
-  2. **Bedside DTX (Capillary Glucose)**: **ต้อง Rule out Hypoglycemia (< 60 mg/dL)** ทันที เพราะเลียนแบบ Stroke ได้เหมือน 100%!
-- **Blood Pressure Before IV Thrombolysis (IVT)**:
-  - หากจะให้ IVT (Alteplase/TNK): **ต้องลด BP ให้ `< 185/110 mmHg`** ก่อนให้ยา และคงไว้ `< 180/105 mmHg` ใน 24 ชม. แรก
-  - หาก **ไม่ได้ให้ IVT**: **ห้ามลด BP เร็ว!** (Permissive Hypertension) ยอมให้สูงได้ถึง **220/120 mmHg** ใน 24–48 ชม. แรก (เว้นมีภาวะร่วมเช่น ACS, Aortic dissection, Acute pulmonary edema)
-- **NPO & Swallow Screen**: งดน้ำงดอาหารและยาทางปากทั้งหมดจนกว่าจะผ่านการประเมินการกลืน (Bedside Dysphagia Screen) เพื่อป้องกัน Aspiration pneumonia!
+- **Stroke Fast Track**: Door-to-CT **≤ 20 นาที**, Door-to-Needle **≤ 45–60 นาที**
+- **เช็ก 2 อย่างทันทีที่ถึง ER**: (1) **Last Known Well (LKW)** และ (2) **Bedside DTX** เพื่อ Rule out Hypoglycemia (< 60 mg/dL)
+- **BP Before IVT**: ต้องลด BP ให้ **`< 185/110 mmHg`** ก่อนให้ยา และคง `< 180/105` ใน 24 ชม. แรก
+- **Permissive Hypertension (กรณีไม่ได้ IVT)**: **ห้ามลด BP!** ยอมให้สูงได้ถึง **220/120 mmHg** ใน 24–48 ชม. แรก
+- **NPO จนกว่าจะผ่าน Dysphagia Screen** เพื่อป้องกัน Aspiration pneumonia
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### 1. การประเมินเร่งด่วน (BE-FAST + NIHSS)
-- **B**alance (เดินเซ) • **E**yes (ตามัว/เห็นภาพซ้อน) • **F**ace (หน้าเบี้ยว) • **A**rm (แขน/ขาอ่อนแรง) • **S**peech (พูดไม่ชัด/นึกคำไม่ออก) • **T**ime (รีบส่งด่วน)
-- **2026 AHA/ASA Principle ("Treat the Patient, Not the Number")**:
-  - **Disabling Deficit** (เช่น พูดไม่ได้, มองไม่เห็น, อ่อนแรงจนใช้งานมือไม่ได้) แม้ NIHSS จะต่ำ (เช่น 2–3 คะแนน) → **ยังคงมีข้อบ่งชี้ให้ IV Thrombolysis ภายใน 4.5 ชม.!**
-  - **Minor Nondisabling Stroke** (เช่น ชาอย่างเดียว, NIHSS ≤ 5 ที่ไม่รบกวนการใช้ชีวิต) → ไม่แนะนำ IVT ให้รักษาด้วย **Short-term DAPT (ASA + Clopidogrel 21 วัน)** แทน (ARAMIS trial)
-
-### 2. Stroke Mimics ที่ต้องแยกออก
-| ภาวะเลียนแบบ Stroke | จุดแยกสำคัญ |
-|---|---|
-| **Hypoglycemia** | DTX < 60 mg/dL → ให้ 50% Glucose 50 mL IV อาการดีขึ้นทันที |
-| **Intracerebral Hemorrhage (ICH)** | แยกได้ด้วย **Non-contrast CT Brain** เท่านั้น! (อาการทางคลินิกแยกไม่ได้ 100%) |
-| **Todd's Paralysis (Post-ictal)** | มีประวัติชักนำมาก่อน อ่อนแรงชั่วคราวค่อยๆ ฟื้นตัว |
-| **Hemiplegic Migraine / Functional** | ประวัติปวดหัว aura / ตรวจร่างกายไม่ตรง anatomical territory |
+### หลักการใหม่ของ AHA/ASA 2026 ("Treat the Patient, Not the Number")
+- **BE-FAST + NIHSS**: ประเมินความรุนแรงและผลกระทบต่อการใช้งานจริง
+- **Disabling Deficit** (พูดไม่ได้, ตามองไม่เห็น, ใช้มือไม่ได้) แม้ NIHSS ต่ำ → **ให้ IV Thrombolysis ภายใน 4.5 ชม.**
+- **Minor Nondisabling Stroke** (เช่น ชาอย่างเดียว, NIHSS ≤ 5 ไม่กระทบชีวิตประจำวัน) → ไม่แนะนำ IVT ให้ใช้ **Short-term DAPT 21 วัน** แทน (ARAMIS trial)
 
 ## Lab & Imaging Workup
 
-- [ ] **Capillary Blood Glucose (DTX)** — **ผลเดียวที่ต้องรอก่อนให้ IVT** (ในคนที่ไม่มีประวัติกิน anticoagulant/bleeding disorder)
-- [ ] **Non-Contrast CT Brain (STAT ≤ 20 นาที)** — เพื่อแยก Intracerebral Hemorrhage และประเมิน ASPECTS score
-- [ ] **CTA Head & Neck (ไม่ต้องรอค่า Cr หากสงสัย LVO!)** — คัดกรอง **Large Vessel Occlusion (LVO)** เช่น ICA, M1, Basilar artery เพื่อส่งทำ **Endovascular Thrombectomy (EVT)**
-- [ ] **CBC + Platelet, PT/INR, aPTT** — อย่ารอผลเพื่อหน่วงการให้ IVT ยกเว้นสงสัยเกร็ดเลือดต่ำ/ใช้ Warfarin/Heparin *(ข้อห้าม IVT: Plt < 100,000, INR > 1.7, aPTT สูงผิดปกติ หรือได้ DOAC ภายใน 48 ชม. โดยไม่มีการตรวจวัดเฉพาะ)*
-- [ ] **12-Lead ECG + Troponin** — คัดกรอง Atrial Fibrillation และ Acute MI ร่วม
-- [ ] **Electrolytes, BUN/Cr, Lipid Profile, HbA1c** — ประเมินปัจจัยเสี่ยงและวางแผน Secondary prevention
+- [ ] **Bedside DTX (STAT)** — ผลเลือดเดียวที่บังคับรอก่อนให้ IVT (ในคนไม่ได้กิน Anticoagulant)
+- [ ] **Non-Contrast CT Brain (≤ 20 นาที)** — แยก ICH และประเมิน ASPECTS
+- [ ] **CTA Head & Neck (ไม่ต้องรอค่า Cr หากสงสัย LVO!)** — คัดกรอง Large Vessel Occlusion (ICA, M1, Basilar) เพื่อทำ EVT
+- [ ] **CBC + Platelet, PT/INR, aPTT** — ห้ามหน่วง IVT เว้นสงสัย Plt < 100,000, INR > 1.7 หรือกิน DOAC ใน 48 ชม.
+- [ ] **12-Lead ECG + hs-Troponin + Lipid + HbA1c** — หา AFib และวางแผน Secondary prevention
 
 ## Treatment & Practical Order Set
 
-### 1. Reperfusion Therapy (AHA/ASA 2026)
-| การรักษา | เกณฑ์เวลา & ขนาดยา | ข้อควรระวังสำคัญ |
-|---|---|---|
-| **IV Tenecteplase (TNK)** *(Class I — สะดวกและเร็วขึ้น)* | **ภายใน ≤ 4.5 ชม.** จาก LKW<br>**0.25 mg/kg IV single bolus** (max **25 mg**) ใน 5–10 วินาที | **ระวังสับสนขนาดยา!** ขนาดสำหรับ Stroke คือ **0.25 mg/kg (max 25 mg)** *(ต่างจาก STEMI ที่ใช้ 0.5 mg/kg max 50 mg!)* |
-| **IV Alteplase (rt-PA)** *(Class I)* | **ภายใน ≤ 4.5 ชม.** จาก LKW<br>**0.9 mg/kg** (max **90 mg**): 10% IV bolus ใน 1 นาที + 90% IV drip ใน 60 นาที | ห้ามให้ ASA/Anticoagulant ใน **24 ชม. แรก** หลัง IVT จนกว่า CT brain ซ้ำที่ 24 ชม. จะไม่มีเลือดออก |
-| **Endovascular Thrombectomy (EVT)** | **0–6 ชม.** (LVO ใน ICA/M1, ASPECTS สูง หรือขยายรวม **Large Core** ตาม 2026 Guideline) และ **6–24 ชม.** (หากมี mismatch บน CT Perfusion/MRI หรือ Basilar artery occlusion) | **ห้ามรอ** ดูว่า IVT ได้ผลหรือไม่ก่อนส่งต่อทำ EVT — ให้ IVT แล้วส่งต่อทันที (Drip-and-Ship)! |
-
-### 2. Blood Pressure Management & Antiplatelet Order Set
-- **ยาลดความดันก่อน/ระหว่าง IVT** (เป้า `< 185/110` ก่อนให้ และ `< 180/105` หลังให้):
-  - **Nicardipine IV drip**: เริ่ม `5 mg/hr` ปรับเพิ่มทีละ 2.5 mg/hr ทุก 5–15 นาที (max 15 mg/hr) *(นิยมสุดในไทย)*
-  - หรือ **Labetalol 10–20 mg IV** over 1–2 min (ซ้ำได้ 1 ครั้ง)
-- **Antiplatelet (กรณีไม่ได้ IVT — เริ่มภายใน 24–48 ชม.)**:
-  - **Minor Non-cardioembolic Stroke (NIHSS ≤ 3–5) หรือ High-risk TIA (ABCD² ≥ 4)**: **DAPT** = **Aspirin 300 mg load → 81 mg OD** + **Clopidogrel 300 mg load → 75 mg OD** นาน **21 วัน** แล้วลดเหลือ Single antiplatelet!
-  - **Stroke ทั่วไป (NIHSS > 5)**: **Aspirin 160–325 mg** ใน 24–48 ชม. → 81 mg OD
-- **Statin & Supportive**: **Atorvastatin 40–80 mg OD**, คุมน้ำตาล **140–180 mg/dL**, ลดไข้ถ้า T > 38°C, ป้องกัน DVT ด้วย **IPC (Intermittent Pneumatic Compression)**
+### ยาละลายลิ่มเลือด, คุม BP และ Antiplatelet (AHA/ASA 2026 — 1 แถว = 1 ยา)
+| ยา (Drug) | ขนาดยา (Dose) | วิธีให้ / ช่วงเวลา | ข้อควรระวังสำคัญ |
+|---|---|---|---|
+| IV Tenecteplase (TNK — Class I) | **0.25 mg/kg (max 25 mg)** | IV single bolus ใน 5–10 วินาที (≤ 4.5 ชม.) | **ระวังจำสลับกับ STEMI (50 mg)!** Stroke ใช้ max **25 mg** เท่านั้น |
+| IV Alteplase (rt-PA — Class I) | **0.9 mg/kg (max 90 mg)** | 10% IV bolus ใน 1 นาที + 90% drip ใน 60 นาที (≤ 4.5 ชม.) | ห้ามให้ ASA/Anticoagulant ใน 24 ชม. แรกจนกว่า Repeat CT ปกติ |
+| Mechanical Thrombectomy (EVT) | LVO (ICA, M1, Basilar) | 0–6 ชม. (รวม Large core) และ 6–24 ชม. (มี Mismatch) | ห้ามรอดูผล IVT ก่อนส่งต่อทำ EVT (ให้ IVT แล้วส่งทันที!) |
+| Nicardipine IV (คุม BP ก่อน/หลัง IVT) | 5 mg/hr → max 15 mg/hr | ปรับเพิ่มทีละ 2.5 mg/hr ทุก 5–15 นาที | เป้า `< 185/110` ก่อน IVT และ `< 180/105` หลัง IVT |
+| DAPT (Minor Nondisabling Stroke / High-risk TIA) | ASA 300→81 mg + Clopidogrel 300→75 mg | PO OD × **21 วัน** → ลดเหลือ Single Antiplatelet | ใช้เมื่อไม่ได้ IVT และเป็น Non-cardioembolic (NIHSS ≤ 3–5) |
+| Aspirin (Stroke ทั่วไปไม่ได้ IVT) | 160–325 mg → 81 mg | เริ่มภายใน 24–48 ชม. (หลัง CT ยืนยันไม่มีเลือดออก) | คู่กับ **Atorvastatin 40–80 mg OD** |
 
 ## Disposition & Follow-up
 
-- **Stroke Unit / ICU**: ผู้ป่วยที่ได้ IVT/EVT ทุกราย ต้องติดตาม Neuro sign + BP ถี่มาก (**q15min × 2h → q30min × 6h → q1h × 16h**) และทำ **Repeat CT Brain ที่ 24 ชม.** ก่อนเริ่ม Antiplatelet
-- **Etiology Workup (TOAST)**: Echocardiogram, Holter/ECG monitoring หา AFib, Carotid Doppler / CTA neck
-- **AFib Anticoagulation Timing ("1-3-6-12" หรือ Early DOAC ELAN rule)**: เริ่ม DOAC ใน 48 ชม. (Minor/Moderate stroke) หรือ 6–7 วัน (Major stroke) หลังเช็กว่าไม่มี Hemorrhagic transformation
+- **Stroke Unit / ICU**: หลัง IVT/EVT ต้องติดตาม Neuro sign + BP (`q15min × 2h → q30min × 6h → q1h × 16h`) และทำ **Repeat CT ที่ 24 ชม.** ก่อนเริ่ม Antiplatelet
+- **Symptomatic ICH หลัง IVT**: หยุดยา IVT ทันที + STAT CT Brain + เตรียม **Cryoprecipitate 10 units + Tranexamic Acid**
 
-## What's New & Changelog
+<!-- source: thai-stroke-2023 -->
 
-- **AHA/ASA 2026 Acute Ischemic Stroke Guideline**:
-  - ยกระดับ **Tenecteplase (0.25 mg/kg single bolus)** เป็นทางเลือก Class I เทียบเท่า Alteplase ภายใน 4.5 ชม. ลด Door-to-needle time และลดความผิดพลาดจากการคำนวณ drip
-  - ย้ำเกณฑ์ **Disabling vs Nondisabling**: ให้ IVT ในผู้ป่วยที่มี disabling deficit แม้ NIHSS ต่ำ และเลือก **DAPT** แทน IVT ใน minor nondisabling stroke
-  - ขยายข้อบ่งชี้ **Mechanical Thrombectomy (EVT)** รองรับกลุ่ม Large ischemic core และ Basilar artery occlusion มากขึ้นตามผล trial ยุคใหม่ (SELECT2, ANGEL-ASPECT, ATTENTION, BAOCHE)
-  - เพิ่มแนวทาง **Pediatric Acute Ischemic Stroke** เป็นครั้งแรก
+## Red Flags & Immediate Stabilization
 
-## Thai CPG & Local Context
+- **เครือข่าย Stroke Fast Track & Tele-Stroke ประเทศไทย**: รพช./รพท. ให้ส่งภาพ CT Brain ปรึกษา Neurologist เครือข่ายเพื่อตัดสินใจให้ IVT ทันที (**Drip-and-Ship**) ก่อนส่งต่อ รพ.ศูนย์เพื่อทำ EVT
 
-- **Stroke Fast Track ประเทศไทย**: ทุก รพช./รพท. มีระบบปรึกษา Neurologist ทาง Tele-stroke เพื่อประเมินภาพ CT Brain และตัดสินใจให้ rt-PA/TNK ก่อนส่งต่อ รพ.ศูนย์ที่มีห้องสวนหลอดเลือด (EVT Center)
-- **ขนาดยา Alteplase ในไทย**: บางสถาบันในเอเชียอาจมีการอ้างอิง low-dose 0.6 mg/kg (ENCHANTED) ในผู้ป่วยสูงอายุมากหรือเสี่ยงเลือดออกสูง แต่ **มาตรฐานหลักของทั้ง AHA/ASA 2026 และ Thai Stroke Society ยังคงแนะนำ 0.9 mg/kg (max 90 mg)** เป็นตัวเลือกแรก!
+## Diagnostic Criteria & Differential Diagnosis
 
-## Clinical Pearls & Pitfalls
+- ใช้เกณฑ์ BE-FAST และ NIHSS เหมือนสากล พร้อมตรวจสอบประวัติการใช้ยา Anticoagulant / ยาสมุนไพรอย่างละเอียด
 
-- **Pearl (Symptomatic ICH หลัง IVT)**: หากผู้ป่วยปวดหัวรุนแรง อาเจียน BP พุ่ง หรือซึมลงกะทันหันระหว่าง/หลังให้ IVT → **หยุดยา IVT ทันที**, ส่ง **STAT CT Brain**, เจาะ CBC/Coag/Fibrinogen และเตรียม **Cryoprecipitate 10 units + Tranexamic acid**
-- **Pitfall 1**: ลดความดันโลหิตแรงเกินไป (เช่น ให้ Nifedipine SL หรือ Nicardipine drip เร็วๆ) ในผู้ป่วย AIS ที่ **ไม่ได้ให้ IVT** และ BP 195/100 → ทำให้สมองส่วน Penumbra ขาดเลือดและอาการอ่อนแรงแย่ลงทันที!
-- **Pitfall 2**: จำขนาดยา **Tenecteplase** ของ Stroke สลับกับ STEMI (Stroke ใช้ **0.25 mg/kg max 25 mg** เท่านั้น ไม่ใช่ 50 mg!)
+## Lab & Imaging Workup
+
+- [ ] **CT Brain + ส่ง Tele-Stroke เครือข่าย** — ยืนยันไม่มี ICH ภายใน 20–25 นาที
+- [ ] **DTX, CBC, INR, ECG** — ประเมินข้อห้ามเลือดออก
+
+## Treatment & Practical Order Set
+
+### ข้อพิจารณาจำเพาะในบริบท รพ.ไทย
+| ประเด็น | แนวทาง Thai Stroke Society | หมายเหตุ |
+|---|---|---|
+| ขนาดยา Alteplase | มาตรฐานหลัก **0.9 mg/kg (max 90 mg)** | บางศูนย์อาจพิจารณา 0.6 mg/kg (ENCHANTED) เฉพาะผู้สูงอายุมาก/เสี่ยงเลือดออกสูงมากภายใต้ดุลยพินิจ Neurologist |
+| Tenecteplase (TNK) | **0.25 mg/kg (max 25 mg)** single bolus | สะดวกมากสำหรับ Drip-and-Ship ส่งต่อจาก รพช.ไปทำ EVT ที่ รพ.ศูนย์ |
+| การป้องกัน DVT | ใช้ IPC (Intermittent Pneumatic Compression) | เริ่มทันทีในผู้ป่วยที่เดินไม่ได้ (ห้ามให้ Heparin ใน 24 ชม. หลัง IVT) |
+
+<!-- source: comparison -->
+
+## Key Differences (AHA/ASA 2026 vs Thai Stroke Fast Track)
+
+| ประเด็นเปรียบเทียบ | AHA/ASA 2026 | Thai Stroke Society (บริบทไทย) |
+|---|---|---|
+| IV Thrombolysis | Alteplase และ Tenecteplase เท่ากันเป็น Class I | Alteplase 0.9 mg/kg เป็นหลัก และขยายใช้ TNK 0.25 mg/kg ในศูนย์ที่พร้อม |
+| Minor Nondisabling Stroke | แนะนำ DAPT (21 วัน) แทน IVT | สอดคล้องกัน — ประเมินความพิการจริง (Disabling vs Nondisabling) ร่วมกับ Tele-stroke |
+| ระบบส่งต่อ EVT | Direct-to-EVT center หากไม่มีระบบส่งต่อที่เร็ว | ใช้ระบบ **Drip-and-Ship** (ให้ IVT ที่ รพช./รพท. ก่อนแล้วรีบส่งต่อ รพ.ศูนย์) |

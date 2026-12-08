@@ -26,11 +26,26 @@ references:
   - title: "EULAR Recommendations for the Management of Systemic Lupus Erythematosus: 2023 Update"
     org: "EULAR / Annals of the Rheumatic Diseases"
     year: 2024
-    url: "https://ard.bmj.com/"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37827694/"
   - title: "KDIGO 2024 Clinical Practice Guideline for the Management of Lupus Nephritis"
     org: "KDIGO"
     year: 2024
-    url: "https://kdigo.org/guidelines/lupus-nephritis/"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38182286/"
+sources:
+  - id: eular-sle-2024
+    label: "EULAR 2023/2024 SLE"
+    org: "EULAR / Annals of the Rheumatic Diseases"
+    year: 2024
+    title: "EULAR Recommendations for the Management of Systemic Lupus Erythematosus: 2023 Update"
+    url: "https://pubmed.ncbi.nlm.nih.gov/37827694/"
+    region: international
+  - id: kdigo-ln-2024
+    label: "KDIGO 2024 Lupus Nephritis"
+    org: "KDIGO"
+    year: 2024
+    title: "KDIGO 2024 Clinical Practice Guideline for the Management of Lupus Nephritis"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38182286/"
+    region: international
 ---
 
 ## Red Flags & Immediate Stabilization
@@ -78,7 +93,10 @@ references:
 |---|---|---|
 | **Mild Flare** (ผื่น ปวดข้อ แผลในปาก) | คง **HCQ** + **Prednisolone ขนาดต่ำ** (5–15 mg/day ระยะสั้น) ± Methotrexate / Azathioprine | **เป้าหมาย EULAR 2024**: ลด Prednisolone ให้เหลือ **≤ 5 mg/day** (หรือหยุดเลย) ให้เร็วที่สุด! |
 | **Moderate Flare** (Serositis, ข้ออักเสบมาก, ผื่นรุนแรง) | **Prednisolone 0.3–0.5 mg/kg/day** + เพิ่ม Steroid-sparing agent (**Azathioprine / MMF / MTX / Belimumab**) | ให้ **Calcium + Vitamin D** ป้องกันกระดูกพรุนทุกรายที่ได้ Steroid! |
-| **Severe / Organ-Threatening Flare & Active Class III/IV Lupus Nephritis (KDIGO 2024)** | 1. **IV Pulse Methylprednisolone**: **250–500 mg/day × 3 วัน** *(KDIGO 2024 แนะนำขนาดปานกลาง 250–500 mg แทน 1,000 mg เพื่อลดติดเชื้อ!)* → ต่อ **Oral Prednisolone 0.3–0.5 mg/kg/day** (max 40 mg) แล้วรีบ Taper ลง ≤ 5–7.5 mg ภายใน 3–6 เดือน!<br>2. **Induction Immunosuppressant** (เลือกตามผู้ป่วย):<br>   - **Mycophenolate Mofetil (MMF)**: 2–3 g/day *(Preferred ในคนไทย/เอเชีย & หญิงวัยเจริญพันธุ์ที่ไม่ตั้งครรภ์!)*<br>   - หรือ **Low-dose IV Cyclophosphamide (Euro-Lupus)**: 500 mg IV q2wk × 6 doses<br>   - พิจารณา **Triple Therapy** เพิ่ม **Belimumab** หรือ **Voclosporin/Tacrolimus** ในรายโปรตีนรั่วมาก/เสี่ยงสูง (KDIGO 2024!) | **ต้องตรวจและป้องกันการติดเชื้อ (Prophylaxis!)**:<br>- **PCP Prophylaxis (TMP-SMX)** เมื่อได้ Prednisolone ≥ 20 mg/day นาน > 4 สัปดาห์ ร่วมกับยากดภูมิ!<br>- **Strongyloides Prophylaxis (Ivermectin)** ก่อนให้ Pulse Steroid ในคนไทยต่างจังหวัด เพื่อป้องกัน **Strongyloides Hyperinfection Syndrome!** |
+| **Severe Flare / Active LN — Step 1 (Pulse Steroid)** | **IV Pulse Methylprednisolone 250–500 mg/day × 3 วัน** → ต่อ **Oral Prednisolone 0.3–0.5 mg/kg/day** (max 40 mg) | KDIGO 2024 ลดขนาด Pulse เพื่อลดการติดเชื้อ; รีบ Taper ลง ≤ 5–7.5 mg ภายใน 3–6 เดือน |
+| **Severe Flare / Active LN — Step 2 (MMF)** | **Mycophenolate Mofetil (MMF) 2–3 g/day** *(Preferred ในคนไทย/เอเชีย & หญิงวัยเจริญพันธุ์ที่ไม่ตั้งครรภ์)* | คุมกำเนิดเคร่งครัด (Teratogenic); พิจารณา Triple Therapy เพิ่ม Belimumab / Voclosporin / Tacrolimus ในรายเสี่ยงสูง |
+| **Severe Flare / Active LN — Step 2 (CYC)** | **Low-dose IV Cyclophosphamide (Euro-Lupus) 500 mg IV q2wk × 6 doses** | ทางเลือกหากกินยาไม่สม่ำเสมอ หรือมีอาการรุนแรงมาก (NPSLE / RPGN) |
+| **Infection Prophylaxis (ก่อน/ระหว่างกดภูมิ)** | **PCP Prophylaxis (TMP-SMX)** เมื่อได้ Prednisolone ≥ 20 mg/day > 4 สัปดาห์ + **Ivermectin 200 mcg/kg PO × 2d** | ป้องกัน **Strongyloides Hyperinfection Syndrome** ในคนไทยต่างจังหวัดก่อนให้ Pulse Steroid! |
 | **Renoprotection ใน Lupus Nephritis** | **ACEi / ARB** (ลด Proteinuria) + คุม BP `< 120–130/80` + Statin + พิจารณา SGLT2i หลังพ้นช่วง Active flare | หลีกเลี่ยง NSAIDs |
 
 ## Disposition & Follow-up

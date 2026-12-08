@@ -26,11 +26,26 @@ references:
   - title: "Joint Clinical Guideline on Diagnosis and Therapy of Glucocorticoid-Induced Adrenal Insufficiency"
     org: "ESE / Endocrine Society"
     year: 2024
-    url: "https://academic.oup.com/jcem"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38722192/"
   - title: "Diagnosis and Treatment of Primary Adrenal Insufficiency: An Endocrine Society Clinical Practice Guideline"
     org: "Endocrine Society"
     year: 2016
-    url: "https://www.endocrine.org/"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26760044/"
+sources:
+  - id: ese-endocrine-2024
+    label: "ESE / Endocrine Society 2024"
+    org: "European Society of Endocrinology & Endocrine Society"
+    year: 2024
+    title: "Joint Clinical Guideline on Diagnosis and Therapy of Glucocorticoid-Induced Adrenal Insufficiency"
+    url: "https://pubmed.ncbi.nlm.nih.gov/38722192/"
+    region: international
+  - id: endocrine-primary-ai
+    label: "Endocrine Society Primary AI"
+    org: "Endocrine Society"
+    year: 2016
+    title: "Diagnosis and Treatment of Primary Adrenal Insufficiency"
+    url: "https://pubmed.ncbi.nlm.nih.gov/26760044/"
+    region: international
 ---
 
 ## Red Flags & Immediate Stabilization
@@ -72,7 +87,8 @@ references:
 |---|---|---|---|
 | **1 (STAT!)** | **Hydrocortisone IV** | **100 mg IV bolus** ทันที → **50 mg IV q6h** (หรือ 200 mg/24h IV infusion) นาน 24–48 ชม. | Hydrocortisone ขนาดสูง (>50 mg/day) มีฤทธิ์ Mineralocorticoid ในตัวเพียงพอ **ไม่ต้องให้ Fludrocortisone ช่วง Crisis!** |
 | **2** | **IV Fluid Resuscitation** | **0.9% NaCl** (หรือ **5%D/NSS** หากน้ำตาลต่ำ) **1,000 mL ใน 1 ชม. แรก** → 2–4 ลิตรใน 24 ชม. ตามสถานะหัวใจ/ไต | **เฝ้าระวัง Na⁺ ขึ้นเร็วเกิน 8 mEq/L/24h** เมื่อเริ่ม Hydrocortisone ในผู้ป่วยที่มี Hyponatremia รุนแรงร่วมด้วย! |
-| **3 (Step Down)** | **Oral Maintenance Steroid** (เมื่อพ้นช็อกและกินได้ดี) | ลดเป็น **Hydrocortisone 15–25 mg/day** (เช่น 10–15 mg เช้า + 5–10 mg บ่าย) หรือ **Prednisolone 3–5 mg เช้า**<br>**+ Fludrocortisone 0.05–0.1 mg OD** *(เฉพาะ **Primary AI** เท่านั้น!)* | ค่อยๆ ลดขนาดลงภายใน 2–3 วันหลังคุมตัวกระตุ้นได้ |
+| **3 (Step Down — Glucocorticoid)** | **Oral Hydrocortisone** หรือ **Prednisolone** | **Hydrocortisone 15–25 mg/day** (10–15 mg เช้า + 5–10 mg บ่าย) หรือ **Prednisolone 3–5 mg เช้า** | ค่อยๆ ลดขนาดลงภายใน 2–3 วันหลังคุมตัวกระตุ้นและพ้นช็อก |
+| **4 (Step Down — Mineralocorticoid)** | **Fludrocortisone** *(เฉพาะ **Primary AI** เท่านั้น!)* | **0.05–0.1 mg PO OD** | เริ่มเมื่อลด Hydrocortisone ลง `< 50 mg/day`; **ไม่ต้องให้ใน Secondary/Steroid-induced AI!** |
 
 ### 2. Sick-Day Rules (กฎชีวิตที่ต้องสอนผู้ป่วยทุกรายก่อนจำหน่าย!)
 - **ป่วยเล็กน้อย / มีไข้ > 38°C / เป็นหวัด**: **เพิ่มขนาด Oral Steroid เป็น 2–3 เท่า** ("Double/Triple dose") นาน 2–3 วันจนหายป่วย

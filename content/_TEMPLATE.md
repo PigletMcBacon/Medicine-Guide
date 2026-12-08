@@ -19,13 +19,18 @@ drugs: []
 labs: []
 symptoms: []
 summary: "สรุปสั้น 1-2 บรรทัดสำหรับแสดงในการ์ดค้นหา"
+sources:
+  - id: primary-guideline
+    label: "{{guidelineOrg}} {{guidelineYear}}"
+    org: "{{guidelineOrg}}"
+    year: {{guidelineYear}}
+    title: "{{guidelineOrg}} Clinical Practice Guideline"
+    url: "https://pubmed.ncbi.nlm.nih.gov/"
+    region: international
 changelog:
   - year: {{guidelineYear}}
     summary: "สร้างสรุปเริ่มต้นตาม {{guidelineOrg}} {{guidelineYear}}"
-references:
-  - title: "{{guidelineOrg}} Clinical Practice Guideline"
-    org: "{{guidelineOrg}}"
-    year: {{guidelineYear}}
+references: []
 ---
 
 ## Red Flags & Immediate Stabilization
@@ -36,7 +41,7 @@ references:
 ## Diagnostic Criteria & Differential Diagnosis
 
 ### เกณฑ์การวินิจฉัย
-- ระบุเกณฑ์หลักจาก Guideline ปีล่าสุด
+- ระบุเกณฑ์หลักจาก Guideline ฉบับนี้
 
 ### Differential Diagnosis ที่ต้องแยกออก
 | โรคที่คล้ายกัน | จุดแยกสำคัญทางคลินิก / Lab |
@@ -51,19 +56,19 @@ references:
 
 ## Treatment & Practical Order Set
 
-### Initial Management & Order Set
-| รายการยา / หัตถการ | ขนาดยา (Adult) | การปรับขนาดยา / หมายเหตุ รพ.ไทย |
-|---|---|---|
-| First-line drug | Dose, route, frequency | Renal / Hepatic adjustment |
+### ยาและขนาดยา (1 แถว = 1 ยา ห้ามใส่ `<br>` ในตาราง)
+| ยา (Drug) | ขนาดยา (Dose) | วิธีให้ / ความถี่ | ข้อควรระวัง / ปรับไต |
+|---|---|---|---|
+| ตัวอย่างยา A | 1 g | IV q12h × 7 วัน | ปรับขนาดเมื่อ CrCl < 30 |
 
-### Monitoring
-- ระบุพารามิเตอร์และความถี่ที่ต้องติดตามบนวอร์ด
+### หมายเหตุการรักษาและ Monitoring
+- แยกคำอธิบายเพิ่มเติมหรือเกณฑ์เลือกยาออกมาเป็นข้อๆ นอกตาราง
 
 ## Disposition & Follow-up
 
 - **ICU / Critical Care**: เกณฑ์การรับไว้ใน ICU
 - **General Ward (IPD)**: เกณฑ์การ Admit
-- **Discharge & Follow-up**: เกณฑ์กลับบ้าน, ยากลับบ้าน และนัดติดตาม
+- **Discharge & Follow-up**: เกณฑ์กลับบ้านและนัดติดตาม
 
 ## What's New & Changelog
 
@@ -71,7 +76,7 @@ references:
 
 ## Thai CPG & Local Context
 
-- จุดต่างหรือแนวทางประยุกต์ใช้ในบริบท รพ.ไทย (ยาในบัญชียาหลัก, หน่วย Lab, โรคเฉพาะถิ่น)
+- จุดต่างหรือแนวทางประยุกต์ใช้ในบริบท รพ.ไทย
 
 ## Clinical Pearls & Pitfalls
 
