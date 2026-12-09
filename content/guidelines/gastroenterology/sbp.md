@@ -11,7 +11,7 @@ guidelineOrg: "AASLD & EASL"
 guidelineYear: 2024
 thaiCpg: "THASL (Thai Association for the Study of the Liver) Ascites & SBP CPG"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-08"
+lastReviewed: "2026-12-10"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["child-pugh", "crcl"]
@@ -48,34 +48,48 @@ references: []
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### เกณฑ์วินิจฉัย SBP
-- **Ascitic Fluid PMN ≥ 250 cells/µL** (แม้ผลเพาะเชื้อเป็นลบ = Culture-Negative Neutrocytic Ascites ก็ต้องรักษาเหมือน SBP ทันที!)
-- **Traumatic Tap Correction**: หากเจาะปนเลือด (RBC สูง) ให้หัก PMN ออก **1 cell ต่อทุก 250 RBC** (`Corrected PMN = PMN - RBC/250`)
-- **SAAG ≥ 1.1 g/dL**: ยืนยัน Portal Hypertension (ตับแข็ง/หัวใจล้มเหลว)
+### เกณฑ์วินิจฉัย SBP และแยก Secondary Bacterial Peritonitis (AASLD / EASL Formal Cutoffs)
+| เกณฑ์การวินิจฉัย | ตัวเลข Cutoff จำเพาะ | การแปลผลและการดำเนินการ |
+|---|---|---|
+| **Definitive SBP / CNNA** | **Ascitic Fluid PMN ≥ 250 cells/µL** | เริ่ม IV Antibiotics ทันที! (แม้ผลเพาะเชื้อเป็นลบ = Culture-Negative Neutrocytic Ascites ก็ต้องรักษาครบ!) |
+| **Traumatic Tap Correction** | **`Corrected PMN = PMN - (RBC / 250)`** | ใช้เมื่อเจาะปนเลือด (หัก PMN ออก 1 cell ต่อทุก 250 RBC) |
+| **SAAG (Serum-Ascites Albumin Gradient)** | **`SAAG ≥ 1.1 g/dL`** (`Serum Albumin - Ascitic Albumin`) | ยืนยัน **Portal Hypertension** (ตับแข็ง / หัวใจล้มเหลว) |
+| **Secondary Peritonitis (Runyon's ≥ 2/3)** | `Glucose < 50 mg/dL` • `Total Protein > 1 g/dL` • `LDH > serum ULN` (หรือ Polymicrobial) | ส่ง CT Abdomen + เพิ่ม Anaerobic coverage + ปรึกษาศัลยแพทย์! |
+| **48-Hour Treatment Response** | Repeat Paracentesis: **PMN ลดลง ≥ 25%** จากค่าเริ่มต้น | หากลดลง **< 25%** → ปรับยาให้กว้างขึ้น (ESBL/MDR) และหา Secondary peritonitis! |
 
 ## Lab & Imaging Workup
 
-- [ ] **Diagnostic Paracentesis (ก่อนให้ยาปฏิชีวนะ!)** — ฉีดน้ำช่องท้อง 10 mL ลงขวด **Hemoculture** ข้างเตียงทันทีเพื่อเพิ่มความไว > 80% + ส่ง Cell count/Diff, Albumin, Total protein (และ Glucose/LDH หากสงสัย Secondary)
-- [ ] **Hemoculture 2 Sets** — ส่งคู่กันเพื่อจับ Bacteremia ร่วม
-- [ ] **BUN / Cr + Electrolytes (Na⁺, K⁺)** — คัดกรอง Hepatorenal Syndrome (HRS-AKI) ซึ่งเป็นตัวชี้วัดสำคัญในการให้ IV Albumin
-- [ ] **LFT + Serum Albumin + PT/INR + CBC** — คำนวณ Child-Pugh และ MELD-Na
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **Diagnostic Paracentesis (ภายใน ≤ 12 ชม. และก่อนให้ยาปฏิชีวนะ!)** — ฉีดน้ำช่องท้อง **10 mL ลงขวด Hemoculture ข้างเตียงทันที** (เพิ่มความไว > 80%) + ส่ง Cell count/Diff (`PMN ≥ 250`), Albumin, Total protein
+- [ ] **Hemoculture 2 Sets (ก่อนให้ IV ATB)** — คัดกรอง Bacteremia ร่วม
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
+- [ ] **Ascitic Fluid Glucose, LDH และ Gram Stain** — ส่งเพิ่มเติมเมื่อสงสัย Secondary Bacterial Peritonitis (Runyon's criteria ≥ 2/3)
+- [ ] **Repeat Paracentesis ที่ 48 ชม.** — ทำเมื่ออาการไม่ดีขึ้น, เป็น Nosocomial SBP หรือสงสัยเชื้อดื้อยา (ตรวจดู PMN ลดลง ≥ 25%)
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **BUN / Cr + Electrolytes (Na⁺, K⁺)** — คัดกรอง HRS-AKI (`Cr > 1.0`, `BUN > 30`) ซึ่งเป็นตัวชี้วัดสำคัญในการให้ IV Albumin และหยุด NSBB ชั่วคราว
+- [ ] **LFT + Serum Albumin + PT/INR + CBC** — คำนวณ SAAG (`≥ 1.1`), Child-Pugh และ MELD-Na (ดู `TBili > 4 mg/dL` สำหรับเกณฑ์ Albumin)
 
 ## Treatment & Practical Order Set
 
-### ยาปฏิชีวนะและ IV Albumin สำหรับ SBP (Adult — 1 แถว = 1 ยา)
-| ยา (Drug) | ขนาดยา (Dose) | วิธีให้ / ระยะเวลา | ข้อบ่งชี้ / หมายเหตุ |
-|---|---|---|---|
-| Cefotaxime | 2 g | IV q8h × 5 วัน | First-line สำหรับ Community-acquired SBP |
-| Ceftriaxone | 2 g | IV OD × 5 วัน | First-line ทางเลือกที่สะดวกใน Community-acquired SBP |
-| Meropenem | 1 g | IV q8h × 5–7 วัน | First-line ใน Nosocomial SBP, Septic shock หรือเสี่ยง ESBL สูง |
-| Piperacillin-Tazobactam | 4.5 g | IV q6h × 5–7 วัน | ทางเลือกใน Nosocomial SBP (ปรับขนาดตาม CrCl) |
-| 20% Human Albumin (Day 1) | 1.5 g/kg (max 100 g) | IV ภายใน 6 ชม. แรก | ป้องกัน HRS และลดอัตราตาย (ชัดสุดเมื่อ Cr >1, BUN >30 หรือ Bili >4) |
-| 20% Human Albumin (Day 3) | 1.0 g/kg | IV ในวันที่ 3 | ให้ครบตามโปรโตคอล (20% Albumin 50 mL = โปรตีน 10 g) |
+### ลำดับความสำคัญในการรักษา (Priority Order)
+1. **Step 1 (Tap First → Immediate IV ATB)**: เจาะ Paracentesis ก่อนเริ่มยา → เมื่อ `PMN ≥ 250` เริ่ม **Cefotaxime/Ceftriaxone** (Community-acquired) หรือ **Meropenem** (Nosocomial/Septic shock/ESBL risk) หรือ **Levofloxacin/Aztreonam+Vanco** (หากแพ้ Beta-lactam รุนแรง!)
+2. **Step 2 (Prevent HRS with IV Albumin)**: ให้ **20% Human Albumin Day 1 (1.5 g/kg) & Day 3 (1.0 g/kg)** + **หยุด Non-selective Beta-blocker (NSBB) และ Diuretics ชั่วคราว** หาก SBP < 90, MAP < 65, Na⁺ < 130 หรือเกิด AKI
+3. **Step 3 (Verify Response & Lifelong Prophylaxis)**: พิจารณา Repeat tap ที่ 48 ชม. ในรายไม่ดีขึ้น/Nosocomial และจ่าย **Secondary Prophylaxis ตลอดชีวิต** หลังหาย SBP!
 
-### การติดตามและการป้องกันการกลับเป็นซ้ำ (Secondary Prophylaxis)
-- **Repeat Paracentesis ที่ 48 ชม.**: ทำเมื่ออาการไม่ดีขึ้นหรือเป็น Nosocomial SBP (หาก PMN ลดลง < 25% → เปลี่ยนยาให้กว้างขึ้นและหา Secondary peritonitis)
-- **หยุด Non-selective Beta-blocker ชั่วคราว** หาก SBP < 90, MAP < 65, Na⁺ < 130 หรือเกิด AKI
-- **Secondary Prophylaxis (ตลอดชีวิตหลังหาย SBP!)**: **Norfloxacin 400 mg PO OD** หรือ **Ciprofloxacin 500 mg PO OD** หรือ **TMP-SMX 1 DS OD**
+### ยาปฏิชีวนะและ IV Albumin สำหรับ SBP (Adult — 1 แถว = 1 ยา)
+| ยา (Drug) | Line of Therapy | ขนาดยา (Dose) | วิธีให้ / ระยะเวลา | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
+|---|---|---|---|---|
+| Cefotaxime | 1st-Line (Community-Acquired) | 2 g | IV q8h × 5 วัน | Community-acquired SBP ที่ไม่มีเสี่ยง ESBL (ปรับขนาดเมื่อ CrCl < 20) |
+| Ceftriaxone | 1st-Line (Community-Acquired — สะดวกสุด) | 2 g | IV OD × 5 วัน | Community-acquired SBP (ไม่ต้องปรับใน CKD — หลีกเลี่ยงใน Nosocomial/ESBL risk) |
+| Meropenem | 1st-Line (Nosocomial / Severe / ESBL) | 1 g | IV q8h × 5–7 วัน | **Nosocomial SBP (Admit > 48–72 ชม.), Septic shock, ได้ Beta-lactam ใน 90 วัน หรือเสี่ยง ESBL สูงในไทย** (ปรับตาม CrCl) |
+| Piperacillin-Tazobactam | 2nd-Line (Nosocomial — Low ESBL) | 4.5 g | IV q6h × 5–7 วัน | Nosocomial SBP ในพื้นที่ที่ความชุก ESBL ต่ำ (ปรับขนาดตาม CrCl) |
+| Levofloxacin หรือ Ciprofloxacin (IV) | Alternative (หากแพ้ Beta-lactam รุนแรง) | Levo 750 mg IV OD หรือ Cipro 400 mg IV q12h | IV × 5–7 วัน (ปรับตาม CrCl) | **แพ้ Penicillin/Cephalosporin รุนแรง** ที่ **ไม่ได้กิน FQ prophylaxis มาก่อน** และไม่มีช็อก (ระวังเชื้อดื้อ FQ ในไทย — เจาะซ้ำที่ 48 ชม.!) |
+| Aztreonam + Vancomycin | Alternative (แพ้ Beta-lactam + เสี่ยงดื้อ FQ/ช็อก) | Aztreonam 2 g q8h + Vanco 15–20 mg/kg | IV × 5–7 วัน (ปรับตาม CrCl) | แพ้ Penicillin/Cephalosporin รุนแรงที่เคยได้ FQ prophylaxis หรือมีอาการรุนแรง (Vancomycin คลุม Gram-positive ที่ Aztreonam ไม่คลุม) |
+| 20% Human Albumin (Day 1) | 1st-Line (HRS Prevention) | 1.5 g/kg (max 100 g) | IV ภายใน 6 ชม. แรก *(20% Alb 50 mL = 10 g)* | SBP ทุกราย โดยเฉพาะ **Cr > 1.0, BUN > 30 หรือ Total Bilirubin > 4 mg/dL** (ลด HRS & อัตราตายชัดเจน!) |
+| 20% Human Albumin (Day 3) | 1st-Line (HRS Prevention) | 1.0 g/kg | IV ในวันที่ 3 | ให้ครบคู่กับ Day 1 ตามโปรโตคอล (เฝ้าระวัง Fluid overload ใน HF) |
+| Norfloxacin / Ciprofloxacin (Secondary Prophylaxis) | 1st-Line (Lifelong Prevention) | Norfloxacin 400 mg OD หรือ Cipro 500 mg OD | PO OD **ตลอดชีวิต**หลังหาย SBP | ผู้ป่วยตับแข็งที่เคยเป็น SBP ทุกราย (**ทางเลือกหากแพ้/ทน FQ ไม่ได้**: **TMP-SMX 1 DS PO OD**) |
 
 ## Disposition & Follow-up
 

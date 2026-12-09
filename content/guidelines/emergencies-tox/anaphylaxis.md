@@ -11,7 +11,7 @@ guidelineOrg: "International Consensus 2025 / WAO • JTFPP 2023"
 guidelineYear: 2025
 thaiCpg: "Allergy, Asthma, and Immunology Association of Thailand (AAIAT) CPG"
 thaiCpgYear: 2021
-lastReviewed: "2026-12-08"
+lastReviewed: "2026-12-10"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: []
@@ -54,28 +54,54 @@ references: []
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### เกณฑ์วินิจฉัย Anaphylaxis (2025 International Consensus / WAO)
-วินิจฉัยเมื่อมีอาการเฉียบพลันเข้าเกณฑ์ **ข้อใดข้อหนึ่ง**:
-1. **อาการผิวหนัง/เยื่อบุ** (ลมพิษ, คัน, หน้าแดง, ปาก/ลิ้นบวม) **ร่วมกับ ≥ 1 ระบบ**: ทางเดินหายใจ (Wheezing, Stridor, Hypoxemia), ความดันตก/วูบ, หรือปวดบิดท้อง/อาเจียนรุนแรง
-2. **แม้ไม่มีผื่นเลย (10–20% ของเคส!)**: เกิด **Hypotension** หรือ **Bronchospasm / Laryngeal involvement** เฉียบพลันหลังสัมผัสสารที่ทราบ/สงสัยว่าแพ้
+### เกณฑ์วินิจฉัย Anaphylaxis (2025 International Consensus / WAO — เข้าเกณฑ์ข้อใดข้อหนึ่ง!)
+| เกณฑ์ (Criterion) | ลักษณะอาการและค่า Cutoff ทางคลินิก | หมายเหตุสำคัญ |
+|---|---|---|
+| **เกณฑ์ที่ 1 (มีอาการผิวหนัง/เยื่อบุ + ≥ 1 ระบบอื่น)** | ผื่นลมพิษ / คัน / หน้าแดง / ปาก-ลิ้นบวม **ร่วมกับอย่างน้อย 1 ระบบ**: ทางเดินหายใจ (Wheezing, Stridor, **`SpO₂ < 92%`**), หัวใจหลอดเลือด (**`SBP < 90 mmHg`** หรือตก **> 30%** จากเดิม, วูบ), หรือ GI รุนแรง (ปวดบิดท้อง/อาเจียนซ้ำ) | อาการเกิดเฉียบพลันภายในไม่กี่นาทีถึงหลายชั่วโมง |
+| **เกณฑ์ที่ 2 (ไม่มีผื่นเลย! — พบได้ 10–20%)** | เกิด **Hypotension (`SBP < 90 mmHg` หรือตก > 30%)** หรือ **Bronchospasm / Laryngeal involvement (Stridor/เสียงแหบ)** เฉียบพลันหลังสัมผัสสารที่ทราบหรือสงสัยว่าแพ้ | ห้ามตัด Anaphylaxis ออกเพียงเพราะไม่มีลมพิษ! |
+
+### แผนภูมิวินิจฉัยและจัดการ Anaphylaxis ฉุกเฉิน (2025 International Consensus / WAO)
+```mermaid
+flowchart TD
+    A["สงสัย Anaphylaxis: เกณฑ์ 1 ผิวหนัง+ระบบอื่น หรือ เกณฑ์ 2 Shock/Stridor/Wheezing หลังสัมผัสสารแพ้"] --> B["STAT: ฉีด Adrenaline 1:1000 0.3-0.5 mg IM ต้นขาด้านข้าง + หยุดสารกระตุ้น + นอนราบยกขาสูง"]
+    B --> C["ให้ออกซิเจนสูง + ประเมิน Airway หาก Stridor/ลิ้นบวมเตรียม Early Intubation + โหลด 0.9% NaCl 1,000 mL"]
+    C --> D{"ตอบสนองดีหลังเข็มแรกใน 5-15 นาที?"}
+    D -->|"ใช่ / Yes"| E["สังเกตอาการ 4-6 ชม. + ออกบัตรแพ้ยา + จ่าย Pre-filled Adrenaline / EpiPen"]
+    D -->|"ไม่ใช่ / No"| F["ฉีด Adrenaline 1:1000 IM ซ้ำทุก 5-15 นาที + โหลด NSS เพิ่ม"]
+    F --> G{"ยังช็อก Refractory Shock หลัง IM 2-3 เข็ม?"}
+    G -->|"ใช่ / Yes"| H{"ผู้ป่วยกินยา Beta-Blocker อยู่เดิม?"}
+    H -->|"ใช่ / Yes"| I["เริ่ม Epinephrine IV Drip + ให้ Glucagon 1-5 mg IV แล้วหยด 5-15 mcg/min + ICU"]
+    H -->|"ไม่ใช่ / No"| J["เริ่ม Epinephrine IV Infusion 1-10 mcg/min + Monitor ECG + Admit ICU"]
+    G -->|"ไม่ใช่ / No"| K["หากยัง Wheezing เสริม Salbutamol พ่น + Admit สังเกตอาการ >= 12-24 ชม."]
+```
 
 ## Lab & Imaging Workup
 
-- [ ] **Diagnosis is Clinical!** — ห้ามรอผล Lab ก่อนฉีด Adrenaline IM
-- [ ] **Continuous SpO₂, ECG & NIBP q5min** — เฝ้าระวัง Refractory shock และ Arrhythmia
-- [ ] **Serum Tryptase (Optional — เจาะภายใน 1–3 ชม.)** — ช่วยยืนยันย้อนหลังในเคสไม่ชัดเจน/Perioperative (และเจาะ Baseline ซ้ำ ≥ 24 ชม. หลังหาย)
-- [ ] **ABG + CXR** — เฉพาะเมื่อมี Hypoxemia ต่อเนื่องหรือใส่ท่อช่วยหายใจ
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **Clinical Diagnosis — ห้ามรอผล Lab ก่อนฉีด Adrenaline IM!** — เริ่มรักษาทันทีเมื่อเข้าเกณฑ์
+- [ ] **Continuous SpO₂ (< 92%), 3-Lead ECG & NIBP q5min** — เฝ้าระวัง Hypoxemia, Refractory shock (`SBP < 90`) และ Arrhythmia
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
+- [ ] **Acute Serum Tryptase (เจาะภายใน 1–3 ชม. หลังเกิดอาการ)** — ช่วยยืนยันย้อนหลังในเคสไม่ชัดเจนหรือ Perioperative anaphylaxis (และเจาะ Baseline ซ้ำ `≥ 24 ชม.` หลังหาย เพื่อดูการเพิ่มขึ้น `> 2 + 1.2 × Baseline`)
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **ABG + Chest X-Ray** — ส่งเฉพาะเมื่อมี Hypoxemia ต่อเนื่อง, Bronchospasm รุนแรง หรือหลังใส่ท่อช่วยหายใจ
 
 ## Treatment & Practical Order Set
 
+### ลำดับความสำคัญในการรักษา (Priority Order)
+1. **Step 1 (STAT ภายใน 1 นาที)**: ฉีด **Adrenaline 1:1,000 (0.3–0.5 mg) IM ที่ต้นขาด้านข้าง** ทันที + หยุดยา/สารกระตุ้น + จัดท่านอนราบยกขาสูง (**ห้ามลุกนั่ง!**)
+2. **Step 2 (Airway & Circulation)**: ให้ออกซิเจนสูง (เตรียม Early Intubation หาก Stridor/ลิ้นบวม) + โหลด **0.9% NaCl 1,000 mL IV เร็ว** + ฉีด **Adrenaline IM ซ้ำทุก 5–15 นาที** หากยังไม่ดีขึ้น
+3. **Step 3 (Refractory Shock / Beta-Blocker / Bronchospasm)**: หากช็อกดื้อต่อ IM 2–3 เข็ม เริ่ม **Epinephrine IV Infusion**; หากผู้ป่วยกิน **Beta-Blocker** ให้เพิ่ม **Glucagon IV**; หากยัง Wheezing พ่น **Salbutamol**
+
 ### ยาช่วยชีวิตและยาเสริม Anaphylaxis (Adult — 1 แถว = 1 ยา)
-| ยา (Drug) | ขนาดยา (Dose) | วิธีให้ / ความถี่ | ข้อควรระวังสำคัญ |
-|---|---|---|---|
-| Adrenaline 1:1,000 (1 mg/mL) | 0.3–0.5 mg (0.3–0.5 mL) | **IM ต้นขาด้านข้าง** ซ้ำ q5–15min | ห้ามฉีด SC/Deltoid (ดูดซึมช้า); ห้ามฉีด 1:1,000 IV push! |
-| 0.9% NaCl (Rapid Bolus) | 1,000 mL (อาจถึง 2–4 L) | IV เร็วใน 15–30 นาที | ชดเชย Massive vasodilation & fluid shift |
-| Epinephrine IV Infusion (Refractory Shock) | 1–10 mcg/min | IV drip titrate (1 mg in 100 mL = 10 mcg/mL → เริ่ม 6 mL/hr) | ใช้เมื่อฉีด IM 2–3 ครั้ง + โหลด NSS แล้วยังช็อก; ติด ECG monitor! |
-| Glucagon (ผู้ป่วยกิน Beta-Blocker ดื้อ Adrenaline) | 1–5 mg → 5–15 mcg/min | IV over 5 min → infusion | เฝ้าระวังอาเจียน/สำลัก |
-| Salbutamol Nebulized | 2.5–5 mg | พ่น q20min (เสริมหลัง IM Adrenaline) | ใช้เมื่อยังมี Bronchospasm/Wheezing |
+| ยา (Drug) | ระดับคำแนะนำ (Line of Therapy) | ขนาดยาและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังสำคัญ |
+|---|---|---|---|---|
+| **Adrenaline 1:1,000 (1 mg/mL)** | **1st-Line (ยาช่วยชีวิตตัวเดียว!)** | **0.3–0.5 mg (0.3–0.5 mL) IM ต้นขาด้านข้าง** ซ้ำ q5–15min | ผู้ป่วย Anaphylaxis ทุกราย (**ไม่มี Absolute Contraindication!** รวมถึงโรคหัวใจ/สูงอายุ/ตั้งครรภ์) | ห้ามฉีด SC/Deltoid (ดูดซึมช้า); **ห้ามฉีด 1:1,000 IV push ตรงๆ!** |
+| **0.9% NaCl (Rapid Bolus)** | **1st-Line (Fluid Resuscitation)** | **1,000 mL IV เร็วใน 15–30 นาที** (อาจถึง 2–4 L) | Anaphylactic shock / Hypotension (ชดเชย Massive vasodilation & third-spacing) | ระวังน้ำเกินใน HFrEF/CKD (ประเมินปอดเป็นระยะ) |
+| **Epinephrine IV Infusion** | **2nd-Line (Refractory Shock)** | **1–10 mcg/min IV drip** (ผสม 1 mg in 100 mL = 10 mcg/mL → เริ่ม 6 mL/hr) | Refractory shock หลังฉีด IM Adrenaline 2–3 ครั้ง + โหลด NSS แล้วยังช็อก | **ต้องติด Continuous ECG + BP monitor** เฝ้าระวัง Arrhythmia/Ischemia |
+| **Glucagon IV** | **Alternative / Adjunct (ผู้ป่วย Beta-Blocker!)** | **1–5 mg IV over 5 min** → **5–15 mcg/min IV infusion** | **ผู้ป่วยที่กินยา Beta-Blocker (Propranolol/Metoprolol/Bisoprolol)** แล้วช็อกดื้อต่อ Adrenaline! | ออกฤทธิ์ผ่าน cAMP โดยไม่พึ่ง Beta-receptor; **เฝ้าระวังอาเจียนและสำลัก** |
+| **Salbutamol Nebulized** | **2nd-Line Adjunct (Bronchospasm)** | **2.5–5 mg พ่น q20min** (หลังฉีด IM Adrenaline แล้ว) | ผู้ป่วยที่ยังมี Wheezing / Bronchospasm หรือมีโรคหืด (Asthma) ร่วม | ไม่ใช่ยาแทน Epinephrine และไม่ช่วยแก้ Laryngeal edema/Shock! |
 
 ## Disposition & Follow-up
 
@@ -86,23 +112,40 @@ references: []
 
 ## Red Flags & Immediate Stabilization
 
-- ยืนยัน IM Epinephrine ที่ต้นขาด้านข้างเป็น First-line เดียวที่ลดอัตราตายและอัตรา Admit
+- ยืนยัน **IM Epinephrine ที่ต้นขาด้านข้าง** เป็น First-line เดียวที่ลดอัตราตายและอัตรา Admit — ห้ามเสียเวลาฉีด Antihistamine หรือ Steroid ก่อนเด็ดขาด!
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-- ประเมินปัจจัยเสี่ยง **Biphasic Anaphylaxis** (อาการกลับซ้ำใน 1–72 ชม.): อาการเริ่มต้นรุนแรงมาก, ต้องฉีด Epinephrine ≥ 2 เข็ม, ความดันตก/Wide pulse pressure, หรือไม่ทราบสารกระตุ้น
+### ปัจจัยเสี่ยงภาวะ Biphasic Anaphylaxis (อาการกลับซ้ำใน 1–72 ชม. — JTFPP 2023)
+| ปัจจัยเสี่ยง (Risk Factor) | ความสำคัญทางคลินิก | แนวทางการเฝ้าระวัง |
+|---|---|---|
+| **อาการเริ่มต้นรุนแรงมาก (Severe initial reaction)** | เพิ่มโอกาสเกิด Biphasic อย่างมีนัยสำคัญ | พิจารณา Observe นานขึ้น ≥ 6–24 ชม. |
+| **ต้องฉีด Epinephrine ≥ 2 เข็ม** | ตัวชี้วัดสำคัญที่สุดของ Biphasic / Protracted anaphylaxis | แนะนำ **Admit ≥ 12–24 ชม.** |
+| **ความดันตก / Wide pulse pressure / ไม่ทราบสารกระตุ้น** | เสี่ยงอาการทรุดซ้ำหลังฤทธิ์ Epinephrine หมด | ให้คำแนะนำและพก Epinephrine กลับบ้านทุกราย |
 
 ## Lab & Imaging Workup
 
-- [ ] **Acute & Baseline Serum Tryptase** — พิจารณาในผู้ป่วย Severe anaphylaxis เพื่อคัดกรอง Systemic Mastocytosis ซ่อนเร้น
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **Clinical Assessment & Vital Signs q5–15min** — ประเมินการตอบสนองต่อ IM Epinephrine และจับสัญญาณ Biphasic reaction
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
+- [ ] **Acute (1–3 ชม.) & Baseline (≥ 24 ชม.) Serum Tryptase** — พิจารณาในผู้ป่วย Severe anaphylaxis เพื่อยืนยันและคัดกรอง Systemic Mastocytosis ซ่อนเร้น (`Baseline Tryptase > 11.4–20 ng/mL`)
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **Allergist Referral & Trigger Identification Workup (4–6 สัปดาห์หลังหาย)** — Skin prick test / Specific IgE เพื่อป้องกันการแพ้ซ้ำ
 
 ## Treatment & Practical Order Set
 
+### ลำดับความสำคัญตามหลักฐาน GRADE (JTFPP 2023 Priority Order)
+1. **Step 1 (1st-Line เดียว)**: ฉีด **IM Epinephrine** ทันที — ไม่ต้องรอและไม่แทนที่ด้วยยาอื่น
+2. **Step 2 (Symptomatic Adjunct หลัง Epinephrine)**: พิจารณา **H1-Antihistamine** เฉพาะเพื่อลดอาการคัน/ลมพิษเท่านั้น
+3. **Step 3 (หลีกเลี่ยง Routine Steroid กัน Biphasic)**: **ไม่ให้ Routine Glucocorticoid หรือ Antihistamine เพื่อป้องกัน Biphasic Anaphylaxis** (หลักฐาน GRADE ไม่สนับสนุน!)
+
 ### จุดยืนของ JTFPP 2023 ต่อยา Second-Line (1 แถว = 1 ยา)
-| ยาเสริม (Second-Line) | ขนาดยา (Adult) | คำแนะนำ JTFPP 2023 | หมายเหตุ |
-|---|---|---|---|
-| H1-Antihistamine (Cetirizine) | 10 mg PO (หรือ CPM 10 mg IV ช้าๆ) | **ให้เพื่อลดอาการคัน/ลมพิษเท่านั้น** หลังฉีด Epinephrine แล้ว | **ไม่ช่วยเรื่องทางเดินหายใจ/ความดัน และไม่ป้องกัน Biphasic** |
-| Glucocorticoid (Hydrocortisone / Dexa) | Hydrocortisone 100–200 mg IV | **ไม่แนะนำให้ Routine เพื่อป้องกัน Biphasic Anaphylaxis!** | พิจารณาเฉพาะรายที่มี Asthma กำเริบร่วมหรืออาการยืดเยื้อ |
+| ยาเสริม (Second-Line) | ระดับคำแนะนำ (Line of Therapy) | ขนาดยา (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังสำคัญ |
+|---|---|---|---|---|
+| **H1-Antihistamine (Cetirizine / CPM)** | **2nd-Line (Symptomatic เท่านั้น)** | **Cetirizine 10 mg PO** (หรือ CPM 10 mg IV ช้าๆ) | **เฉพาะลดอาการคัน/ผื่นลมพิษหลังฉีด Epinephrine แล้ว** | **ไม่ช่วยเรื่องทางเดินหายใจ/ความดัน และไม่ป้องกัน Biphasic!** (ระวัง CPM IV กดความดัน/ง่วง) |
+| **Glucocorticoid (Hydrocortisone / Dexa)** | **NOT Recommended Routine (เฉพาะราย Asthma/ยืดเยื้อ)** | **Hydrocortisone 100–200 mg IV** | **ไม่แนะนำให้ Routine กัน Biphasic!** พิจารณาเฉพาะรายที่มี **Asthma กำเริบร่วม** หรือ Protracted anaphylaxis | ห้ามทำให้การฉีด IM Epinephrine ล่าช้า |
 
 <!-- source: comparison -->
 

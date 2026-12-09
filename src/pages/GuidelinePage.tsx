@@ -51,6 +51,57 @@ function SectionIcon({ kind }: { kind: GuidelineSection['kind'] }) {
   }
 }
 
+function EvidenceSourceBadge({ kind }: { kind: GuidelineSection['kind'] }) {
+  if (kind === 'thai-cpg') {
+    return (
+      <span className="inline-flex items-center rounded-full border border-amber-200 bg-amber-50 px-2 py-0.5 text-[10px] font-bold text-amber-800 dark:border-amber-800/80 dark:bg-amber-950/50 dark:text-amber-300">
+        บริบท รพ.ไทย / Thai CPG
+      </span>
+    );
+  }
+  if (kind === 'pearls') {
+    return (
+      <span className="inline-flex items-center rounded-full border border-indigo-200 bg-indigo-50 px-2 py-0.5 text-[10px] font-bold text-indigo-800 dark:border-indigo-800/80 dark:bg-indigo-950/50 dark:text-indigo-300">
+        วิเคราะห์เสริม & Pearls
+      </span>
+    );
+  }
+  if (kind === 'comparison') {
+    return (
+      <span className="inline-flex items-center rounded-full border border-indigo-200 bg-indigo-50 px-2 py-0.5 text-[10px] font-bold text-indigo-800 dark:border-indigo-800/80 dark:bg-indigo-950/50 dark:text-indigo-300">
+        เทียบจากไกด์ไลน์ต้นฉบับ
+      </span>
+    );
+  }
+  return (
+    <span className="inline-flex items-center rounded-full border border-teal-200 bg-teal-50 px-2 py-0.5 text-[10px] font-bold text-teal-800 dark:border-teal-800/80 dark:bg-teal-950/50 dark:text-teal-300">
+      จากไกด์ไลน์
+    </span>
+  );
+}
+
+function getPriorityHeaderStyle(priority?: 'stat' | 'diagnostic' | 'baseline') {
+  if (priority === 'stat') {
+    return {
+      dot: 'bg-rose-500',
+      badge: 'border-rose-200 bg-rose-50 text-rose-800 dark:border-rose-900/70 dark:bg-rose-950/40 dark:text-rose-200',
+      tag: 'PRIORITY 1 • STAT',
+    };
+  }
+  if (priority === 'diagnostic') {
+    return {
+      dot: 'bg-sky-500',
+      badge: 'border-sky-200 bg-sky-50 text-sky-800 dark:border-sky-900/70 dark:bg-sky-950/40 dark:text-sky-200',
+      tag: 'PRIORITY 2 • DIAGNOSTIC',
+    };
+  }
+  return {
+    dot: 'bg-slate-400',
+    badge: 'border-slate-200 bg-slate-100/80 text-slate-700 dark:border-slate-800 dark:bg-slate-800/70 dark:text-slate-300',
+    tag: 'PRIORITY 3 • BASELINE',
+  };
+}
+
 function mapKindToTab(kind: GuidelineSection['kind']): Exclude<CategoryTab, 'all'> {
   if (kind === 'red-flags') return 'red-flags';
   if (kind === 'diagnosis') return 'diagnosis';
@@ -84,8 +135,8 @@ export function GuidelinePage({
 
   // Active Guideline Source ID (or 'comparison')
   const [activeSourceId, setActiveSourceId] = useState<string>('');
-  // Active Clinical Category Tab
-  const [activeTab, setActiveTab] = useState<CategoryTab>('diagnosis');
+  // Active Clinical Category Tab (defaults to 'all' — แสดงทั้งหมด)
+  const [activeTab, setActiveTab] = useState<CategoryTab>('all');
   // Per-case transient interactive checklist state
   const [checkedIds, setCheckedIds] = useState<Record<string, boolean>>({});
   // Contextual calculator drawer
@@ -97,7 +148,7 @@ export function GuidelinePage({
     if (guideline && slug) {
       onVisit(slug);
       setActiveSourceId(guideline.meta.sources[0]?.id ?? '');
-      setActiveTab('red-flags');
+      setActiveTab('all');
       setCheckedIds({});
       setActiveCalc(null);
       window.scrollTo({ top: 0 });
@@ -400,7 +451,7 @@ export function GuidelinePage({
                 className={`inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-2 text-xs font-bold transition ${
                   currentSourceId === 'comparison'
                     ? 'border-indigo-600 bg-indigo-600 text-white shadow-xs'
-                    : 'border-indigo-200 bg-indigo-50/70 text-indigo-800 hover:bg-indigo-100 dark:border-indigo-800 dark:bg-indigo-950/50 dark:text-indigo-200'
+                    : 'border-indigo-200 bg-indigo-50/70 text-indigo-800 hover:bg-indigo-100 dark:border-indigo-700 dark:bg-indigo-950/80 dark:text-indigo-200 dark:hover:bg-indigo-900/70'
                 }`}
               >
                 <GitCompareArrows className="h-3.5 w-3.5" />
@@ -436,10 +487,23 @@ export function GuidelinePage({
         </div>
       )}
 
-      {/* 3. CLEAN CATEGORY TAB BAR (Diagnosis / Lab / Management Separated!) */}
+      {/* 3. CLEAN CATEGORY TAB BAR (แสดงทั้งหมด FIRST by default, then focused clinical tabs!) */}
       {currentSourceId !== 'comparison' && (
-        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-3 dark:border-slate-800">
-          <div className="no-scrollbar flex flex-1 gap-1.5 overflow-x-auto sm:flex-wrap sm:overflow-visible">
+        <div className="border-b border-slate-200 pb-3 dark:border-slate-800">
+          <div className="no-scrollbar flex gap-1.5 overflow-x-auto sm:flex-wrap sm:overflow-visible">
+            <button
+              type="button"
+              onClick={() => setActiveTab('all')}
+              className={`inline-flex shrink-0 items-center gap-1.5 rounded-xl border px-3 py-2 text-xs font-bold transition ${
+                effectiveTab === 'all'
+                  ? 'border-slate-800 bg-slate-800 text-white shadow-xs dark:border-slate-100 dark:bg-slate-100 dark:text-slate-900'
+                  : 'border-slate-200 bg-white text-slate-600 hover:border-slate-300 hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:bg-slate-800'
+              }`}
+            >
+              <Layers className="h-3.5 w-3.5" />
+              แสดงทั้งหมด
+            </button>
+
             {categoryTabs
               .filter((tab) => sectionsByTab[tab.id].length > 0)
               .map((tab) => {
@@ -467,19 +531,6 @@ export function GuidelinePage({
                 );
               })}
           </div>
-
-          <button
-            type="button"
-            onClick={() => setActiveTab(effectiveTab === 'all' ? 'red-flags' : 'all')}
-            className={`inline-flex shrink-0 items-center gap-1.5 rounded-xl border px-3 py-2 text-xs font-semibold transition ${
-              effectiveTab === 'all'
-                ? 'border-slate-800 bg-slate-800 text-white dark:border-slate-200 dark:bg-slate-200 dark:text-slate-900'
-                : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300'
-            }`}
-          >
-            <Layers className="h-3.5 w-3.5" />
-            {effectiveTab === 'all' ? 'ดูทีละแท็บ' : 'แสดงทั้งหมด'}
-          </button>
         </div>
       )}
 
@@ -501,7 +552,7 @@ export function GuidelinePage({
               }`}
             >
               <div className="mb-4 flex flex-wrap items-center justify-between gap-2 border-b border-slate-200/70 pb-3 dark:border-slate-800">
-                <div className="flex items-center gap-2.5">
+                <div className="flex flex-wrap items-center gap-2">
                   <SectionIcon kind={sec.kind} />
                   <h2
                     className={`text-lg font-bold ${
@@ -512,6 +563,7 @@ export function GuidelinePage({
                   >
                     {sec.heading}
                   </h2>
+                  <EvidenceSourceBadge kind={sec.kind} />
                 </div>
 
                 {hasChecklist && (
@@ -539,47 +591,130 @@ export function GuidelinePage({
                 )}
               </div>
 
-              {hasChecklist && (
-                <div className="mb-4 space-y-2">
-                  {sec.checklistItems.map((item) => {
-                    const checked = Boolean(checkedIds[item.id]);
-                    return (
-                      <button
-                        key={item.id}
-                        type="button"
-                        onClick={() => toggleCheck(item.id)}
-                        className={`flex w-full items-start gap-3 rounded-xl border px-3.5 py-2.5 text-left transition ${
-                          checked
-                            ? 'border-teal-300 bg-teal-50/70 dark:border-teal-800 dark:bg-teal-950/40'
-                            : 'border-slate-200 bg-slate-50/60 hover:border-teal-400 dark:border-slate-800 dark:bg-slate-950/50'
-                        }`}
-                      >
-                        {checked ? (
-                          <CheckSquare className="mt-0.5 h-4 w-4 shrink-0 text-teal-600 dark:text-teal-400" />
-                        ) : (
-                          <Square className="mt-0.5 h-4 w-4 shrink-0 text-slate-400" />
-                        )}
-                        <div className="min-w-0 flex-1">
-                          <div
-                            className={`text-sm font-semibold ${
+              {hasChecklist && (() => {
+                const hasGroups = sec.checklistItems.some((i) => Boolean(i.groupLabel));
+                if (!hasGroups) {
+                  return (
+                    <div className="mb-4 space-y-2">
+                      {sec.checklistItems.map((item) => {
+                        const checked = Boolean(checkedIds[item.id]);
+                        return (
+                          <button
+                            key={item.id}
+                            type="button"
+                            onClick={() => toggleCheck(item.id)}
+                            className={`flex w-full items-start gap-3 rounded-xl border px-3.5 py-2.5 text-left transition ${
                               checked
-                                ? 'text-teal-900 line-through opacity-75 dark:text-teal-200'
-                                : 'text-slate-900 dark:text-slate-100'
+                                ? 'border-teal-300 bg-teal-50/70 dark:border-teal-800 dark:bg-teal-950/40'
+                                : 'border-slate-200 bg-slate-50/60 hover:border-teal-400 dark:border-slate-800 dark:bg-slate-950/50'
                             }`}
                           >
-                            {item.text}
-                          </div>
-                          {item.subtext && (
-                            <div className="mt-0.5 text-xs text-slate-600 dark:text-slate-400">
-                              {item.subtext}
+                            {checked ? (
+                              <CheckSquare className="mt-0.5 h-4 w-4 shrink-0 text-teal-600 dark:text-teal-400" />
+                            ) : (
+                              <Square className="mt-0.5 h-4 w-4 shrink-0 text-slate-400" />
+                            )}
+                            <div className="min-w-0 flex-1">
+                              <div
+                                className={`text-sm font-semibold ${
+                                  checked
+                                    ? 'text-teal-900 line-through opacity-75 dark:text-teal-200'
+                                    : 'text-slate-900 dark:text-slate-100'
+                                }`}
+                              >
+                                {item.text}
+                              </div>
+                              {item.subtext && (
+                                <div className="mt-0.5 text-xs text-slate-600 dark:text-slate-400">
+                                  {item.subtext}
+                                </div>
+                              )}
                             </div>
-                          )}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  );
+                }
+
+                // Group checklist items in strict priority order
+                const groups: Array<{
+                  label: string;
+                  priority?: 'stat' | 'diagnostic' | 'baseline';
+                  items: typeof sec.checklistItems;
+                }> = [];
+                for (const item of sec.checklistItems) {
+                  const lbl = item.groupLabel ?? 'รายการตรวจ';
+                  const last = groups[groups.length - 1];
+                  if (last && last.label === lbl) {
+                    last.items.push(item);
+                  } else {
+                    groups.push({ label: lbl, priority: item.priority, items: [item] });
+                  }
+                }
+
+                return (
+                  <div className="mb-4 space-y-4">
+                    {groups.map((grp, gIdx) => {
+                      const style = getPriorityHeaderStyle(grp.priority);
+                      return (
+                        <div key={`${sec.id}-grp-${gIdx}`} className="space-y-2">
+                          <div className="flex flex-wrap items-center gap-2">
+                            <span className={`h-2 w-2 rounded-full ${style.dot}`} />
+                            <h3 className="text-xs font-bold text-slate-800 dark:text-slate-200">
+                              {grp.label}
+                            </h3>
+                            {grp.priority && (
+                              <span
+                                className={`rounded-md border px-1.5 py-0.5 font-mono text-[10px] font-bold ${style.badge}`}
+                              >
+                                {style.tag}
+                              </span>
+                            )}
+                          </div>
+                          {grp.items.map((item) => {
+                            const checked = Boolean(checkedIds[item.id]);
+                            return (
+                              <button
+                                key={item.id}
+                                type="button"
+                                onClick={() => toggleCheck(item.id)}
+                                className={`flex w-full items-start gap-3 rounded-xl border px-3.5 py-2.5 text-left transition ${
+                                  checked
+                                    ? 'border-teal-300 bg-teal-50/70 dark:border-teal-800 dark:bg-teal-950/40'
+                                    : 'border-slate-200 bg-slate-50/60 hover:border-teal-400 dark:border-slate-800 dark:bg-slate-950/50'
+                                }`}
+                              >
+                                {checked ? (
+                                  <CheckSquare className="mt-0.5 h-4 w-4 shrink-0 text-teal-600 dark:text-teal-400" />
+                                ) : (
+                                  <Square className="mt-0.5 h-4 w-4 shrink-0 text-slate-400" />
+                                )}
+                                <div className="min-w-0 flex-1">
+                                  <div
+                                    className={`text-sm font-semibold ${
+                                      checked
+                                        ? 'text-teal-900 line-through opacity-75 dark:text-teal-200'
+                                        : 'text-slate-900 dark:text-slate-100'
+                                    }`}
+                                  >
+                                    {item.text}
+                                  </div>
+                                  {item.subtext && (
+                                    <div className="mt-0.5 text-xs text-slate-600 dark:text-slate-400">
+                                      {item.subtext}
+                                    </div>
+                                  )}
+                                </div>
+                              </button>
+                            );
+                          })}
                         </div>
-                      </button>
-                    );
-                  })}
-                </div>
-              )}
+                      );
+                    })}
+                  </div>
+                );
+              })()}
 
               {sec.markdown && (
                 <MarkdownRenderer markdown={sec.markdown} variant={isDanger ? 'danger' : 'default'} />

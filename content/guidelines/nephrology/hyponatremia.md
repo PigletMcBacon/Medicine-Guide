@@ -11,7 +11,7 @@ guidelineOrg: "European Clinical Practice Guideline (ESE/ERA-EDTA) & US Expert P
 guidelineYear: 2024
 thaiCpg: "Nephrology Society of Thailand Electrolyte Handbook"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-08"
+lastReviewed: "2026-12-10"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["corrected-na", "crcl"]
@@ -60,47 +60,71 @@ sources:
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### ขั้นตอนการแยกสาเหตุ Hyponatremia อย่างเป็นระบบ (3 Steps)
-1. **Step 1 — ตรวจ Serum Osmolality (และ Glucose!)**:
-   - **Hypertonic (> 295)**: Hyperglycemia (คำนวณ **Corrected Na** ก่อนเสมอ!), Mannitol
-   - **Isotonic (275–295)**: Pseudohyponatremia (Severe hyperlipidemia / Multiple myeloma)
-   - **Hypotonic (< 275)**: **True Hyponatremia** → ไป Step 2
-2. **Step 2 — ตรวจ Urine Osmolality (UOsm)**:
-   - **UOsm < 100 mOsm/kg** (ปัสสาวะเจือจางมาก = ADH ถูกกดปกติ): Primary polydipsia, Beer potomania, Tea-and-toast diet (กินเกลือ/โปรตีนน้อยมาก!)
-   - **UOsm ≥ 100 mOsm/kg** (มี ADH ออกฤทธิ์อยู่): → ไป Step 3
-3. **Step 3 — ประเมิน Volume Status + Urine Sodium (UNa)**:
-   | Volume Status | UNa < 30 mEq/L | UNa ≥ 30 mEq/L |
-   |---|---|---|
-   | **Hypovolemic** (คอแห้ง, BP ต่ำ, Orthostasis) | อาเจียน, ท้องเสีย, เสียทางผิวหนัง/Third-space | **Thiazide diuretics** *(พบบ่อยสุดในผู้สูงอายุไทย!)*, Cerebral Salt Wasting, Primary Adrenal Insufficiency |
-   | **Euvolemic** (ไม่บวม, ไม่แห้ง) | — | **SIADH** (มะเร็งปอด, ปอดบวม, โรคสมอง, ยา SSRI/Carbamazepine/ปวด/คลื่นไส้), **Secondary Adrenal Insufficiency**, **Severe Hypothyroidism** |
-   | **Hypervolemic** (บวมขา, ท้องมาน, JVP โป่ง) | **Heart Failure, Cirrhosis, Nephrotic Syndrome** | Advanced CKD / Renal failure |
+### Hyponatremia Diagnostic & Safety Flowchart (ESE / ERA-EDTA & SALSA)
+```mermaid
+flowchart TD
+    A["Serum Na < 135 mEq/L"] --> B{"Severe Symptoms? Seizure / Coma / Somnolence / Vomiting"}
+    B -->|"Yes - Emergency"| C["STAT 3% NaCl 100-150 mL IV Bolus over 10-20 min -> Goal +4-6 mEq/L"]
+    C --> D["Strict Cap <= 8 mEq/L per 24h - or <= 6-8 if High ODS Risk + Monitor UOP & Na q2-4h"]
+    B -->|"No - Non-Severe"| E["Step 1: Check Blood Glucose Corrected Na & Serum Osmolality"]
+    E --> F{"Serum Osm < 275 mOsm/kg?"}
+    F -->|"No - >= 275"| G["Hypertonic Hyperglycemia/Mannitol or Isotonic Pseudohyponatremia"]
+    F -->|"Yes - True Hypotonic"| H["Step 2: Check Urine Osmolality UOsm"]
+    H --> I{"UOsm < 100 mOsm/kg?"}
+    I -->|"Yes"| J["Primary Polydipsia / Beer Potomania / Tea-and-Toast Diet"]
+    I -->|"No - UOsm >= 100"| K["Step 3: Assess Volume Status & Urine Sodium UNa"]
+    K --> L{"Volume Status?"}
+    L -->|"Hypovolemic"| M["UNa < 30 GI Loss vs >= 30 Thiazide / CSW -> Careful 0.9% NaCl + Watch Auto-Correction"]
+    L -->|"Euvolemic & UNa >= 30"| N["Rule Out Adrenal Insufficiency & Hypothyroid -> SIADH: Fluid Restriction"]
+    L -->|"Hypervolemic"| O["UNa < 30 HF/Cirrhosis/Nephrotic vs >= 30 CKD -> Fluid Restriction + Loop Diuretic"]
+```
+
+### 1. เกณฑ์แยกสาเหตุด้วย Osmolality & Urine Sodium (3-Step Numeric Cutoffs)
+| ขั้นตอน / เกณฑ์ | ตัวเลข Cutoff จำเพาะ | สาเหตุที่ต้องนึกถึง |
+|---|---|---|
+| **Step 1: Serum Osmolality** | **> 295** (Hypertonic) • **275–295** (Isotonic) • **< 275 mOsm/kg** (Hypotonic) | `> 295`: Hyperglycemia (คิด **Corrected Na**!), Mannitol • `275–295`: Pseudohyponatremia (Lipid/Protein สูง) • `< 275`: True Hyponatremia |
+| **Step 2: Urine Osmolality** | **UOsm < 100 mOsm/kg** vs **UOsm ≥ 100 mOsm/kg** | `< 100`: ADH ถูกกดปกติ (Polydipsia, Beer potomania, Tea-and-toast) • `≥ 100`: มี ADH ออกฤทธิ์ → ไป Step 3 |
+| **Step 3a: Hypovolemic** | **UNa < 30** vs **UNa ≥ 30 mEq/L** | `< 30`: อาเจียน, ท้องเสีย, Third-space • `≥ 30`: **Thiazide** *(พบบ่อยสุดในผู้สูงอายุไทย!)*, CSW, Primary Adrenal Insufficiency |
+| **Step 3b: Euvolemic** | **UNa ≥ 30 mEq/L** (ร่วมกับ BUN < 10, Uric acid < 4) | **SIADH** (มะเร็งปอด, ปอดบวม, TB, โรคสมอง, SSRI/Carbamazepine), **Secondary Adrenal Insufficiency**, **Severe Hypothyroidism** |
+| **Step 3c: Hypervolemic** | **UNa < 30** vs **UNa ≥ 30 mEq/L** | `< 30`: **Heart Failure, Cirrhosis, Nephrotic Syndrome** • `≥ 30`: Advanced CKD / Renal failure |
+
+### 2. เพดานความปลอดภัยป้องกัน Osmotic Demyelination Syndrome (ODS Limits)
+| ระดับความเสี่ยง ODS | เกณฑ์กลุ่มเสี่ยง | เป้าหมาย 24 ชม. | เพดานสูงสุด (ห้ามเกิน!) |
+|---|---|---|---|
+| **Standard Risk (Chronic > 48 ชม.)** | Na > 105 ไม่มีโรคร่วมเสี่ยงสูง | เพิ่ม **4–6 mEq/L** | **≤ 8 mEq/L ใน 24 ชม.** |
+| **High ODS Risk** | **Na ≤ 105**, พิษสุราเรื้อรัง, ขาดสารอาหาร, ตับแข็ง, Hypokalemia | เพิ่ม **4–6 mEq/L** | **≤ 6–8 mEq/L ใน 24 ชม.** (เตรียม Proactive/Rescue DDAVP!) |
 
 ## Lab & Imaging Workup
 
-- [ ] **Blood Glucose + Serum Electrolytes (Na⁺, K⁺, Cl⁻, HCO₃⁻)** — ตรวจ **Corrected Na** ก่อนเสมอเพื่อไม่ให้หลงรักษา Hyperglycemia เป็น Hyponatremia! (และเช็ก K⁺ เพราะการเติม KCl จะทำให้ Na⁺ ขึ้นด้วย!)
-- [ ] **Serum Osmolality + Urine Osmolality + Spot Urine Na (UNa)** — **ต้องเจาะก่อนให้ IV Fluid / Furosemide** เพื่อให้ผลแม่นยำที่สุด!
-- [ ] **BUN / Cr + Serum Uric Acid** — ใน SIADH มักพบ **BUN ต่ำ (< 10) และ Uric Acid ต่ำ (< 4 mg/dL)**
-- [ ] **TSH + Morning Serum Cortisol** — **ต้อง Rule out Adrenal Insufficiency & Hypothyroidism ก่อนวินิจฉัย SIADH เสมอ!**
-- [ ] **Strict Hourly Urine Output (Record I/O)** — **สำคัญมาก!** หาก UOP > 100 mL/hr และใส (Urine SpGr < 1.005) แปลว่ากำลังเกิด **Water Diuresis** เสี่ยง ODS!
-- [ ] **Serial Serum Na⁺ ทุก 2–4 ชม.** (ในช่วง 24 ชม. แรกของการรักษา Severe Hyponatremia)
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **Blood Glucose + Serum Electrolytes (Na⁺, K⁺, Cl⁻, HCO₃⁻)** — คำนวณ **Corrected Na** ก่อนเสมอเพื่อตัด Hyperglycemia และเช็ก K⁺ (*การเติม KCl 1 mEq ดัน Na⁺ ขึ้นเท่า Na⁺ 1 mEq!*)
+- [ ] **Strict Hourly Urine Output (Record I/O) + Serial Serum Na⁺ ทุก 2–4 ชม.** — หาก **UOP > 100–150 mL/hr** และปัสสาวะใส (`SpGr < 1.005`) = **Water Diuresis** เสี่ยง ODS ทันที!
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
+- [ ] **Serum Osmolality (`< 275`) + Urine Osmolality (`< 100` vs `≥ 100`) + Spot Urine Na (`< 30` vs `≥ 30`)** — **ต้องเจาะก่อนให้ IV Fluid / Furosemide** เพื่อความแม่นยำสูงสุด!
+- [ ] **TSH + Morning Serum Cortisol (หรือ Random Cortisol หากสงสัย Adrenal Crisis)** — **ต้อง Rule out Adrenal Insufficiency & Hypothyroidism ก่อนวินิจฉัย SIADH เสมอ!**
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **BUN / Cr + Serum Uric Acid** — ใน SIADH มักพบ **BUN ต่ำ (< 10)** และ **Uric Acid ต่ำ (< 4 mg/dL)**
+- [ ] **Lipid Profile + Total Protein (เมื่อสงสัย Pseudohyponatremia)** และ **CXR / Medication Review** — ค้นหาต้นเหตุ SIADH (TB, ปอดบวม, มะเร็งปอด, Thiazide, SSRI)
 
 ## Treatment & Practical Order Set
 
-### 1. การรักษาตามความรุนแรงและสาเหตุ (Adult)
-| สถานการณ์ | แนวทางการรักษาและ Order Set | ข้อควรระวังสำคัญ |
-|---|---|---|
-| **Severe Symptoms** (ชัก, ซึม, อาเจียนพุ่ง, โคม่า) | **3% NaCl 100–150 mL IV over 10–20 min** (ซ้ำได้อีก 1–2 ครั้งใน 1 ชม. จน Na⁺ ขึ้น 4–6 mEq/L หรืออาการหยุด) | **หยุดดันเพิ่มเมื่อขึ้นครบ 4–6 mEq/L!** แล้วเจาะ Na⁺ q2–4h เพื่อไม่ให้เกิน 8 mEq/L ใน 24 ชม. |
-| **Hypovolemic Hyponatremia** (เช่น ขาดน้ำ / Thiazide) | หยุด Thiazide + ให้ **0.9% NaCl** ช้าๆ เพื่อคืนสารน้ำ | **ระวัง Auto-correction!** เมื่อสารน้ำเต็ม ADH จะปิดทันทีและ Na⁺ จะพุ่งเร็วมาก → เตรียม D5W/DDAVP! |
-| **Euvolemic (SIADH — Step 1)** | **จำกัดน้ำ (Fluid Restriction < 800–1,000 mL/day)** + รักษาต้นเหตุ (หยุด SSRI / รักษาปอดบวม) | ได้ผลดีเมื่อ Furst ratio `(UNa+UK)/PNa < 0.5`; **ห้ามให้ 0.9% NaCl ใน SIADH ที่ UOsm > 300–500!** (Na⁺ ยิ่งตก!) |
-| **Euvolemic (SIADH — Step 2)** | **NaCl tablet 1–3 g TID + Furosemide 20 mg OD–BID** (หาก UOsm > 500) หรือ **Oral Urea 15–30 g/day** | เพิ่ม solute ให้ไตขับน้ำฟรีออกได้มากขึ้น |
-| **Hypervolemic (HF / Cirrhosis)** | **จำกัดน้ำ** (< 1 L/day) + **Loop Diuretic (Furosemide)** + รักษาโรคหลัก | หลีกเลี่ยง 0.9% NaCl |
-| **สงสัย Adrenal Insufficiency** | **Hydrocortisone 100 mg IV** stat → 50 mg IV q6–8h | หลังได้ Steroid จะเกิด Water Diuresis เร็วมาก → เฝ้าระวัง Na⁺ พุ่ง! |
+### ลำดับความสำคัญในการรักษา (Priority Order)
+1. **Step 1 (Severe Symptoms Rescue)**: หากมีอาการสมองบวม (ชัก, ซึมมาก, อาเจียนพุ่ง) → ฉีด **`3% NaCl 100–150 mL IV bolus` ใน 10–20 นาที** เป้าดัน Na⁺ ขึ้น **4–6 mEq/L** แล้วหยุดดันเพิ่ม!
+2. **Step 2 (Cause-Specific Correction)**: แก้ตาม Volume status (**Hypovolemic**: 0.9% NaCl ช้าๆ + หยุด Thiazide; **SIADH**: จำกัดน้ำ < 800–1,000 mL/d — *ห้ามให้ 0.9% NaCl เมื่อ UOsm > 300–500!*; **Hypervolemic**: จำกัดน้ำ + Furosemide; **Adrenal crisis**: Hydrocortisone 100 mg IV stat)
+3. **Step 3 (Guard ODS Cap & Overcorrection Rescue)**: เจาะ Na⁺ ทุก 2–4 ชม. + บันทึก Hourly UOP → หาก Na⁺ พุ่งเกิน **6–8 mEq/L ใน 24 ชม.** หรือมี Water Diuresis (`UOP > 100–150 mL/hr`) → **หยุดเกลือ + ให้ DDAVP 1–2 mcg IV/SC + เติม D5W ดึง Na⁺ กลับลงทันที!**
 
-### 2. การแก้เมื่อ Na⁺ ขึ้นเร็วเกินกำหนด (Overcorrection Rescue — ป้องกัน ODS!)
-หาก Na⁺ เพิ่มขึ้น **> 6–8 mEq/L ใน < 24 ชม.** หรือมี **Water Diuresis (UOP > 100–150 mL/hr)**:
-1. **หยุด 3% NaCl / NSS ทันที!**
-2. ให้ **DDAVP (Desmopressin) 1–2 mcg IV/SC q6–8h** เพื่อล็อกไตไม่ให้ขับน้ำฟรีทิ้ง ("DDAVP Clamp")
-3. เติม **D5W** (`3 mL/kg/hr` หรือชดเชยเท่ากับ UOP ที่ออกเกิน) เพื่อ **ดึง Na⁺ กลับลงมาให้อยู่ในเพดานปลอดภัย ≤ 8 mEq/L/24h**!
+### 1. การรักษาตามความรุนแรงและสาเหตุ (Adult — 1 แถว = 1 รายการ)
+| ยา / การรักษา | Line of Therapy | ขนาดยา / วิธีให้ | ข้อควรระวังสำคัญ | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
+|---|---|---|---|---|
+| 3% NaCl (Rapid Intermittent Bolus — SALSA) | 1st-Line (Severe Symptomatic) | 100–150 mL IV over 10–20 นาที (ซ้ำได้ 1–2 ครั้งใน 1 ชม.) | ให้ทาง Peripheral IV ได้; **หยุดเมื่อ Na⁺ ขึ้น 4–6 mEq/L** เพื่อคุมเพดาน ≤ 8 mEq/L/24h | ผู้ป่วยที่มี **ชัก, ซึมมาก/โคม่า, อาเจียนพุ่ง, หยุดหายใจ** (ไม่ว่าเฉียบพลันหรือเรื้อรัง!) |
+| 0.9% NaCl (NSS) | 1st-Line (Hypovolemic) | หยด IV ช้าๆ เพื่อคืนสารน้ำ + หยุด Thiazide | **ห้ามใช้ใน SIADH ที่ UOsm > 300–500** (Na⁺ ยิ่งตก!) และ **ระวัง Auto-correction** เมื่อน้ำเต็ม | **Hypovolemic Hyponatremia** (ขาดน้ำ, อาเจียน, ท้องเสีย, Thiazide) |
+| Fluid Restriction | 1st-Line (Euvolemic SIADH / Hypervolemic) | จำกัดน้ำ **< 800–1,000 mL/day** + รักษาต้นเหตุ | ได้ผลดีเมื่อ Furst ratio `(UNa + UK) / PNa < 0.5` | **SIADH** (Step 1) และ **Hypervolemic** (Heart Failure / Cirrhosis คู่ Loop diuretic) |
+| NaCl Tablet + Furosemide (หรือ Oral Urea) | 2nd-Line (SIADH Refractory) | NaCl 1–3 g TID + Furosemide 20 mg OD–BID (หรือ Oral Urea 15–30 g/d) | เพิ่ม solute ให้ไตขับน้ำฟรีออกได้มากขึ้น | SIADH ที่ไม่ตอบสนองต่อ Fluid restriction หรือมี **UOsm > 500 mOsm/kg** / Furst ratio > 1 |
+| Furosemide (Loop Diuretic) | 1st-Line (Hypervolemic Add-on) | 20–40 mg PO/IV ตาม Volume status | ระวัง Hypokalemia (ซึ่งการเติม KCl จะดัน Na⁺ ขึ้น!) | **Heart Failure, Cirrhosis, Nephrotic Syndrome** (หลีกเลี่ยง 0.9% NaCl!) |
+| Hydrocortisone (IV) | 1st-Line (Adrenal Insufficiency) | 100 mg IV stat → 50 mg IV q6–8h | หลังได้ Steroid จะเกิด **Water Diuresis เร็วมาก** → เฝ้าระวัง Na⁺ พุ่งเกินเพดาน! | **Hyponatremia + Hyperkalemia + Hypotension + น้ำตาลต่ำ** หรือสงสัย Secondary Adrenal Insufficiency |
+| DDAVP (Desmopressin) + D5W | 1st-Line (Overcorrection Rescue / Proactive Clamp) | DDAVP 1–2 mcg IV/SC q6–8h + D5W `3 mL/kg/hr` | หยุด 3% NaCl / NSS ทันทีและดึง Na⁺ กลับให้อยู่ในเพดาน **≤ 8 mEq/L/24h** | Na⁺ ขึ้น **> 6–8 mEq/L ใน < 24 ชม.**, มี Water Diuresis (`UOP > 100–150 mL/hr`), หรือใช้ Proactive Clamp ในกลุ่ม High ODS Risk (`Na < 115–120`) |
 
 ## Disposition & Follow-up
 

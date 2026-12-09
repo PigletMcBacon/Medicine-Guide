@@ -11,7 +11,7 @@ guidelineOrg: "Surviving Sepsis Campaign (SSC)"
 guidelineYear: 2026
 thaiCpg: "Thai Sepsis & Septic Shock CPG (TSCCM)"
 thaiCpgYear: 2023
-lastReviewed: "2026-12-08"
+lastReviewed: "2026-12-10"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl", "anion-gap"]
@@ -61,10 +61,27 @@ sources:
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### Sepsis-3 Definitions (ยังคงใช้เป็นมาตรฐาน)
-- **Sepsis**: ภาวะติดเชื้อร่วมกับ Life-threatening organ dysfunction วัดจาก **SOFA score เพิ่มขึ้น ≥ 2 คะแนน**
-- **Septic Shock**: Sepsis ที่ต้องใช้ **Vasopressor เพื่อคง MAP ≥ 65 mmHg** ร่วมกับ **Serum Lactate > 2 mmol/L** แม้ให้สารน้ำเพียงพอแล้ว
-- **Screening**: ใช้ NEWS2 / SIRS / MEWS ร่วมกับ Clinical judgement *(ไม่แนะนำใช้ qSOFA เพียงอย่างเดียวเป็น screening tool เพราะ sensitivity ต่ำ)*
+### Sepsis & Septic Shock Resuscitation Flowchart (Sepsis-3 / SSC 2026)
+```mermaid
+flowchart TD
+    A["Suspected Infection + Positive Screen NEWS2 / SIRS / MEWS"] --> B["STAT Lactate + Hemoculture 2 sets + Organ Function Panel"]
+    B --> C{"SOFA Score Increase >= 2?"}
+    C -->|"No"| D["Manage Localized Infection + Reassess Frequently"]
+    C -->|"Yes - Sepsis"| E{"Septic Shock? Vasopressor Needed for MAP >= 65 AND Lactate > 2 mmol/L"}
+    E -->|"Yes"| F["IV Broad-Spectrum ATB within 1 hr + Balanced Crystalloid + Early Norepinephrine"]
+    E -->|"No - Probable Sepsis"| G["IV ATB within 1 hr - or <= 3 hr if Possible Sepsis without Shock"]
+    F --> H{"MAP Achieved? >= 65 or 60-65 if Age >= 65"}
+    H -->|"No - NE >= 0.25-0.5 mcg/kg/min"| I["Add Vasopressin 0.03 U/min + Hydrocortisone 200 mg/day IV"]
+    H -->|"Yes"| J["Urgent Source Control + Repeat Lactate q2-4h + CRT <= 3 sec"]
+    J --> K["Stabilized -> Active De-resuscitation & Daily Antibiotic De-escalation"]
+```
+
+### Sepsis-3 Formal Diagnostic Criteria & Cutoffs (SSC 2026)
+| ภาวะ / เกณฑ์ | นิยามและตัวเลข Cutoff จำเพาะ | การตัดสินใจเร่งด่วน |
+|---|---|---|
+| **Sepsis (Sepsis-3)** | Suspected/Confirmed Infection + **SOFA score เพิ่มขึ้น ≥ 2 คะแนน** (PaO₂/FiO₂ < 400, Plt < 150k, Bili ≥ 1.2, MAP < 70, GCS < 15, Cr ≥ 1.2) | เริ่ม Hour-1 Bundle + IV ATB ภายใน **≤ 1 ชม.** (Definite/Probable) หรือ **≤ 3 ชม.** (Possible, No shock) |
+| **Septic Shock (Sepsis-3)** | Sepsis + ต้องใช้ **Vasopressor เพื่อคง MAP ≥ 65 mmHg** + **Serum Lactate > 2.0 mmol/L** หลังให้สารน้ำเพียงพอ | ICU + IV ATB **≤ 1 ชม.** + Prolonged Beta-lactam infusion + Early Norepinephrine |
+| **Screening Tools** | ใช้ **NEWS2 / SIRS / MEWS** ร่วมกับ Clinical judgement | **ไม่แนะนำใช้ qSOFA เดี่ยว** เป็น screening tool เพราะ sensitivity ต่ำ |
 
 ### Source Control Check (ห้ามลืม!)
 | แหล่งติดเชื้อที่ต้องทำ Source Control เร่งด่วน | หัตถการที่ต้องประสาน |
@@ -76,34 +93,50 @@ sources:
 
 ## Lab & Imaging Workup
 
-- [ ] **Serum Lactate (Venous หรือ Arterial)** — ประเมิน tissue hypoperfusion และติดตาม lactate clearance ทุก 2–4 ชม.
-- [ ] **Hemoculture 2 Sets (Aerobic + Anaerobic จาก 2 ตำแหน่ง)** — เจาะก่อนให้ยาปฏิชีวนะเสมอ (ถ้ามี Central line เจาะคู่กับ peripheral)
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **Serum Lactate (Venous หรือ Arterial)** — Cutoff **`> 2.0 mmol/L`** ยืนยัน tissue hypoperfusion และเจาะซ้ำทุก 2–4 ชม. เพื่อตาม lactate clearance
+- [ ] **Hemoculture 2 Sets (Aerobic + Anaerobic จาก 2 ตำแหน่ง)** — เจาะก่อนให้ยาปฏิชีวนะเสมอ (ห้ามทำให้ยาช้าเกิน 45 นาที; ถ้ามี Central line เจาะคู่กับ peripheral)
+- [ ] **ABG / VBG** — ประเมิน PaO₂/FiO₂ ratio (SOFA) และ Metabolic acidosis
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
 - [ ] **Site-Specific Cultures** — Urine C/S, Sputum C/S, Wound/Pus C/S ตามแหล่งที่สงสัย
-- [ ] **CBC + Platelet** — ตรวจหา Leukocytosis/Leukopenia และ Thrombocytopenia (ส่วนหนึ่งของ SOFA)
-- [ ] **BUN / Cr / Electrolytes + LFT (Total Bilirubin)** — คำนวณ SOFA score และปรับขนาดยาปฏิชีวนะ
+- [ ] **Imaging หาแหล่งติดเชื้อ (Source Control)** — CXR, Bedside US abdomen/KUB (คัดกรอง Hydronephrosis / Biliary obstruction / Abscess) หรือ CT ตามอาการนำ
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **CBC + Platelet** — ตรวจ Leukocytosis/Leukopenia และ Thrombocytopenia (`Plt < 150,000` = SOFA)
+- [ ] **BUN / Cr / Electrolytes + LFT (Total Bilirubin)** — คำนวณ SOFA score (`Cr ≥ 1.2`, `TBili ≥ 1.2`) และปรับ Maintenance dose ของยาปฏิชีวนะหลัง 24 ชม. แรก
 - [ ] **Coagulogram (PT/INR, aPTT, D-dimer/Fibrinogen หากสงสัย DIC)** — ประเมิน sepsis-induced coagulopathy
-- [ ] **ABG / VBG** — ประเมิน PaO₂/FiO₂ ratio และภาวะ Metabolic acidosis
-- [ ] **Imaging หาแหล่งติดเชื้อ** — CXR, Bedside US abdomen/KUB หรือ CT ตามอาการนำ
 
 ## Treatment & Practical Order Set
 
-### 1. Empirical Broad-Spectrum Antibiotics (เน้น Prolonged Infusion — SSC 2026)
-> **SSC 2026 Highlight**: หลังให้ Loading dose แรกแบบ bolus แล้ว แนะนำให้ยา Beta-lactam แบบ **Prolonged Infusion** (หยดนาน 3–4 ชม. หรือ continuous) เพื่อเพิ่มโอกาสบรรลุเป้าหมาย PK/PD และลดอัตราตาย!
+### ลำดับความสำคัญในการรักษา (Priority Order)
+1. **Step 1 (Hour-1 Bundle — กู้ชีพและยาปฏิชีวนะ)**: เจาะ Lactate + Hemoculture 2 sets → ให้ **Full Loading Dose IV Broad-Spectrum Antibiotic** (ตามด้วย Prolonged infusion 3–4 ชม.) ภายใน **≤ 1 ชม.** + โหลด **Balanced Crystalloid** อย่างระมัดระวัง
+2. **Step 2 (Vasopressor & Source Control)**: เริ่ม **Norepinephrine** ทันทีหาก MAP < 65 (เป้าหมาย 60–65 mmHg ในอายุ ≥ 65 ปี — SSC 2026) → เพิ่ม **Vasopressin** + **Hydrocortisone** หากดื้อยา + ทำ Urgent Source Control ภายใน 6–12 ชม.
+3. **Step 3 (De-resuscitation & De-escalation)**: ระบายน้ำส่วนเกิน (**Active De-resuscitation**) เมื่อพ้นช็อก + ทำ **Daily Antibiotic Time-Out** ปรับยาให้แคบลงตามผล C/S
 
-| สถานการณ์ทางคลินิก | สูตร Empirical IV Antibiotic (Adult) | หมายเหตุบริบท รพ.ไทย |
-|---|---|---|
-| **Community-acquired (No MDR risk)** | **Ceftriaxone 2 g IV OD** *(เพิ่ม Metronidazole 500 mg q8h หากเป็น Intra-abdominal)* | หากสงสัย **Melioidosis** (DM/CKD/อีสาน/มีฝีในอวัยวะ) → ใช้ **Ceftazidime 2 g q8h** หรือ **Meropenem 1 g q8h** |
-| **Hospital-acquired / Septic Shock / MDR risk** | **Piperacillin-Tazobactam 4.5 g IV q6h** หรือ **Cefepime 2 g IV q8h** หรือ **Meropenem 1 g IV q8h** | Loading dose แรกหยด 30 นาที จากนั้นหยดแบบ **extended infusion 3 ชม.** (ปรับขนาดตาม CrCl หลัง 24 ชม. แรก) |
-| **MRSA Risk** (มีสายสวน, ฝี, เคยติด MRSA, ช็อกรุนแรง) | เพิ่ม **Vancomycin 25–30 mg/kg IV loading** → 15–20 mg/kg q8–12h (ติดตาม trough/AUC) | หยุด Vancomycin ใน 48 ชม. หากผลเพาะเชื้อไม่พบ MRSA |
+### 1. Empirical Broad-Spectrum Antibiotics (Prolonged Infusion — SSC 2026; 1 แถว = 1 ยา)
+> **SSC 2026 Highlight**: ให้ Full Loading Dose แรกแบบ bolus ใน 24 ชม. แรกแม้มี AKI จากนั้นหยด Beta-lactam แบบ **Prolonged Infusion (3–4 ชม.)**!
 
-### 2. Hemodynamic Support & Adjunctive Therapy
-| รายการ | ขนาดยา / เป้าหมาย | ข้อควรระวัง |
-|---|---|---|
-| **1st-line Vasopressor: Norepinephrine** | 0.05–0.5+ mcg/kg/min IV titrate *(สูตรไทย: 4 mg in D5W 100 mL = 40 mcg/mL)* | **Target MAP ≥ 65 mmHg** *(อายุ ≥ 65 ปี พิจารณา **60–65 mmHg** เพื่อลด arrhythmia/ischemia — SSC 2026)* |
-| **2nd-line Vasopressor: Vasopressin** | **0.03 units/min** fixed dose | เริ่มเมื่อ Norepinephrine ขึ้นถึง **0.25–0.5 mcg/kg/min** แล้วยังไม่ได้เป้า MAP |
-| **Refractory Shock Steroid** | **Hydrocortisone 200 mg/day IV** (50 mg IV q6h หรือ continuous infusion) | เริ่มเมื่อต้องการ Norepinephrine ≥ 0.25 mcg/kg/min นาน ≥ 4 ชม. |
-| **Active De-resuscitation (SSC 2026)** | หยุดสารน้ำส่วนเกิน + พิจารณา Diuretic (Furosemide) หรือ Ultrafiltration | ทำเมื่อพ้นระยะช็อกและ hemodynamic คงที่แล้ว เพื่อลด fluid overload และเวลาใส่เครื่องช่วยหายใจ |
-| **Glycemic Control** | เริ่ม Insulin เมื่อ Blood glucose **≥ 180 mg/dL** (Target 144–180 mg/dL) | ระวัง Hypoglycemia (< 70 mg/dL) |
+| ยา (Drug) | Line of Therapy | ขนาดยา (Adult) | วิธีให้ / ข้อควรระวัง | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
+|---|---|---|---|---|
+| Ceftriaxone | 1st-Line (Community, No MDR/Shock) | 2 g | IV OD (± Metronidazole 500 mg q8h ใน Intra-abdomen) | Community-acquired Sepsis ที่ไม่มีเสี่ยง ESBL/Pseudomonas/Melioidosis (ไม่ต้องปรับใน CKD) |
+| Ceftazidime | 1st-Line (สงสัย Melioidosis — Non-ICU) | 2 g | IV q8h (Extended infusion 3 ชม.) | เบาหวาน / CKD / เกษตรกรไทย (อีสาน) ที่สงสัย Melioidosis หรือ *Pseudomonas* (ปรับตาม CrCl หลัง 24 ชม.) |
+| Piperacillin-Tazobactam | 1st-Line (Hospital-Acquired / MDR) | 4.5 g | IV load 30 นาที → 4.5 g q6–8h หยด 3–4 ชม. | Healthcare-associated / Intra-abdominal / Pneumonia เสี่ยง *Pseudomonas* (ระวัง AKI เมื่อใช้คู่ Vancomycin!) |
+| Cefepime | 1st-Line (Hospital-Acquired / MDR) | 2 g | IV load 30 นาที → 2 g q8h หยด 3 ชม. | เสี่ยง *Pseudomonas* และปลอดภัยต่อไตร่วมกับ Vancomycin มากกว่า Pip-Tazo (**ปรับขนาดตาม CrCl ระวัง Neurotoxicity!**) |
+| Meropenem | 1st-Line (Septic Shock / ESBL / Melioidosis ICU) | 1 g | IV load 30 นาที → 1 g q8h หยด 3 ชม. | **Septic shock, ESBL risk สูง หรือ Melioidosis ใน ICU** (ปรับตาม CrCl หลัง 24 ชม. แรก) |
+| Vancomycin | 1st-Line (MRSA Add-on) | Load 25–30 mg/kg → 15–20 mg/kg | IV q8–12h (ติดตาม AUC/Trough) | มีสายสวน, ฝี, เคยติด MRSA หรือช็อกรุนแรง (หยุดภายใน 48 ชม. หาก C/S ไม่พบ MRSA) |
+| Aztreonam + Vancomycin (± Metronidazole) | Alternative (หากแพ้ Beta-lactam/Penicillin รุนแรง) | Aztreonam 2 g IV q8h + Vanco 15–20 mg/kg | IV (เพิ่ม Metronidazole 500 mg q8h หากเป็น Intra-abdomen) | **แพ้ Penicillin/Cephalosporin รุนแรง (Anaphylaxis/SJS)** — Aztreonam คลุม Gram-negative/*Pseudomonas* โดยไม่แพ้ข้ามกลุ่ม (ยกเว้นแพ้ Ceftazidime; ปรับเมื่อ CrCl < 30) |
+| Ciprofloxacin (หรือ Levofloxacin) + Vancomycin | Alternative (หากแพ้ Beta-lactam และไม่มี Aztreonam) | Cipro 400 mg IV q8–12h (หรือ Levo 750 mg OD) | IV (± Metronidazole หาก Intra-abdomen) | แพ้ Beta-lactam รุนแรงใน รพ.ที่ไม่มี Aztreonam (ระวังอัตราเชื้อดื้อ FQ สูงในไทย — พิจารณาเสริม Amikacin 1 dose หากช็อกรุนแรง!) |
+
+### 2. Hemodynamic Support & Adjunctive Therapy (SSC 2026; 1 แถว = 1 รายการ)
+| รายการ | Line of Therapy | ขนาดยา / เป้าหมาย | ข้อควรระวัง | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
+|---|---|---|---|---|
+| Balanced Crystalloid (LRS / Acetar) | 1st-Line (Fluid) | 30 mL/kg ใน 3 ชม. แรก (ประเมิน Dynamic responsiveness) | ระวัง Fluid overload ใน HFrEF / ESRD | Sepsis with Hypotension หรือ Lactate ≥ 4 mmol/L (ลด hyperchloremic acidosis ดีกว่า NSS) |
+| Norepinephrine | 1st-Line (Vasopressor) | 0.05–0.5+ mcg/kg/min IV *(4 mg in D5W 100 mL = 40 mcg/mL)* | Target **MAP ≥ 65 mmHg** (ให้ทาง Peripheral IV ชั่วคราวได้!) | Septic shock ทุกราย (**อายุ ≥ 65 ปี พิจารณาเป้า MAP 60–65 mmHg** — SSC 2026) |
+| Vasopressin | 2nd-Line (Vasopressor) | 0.03 units/min fixed dose | ห้ามเพิ่มขนาดเกิน 0.03–0.04 U/min (เสี่ยง ischemia) | เมื่อ Norepinephrine ≥ **0.25–0.5 mcg/kg/min** แล้วยังไม่ได้เป้า MAP |
+| Hydrocortisone | Adjunctive (Refractory Shock) | 200 mg/day IV (50 mg IV q6h หรือ drip) | ระวัง Hyperglycemia / Hypernatremia | Septic shock ที่ต้องใช้ Norepinephrine **≥ 0.25 mcg/kg/min นาน ≥ 4 ชม.** |
+| Active De-resuscitation (Furosemide / RRT) | Recovery Phase (SSC 2026) | หยุดสารน้ำส่วนเกิน + ขับปัสสาวะ/UF | ทำหลังพ้นระยะช็อกและ hemodynamic คงที่เท่านั้น | ผู้ป่วยหลังกู้ชีพที่มี positive fluid balance / น้ำท่วมปอด |
+| Insulin (Glycemic Control) | Supportive | เริ่มเมื่อ Blood glucose **≥ 180 mg/dL** (Target 144–180) | ระวัง Hypoglycemia (< 70 mg/dL) | ผู้ป่วย Sepsis ใน ICU ที่มี Stress hyperglycemia |
 
 ## Disposition & Follow-up
 

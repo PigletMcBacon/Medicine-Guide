@@ -11,7 +11,7 @@ guidelineOrg: "WHO & Thailand National Tuberculosis Control Programme (NTP)"
 guidelineYear: 2024
 thaiCpg: "แนวทางการควบคุมวัณโรคประเทศไทย (NTP Guidelines — กรมควบคุมโรค)"
 thaiCpgYear: 2024
-lastReviewed: "2026-12-08"
+lastReviewed: "2026-12-10"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -58,42 +58,70 @@ sources:
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### เกณฑ์การวินิจฉัย (WHO / NTP ไทย)
-- **Bacteriologically Confirmed TB**: ตรวจพบเชื้อจาก **Sputum GeneXpert MTB/RIF** *(แนะนำเป็นด่านแรกเพราะไวกว่า AFB และรู้ผลดื้อยา Rifampicin ใน 2 ชม.!)*, **Sputum AFB smear**, หรือ **TB Culture**
-- **Clinically Diagnosed TB**: ผลเสมหะลบแต่ CXR + อาการเข้าได้ชัดเจน (เช่น มักพบใน HIV CD4 ต่ำ หรือ Extrapulmonary TB) และแยกโรคอื่นแล้ว
-- **เกณฑ์คัดกรองในไทย**: ไอเรื้อรัง **≥ 2 สัปดาห์**, ไอเป็นเลือด, ไข้/น้ำหนักลด/เหงื่อออกกลางคืน หรือสัมผัสผู้ป่วยวัณโรคในบ้าน
+### Pulmonary TB Diagnostic & DILI Management Flowchart (WHO / Thai NTP 2024)
+```mermaid
+flowchart TD
+    A["Suspected PTB: Cough >= 2 wks / Hemoptysis / Fever / Weight Loss"] --> B["Airborne Isolation + CXR + Sputum GeneXpert MTB/RIF & AFB x2"]
+    B --> C{"GeneXpert MTB Detected?"}
+    C -->|"MTB+ & RIF Sensitive"| D["Check Baseline LFT / CrCl / Anti-HIV / FPG / Visual Acuity"]
+    D --> E["Start 2HRZE/4HR Daily - Adjust Z & E to 3x/wk if CrCl < 30"]
+    C -->|"MTB+ & RIF Resistant"| F["Send Sputum Culture & DST -> Refer MDR-TB Clinic for BPaLM 6-mo"]
+    C -->|"MTB Negative"| G{"Strong Clinical & CXR Suspicion?"}
+    G -->|"Yes"| H["Rule Out Mimics + Send TB Culture -> Clinically Diagnosed TB"]
+    G -->|"No"| I["Evaluate CAP / Melioidosis / NTM / Lung Cancer"]
+    E --> J{"On Treatment: ALT >= 3x with Sx or ALT >= 5x No Sx?"}
+    J -->|"Yes - Anti-TB DILI"| K["STOP H, R, Z Immediately -> Bridge E+Levo+Amikacin if Severe"]
+    K --> L["Wait ALT < 2x ULN -> Rechallenge Sequentially: R then H"]
+    J -->|"No"| M["Follow Sputum AFB at Month 2, 5, 6"]
+```
+
+### เกณฑ์วินิจฉัย เกณฑ์หยุดยา DILI และเกณฑ์ปรับยาในโรคไต (Formal Cutoffs)
+| หัวข้อ | เกณฑ์ / Lab Cutoff จำเพาะ | ความหมายและการดำเนินการ |
+|---|---|---|
+| **Presumptive TB Screen** | ไอเรื้อรัง **≥ 2 สัปดาห์**, ไอเป็นเลือด, ไข้/เหงื่อออกกลางคืน/น้ำหนักลด | แยกห้อง Airborne + ส่ง **GeneXpert MTB/RIF** เป็นด่านแรก |
+| **Bacteriologically Confirmed** | **GeneXpert MTB/RIF (+)**, Sputum AFB (+), หรือ TB Culture (+) | ยืนยันเชื้อและคัดกรอง Rifampicin resistance ใน 2 ชม. |
+| **Anti-TB DILI (หยุด H, R, Z!)** | **ALT/AST ≥ 3× ULN + มีอาการ** หรือ **ALT/AST ≥ 5× ULN แม้ไม่มีอาการ** (หรือ TBili ≥ 2–3) | หยุด H, R, Z ทันที! รอจน **ALT < 2× ULN** แล้ว Rechallenge ทีละตัว |
+| **Severe CKD / HD Cutoff** | **CrCl < 30 mL/min** หรือ Hemodialysis | H & R ให้ขนาดปกติทุกวัน; **Z & E คงขนาดเดิมแต่เปลี่ยนเป็น 3×/สัปดาห์** (หลังฟอกไต) |
 
 ## Lab & Imaging Workup
 
-- [ ] **Sputum GeneXpert MTB/RIF (Xpert Ultra) + Sputum AFB (อย่างน้อย 2 ครั้ง: Spot + Morning)** — ยืนยันเชื้อและตรวจการดื้อ Rifampicin ตั้งแต่วันแรก
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **Sputum GeneXpert MTB/RIF (Xpert Ultra) + Sputum AFB (อย่างน้อย 2 ครั้ง: Spot + Morning)** — ยืนยันเชื้อและคัดกรอง Rifampicin-resistant TB (RR/MDR-TB) ตั้งแต่วันแรก
 - [ ] **Chest X-Ray** — ดู Upper lobe infiltration, Cavitation, Miliary pattern หรือ Pleural effusion
-- [ ] **Anti-HIV (ทุกราย!) + FPG / HbA1c** — วัณโรคสัมพันธ์กับ HIV และเบาหวานสูงมากในไทย (ต้องคัดกรองทั้ง 2 โรคทุกราย!)
-- [ ] **Baseline LFT (AST, ALT, Total Bilirubin) + CBC** — จำเป็นก่อนเริ่มยาเพราะ H, R, Z เป็นพิษต่อตับ!
-- [ ] **BUN / Cr (คำนวณ CrCl)** — ปรับความถี่ของ **Pyrazinamide (Z) และ Ethambutol (E)** หาก `CrCl < 30 mL/min`!
-- [ ] **Visual Acuity & Red-Green Color Vision (Ishihara)** — Baseline ก่อนเริ่ม Ethambutol (เฝ้าระวัง Optic neuritis!)
-- [ ] **Sputum TB Culture & Drug Susceptibility Testing (DST)** — ส่งเมื่อเคยรักษาวัณโรคมาก่อน, GeneXpert พบ Rifampicin resistance, ติดเชื้อ HIV หรือไม่ตอบสนองต่อยา
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
+- [ ] **Sputum TB Culture & Drug Susceptibility Testing (DST)** — ส่งเมื่อเคยรักษาวัณโรคมาก่อน, GeneXpert พบ Rifampicin resistance, ติดเชื้อ HIV หรือ AFB เดือนที่ 2 ยังบวก
+- [ ] **Anti-HIV (บังคับทุกราย!) + FPG / HbA1c** — วัณโรคสัมพันธ์กับ HIV และเบาหวานสูงมากในไทย (ต้องคัดกรองทั้ง 2 โรคทุกราย!)
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **Baseline LFT (AST, ALT, Total Bilirubin) + CBC** — จำเป็นก่อนเริ่มยาเพราะ H, R, Z เป็นพิษต่อตับ (ใช้เทียบเกณฑ์ DILI 3× / 5× ULN!)
+- [ ] **BUN / Cr (คำนวณ CrCl)** — คัดกรอง `CrCl < 30 mL/min` เพื่อปรับความถี่ของ Z และ E เป็น 3×/สัปดาห์
+- [ ] **Visual Acuity & Red-Green Color Vision (Ishihara)** — Baseline ก่อนเริ่ม Ethambutol เพื่อเฝ้าระวัง Optic neuritis
 
 ## Treatment & Practical Order Set
 
-### 1. สูตรยามาตรฐาน Drug-Susceptible Pulmonary TB: **`2HRZE / 4HR`** (รวม 6 เดือน)
-> ให้กินวันละ 1 ครั้งตอนท้องว่าง (ก่อนอาหาร 1 ชม. หรือก่อนนอน) + แนะนำ **Pyridoxine (Vit B6) 50 mg/day** ในผู้ป่วยเสี่ยงปลายประสาทอักเสบ (DM, HIV, ตั้งครรภ์, แอลกอฮอล์, CKD, ขาดสารอาหาร)
+### ลำดับความสำคัญในการรักษา (Priority Order)
+1. **Step 1 (Isolate & Baseline Safety)**: แยกห้อง Airborne + ตรวจ Baseline LFT, CrCl, Anti-HIV, FPG และ Visual acuity ก่อนเริ่มยา
+2. **Step 2 (Start 2HRZE / 4HR)**: เริ่มสูตรมาตรฐานตามน้ำหนักตัว (ให้ **Pyridoxine 50 mg/day** ในกลุ่มเสี่ยงปลายประสาทอักเสบ) และปรับความถี่ Z/E ใน CrCl < 30 หรือเสริม DTG BID ใน HIV
+3. **Step 3 (Monitor DILI & Sputum)**: เฝ้าระวัง Anti-TB DILI (หยุด H, R, Z ทันทีเมื่อ ALT ≥ 3× มีอาการ หรือ ≥ 5× ไม่มีอาการ) และตรวจเสมหะซ้ำที่เดือน 2, 5, 6
 
-| ยา (รหัส) | ขนาดยาต่อวัน (mg/kg/day) | ขนาดยามาตรฐานผู้ใหญ่ (นน. 50–65 kg) | ผลข้างเคียงหลักที่ต้องเฝ้าระวัง |
-|---|---|---|---|
-| **Isoniazid (H)** | 5 mg/kg (max **300 mg**) | **300 mg OD** | **Hepatotoxicity**, Peripheral neuropathy (กันด้วย Vit B6!) |
-| **Rifampicin (R)** | 10 mg/kg (max **600 mg**) | **450–600 mg OD** (<50 kg: 450 mg; ≥50 kg: 600 mg) | **Hepatotoxicity**, ปัสสาวะ/น้ำตาสีส้ม (บอกคนไข้ก่อนเสมอ!), **Potent CYP450 Inducer** (ตีกับ Warfarin, DTG, ยาคุมกำเนิด, Steroid, CCB!), Thrombocytopenia |
-| **Pyrazinamide (Z)** | 25 mg/kg (max **2,000 mg**) | **1,000–1,500 mg OD** *(เฉพาะ 2 เดือนแรก)* | **Hepatotoxicity เด่นที่สุด!**, **Hyperuricemia** (ไม่รักษาถ้าไม่ปวดข้อเกาต์!), Arthralgia |
-| **Ethambutol (E)** | 15–20 mg/kg (max **1,600 mg**) | **800–1,200 mg OD** *(เฉพาะ 2 เดือนแรก)* | **Optic Neuritis** (ตาพร่า แยกสีเขียว-แดงไม่ได้ — หยุดยาทันทีหากตามัว!) |
+### 1. สูตรยามาตรฐาน Drug-Susceptible Pulmonary TB: **`2HRZE / 4HR`** (รวม 6 เดือน — 1 แถว = 1 ยา)
+> ให้กินวันละ 1 ครั้งตอนท้องว่าง (ก่อนอาหาร 1 ชม. หรือก่อนนอน)
 
-### 2. การปรับยาในภาวะพิเศษ (พบบ่อยมากบนวอร์ด!)
-- **CKD / CrCl < 30 mL/min หรือ Hemodialysis**:
-  - **H และ R**: ใช้ขนาดปกติ **ทุกวัน** (ขับทางตับ)
-  - **Z และ E**: **ห้ามลดขนาดต่อครั้ง แต่ให้เปลี่ยนเป็นกินสัปดาห์ละ 3 วัน (3×/wk — หลังฟอกไต)**!
-- **แนวทางจัดการ Anti-TB DILI (ตับอักเสบจากยา)**:
-  1. **หยุด H, R, Z ทันที!** (หากวัณโรครุนแรงมาก/Miliary/Meningitis ระหว่างรอตับฟื้น ให้สูตรไม่เป็นพิษต่อตับชั่วคราว เช่น **Ethambutol + Levofloxacin + Amikacin/Streptomycin**)
-  2. ตรวจหาสาเหตุอื่นร่วม (Viral hepatitis A/B/C, ยาสมุนไพร, แอลกอฮอล์)
-  3. เมื่อ **ALT ลดลง < 2× ULN** และหายเหลือง → **Rechallenge ทีละตัว ห่างกันทุก 3–7 วัน** พร้อมตรวจ LFT:
-     - เริ่ม **Rifampicin (R)** ก่อน → ถัดมา **Isoniazid (H)** → สุดท้ายพิจารณา **Pyrazinamide (Z)** *(หาก DILI รุนแรงมากมัก **ตัด Z ทิ้งถาวร** แล้วให้สูตร **`2HRE / 7HR`** รวม **9 เดือน** แทน!)*
+| ยา (Drug) | Line of Therapy | ขนาดยา (Adult — นน. 50–65 kg) | วิธีให้ / ระยะเวลา | เหมาะกับผู้ป่วยกลุ่มไหน & การปรับยาเฉพาะกลุ่ม |
+|---|---|---|---|---|
+| Isoniazid (H) | 1st-Line | 5 mg/kg/d (300 mg; max 300) | PO OD × 6 เดือน | ทุกกลุ่ม (ปลอดภัยในตั้งครรภ์ & CKD ทุก stage; เสริม **Vit B6 50 mg/d** ใน DM, HIV, ตั้งครรภ์, แอลกอฮอล์, CKD) |
+| Rifampicin (R) | 1st-Line | 10 mg/kg/d (<50 kg: 450 mg; ≥50 kg: 600 mg) | PO OD × 6 เดือน | ทุกกลุ่ม (ปลอดภัยในตั้งครรภ์ & CKD; **Potent CYP450 Inducer** — ปรับ Warfarin, เพิ่ม DTG เป็น 50 mg BID ใน HIV) |
+| Pyrazinamide (Z) | 1st-Line (Intensive) | 25 mg/kg/d (1,000–1,500 mg; max 2,000) | PO OD × 2 เดือนแรก | **พิษต่อตับสูงสุด!** ปรับเป็น **3×/wk เมื่อ CrCl < 30**; ตัดทิ้งถาวรใน Severe DILI → ใช้ `2HRE / 7HR` (9 เดือน); ห้ามรักษา Asymptomatic hyperuricemia |
+| Ethambutol (E) | 1st-Line (Intensive) | 15–20 mg/kg/d (800–1,200 mg; max 1,600) | PO OD × 2 เดือนแรก | ปรับเป็น **3×/wk เมื่อ CrCl < 30**; หยุดทันทีหากตามัว/แยกสีเขียว-แดงไม่ได้ (Optic neuritis) |
+| Pyridoxine (Vitamin B6) | Adjunctive (Prevent Neuropathy) | 50 mg | PO OD ตลอดช่วงกิน INH | DM, HIV, ตั้งครรภ์, ดื่มสุรา, CKD, ขาดสารอาหาร |
+| Ethambutol + Levofloxacin + Amikacin | 2nd-Line / Bridge (Anti-TB DILI รุนแรง) | E 15–20 mg/kg + Levo 750 mg OD + Amikacin 15 mg/kg | IV/PO ชั่วคราวระหว่างรอตับฟื้น | **Anti-TB DILI ที่มี TB รุนแรง** (Miliary, Meningitis, Severe cavitary) หรือตับแข็งรุนแรง (Child-Pugh C) — **ห้ามให้ Fluoroquinolone เดี่ยวก่อนวินิจฉัย TB!** |
+
+### 2. แนวทางจัดการ Anti-TB DILI & การ Rechallenge
+1. **หยุด H, R, Z ทันที!** เมื่อ `ALT/AST ≥ 3× ULN + มีอาการ` หรือ `≥ 5× ULN แม้ไม่มีอาการ` (หากวัณโรครุนแรงให้สูตรไม่เป็นพิษต่อตับชั่วคราวข้างต้น)
+2. ตรวจหาสาเหตุอื่นร่วม (Viral hepatitis A/B/C, ยาสมุนไพร, แอลกอฮอล์)
+3. เมื่อ **ALT ลดลง < 2× ULN** และหายเหลือง → **Rechallenge ทีละตัว ห่างกันทุก 3–7 วัน** พร้อมตรวจ LFT:
+   - เริ่ม **Rifampicin (R)** ก่อน → ถัดมา **Isoniazid (H)** → สุดท้ายพิจารณา **Pyrazinamide (Z)** *(หาก DILI รุนแรงมากมัก **ตัด Z ทิ้งถาวร** แล้วให้สูตร **`2HRE / 7HR`** รวม **9 เดือน** แทน!)*
 
 ## Disposition & Follow-up
 

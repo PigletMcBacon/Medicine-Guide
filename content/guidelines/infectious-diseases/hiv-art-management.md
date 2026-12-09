@@ -11,7 +11,7 @@ guidelineOrg: "Thai National HIV CPG 2024 • US HHS 2026 • WHO 2025"
 guidelineYear: 2026
 thaiCpg: "แนวทางการตรวจรักษาและป้องกันการติดเชื้อเอชไอวี ประเทศไทย"
 thaiCpgYear: 2024
-lastReviewed: "2026-12-08"
+lastReviewed: "2026-12-10"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -52,32 +52,64 @@ references: []
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-- **เกณฑ์ตรวจยืนยันในไทย (3-Test Algorithm)**: ใช้ 4th-Gen HIV Ag/Ab Combo ยืนยัน **บวกครบ 3 น้ำยาต่างหลักการ**
-- **Treat All & Same-Day ART**: เริ่มยาต้านในผู้ติดเชื้อ **ทุกรายโดยไม่ขึ้นกับระดับ CD4** (ให้ฟรีทุกสิทธิ: บัตรทอง/ประกันสังคม/ข้าราชการ!)
-- **U = U**: กินยาต่อเนื่องจน Viral Load `< 50–200 copies/mL` นาน ≥ 6 เดือน = ไม่ถ่ายทอดเชื้อทางเพศสัมพันธ์
+### Same-Day ART & OI Screening Flowchart (Thai HIV CPG 2024)
+```mermaid
+flowchart TD
+    A["Confirmed HIV Positive: 3-Test Algorithm"] --> B["Screen CNS Symptoms + TB 4S Screen + CXR"]
+    B --> C{"Suspected Cryptococcal or TB Meningitis?"}
+    C -->|"Yes"| D["Treat CNS OI First + Defer ART 4-8 Weeks to Prevent CNS-IRIS"]
+    C -->|"No"| E{"Active Pulmonary TB Suspected?"}
+    E -->|"Yes"| F["Start Anti-TB First -> Start TLD within 2 Weeks + DTG 50 mg BID"]
+    E -->|"No"| G["Ready for Same-Day ART: Check CrCl & HBsAg"]
+    G --> H{"CrCl >= 60 mL/min?"}
+    H -->|"Yes"| I["Start 1st-Line TLD TDF/3TC/DTG 1 tab PO OD"]
+    H -->|"CrCl 30-59"| J["Use TAF/FTC/DTG 1 tab PO OD"]
+    H -->|"CrCl < 30"| K["Use ABC/3TC/DTG if HLA-B*5701 Neg & HBsAg Neg"]
+    I --> L["Check CD4: < 200 -> TMP-SMX / < 100 -> Serum CrAg + TPT 3HP if No TB"]
+```
+
+### เกณฑ์วินิจฉัยและตัวเลขเป้าหมายสำคัญ (Thai HIV CPG 2024)
+| พารามิเตอร์ | เกณฑ์ / Cutoff สำคัญ | ความหมายทางคลินิกและการดำเนินการ |
+|---|---|---|
+| Anti-HIV Diagnosis | **3-Test Algorithm** (4th-Gen Combo บวกครบ 3 น้ำยาต่างหลักการ) | ยืนยันการติดเชื้อ HIV และเข้าเกณฑ์ **Treat All / Same-Day ART** ฟรีทุกสิทธิ |
+| CD4 < 200 cells/µL | เกณฑ์เริ่ม Primary Prophylaxis | เริ่ม **TMP-SMX 1 DS PO OD** ป้องกัน PCP & Toxoplasmosis |
+| CD4 < 100 cells/µL | เกณฑ์คัดกรอง Cryptococcosis | ส่ง **Serum CrAg** ทุกราย (หากบวกต้องทำ LP แม้ไม่ปวดหัว!) |
+| HIV Viral Load Target | **< 50 copies/mL** (U=U เมื่อ < 50–200 นาน ≥ 6 เดือน) | ตรวจที่ 6 เดือนหลังเริ่ม ART จากนั้นทุก 12 เดือน |
+| Virologic Failure | **VL ≥ 1,000 copies/mL** ซ้ำ 2 ครั้งห่าง 3 เดือน (หลังแก้ Adherence) | ส่ง HIV Genotyping เพื่อเปลี่ยนเป็น Second-line ART |
 
 ## Lab & Imaging Workup
 
-- [ ] **Anti-HIV (3-Test Confirmation)** — พร้อม Pre/Post-test counseling แบบเป็นความลับ
-- [ ] **TB 4S Symptom Screen + CXR** — บังคับทำก่อนเริ่ม ART ทุกราย
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **Anti-HIV (3-Test Confirmation)** — ยืนยันบวกครบ 3 น้ำยาต่างหลักการ พร้อม Pre/Post-test counseling แบบเป็นความลับ
+- [ ] **TB 4S Symptom Screen + CXR** — บังคับคัดกรอง (ไอ, ไข้, น้ำหนักลด, เหงื่อออกกลางคืน) และอาการ CNS OI ก่อนเริ่ม Same-Day ART ทุกราย
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
 - [ ] **CD4 Count** — ประเมิน OI Prophylaxis (`CD4 < 200`: TMP-SMX; `CD4 < 100`: Serum CrAg) — อย่ารอผล CD4 ก่อนเริ่ม Same-Day ART!
-- [ ] **BUN / Cr (CrCl) + Urinalysis** — คัดกรองไตก่อนเริ่ม TDF (`CrCl < 60` → เปลี่ยนเป็น TAF หรือ ABC)
+- [ ] **Serum CrAg (เมื่อ CD4 < 100–200)** — คัดกรอง Cryptococcosis แฝงก่อนเริ่มยาต้าน
 - [ ] **HBsAg + Anti-HBs + Anti-HCV + VDRL** — หาก **HBsAg (+)** สูตรยาต้องมี **TDF/TAF + 3TC/FTC** เสมอ ห้ามหยุดกะทันหัน!
-- [ ] **CBC, LFT (ALT), FPG, Lipid Profile** — Baseline ก่อนเริ่มยา
-- [ ] **HIV Viral Load (RNA)** — ในไทยตรวจที่ **6 เดือน** หลังเริ่ม ART จากนั้นทุก **12 เดือน** (เป้า `< 50 copies/mL`)
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **BUN / Cr (CrCl) + Urinalysis** — คัดกรองไตก่อนเริ่ม TDF (`CrCl < 60 mL/min` → เปลี่ยนเป็น TAF หรือ ABC)
+- [ ] **CBC, LFT (ALT), FPG, Lipid Profile** — Baseline ก่อนเริ่มยาและเฝ้าระวัง Metabolic syndrome
+- [ ] **HIV Viral Load (RNA)** — ตรวจที่ **6 เดือน** หลังเริ่ม ART จากนั้นทุก **12 เดือน** (เป้า `< 50 copies/mL`)
 
 ## Treatment & Practical Order Set
 
+### ลำดับความสำคัญในการรักษา (Priority Order)
+1. **Step 1 (Rule Out CNS OI & TB)**: คัดกรองอาการ CNS OI (ชะลอ ART 4–8 สัปดาห์หากเป็น Cryptococcal/TB meningitis) และ TB 4S + CXR
+2. **Step 2 (Same-Day ART Selection)**: เริ่ม **TLD** ทันทีในวันเดียวกันเมื่อไม่มีข้อห้าม (ปรับเป็น TAF หรือ ABC ตามค่า CrCl และสถานะ HBsAg)
+3. **Step 3 (OI Prophylaxis & Prevention)**: ให้ TMP-SMX เมื่อ CD4 < 200, ให้ **3HP (TPT)** หลังตัด Active TB ออกแล้ว และจ่าย PrEP/PEP ในกลุ่มเสี่ยง
+
 ### สูตรยาต้านไวรัส (ART) และ PrEP/PEP ประเทศไทย (1 แถว = 1 สูตร)
-| รายการยา / สูตร | ขนาดยา (Adult) | วิธีให้ / ข้อบ่งชี้ | ข้อควรระวังสำคัญ |
-|---|---|---|---|
-| TLD (`TDF 300 / 3TC 300 / DTG 50 mg`) | 1 เม็ด | PO OD (First-line อันดับ 1 ประเทศไทย) | ห้ามกินพร้อมธาตุเหล็ก/แคลเซียม/ยาลดกรด; จำกัด Metformin ≤1,000 mg/d; คู่ Rifampicin ต้องเพิ่ม DTG 50 mg อีก 1 เม็ด |
-| TAF / FTC / DTG | 1 เม็ด | PO OD (เมื่อ CrCl 30–59 หรือกระดูกพรุน) | ปลอดภัยต่อไต/กระดูกกว่า TDF |
-| ABC / 3TC / DTG | 1 เม็ด (600/300/50 mg) | PO OD (เมื่อ CrCl < 30 / ฟอกไต) | ตรวจ HLA-B*5701 ลบก่อนเริ่ม; ไม่คลุม Hepatitis B |
-| Oral PrEP — Daily (`TDF/FTC`) | 1 เม็ด | PO OD ทุกวัน (ทุกเพศ) | ตรวจ Anti-HIV ลบ & CrCl ≥ 60 ก่อนเริ่ม + เช็กซ้ำทุก 3 เดือน |
-| Oral PrEP — 2-1-1 (`TDF/FTC`) | 2 เม็ดก่อน 2–24 ชม. → 1 เม็ดที่ 24 ชม. → 1 เม็ดที่ 48 ชม. | On-demand (เฉพาะ MSM ที่ไม่มี HBV) | ใช้เมื่อมีเพศสัมพันธ์ไม่บ่อยและวางแผนได้ |
-| oPEP / nPEP (`TLD`) | 1 เม็ด | PO OD × **28 วัน** (เริ่มภายใน ≤ 72 ชม.) | นัดตรวจ Anti-HIV ซ้ำที่ 1 เดือน และ 3 เดือน |
-| TB Preventive Therapy (`3HP`) | INH + Rifapentine | สัปดาห์ละครั้ง × 12 สัปดาห์ | ให้ในผู้ติดเชื้อ HIV ทุกรายหลังคัดกรองว่าไม่มี Active TB |
+| รายการยา / สูตร | Line of Therapy | ขนาดยา (Adult) | วิธีให้ / ระยะเวลา | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
+|---|---|---|---|---|
+| TLD (`TDF 300 / 3TC 300 / DTG 50 mg`) | 1st-Line (Preferred) | 1 เม็ด | PO OD | ผู้ใหญ่/หญิงตั้งครรภ์ทุกรายที่ **CrCl ≥ 60** (คลุม HBV ด้วย; หากกินคู่ Rifampicin ต้องเพิ่ม DTG 50 mg อีก 1 เม็ดห่าง 12 ชม.; จำกัด Metformin ≤ 1,000 mg/d) |
+| TAF / FTC / DTG | 1st-Line (Renal/Bone Alternative) | 1 เม็ด | PO OD | ผู้ป่วย **CrCl 30–59 mL/min** หรือกระดูกพรุน (ปลอดภัยต่อไต/กระดูกกว่า TDF และคลุม HBV) |
+| ABC / 3TC / DTG | Alternative (CKD < 30) | 1 เม็ด (600/300/50 mg) | PO OD | ผู้ป่วย **CrCl < 30 mL/min / ฟอกไต** ที่ **HLA-B*5701 ลบ** และ **HBsAg ลบ** (ไม่คลุม HBV; ปรับขนาด 3TC ตาม CrCl แยกเม็ดเมื่อ CrCl < 30) |
+| Oral PrEP — Daily (`TDF/FTC`) | 1st-Line (PrEP) | 1 เม็ด | PO OD ทุกวัน | ทุกเพศที่มีความเสี่ยง (ต้อง Anti-HIV ลบ & **CrCl ≥ 60** ก่อนเริ่ม + เช็กซ้ำทุก 3 เดือน) |
+| Oral PrEP — 2-1-1 (`TDF/FTC`) | Alternative (On-Demand PrEP) | 2 เม็ดก่อน 2–24 ชม. → 1 เม็ดที่ 24 & 48 ชม. | On-demand | เฉพาะ **MSM ที่ไม่มี HBV (HBsAg ลบ)** และวางแผนเพศสัมพันธ์ได้ |
+| oPEP / nPEP (`TLD`) | 1st-Line (PEP) | 1 เม็ด | PO OD × **28 วัน** (เริ่ม ≤ 72 ชม.) | บุคลากรเข็มตำหรือผู้สัมผัสเสี่ยงสูง (ตรวจ Anti-HIV ซ้ำที่ 1 และ 3 เดือน) |
+| TB Preventive Therapy (`3HP`) | 1st-Line (TPT) | INH + Rifapentine | สัปดาห์ละครั้ง × 12 สัปดาห์ | ผู้ติดเชื้อ HIV ทุกรายหลังคัดกรองว่าไม่มี Active TB (ไม่ต้องปรับขนาด DTG) |
 
 ## Disposition & Follow-up
 
@@ -87,27 +119,41 @@ references: []
 
 ## Red Flags & Immediate Stabilization
 
-- ใช้หลักการคัดกรอง CNS OI (ชะลอ ART ใน Cryptococcal / TB meningitis) และเริ่ม PEP ภายใน ≤ 72 ชม. เช่นเดียวกัน
+- ใช้หลักการคัดกรอง CNS OI (ชะลอ ART 4–6 สัปดาห์ใน Cryptococcal meningitis / 4–8 สัปดาห์ใน TB meningitis) และเริ่ม PEP ภายใน ≤ 72 ชม. เช่นเดียวกัน
 
 ## Diagnostic Criteria & Differential Diagnosis
 
 - **Drug Interaction Reference (US HHS 2026)**: อ้างอิง **University of Liverpool HIV Drug Interaction Checker** (https://www.hiv-druginteractions.org/) เป็นมาตรฐานหลักในการเช็กยาตีกัน
+- **Viral Suppression Target**: HIV RNA `< 50 copies/mL` (ตรวจที่ 4–8 สัปดาห์หลังเริ่ม ART และทุก 3–6 เดือน)
 
 ## Lab & Imaging Workup
 
-- [ ] **Baseline HIV RNA (VL) + CD4 + HIV Genotype (เมื่อพร้อม)** — ในสหรัฐฯ ตรวจ Genotype ก่อนเริ่มและติดตาม VL ที่ 4–8 สัปดาห์หลังเริ่ม ART
-- [ ] **HBV / HCV / STI Panel + Renal & Metabolic Panel** — ประเมินก่อนเลือก 2-drug vs 3-drug regimen
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **HIV Ag/Ab Combo + Confirmatory Differentiation Assay** — ยืนยันการวินิจฉัยก่อนเริ่มหรือให้ Same-day ART
+- [ ] **TB & CNS OI Clinical Screen** — คัดกรองก่อนเริ่มยาต้านทันที
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
+- [ ] **Baseline HIV RNA (VL) + CD4 Count + HIV Drug-Resistance Genotype** — ในสหรัฐฯ ตรวจ Genotype ก่อนเริ่ม (ไม่ต้องรอผลก่อนเริ่ม INSTI-based 3-drug regimen) และติดตาม VL ที่ **4–8 สัปดาห์**
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **HBV (HBsAg, Anti-HBs, Anti-HBc) / HCV / STI Panel** — จำเป็นก่อนเลือก **2-Drug Regimen (DTG/3TC)** หรือ **Long-Acting Cabotegravir/Rilpivirine** (ห้ามใช้ใน HBsAg+)
+- [ ] **Renal Panel (CrCl/eGFR, UA), CBC, LFT, Fasting Lipid & Glucose** — ประเมินความปลอดภัยของ TDF/TAF และ Metabolic risk
 
 ## Treatment & Practical Order Set
 
+### ลำดับความสำคัญในการรักษา (Priority Order)
+1. **Step 1 (Pre-ART Assessment)**: ตรวจ HBsAg, CrCl และประวัติการดื้อยา (M184V / INSTI) เพื่อตัดสินใจเลือกระหว่าง 3-Drug vs 2-Drug Regimen
+2. **Step 2 (Start Preferred INSTI-Based Regimen)**: เริ่ม **BIC/FTC/TAF**, **DTG/3TC** (ถ้า HBsAg ลบและไม่มีดื้อ 3TC) หรือ **TDF/TAF + XTC + DTG**
+3. **Step 3 (Long-Acting Optimization & PrEP)**: พิจารณา Switch เป็น LA-ART (CAB/RPV) หรือ BIC/LEN เมื่อกดไวรัสได้แล้ว (VL < 50) และเสนอ **Lenacapavir SC ทุก 6 เดือน** สำหรับ PrEP
+
 ### สูตร First-Line และ Long-Acting ยุคใหม่ (US HHS 2026 & WHO 2025 — 1 แถว = 1 สูตร)
-| สูตรยา | ขนาดยาและรูปแบบ | ข้อบ่งชี้หลัก (2025–2026) | ข้อห้าม / ข้อควรระวัง |
-|---|---|---|---|
-| BIC / FTC / TAF | 1 เม็ด PO OD | Preferred First-line (US HHS 2026) | ใช้ได้ถึง CrCl ≥ 30; คลุม HBV ด้วย |
-| DTG / 3TC (2-Drug Regimen) | 1 เม็ด PO OD | **US HHS 2026**: First-line **ไม่จำกัด Baseline VL** (DOLCE study) | **ห้ามใช้ใน HBV Co-infection (HBsAg+)** หรือประวัติดื้อ 3TC (M184V) |
-| Cabotegravir + Rilpivirine (LA-ART) | ฉีด IM ทุก 1–2 เดือน | Switch option สำหรับผู้ที่กดไวรัสได้แล้ว (VL < 50) | ห้ามใช้ในผู้มี HBV Co-infection หรือเคยดื้อ NNRTI/INSTI |
-| Bictegravir / Lenacapavir | 1 เม็ด PO OD | **US HHS ต.ค. 2026**: Optimization ในผู้ที่กดไวรัสได้แล้ว | ทางเลือกใหม่สำหรับผู้มีประวัติดื้อยาซับซ้อน |
-| Injectable Lenacapavir (LA-PrEP) | ฉีด SC **ปีละ 2 ครั้ง** (ทุก 6 เดือน) | **WHO ก.ค. 2025**: แนะนำเป็นทางเลือก PrEP ประสิทธิภาพสูงมาก | ต้องตรวจ Anti-HIV ลบก่อนฉีดทุกครั้ง |
+| สูตรยา | Line of Therapy | ขนาดยาและรูปแบบ | ข้อควรระวัง / ข้อห้าม | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
+|---|---|---|---|---|
+| BIC / FTC / TAF | 1st-Line (Preferred — US HHS 2026) | 1 เม็ด PO OD | ห้ามใช้คู่ Rifampicin; ห้ามใช้เมื่อ CrCl < 30 (ยกเว้น HD) | ผู้ป่วยทั่วไป, **CrCl ≥ 30**, และ **HBV Co-infection** (Rapid/Same-day ART ได้ทันที) |
+| DTG / 3TC (2-Drug Regimen) | 1st-Line (Preferred — US HHS 2026) | 1 เม็ด PO OD | **ห้ามใช้ใน HBV Co-infection (HBsAg+)** หรือดื้อ 3TC (M184V) | ผู้ป่วยที่ **HBsAg ลบ**, **CrCl ≥ 30** — **ไม่จำกัด Baseline VL** (DOLCE study) |
+| Cabotegravir + Rilpivirine (LA-ART) | Switch Option (2nd-Line / Maintenance) | ฉีด IM ทุก 1–2 เดือน | ห้ามใช้ใน HBV Co-infection หรือเคยดื้อ NNRTI/INSTI | ผู้ป่วยที่กดไวรัสได้แล้ว (**VL < 50**) และต้องการลดภาระกินยาทุกวัน |
+| Bictegravir / Lenacapavir | Optimization (US HHS ต.ค. 2026) | 1 เม็ด PO OD | ตรวจสอบ Drug interaction (CYP3A/P-gp) | ผู้ป่วยที่กดไวรัสได้แล้วที่มีประวัติดื้อยาซับซ้อน (ไม่ต้องใช้สูตรหลายเม็ด) |
+| Injectable Lenacapavir (LA-PrEP) | 1st-Line Option (WHO ก.ค. 2025) | ฉีด SC **ปีละ 2 ครั้ง** (ทุก 6 เดือน) | ต้องตรวจ Anti-HIV ลบก่อนฉีดทุกครั้ง | ผู้มีความเสี่ยงสูงที่กินยา PrEP รายวันได้ไม่สม่ำเสมอ |
 
 <!-- source: comparison -->
 

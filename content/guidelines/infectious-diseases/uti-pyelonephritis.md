@@ -11,7 +11,7 @@ guidelineOrg: "IDSA (2025 cUTI Guideline)"
 guidelineYear: 2025
 thaiCpg: "IDAT / Nephrology Society of Thailand UTI Recommendations"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-08"
+lastReviewed: "2026-12-10"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -57,38 +57,72 @@ sources:
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### การจำแนกกลุ่มตาม IDSA 2025 (Point-of-Care Classification)
-| กลุ่ม | นิยามทางคลินิก | จำเป็นต้องส่ง Urine C/S? |
+### UTI / Pyelonephritis Diagnostic & Treatment Flowchart (IDSA 2025)
+```mermaid
+flowchart TD
+    A["Suspected UTI or Abnormal Urinalysis"] --> B{"Urinary Symptoms or Fever / Sepsis Present?"}
+    B -->|"No"| C{"Pregnant or Pre-Invasive Urologic Procedure?"}
+    C -->|"No"| D["Asymptomatic Bacteriuria: DO NOT Treat with Antibiotics!"]
+    C -->|"Yes"| E["Treat ASB Based on Urine Culture"]
+    B -->|"Yes"| F{"Systemic / Upper Tract / Catheter / Obstruction? Fever / Flank Pain / CVA Tenderness / Foley / Stone"}
+    F -->|"No - Uncomplicated Cystitis"| G["OPD Oral Therapy: Nitrofurantoin 5d or Fosfomycin 3g Single Dose"]
+    F -->|"Yes - cUTI / Acute Pyelonephritis"| H["Send Urine C/S + Hemoculture + Check Obstruction with Bedside US"]
+    H --> I{"Hydronephrosis / Stone / Gas in Kidney?"}
+    I -->|"Yes"| J["STAT IV ATB + Urgent Urology Decompression DJ Stent / PCN"]
+    I -->|"No"| K{"Sepsis / Septic Shock or High ESBL Risk?"}
+    K -->|"Yes"| L["IV Meropenem / Pip-Tazo / Cefepime -> De-escalate by C/S 7d"]
+    K -->|"No - Non-Sepsis"| M["IV Ceftriaxone - or Ertapenem if ESBL Risk -> Total 5-7 Days"]
+```
+
+### การจำแนกกลุ่มและเกณฑ์วินิจฉัยตาม IDSA 2025 (Formal Cutoffs)
+| กลุ่ม | นิยามทางคลินิก & เกณฑ์ตัวเลข | Urine C/S & ระยะเวลารักษา |
 |---|---|---|
-| **Uncomplicated Cystitis** | ปัสสาวะแสบขัด บ่อย ปวดท้องน้อย **ไม่มีไข้ ไม่มีปวดบั้นเอว ไม่มีอาการทางระบบ** (แม้จะเป็นเบาหวานที่คุมได้หรือ BPH เล็กน้อย — IDSA 2025!) | ไม่จำเป็นในหญิงแข็งแรงทั่วไป (ส่งเมื่อเป็นซ้ำ, ตั้งครรภ์, หรืออาการไม่ดีขึ้น) |
-| **Complicated UTI (cUTI) / Acute Pyelonephritis** | มีอาการเลยกระเพาะปัสสาวะ: **ไข้, หนาวสั่น, ปวดบั้นเอว / CVA tenderness**, Urosepsis, **มีสาย Foley/Stent**, หรือมี **Obstruction / นิ่ว** | **ต้องส่ง Urine C/S ก่อนให้ยาทุกราย!** (+ เปลี่ยนสาย Foley เส้นใหม่ก่อนเก็บปัสสาวะหากคาสาย > 2 สัปดาห์!) |
+| **Asymptomatic Bacteriuria (ASB)** | Urine C/S ≥ 10⁵ CFU/mL แต่ **ไม่มีอาการ UTI และไม่มีไข้/sepsis** | **ห้ามรักษา!** (ยกเว้นหญิงตั้งครรภ์ หรือก่อน Invasive urologic procedure) |
+| **Uncomplicated Cystitis** | ปัสสาวะแสบขัด บ่อย ปวดท้องน้อย **ไม่มีไข้ ไม่มีปวดบั้นเอว**; UA **WBC ≥ 5–10/HPF**, Nitrite/LE (+) *(เบาหวานคุมได้หรือ BPH เล็กน้อยไม่ถือเป็น cUTI — IDSA 2025!)* | ไม่ต้องส่ง C/S ในหญิงแข็งแรงทั่วไป; รักษา **1–5 วัน** |
+| **Complicated UTI (cUTI) / Acute Pyelonephritis** | ไข้, หนาวสั่น, ปวดบั้นเอว/CVA tenderness, Urosepsis, คาสาย Foley/Stent, หรือมี Obstruction | **บังคับส่ง Urine C/S ก่อนให้ยาทุกราย!** (+ เปลี่ยน Foley หากคา > 2 สัปดาห์); รักษา **5–7 วัน (FQ)** หรือ **7 วัน (Non-FQ)** |
+| **Acute Bacterial Prostatitis (ชาย)** | ไข้ หนาวสั่น ปัสสาวะขัด ปวดฝีเย็บ ต่อมลูกหมากบวมกดเจ็บมาก | ส่ง Urine C/S (**ห้ามนวดต่อมลูกหมากแรงๆ!**); รักษา **10–14 วัน** (ข้อยกเว้น Short course) |
 
 ## Lab & Imaging Workup
 
-- [ ] **Urinalysis (Clean-Catch Midstream หรือจากสาย Foley เส้นใหม่)** — ดู **Pyuria (WBC ≥ 5–10/HPF)**, Leukocyte esterase, Nitrite *(หมายเหตุ: ปัสสาวะที่ไม่มี WBC เลยแทบจะ rule out UTI ได้ ยกเว้นใน Neutropenia หรือ Complete obstruction!)*
-- [ ] **Urine Culture & Sensitivity (ก่อนให้ยาใน cUTI / Pyelonephritis / ชาย / หญิงตั้งครรภ์)** — สำคัญมากในไทยเพื่อ De-escalate และจับเชื้อ ESBL!
-- [ ] **Hemoculture 2 Sets** — ส่งในผู้ป่วย cUTI ที่ Admit, มีไข้สูงหนาวสั่น หรือ Sepsis
-- [ ] **CBC, BUN/Cr, Electrolytes** — ประเมิน AKI และคำนวณ CrCl ปรับขนาดยา
-- [ ] **Urine Pregnancy Test** — ตรวจในหญิงวัยเจริญพันธุ์ก่อนเลือกยา (ห้ามใช้ FQ และเลี่ยง TMP-SMX ไตรมาส 1/3!)
-- [ ] **Renal Ultrasound / Non-contrast CT KUB** — ส่งเมื่อมี **Urosepsis**, ประวัตินิ่ว, AKI ใหม่, เบาหวานที่อาการรุนแรง (สงสัย Emphysematous pyelo) หรือ **ไข้ไม่ลงภายใน 48–72 ชม.** หลังได้ยาที่ตรงเชื้อ!
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **Urinalysis (Clean-Catch Midstream หรือจากสาย Foley เส้นใหม่)** — ดู **Pyuria (WBC ≥ 5–10/HPF)**, Leukocyte esterase, Nitrite *(ไม่มี WBC เลยแทบจะ rule out UTI ยกเว้น Neutropenia หรือ Complete obstruction!)*
+- [ ] **Urine Culture & Sensitivity (ก่อนให้ยาใน cUTI / Pyelonephritis / ชาย / หญิงตั้งครรภ์)** — จำเป็นมากในไทยเพื่อ De-escalate และจับเชื้อ ESBL
+- [ ] **Bedside Renal Ultrasound (STAT ใน Urosepsis / ประวัตินิ่ว / AKI ใหม่ / DM รุนแรง)** — คัดกรอง Hydronephrosis (Obstructive pyelonephritis) และ Emphysematous pyelonephritis
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
+- [ ] **Hemoculture 2 Sets** — ส่งในผู้ป่วย cUTI ที่ Admit, ไข้สูงหนาวสั่น หรือ Sepsis
+- [ ] **Non-Contrast CT KUB** — ส่งเมื่อสงสัยนิ่วอุดกั้นที่ US มองไม่ชัด, สงสัย Renal abscess หรือ **ไข้ไม่ลงภายใน 48–72 ชม.** หลังได้ยาตรงเชื้อ
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **CBC, BUN/Cr (CrCl), Electrolytes** — ประเมิน AKI และคำนวณ CrCl เพื่อปรับขนาดยา (Nitrofurantoin ห้ามใช้เมื่อ CrCl < 30)
+- [ ] **Urine Pregnancy Test** — บังคับตรวจในหญิงวัยเจริญพันธุ์ก่อนเลือกยา (ห้ามใช้ FQ และเลี่ยง TMP-SMX ไตรมาส 1/3!)
 
 ## Treatment & Practical Order Set
 
-### 1. Uncomplicated Cystitis (OPD — หญิงไม่ตั้งครรภ์)
-| ยา First-Line | ขนาดยาและระยะเวลา | ข้อควรระวัง |
-|---|---|---|
-| **Nitrofurantoin** *(Macrobid)* | **100 mg PO BID × 5 วัน** | **ห้ามใช้ใน Pyelonephritis** (เข้าเนื้อไตไม่ได้!) และห้ามใช้เมื่อ `CrCl < 30` |
-| **Fosfomycin** | **3 g PO Single Dose** (ละลายน้ำดื่มครั้งเดียว) | สะดวกมากและยังไวต่อ ESBL *E. coli* ดีเยี่ยม! (ห้ามใช้ใน Pyelonephritis) |
-| **ทางเลือกในไทย** | **Amox-Clav 875/125 mg BID × 5–7 วัน** หรือ **Cefixime / Cefdinir × 5–7 วัน** | **อัตรา *E. coli* ดื้อ Ciprofloxacin และ TMP-SMX ในไทยสูงมาก (>30–50%)** จึงไม่ควรใช้เป็น empirical first-line ใน cystitis! |
+### ลำดับความสำคัญในการรักษา (Priority Order)
+1. **Step 1 (Exclude ASB & Obstruction)**: ยืนยันว่าไม่ใช่ ASB → คัดกรอง **Obstructive Pyelonephritis** ด้วย Renal US (หากมี Hydronephrosis ให้ IV ATB + Urgent Urology decompression ทันที!)
+2. **Step 2 (Stratify Cystitis vs cUTI & ESBL Risk)**: ส่ง Urine C/S ก่อนให้ยาใน cUTI → เลือก Empirical IV Antibiotic ตามภาวะ **Sepsis / ESBL risk / Allergy** (ในไทย ESBL สูง 30–40%!)
+3. **Step 3 (Short-Course & De-escalate — IDSA 2025)**: ปรับยาตามผล C/S ให้เร็วที่สุดและหยุดครบ **5–7 วัน** (แม้มี Gram-negative bacteremia ร่วม ยกเว้น Prostatitis 10–14 วัน) + ถอดสาย Foley ทันทีเมื่อไม่จำเป็น
 
-### 2. Acute Pyelonephritis & Complicated UTI (IDSA 2025 — แบ่งตาม Sepsis!)
-| ความรุนแรง / กลุ่มผู้ป่วย | สูตร Empirical Antibiotic (Adult) | ระยะเวลารักษา (IDSA 2025) | ข้อควรระวังสำคัญ |
-|---|---|---|---|
-| **Non-Sepsis IPD (ไม่มีเสี่ยง ESBL)** | **Ceftriaxone 1–2 g IV OD** *(De-escalate เป็น PO เมื่อไข้ลง)* | **7 วัน** (Non-FQ) หรือ **5–7 วัน** (FQ) | ใช้ได้แม้มี Gram-negative bacteremia ร่วมหากอาการดีขึ้นชัด |
-| **Non-Sepsis IPD (มีเสี่ยง ESBL 3–6 เดือน)** | **Ertapenem 1 g IV OD** | **7 วัน** (ปรับตามผล C/S) | ไม่คลุม *Pseudomonas* — ตรวจผล C/S เพื่อ De-escalate |
-| **Non-Sepsis OPD (กินได้ ไม่อาเจียน)** | **Ceftriaxone 1 g IV/IM 1 เข็ม** → ต่อ **Cefixime 200 mg BID** หรือ **Amox-Clav** *(หรือ FQ หากไว)* | **7 วัน** (Beta-lactam) หรือ **5–7 วัน** (FQ) | ต้องส่ง Urine C/S ก่อนเริ่มยาทุกรายและนัดดูผล |
-| **cUTI with Sepsis / Septic Shock / CAUTI** | **Meropenem 1 g IV q8h** หรือ **Pip-Tazo 4.5 g IV q6h** หรือ **Cefepime 2 g IV q8h** | **7 วัน** (De-escalate ตาม C/S ทันที) | พิจารณาเสริม Amikacin 1 dose หากช็อกรุนแรง |
-| **ผู้ชายที่สงสัย Acute Bacterial Prostatitis** | **Ceftriaxone / Carbapenem IV** → Step-down เป็น FQ หรือ TMP-SMX ที่ไวและเข้าต่อมลูกหมากได้ดี | **10–14 วัน** *(ข้อยกเว้นไม่ใช้ Short course!)* | หลีกเลี่ยงการนวดต่อมลูกหมากแรงๆ (เสี่ยง Bacteremia) |
+### 1. Uncomplicated Cystitis (OPD — 1 แถว = 1 ยา)
+| ยา (Drug) | Line of Therapy | ขนาดยาและระยะเวลา | ข้อควรระวัง | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
+|---|---|---|---|---|
+| Nitrofurantoin (Macrobid) | 1st-Line | 100 mg PO BID × 5 วัน | **ห้ามใช้ใน Pyelonephritis** (ไม่เข้าเนื้อไต!) | หญิงไม่ตั้งครรภ์ที่ **CrCl ≥ 30 mL/min** (เลี่ยงช่วงคลอดไตรมาส 3) |
+| Fosfomycin | 1st-Line | 3 g PO Single Dose (ละลายน้ำดื่มครั้งเดียว) | ห้ามใช้ใน Pyelonephritis | ผู้ป่วยที่ **แพ้ Beta-lactam/Sulfa**, **ตั้งครรภ์**, **CKD**, หรือเสี่ยง **ESBL *E. coli*** |
+| Amoxicillin-Clavulanate | 2nd-Line (ทางเลือกในไทย) | 875/125 mg PO BID × 5–7 วัน | อัตราหายต่ำกว่า 1st-Line เล็กน้อย | ใช้ได้ใน **หญิงตั้งครรภ์** หรือแพ้ Nitrofurantoin/ไม่มี Fosfomycin |
+| Cefixime / Cefdinir | 2nd-Line (ทางเลือกในไทย) | Cefixime 400 mg OD × 5 วัน | ระวังเชื้อดื้อ ESBL ในไทย | ใช้ได้ในหญิงตั้งครรภ์ (หลีกเลี่ยง Ciprofloxacin & TMP-SMX เป็น empirical ในไทยเพราะดื้อ > 30–50%) |
+
+### 2. Acute Pyelonephritis & Complicated UTI (IDSA 2025 — 1 แถว = 1 ยา)
+| ยา (Drug) | Line of Therapy | ขนาดยาและระยะเวลา (IDSA 2025) | ข้อควรระวังสำคัญ | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
+|---|---|---|---|---|
+| Ceftriaxone | 1st-Line (Non-Sepsis, Low ESBL Risk) | 1–2 g IV OD → Step-down PO รวม **7 วัน** | ติดตามไข้ใน 48 ชม.; ปรับตาม Urine C/S | IPD Non-Sepsis ไม่มีประวัติได้ ATB 90 วันก่อนหน้า, **หญิงตั้งครรภ์**, **CKD** (ไม่ต้องปรับขนาด) |
+| Ertapenem | 1st-Line (Non-Sepsis + High ESBL Risk) | 1 g IV OD × **7 วัน** | ไม่คลุม *Pseudomonas* — ปรับเมื่อ CrCl < 30 (500 mg OD) | Non-Sepsis ที่เคยได้ Ceftriaxone/FQ ใน 90 วัน หรือเคยติด ESBL |
+| Meropenem | 1st-Line (Sepsis / Septic Shock / CAUTI) | 1 g IV q8h × **7 วัน** (De-escalate ตาม C/S) | ปรับขนาดตาม CrCl หลัง loading dose แรก | **Urosepsis / Septic shock / Emphysematous pyelo / CAUTI** ที่เสี่ยง ESBL + *Pseudomonas* |
+| Piperacillin-Tazobactam หรือ Cefepime | 1st-Line Alternative (Sepsis / CAUTI) | Pip-Tazo 4.5 g q6h หรือ Cefepime 2 g q8h × **7 วัน** | ระวัง ESBL (Meropenem เหนือกว่าใน ESBL septic shock!) | cUTI with Sepsis ที่ความเสี่ยง ESBL ต่ำ-ปานกลางแต่ต้องคลุม *Pseudomonas* |
+| Aztreonam | Alternative (หากแพ้ Beta-lactam / Carbapenem รุนแรง) | 1–2 g IV q8h × **7 วัน** | ไม่คลุม Gram-positive (*Enterococcus* — เพิ่ม Vancomycin หากสงสัย) | **แพ้ Penicillin/Cephalosporin รุนแรง (Anaphylaxis/SJS)** (ปรับเมื่อ CrCl < 30; ปลอดภัยในตั้งครรภ์) |
+| Amikacin / Gentamicin | Alternative (แพ้ Beta-lactam หรือ Add-on Shock) | Amikacin 15 mg/kg IV OD (ระยะสั้น/รอผล C/S) | พิษต่อไตและหู — ห้ามใช้ยาวใน CKD/ตั้งครรภ์! | แพ้ Beta-lactam รุนแรงที่ไม่มี Aztreonam หรือให้ 1 dose เสริมใน Septic shock เสี่ยง ESBL |
+| Ciprofloxacin / Levofloxacin | Step-Down PO (ตามผล C/S) / Prostatitis | Cipro 500 mg PO BID หรือ Levo 750 mg OD (**5–7 วัน**; Prostatitis **10–14 วัน**) | **ห้ามใช้ในหญิงตั้งครรภ์**; ไทยดื้อ > 30–50% จึงใช้เมื่อผล C/S ไวหรือแพ้ยาอื่น | Oral step-down เมื่อผล C/S ไว และ **1st-Line ใน Acute Bacterial Prostatitis (10–14 วัน)** |
+| TMP-SMX (PO) | Step-Down PO / Prostatitis (ตาม C/S) | 160/800 mg (1 DS) PO BID × **7 วัน** (Prostatitis **14 วัน**) | ไทยดื้อสูง ใช้ตามผล C/S เท่านั้น; ห้ามในแพ้ Sulfa / CrCl < 15 / ไตรมาส 1 & 3 | Oral step-down หรือผู้ป่วยชายที่เป็น Prostatitis ที่ผล C/S ไวต่อ TMP-SMX |
 
 ## Disposition & Follow-up
 

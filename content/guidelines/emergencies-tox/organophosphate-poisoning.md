@@ -11,7 +11,7 @@ guidelineOrg: "Ramathibodi Poison Center (1367) & WHO / Eddleston Protocol"
 guidelineYear: 2024
 thaiCpg: "แนวทางการดูแลรักษาผู้ป่วยได้รับพิษสารกำจัดแมลงกลุ่ม OP/Carbamate (ศูนย์พิษวิทยารามาธิบดี)"
 thaiCpgYear: 2024
-lastReviewed: "2026-12-08"
+lastReviewed: "2026-12-10"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["anion-gap"]
@@ -48,33 +48,50 @@ references: []
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### Cholinergic Toxidrome (3 กลุ่มอาการ)
+### 1. Cholinergic Toxidrome (3 กลุ่มอาการ — วินิจฉัยทางคลินิกทันที ไม่รอ Cholinesterase!)
 | Receptor | อาการแสดงสำคัญ | ยาแก้พิษที่ออกฤทธิ์ |
 |---|---|---|
-| Muscarinic (Killer B's & DUMBELS) | Bronchorrhea (เสมหะท่วมปอด), Bronchospasm, Bradycardia, Miosis (รูม่านตาหดเล็ก), น้ำลาย/น้ำตาไหล, อาเจียน, ท้องเสีย | Atropine (แก้ได้ 100%) |
-| Nicotinic | กล้ามเนื้อกระตุก (Fasciculations), อ่อนแรง/หยุดหายใจ, Tachycardia, ความดันสูง | Pralidoxime (2-PAM — ใช้เฉพาะ OP) |
-| CNS | ซึม, สับสน, ชัก (Seizure), หยุดหายใจ | Atropine + Benzodiazepine |
+| **Muscarinic (Killer B's & DUMBELS)** | **Bronchorrhea (เสมหะท่วมปอด), Bronchospasm, Bradycardia**, Miosis (รูม่านตาหดเล็ก), น้ำลาย/น้ำตาไหล, อาเจียน, ท้องเสีย | **Atropine** (แก้ได้ 100%) |
+| **Nicotinic** | กล้ามเนื้อกระตุก (**Fasciculations**), อ่อนแรง/หยุดหายใจ, Tachycardia, ความดันสูง | **Pralidoxime (2-PAM)** — ใช้เฉพาะ OP |
+| **CNS** | ซึม, สับสน, **ชัก (Seizure)**, หยุดหายใจ | **Atropine + Benzodiazepine** |
+
+### 2. เกณฑ์เป้าหมาย Atropinization, Atropine Toxicity และ Intermediate Syndrome
+| ภาวะ / เกณฑ์ | เกณฑ์ตัวเลขและอาการทางคลินิก (Formal Criteria) | การปฏิบัติเมื่อพบ |
+|---|---|---|
+| **Target Atropinization (เป้าหมาย Loading)** | **Clear Lungs (ฟังปอดแห้ง ไม่มี crepitations/wheezing)** + **`HR > 80/min`** + **`SBP > 80 mmHg`** + รักแร้แห้ง | หยุดเพิ่มขนาด bolus แล้วเปลี่ยนเป็น **Atropine Maintenance Drip (10–20% ของขนาดรวม/ชม.)** |
+| **Atropine Toxicity (ได้มากเกินไป)** | ปอดแห้งสนิทแล้ว **แต่** เพ้อคลั่ง (Delirium), ไข้ขึ้น, ไม่มี bowel sound และ **`HR > 130/min`** | **พัก drip 30–60 นาที** → ลดอัตราลงเหลือ **70–80%** + ให้ Diazepam หากเพ้อมาก |
+| **Intermediate Syndrome (24–96 ชม. หลัง OP)** | กล้ามเนื้อคออ่อนแรง (**ยกศีรษะไม่ขึ้น**), Proximal limb weakness, Cranial nerve palsy → **หายใจล้มเหลวฉับพลัน** แม้ Cholinergic หายแล้ว! | เตรียม Intubation + Mechanical Ventilation ทันที (สังเกตอาการอย่างน้อย **48–72 ชม.**) |
 
 ## Lab & Imaging Workup
 
-- [ ] **Continuous SpO₂, ECG & Frequent Lung Auscultation** — ฟังปอดทุก 5 นาทีช่วง Loading Atropine เพื่อประเมิน Clear lungs
-- [ ] **Electrolytes, BUN/Cr, VBG / Serum Lactate, DTX** — ประเมิน Acid-base และภาวะแทรกซ้อน
-- [ ] **12-Lead ECG** — ตรวจหา QTc prolongation และ Bradyarrhythmia
-- [ ] **Chest X-Ray** — คัดกรอง Aspiration pneumonia / Chemical pneumonitis (จากตัวทำละลายในยาฆ่าแมลง)
-- [ ] **Plasma / RBC Cholinesterase (Optional)** — ใช้ยืนยันย้อนหลัง (**ห้ามรอผลก่อนให้ Atropine!**)
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **Continuous SpO₂, ECG & ฟังปอดทุก 5 นาที (ช่วง Loading Atropine)** — ประเมินเป้าหมาย **Clear Lungs**, `HR > 80/min` และ `SBP > 80 mmHg`
+- [ ] **DTX + VBG / Serum Lactate + Electrolytes** — ประเมิน Hypoxemia, Respiratory acidosis และภาวะแทรกซ้อนทันที
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
+- [ ] **12-Lead ECG** — ตรวจหา **QTc prolongation** (เสี่ยง Torsades de Pointes) และ Bradyarrhythmia
+- [ ] **Plasma / RBC Cholinesterase (Optional — ห้ามรอผลก่อนให้ยา!)** — กิจกรรมลดลง `< 50%` ช่วยยืนยันการสัมผัสพิษย้อนหลัง
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **Chest X-Ray** — คัดกรอง Aspiration pneumonia / Chemical pneumonitis (จากตัวทำละลาย Hydrocarbon ในยาฆ่าแมลง)
+- [ ] **CBC, BUN / Cr, LFT** — ประเมิน Organ dysfunction และติดตามอาการแทรกซ้อน
 
 ## Treatment & Practical Order Set
 
-### ยาแก้พิษ Organophosphate / Carbamate (Adult — 1 แถว = 1 ยา)
-| ยา (Drug) | ขนาดยา (Dose) | วิธีให้ / การปรับ | เป้าหมาย / ข้อควรระวัง |
-|---|---|---|---|
-| Atropine (Loading — Doubling Dose) | เริ่ม 1.8–3 mg (3–5 amp) | IV bolus เพิ่ม 2 เท่าทุก 5 นาที (3 → 6 → 12 → 24 mg) | เป้าหมายหลักคือ **Clear Lungs (ปอดแห้ง)**, HR > 80, SBP > 80 |
-| Atropine (Maintenance Drip) | 10–20% ของขนาดรวมที่ใช้ตอน load | IV continuous infusion ต่อชั่วโมง (เช่น load รวม 20 mg → drip 2–4 mg/hr) | ค่อยๆ ลดขนาดใน 24–72 ชม.; เฝ้าระวัง Atropine toxicity (เพ้อ/ไข้/ท้องอืด) |
-| Pralidoxime (2-PAM) — Loading | 30 mg/kg (ทั่วไป 1–2 g) | IV infusion ใน 30 นาที | ใช้ใน Organophosphate เพื่อแก้ Nicotinic weakness ก่อนเกิด Aging |
-| Pralidoxime (2-PAM) — Maintenance | 8–10 mg/kg/hr (หรือ 500 mg/hr) | IV continuous infusion ต่อเนื่อง ≥ 24–48 ชม. | ไม่จำเป็นใน Carbamate บริสุทธิ์ (แต่ให้ก่อนได้หากไม่ทราบชนิด) |
-| Diazepam | 5–10 mg | IV push ซ้ำได้เมื่อชักหรือกระสับกระส่าย | ลดอาการชักและลด Delirium จาก Atropine toxicity |
+### ลำดับความสำคัญในการรักษา (Priority Order)
+1. **Step 1 (STAT — PPE, Decontamination & Airway)**: ใส่ถุงมือ/ผ้ากันเปื้อน + ถอดเสื้อผ้าล้างน้ำสบู่ + ให้ออกซิเจนสูง/ดูดเสมหะ (**หากต้องใส่ท่อช่วยหายใจ ใช้ Rocuronium — ห้าม Succinylcholine!**)
+2. **Step 2 (Rapid Atropinization — Doubling-Dose Protocol)**: ฉีด **Atropine 1.8–3 mg IV bolus** และ **เพิ่มขนาด 2 เท่าทุก 5 นาที** จนถึงเป้า **Clear Lungs** → ต่อ **Atropine Maintenance Drip (10–20% ของขนาดรวม/ชม.)**
+3. **Step 3 (Oxime, Seizure Control & Intermediate Syndrome Watch)**: ให้ **Pralidoxime (2-PAM)** ใน OP (หรือเมื่อไม่ทราบชนิด) + **Diazepam** หากชัก/เพ้อ + โทรศูนย์พิษวิทยารามาธิบดี **`1367`** และเฝ้าระวัง Intermediate Syndrome 48–72 ชม.
 
-- **ข้อบ่งชี้ Atropine Toxicity (ต้องพัก drip 30–60 นาทีแล้วลดอัตราลงเหลือ 70–80%)**: ปอดแห้งสนิทแล้ว **แต่** ผู้ป่วยเพ้อคลั่ง (Delirium), ไข้ขึ้น, ไม่มี bowel sound และ HR > 130/min
+### ยาแก้พิษและยาช่วยชีวิต Organophosphate / Carbamate (Adult — 1 แถว = 1 ยา)
+| ยา (Drug) | ระดับคำแนะนำ (Line of Therapy) | ขนาดยาและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อห้าม / ข้อควรระวังสำคัญ |
+|---|---|---|---|---|
+| **Atropine (Loading — Doubling Dose)** | **1st-Line (STAT ชีวิต!)** | เริ่ม **1.8–3 mg (3–5 amp) IV bolus** → **เพิ่ม 2 เท่าทุก 5 นาที** (3 → 6 → 12 → 24 mg) | ผู้ป่วย OP และ Carbamate ทุกรายที่มี Muscarinic symptoms (เสมหะ/ช้า/ช็อก) | เป้าคือ **Clear Lungs (ปอดแห้ง)**, `HR > 80`, `SBP > 80` (**อย่ายึดรูม่านตาขยาย!**) |
+| **Atropine (Maintenance Drip)** | **1st-Line (Continuous)** | **10–20% ของขนาด Loading รวมต่อชั่วโมง** IV drip (เช่น Load รวม 20 mg → drip 2–4 mg/hr) | ทุกรายหลังถึงเป้า Atropinization — ค่อยๆ ลดขนาดใน 24–72 ชม. | หากเกิด **Atropine toxicity** (เพ้อ/ไข้/`HR > 130`/ปอดแห้ง) พัก drip 30–60 นาทีแล้วลดเหลือ 70–80% |
+| **Pralidoxime (2-PAM) — Loading** | **1st-Line (เฉพาะ OP / ไม่ทราบชนิด)** | **30 mg/kg** (ทั่วไป 1–2 g) IV infusion ใน 30 นาที | **Organophosphate poisoning** เพื่อแก้ Nicotinic weakness ก่อนเกิด Aging (ให้ก่อนได้หากไม่ทราบชนิด OP vs Carbamate) | หยดช้าๆ 30 นาที (ฉีดเร็วเสี่ยง Laryngospasm / ความดันตก); **ไม่จำเป็นใน Carbamate บริสุทธิ์** |
+| **Pralidoxime (2-PAM) — Maintenance** | **1st-Line (OP Maintenance)** | **8–10 mg/kg/hr** (หรือ 500 mg/hr) IV infusion ต่อเนื่อง ≥ 24–48 ชม. | ผู้ป่วย OP ปานกลาง–รุนแรงหลัง Loading 2-PAM | ปรับลดขนาดใน Renal failure |
+| **Diazepam (หรือ Midazolam)** | **1st-Line (Seizure / Agitation)** | **Diazepam 5–10 mg IV** ซ้ำได้ตามอาการ | ชัก (Cholinergic seizure), กระสับกระส่าย, หรือ **Delirium จาก Atropine toxicity** | เฝ้าระวังการกดการหายใจ |
+| **Rocuronium (สำหรับ RSI)** | **1st-Line Alternative (RSI Paralytic)** | **1.0–1.2 mg/kg IV** | ผู้ป่วย OP ที่ต้องใส่ท่อช่วยหายใจ (Rapid Sequence Intubation) | **ห้ามใช้ Succinylcholine เด็ดขาด!** (OP ยับยั้ง Butyrylcholinesterase ทำให้หยุดหายใจค้างหลาย ชม.) |
 
 ## Disposition & Follow-up
 

@@ -11,7 +11,7 @@ guidelineOrg: "AGA / BSH / AABB & Thai Society of Hematology (TSH)"
 guidelineYear: 2024
 thaiCpg: "Thai Society of Hematology Thalassemia & Anemia CPG"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-08"
+lastReviewed: "2026-12-10"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -53,50 +53,72 @@ sources:
 - **Symptomatic Severe Anemia / Hemodynamic Instability**:
   - หากมี **Active Bleeding, Hypotension, Angina / Acute Ischemia, Acute Heart Failure หรือซึม** → เตรียม **PRC (Packed Red Cells)** ทันที (ให้ช้าๆ 3–4 ชม./ถุงในผู้สูงอายุ/โรคหัวใจ + พิจารณา Furosemide 20 mg IV เพื่อป้องกัน **TACO!**)
 - **ห้ามรีบเติมเลือดในผู้ป่วย Chronic Severe Anemia ที่อาการคงที่ (เช่น IDA Hb 5–6 g/dL แต่เดินมา OPD เองได้!)**:
-  - ให้เลือดเร็วเกินไปใน Chronic anemia ทำให้เกิด **High-output Heart Failure / Pulmonary Edema (TACO)** ได้ง่ายมาก! ให้เฉพาะเมื่อ Hb < 7 g/dL ร่วมกับมีอาการ หรือให้ทีละ **1 unit ช้าๆ** แล้วประเมินซ้ำ!
+  - ให้เลือดเร็วเกินไปใน Chronic anemia ทำให้เกิด **High-output Heart Failure / Pulmonary Edema (TACO)** ได้ง่ายมาก! ให้เฉพาะเมื่อ `Hb < 7 g/dL` ร่วมกับมีอาการ หรือให้ทีละ **1 unit ช้าๆ** แล้วประเมินซ้ำ!
 - **Acute Hemolytic Crisis / MAHA (TTP/DIC)**: หากซีดลงฮวบ + ตัวเหลือง + ปัสสาวะสีโค้ก + **Schistocytes + เกล็ดเลือดต่ำ** → รีบประเมิน **TTP (PLASMIC Score)** และปรึกษา Hematology ด่วน!
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### 1. Approach ตาม MCV + Reticulocyte Count (ดู Peripheral Blood Smear ทุกราย!)
-| กลุ่ม MCV | สาเหตุสำคัญที่พบบ่อยในไทย | จุดตรวจแยกสำคัญ |
+### 1. เกณฑ์วินิจฉัยและค่า Cutoff แล็บหลัก (WHO / AGA / BSH)
+*(เกณฑ์ภาวะโลหิตจาง WHO: ชาย **`Hb < 13.0 g/dL`** | หญิงไม่ตั้งครรภ์ **`Hb < 12.0 g/dL`** | หญิงตั้งครรภ์ **`Hb < 11.0 g/dL`**)*
+
+| กลุ่ม MCV | สาเหตุสำคัญที่พบบ่อยในไทย | ค่า Cutoff และจุดตรวจแยกสำคัญ |
 |---|---|---|
-| **Microcytic (`MCV < 80 fL`) — IDA** | **Iron Deficiency Anemia** (GI bleeding, ประจำเดือนมาก) | **Ferritin < 30 ng/mL** *(หรือ < 100 ในภาวะอักเสบ/CKD/HF)*, **RDW สูง**, Pencil cells, Plt อาจสูง |
-| **Microcytic (`MCV < 80 fL`) — Thalassemia** | **Thalassemia / Hb E** *(พบบ่อยสุดในไทย!)*, ACD | **RBC > 5 ล้าน**, **Mentzer Index (`MCV/RBC`) < 13**, RDW ปกติ, Target cells → ส่ง **OF/DCIP + Hb Typing** |
-| **Normocytic (`MCV 80–100 fL`) — RPI ≥ 2** | Acute blood loss, **Hemolysis** (AIHA, G6PD, MAHA, Hb H crisis) | **Indirect Bili สูง, LDH สูง, Haptoglobin ต่ำ**, Polychromasia, Spherocytes (ส่ง DAT), Bite cells (G6PD), Schistocytes (TTP/DIC) |
-| **Normocytic (`MCV 80–100 fL`) — RPI < 2** | CKD (ขาด EPO), ACD, Early IDA, Bone marrow infiltration / Aplastic anemia | ตรวจ Cr/eGFR, Ferritin/TSAT, และพิจารณา Bone marrow study หากมี Pancytopenia/Blasts |
-| **Macrocytic (`MCV > 100 fL`) — Megaloblastic** | **Vitamin B12 Deficiency** (สูงอายุ/Metformin/มังสวิรัติ) & **Folate Deficiency** | **Hypersegmented Neutrophils (≥5 lobes)**, Oval macrocytes, **B12 < 200 pg/mL** (เช็กอาการชา/เสีย Vibration) |
+| **Microcytic (`MCV < 80 fL`) — IDA** | **Iron Deficiency Anemia** (GI bleeding, ประจำเดือนมาก) | **Ferritin < 30 ng/mL** (หรือ **< 100 ng/mL + TSAT < 20%** ในภาวะอักเสบ/CKD/HF), **RDW > 14.5%**, Pencil cells, Mentzer > 13 |
+| **Microcytic (`MCV < 80 fL`) — Thalassemia** | **Thalassemia / Hb E** *(พบบ่อยสุดในไทย 30–40%!)* | **RBC > 5.0 ล้าน/µL**, **Mentzer Index (`MCV/RBC`) < 13**, RDW ปกติ, Target cells → ยืนยันด้วย **OF/DCIP + Hb Typing** |
+| **Normocytic (`MCV 80–100 fL`) — RPI ≥ 2** | Acute blood loss, **Hemolysis** (AIHA, G6PD, MAHA, Hb H crisis) | **LDH สูง, Indirect Bili สูง, Haptoglobin ต่ำ**, Spherocytes (DAT+), Bite cells (G6PD), Schistocytes > 1% (TTP/DIC) |
+| **Normocytic (`MCV 80–100 fL`) — RPI < 2** | CKD (ขาด EPO), ACD, Early IDA, Bone marrow failure/infiltration | ตรวจ Cr/eGFR, Ferritin/TSAT, พิจารณา Bone marrow exam หากมี Pancytopenia หรือ Blasts |
+| **Macrocytic (`MCV > 100 fL`) — Megaloblastic** | **Vitamin B12 Deficiency** (สูงอายุ/Metformin/มังสวิรัติ) & **Folate Deficiency** | **Hypersegmented Neutrophils (≥ 5 lobes)**, **Serum B12 < 200 pg/mL** (ค่ากลาง 200–300 เช็ก MMA/Homocysteine), **Folate < 2–4 ng/mL** |
 | **Macrocytic (`MCV > 100 fL`) — Non-megaloblastic** | Alcohol, โรคตับ, Hypothyroidism, ยา (AZT, Hydroxyurea, MTX), MDS | ส่ง LFT, TSH และทบทวนประวัติสุรา/ยาประจำ |
+
+### แผนภูมิแนวทางการวินิจฉัยภาวะโลหิตจาง (MCV + Reticulocyte + PBS)
+```mermaid
+flowchart TD
+    A["พบภาวะโลหิตจาง: ส่ง CBC + MCV + RDW + PBS + Reticulocyte"] --> B{"จำแนกตามค่า MCV"}
+    B -->|"MCV < 80 fL Microcytic"| C{"Serum Ferritin < 30 ng/mL หรือ < 100 ใน CKD/HF?"}
+    C -->|"ใช่ / Yes"| D["ยืนยัน IDA: หาแหล่งเสียเลือด + ส่ง EGD/Colonoscopy ในชายและหญิงหมดประจำเดือน"]
+    C -->|"ไม่ใช่ / No"| E["Mentzer Index < 13 หรือ RBC สูง: ส่ง OF/DCIP + Hb Typing แยก Thalassemia / ACD"]
+    B -->|"MCV 80-100 fL Normocytic"| F{"Reticulocyte Production Index >= 2?"}
+    F -->|"ใช่ / Yes"| G["สงสัย Hemolysis หรือ Acute Blood Loss: ส่ง LDH + Indirect Bili + Haptoglobin + DAT"]
+    F -->|"ไม่ใช่ / No"| H["Hypoproliferative: ตรวจ BUN/Cr + Iron Studies + ประเมิน ACD / Bone Marrow"]
+    B -->|"MCV > 100 fL Macrocytic"| I{"PBS พบ Hypersegmented PMN >= 5 lobes?"}
+    I -->|"ใช่ / Yes"| J["Megaloblastic: ส่ง Serum B12 < 200 และ Folate - ห้ามให้ Folate เดี่ยวก่อนตัด B12"]
+    I -->|"ไม่ใช่ / No"| K["Non-Megaloblastic: ตรวจ LFT + TSH + ประวัติสุรา/ยา/MDS"]
+```
 
 ## Lab & Imaging Workup
 
-- [ ] **CBC + MCV + RDW + Peripheral Blood Smear (PBS)** — ขั้นตอนแรกที่สำคัญที่สุด! ต้องขอดู PBS เสมอ (แยก Microcytic, Hypersegmented PMN, Spherocytes, Schistocytes, Blasts!)
-- [ ] **Reticulocyte Count (คำนวณ Corrected Retic / RPI)** — แยกกลุ่มสร้างน้อย (Hypoproliferative) vs เสียเลือด/เม็ดเลือดแดงแตก (Hemolysis)
-- [ ] **Iron Studies (Serum Ferritin, Serum Iron, TIBC → TSAT)** — **Serum Ferritin** คือค่าที่ไวและจำเพาะที่สุดสำหรับ IDA (`< 30 ng/mL` = วินิจฉัย IDA แน่นอน; `< 100` ในผู้ป่วยที่มีการอักเสบ/CKD/HF)
-- [ ] **Thalassemia Screening (OF, DCIP, Hb Typing / HPLC)** — สำคัญมากในคนไทย (ระวัง: **IDA ทำให้ Hb A₂ ต่ำลงปลอมได้!** ควรแก้ IDA ก่อนแปลผล β-Thalassemia trait!)
-- [ ] **Hemolysis Panel (LDH, Indirect Bilirubin, Haptoglobin, Direct Coombs / DAT)** — ส่งเมื่อ Retic สูงหรือสงสัยเม็ดเลือดแดงแตก
-- [ ] **Serum Vitamin B12 + Serum Folate + TSH + LFT** — ส่งทุกรายที่มี Macrocytic anemia (MCV > 100)
-- [ ] **Bidirectional GI Endoscopy (EGD + Colonoscopy — AGA Guideline!)** — **ต้องส่งส่องกล้องทั้งบนและล่าง** ในผู้ชายทุกวัยและหญิงวัยหมดประจำเดือนที่วินิจฉัย **IDA ใหม่** เพื่อคัดกรอง **มะเร็งลำไส้ใหญ่ (Colorectal Cancer) / GI bleeding!** *(ในหญิงวัยเจริญพันธุ์ส่งเมื่อมีอาการ GI หรือไม่ตอบสนองต่อธาตุเหล็ก!)*
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **CBC + MCV + RDW + Peripheral Blood Smear (PBS)** — ขั้นตอนแรกที่สำคัญที่สุด! ดู morphology เพื่อจับภาวะฉุกเฉินทันที (**Schistocytes > 1%** ใน TTP/DIC, Blasts, Bite cells, Spherocytes)
+- [ ] **Type & Crossmatch (เมื่อ Hb < 7–8 g/dL หรือมี Active bleeding / Angina / Shock)** — เตรียม PRC ตามเกณฑ์ Restrictive transfusion
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
+- [ ] **Reticulocyte Count (คำนวณ Corrected Retic / RPI)** — แยกกลุ่มสร้างน้อย (`RPI < 2`) vs เสียเลือด/เม็ดเลือดแดงแตก (`RPI ≥ 2`)
+- [ ] **Iron Studies (Serum Ferritin, Serum Iron, TIBC → TSAT)** — **`Ferritin < 30 ng/mL`** ยืนยัน IDA แน่นอน (ใช้ **`< 100 ng/mL` หรือ `TSAT < 20%`** ในภาวะอักเสบ/CKD/HF)
+- [ ] **Thalassemia Screening (OF, DCIP, Hb Typing / HPLC)** — สำคัญมากในคนไทย (ระวัง: **IDA ทำให้ Hb A₂ ต่ำลงปลอมได้!** แก้ IDA ก่อนแปลผล β-Thalassemia trait)
+- [ ] **Hemolysis Panel (LDH, Indirect Bilirubin, Haptoglobin, Direct Coombs / DAT)** — ส่งเมื่อ `RPI ≥ 2` หรือสงสัยเม็ดเลือดแดงแตก
+- [ ] **Serum Vitamin B12 (< 200 pg/mL) + Serum Folate (< 2–4 ng/mL)** — ส่งทุกรายที่มี Macrocytic anemia (`MCV > 100 fL`)
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **Bidirectional GI Endoscopy (EGD + Colonoscopy — AGA Guideline!)** — **ต้องส่งส่องกล้องทั้งบนและล่าง** ในผู้ชายทุกวัยและหญิงวัยหมดประจำเดือนที่วินิจฉัย **IDA ใหม่** เพื่อคัดกรอง **มะเร็งลำไส้ใหญ่ (Colorectal Cancer) / GI bleeding**
+- [ ] **BUN / Cr (eGFR), LFT, TSH, Urinalysis** — คัดกรอง CKD, โรคตับ, Hypothyroidism และ Hematuria/Hemoglobinuria
 
 ## Treatment & Practical Order Set
 
-### 1. Iron Deficiency Anemia (IDA) — กินวันเว้นวันได้ผลดีกว่า!
-| รูปแบบ | ขนาดยาและวิธีให้ (Adult) | หมายเหตุสำคัญ |
-|---|---|---|
-| **Oral Iron** *(First-Line)* | **Ferrous Fumarate 200 mg** (ธาตุเหล็ก 65 mg) หรือ **Ferrous Sulfate 300 mg** (ธาตุเหล็ก 60 mg): **1 เม็ด PO วันละ 1 ครั้ง หรือ วันเว้นวัน (Alternate-day dosing)** *(ตอนท้องว่าง ± Vitamin C)* | กินวันเว้นวันช่วยไม่ให้ Hepcidin พุ่ง ดูดซึมดีขึ้นและลดคลื่นไส้/ท้องผูก; **ต้องกินต่ออีก 3–6 เดือนหลัง Hb ปกติ** เพื่อเติม Ferritin store (เป้า > 50–100) |
-| **IV Iron** *(Iron Sucrose / Ferric Carboxymaltose)* | ใช้เมื่อ: กินไม่ได้/แพ้ทางเดินอาหาร, ดูดซึมไม่ได้ (ตัดกระเพาะ/IBD), CKD/Heart Failure, หรือต้องเพิ่ม Hb เร็ว | คำนวณ Iron deficit (Ganzoni formula); เฝ้าระวังปฏิกิริยาแพ้ขณะหยดยา |
+### ลำดับความสำคัญในการรักษา (Priority Order)
+1. **Step 1 (Stabilization & Transfusion Check)**: ประเมิน Hemodynamics และอาการขาดเลือด — ให้ **PRC เฉพาะเมื่อ `Hb < 7.0 g/dL`** (`< 8.0` ใน ACS/ผ่าตัดหัวใจ-กระดูก) ทีละ **1 unit ช้าๆ** ป้องกัน TACO
+2. **Step 2 (Definitive Replacement ตามสาเหตุที่ยืนยันแล้ว)**: แก้ไขจำเพาะ (IDA = Oral Iron วันเว้นวัน; B12 = IM/High-dose PO; Thalassemia = Folic Acid **ห้ามจ่ายเหล็ก!**)
+3. **Step 3 (Treat Underlying Cause & Follow-up)**: ส่ง **EGD + Colonoscopy** ในผู้ป่วย IDA กลุ่มเสี่ยงสูง และนัดตรวจ **CBC ซ้ำใน 2–4 สัปดาห์** (Hb ต้องขึ้น `≥ 1–2 g/dL`)
 
-### 2. Megaloblastic Anemia & Thalassemia
-| โรค | การรักษาหลัก (Adult) | ข้อควรระวังสำคัญ |
-|---|---|---|
-| **Vitamin B12 Deficiency** | **Cyanocobalamin 1,000 mcg IM** ทุกวัน × 1 สัปดาห์ → สัปดาห์ละครั้ง × 4 สัปดาห์ → **เดือนละครั้งตลอดชีวิต** *(หากไม่มีอาการทางประสาทและดูดซึมปกติ ใช้ **PO 1,000–2,000 mcg OD** ได้!)* | **ห้ามให้ Folic Acid เดี่ยวๆ ก่อน Rule out Vitamin B12 Deficiency!** เพราะ Folate จะทำให้ค่าเลือดดีขึ้นแต่ **ทำลายไขสันหลัง (Neurologic deficit) ทรุดลงถาวร!** |
-| **Folate Deficiency** | **Folic Acid 1–5 mg PO OD** × 1–4 เดือน (หรือตลอดชีวิตใน Thalassemia / Hemolysis) | — |
-| **Thalassemia Disease** *(เช่น Hb H, β-Thal/Hb E)* | **Folic Acid 5 mg PO OD** + พิจารณาให้ **LPRC** เมื่อซีดมาก/ติดเชื้อ + **Iron Chelation** (Deferiprone / Deferasirox) เมื่อ Ferritin > 800–1,000 | **ห้ามจ่ายธาตุเหล็ก (Ferrous) ให้ผู้ป่วย Thalassemia ที่ไม่ได้ขาดเหล็กจริง!** เพราะจะยิ่งเกิดภาวะเหล็กเกิน (Iron overload) ทำลายหัวใจและตับ! |
-
-### 3. Restrictive RBC Transfusion Threshold (AABB 2023)
-- **ผู้ป่วยทั่วไปที่อาการคงที่**: ให้ PRC เมื่อ **Hb < 7.0 g/dL**
-- **ผู้ป่วย ACS / โรคหัวใจขาดเลือด / ผ่าตัดกระดูก-หัวใจ**: พิจารณาให้เมื่อ **Hb < 8.0 g/dL**
-- สั่งให้ทีละ **1 Unit** แล้วประเมินอาการ + เจาะ Hct/Hb ซ้ำ (1 unit PRC เพิ่ม Hb ~1 g/dL หรือ Hct ~3%)
+### 1. ยารักษาภาวะโลหิตจางตามสาเหตุ (AGA / BSH / AABB 2023 — 1 แถว = 1 รายการ)
+| การรักษา / ยา | ระดับคำแนะนำ (Line of Therapy) | ขนาดยาและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังสำคัญ |
+|---|---|---|---|---|
+| **Oral Iron (Ferrous Fumarate 200 mg / Sulfate 300 mg)** | **1st-Line (IDA ทั่วไป)** | **1 เม็ด PO วันละ 1 ครั้ง หรือ วันเว้นวัน (Alternate-day)** ตอนท้องว่าง ± Vitamin C | ผู้ป่วย IDA ที่อาการคงที่ กินได้ และทางเดินอาหารดูดซึมปกติ | กินวันเว้นวันลด Hepcidin และลดท้องผูก/คลื่นไส้; **กินต่อ 3–6 เดือนหลัง Hb ปกติ** (เป้า Ferritin > 50–100) |
+| **IV Iron (Iron Sucrose / Ferric Carboxymaltose)** | **2nd-Line / Alternative (IDA)** | คำนวณ Iron deficit (Ganzoni formula) เช่น Iron Sucrose 200 mg IV × 5 doses | **แพ้/ทนผลข้างเคียง GI จากยากินไม่ได้**, ดูดซึมไม่ได้ (ตัดกระเพาะ/IBD), **CKD / HFrEF**, ตั้งครรภ์ T2–T3 ที่ซีดมาก | เฝ้าระวังปฏิกิริยาแพ้ขณะหยดยา; ห้ามใช้ใน Active severe infection |
+| **Vitamin B12 (Cyanocobalamin IM)** | **1st-Line (B12 + Neuro / Malabsorption)** | **1,000 mcg IM** ทุกวัน × 1 สัปดาห์ → สัปดาห์ละครั้ง × 4 สัปดาห์ → **เดือนละครั้งตลอดชีวิต** | ขาด B12 ที่มี **อาการทางระบบประสาท (ชา/เดินเซ)**, Pernicious anemia หรือตัดกระเพาะ/ลำไส้ | **ห้ามให้ Folic Acid เดี่ยวๆ ก่อน Rule out B12 Deficiency!** (ทำลายไขสันหลังถาวร!) |
+| **Oral High-Dose Vitamin B12** | **Alternative (B12 ไม่มีอาการประสาท)** | **Cyanocobalamin 1,000–2,000 mcg PO OD** | ขาด B12 จากอาหาร/Metformin ที่ **ไม่มีอาการทางประสาท** และกินยาสม่ำเสมอ | ต้องติดตาม CBC และระดับ B12 ซ้ำ |
+| **Folic Acid** | **1st-Line (Folate Def / Hemolysis)** | **1–5 mg PO OD** × 1–4 เดือน (หรือตลอดชีวิตใน Thalassemia/Hemolysis) | ขาด Folate (หลังตัด B12 deficiency แล้ว!), Thalassemia disease, AIHA | ห้ามใช้เดี่ยวใน Macrocytic anemia ก่อนตรวจ B12 |
+| **PRC / LPRC (Restrictive Strategy)** | **1st-Line (Severe / Symptomatic)** | สั่งทีละ **1 unit** หยดช้าๆ 2–4 ชม. (1 unit เพิ่ม Hb ~1 g/dL) | ผู้ป่วยทั่วไป **`Hb < 7.0 g/dL`**; **ACS / ผ่าตัดหัวใจ-กระดูก `Hb < 8.0 g/dL`** | เลือก **LPRC** ใน Thalassemia; **ให้ช้าๆ + พิจารณา Furosemide** ในผู้สูงอายุ/HF/Chronic severe anemia กัน **TACO!** |
+| **Iron Chelation (Deferiprone / Deferasirox)** | **1st-Line (Thalassemia เหล็กเกิน)** | ปรับขนาดตามน้ำหนักและ Ferritin โดยแพทย์โลหิตวิทยา | **Thalassemia Disease** ที่มีภาวะเหล็กเกิน (**Ferritin > 800–1,000 ng/mL**) | **ห้ามจ่าย Ferrous ใน Thalassemia ที่ไม่ได้ขาดเหล็กจริง!** |
 
 ## Disposition & Follow-up
 

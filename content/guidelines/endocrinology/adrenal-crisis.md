@@ -11,7 +11,7 @@ guidelineOrg: "Endocrine Society & European Society of Endocrinology (ESE)"
 guidelineYear: 2024
 thaiCpg: "Endocrine Society of Thailand — Glucocorticoid-Induced AI Consensus"
 thaiCpgYear: 2024
-lastReviewed: "2026-12-08"
+lastReviewed: "2026-12-10"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -55,12 +55,20 @@ sources:
   1. เจาะเลือด 1 หลอดส่ง **Random Cortisol (+ ACTH)** *(ใช้เวลาแค่ 1 นาที)*
   2. ฉีด **`Hydrocortisone 100 mg IV bolus` ทันที!** ตามด้วย **50 mg IV q6h** (หรือ 200 mg/24h continuous infusion)
   3. โหลดสารน้ำ **0.9% NaCl 1,000 mL IV** ใน 1 ชม. แรก *(เปลี่ยนเป็น **5%D/NSS** หากมี Hypoglycemia!)*
-  4. ตรวจ **DTX ทันที** และแก้ Hypoglycemia ด้วย 50% Glucose 50 mL IV หาก < 70 mg/dL!
+  4. ตรวจ **DTX ทันที** และแก้ Hypoglycemia ด้วย 50% Glucose 50 mL IV หาก `< 70 mg/dL`!
   5. **ค้นหาและรักษา Precipitating Cause** (มักเป็น **Sepsis / Gastroenteritis / ผ่าตัด / หยุดยาชุดกะทันหัน**)
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### แยก Primary vs Secondary / Tertiary (Steroid-Induced) Adrenal Insufficiency
+### 1. เกณฑ์ห้องปฏิบัติการยืนยันภาวะ Adrenal Insufficiency (Endocrine Society & ESE 2024)
+| การทดสอบ (Test) | ค่าที่ยืนยัน AI (Confirm AI) | ค่ากลาง (Indeterminate) | ค่าที่ตัด AI ออก (Rule Out AI) | หมายเหตุทางคลินิก |
+|---|---|---|---|---|
+| **Random Serum Cortisol (ช่วงวิกฤต/ช็อก)** | **< 10–18 mcg/dL** (ร่วมกับอาการ Crisis) | — | **> 18–20 mcg/dL** | ห้ามรอผลก่อนฉีด Hydrocortisone เด็ดขาด! |
+| **8:00 AM Morning Cortisol (ภาวะปกติ/หลังพ้นวิกฤต)** | **< 3–5 mcg/dL** (< 80–140 nmol/L) | **5–15 mcg/dL** (ส่งทำ ACTH Stim Test) | **> 15–18 mcg/dL** (> 415–500 nmol/L) | เว้น Hydrocortisone มื้อเช้าก่อนเจาะเลือดอย่างน้อย 18–24 ชม. |
+| **250 mcg Cosyntropin (ACTH) Stimulation Test** | Peak Cortisol ที่ 30 หรือ 60 นาที **< 18 mcg/dL** | — | Peak Cortisol **≥ 18 mcg/dL** | Gold standard (หมายเหตุ: ชุดตรวจ Monoclonal/LC-MS รุ่นใหม่อาจใช้เกณฑ์ ~14–15 mcg/dL ตามห้องแล็บ) |
+| **Plasma ACTH (เจาะคู่กับ Cortisol)** | **> 100 pg/mL** (> 2× ULN) = **Primary AI** | 10–60 pg/mL (ไม่สูงตาม Cortisol ต่ำ) | **< 10–20 pg/mL** = **Secondary/Tertiary AI** | ช่วยแยกโรคที่ต่อมหมวกไตเอง vs จากสเตียรอยด์/ต่อมใต้สมอง |
+
+### 2. แยก Primary vs Secondary / Tertiary (Steroid-Induced) Adrenal Insufficiency
 | ลักษณะ | Primary AI (Addison's — ต่อมหมวกไตพังเอง) | Secondary / **Tertiary (Steroid-Induced — พบบ่อยสุดในไทย!)** |
 |---|---|---|
 | **สาเหตุพบบ่อยในไทย** | Autoimmune, **Adrenal TB / Histoplasmosis / HIV**, เลือดออกในต่อมหมวกไต | **กินยาชุด/ยาลูกกลอน/ยาหม้อผสมสเตียรอยด์** แล้วหยุดเอง!, ใช้ Prednisolone ≥ 5 mg/day นาน > 3–4 สัปดาห์, เนื้องอกต่อมใต้สมอง (Pituitary tumor/Sheehan) |
@@ -69,26 +77,39 @@ sources:
 | **ACTH Level** | สูงมาก (> 100 pg/mL) | ต่ำ หรือปกติต่ำ |
 | **ต้องให้ Fludrocortisone?** | **ต้องให้!** (หลังลด Hydrocortisone ลง < 50 mg/day) | **ไม่ต้องให้** |
 
-> **การแปลผล Cortisol**: ในช่วงป่วยหนัก/ช็อก (Stress) หาก Random Cortisol **`< 10–18 mcg/dL`** สนับสนุนภาวะ Adrenal Insufficiency; ในภาวะปกติ (8:00 AM Morning Cortisol): **`< 3–5 mcg/dL`** = ยืนยัน AI, **`> 15–18 mcg/dL`** = Rule out AI, ค่ากลาง (`5–15`) → ทำ **250 mcg ACTH (Cosyntropin) Stimulation Test** (Peak Cortisol ที่ 30/60 นาที `< 18 mcg/dL` = AI)
-
 ## Lab & Imaging Workup
 
-- [ ] **Random Serum Cortisol + Plasma ACTH (เจาะก่อนฉีด Hydrocortisone แต่อย่ารอผล!)** — หากยังต้องทำ ACTH stimulation test ทีหลังในเคสไม่ชัดเจน สามารถใช้ **Dexamethasone 4 mg IV** ชั่วคราวแทนได้เพราะไม่รบกวนผลตรวจ Cortisol (แต่ในช็อกวิกฤตใช้ Hydrocortisone เสมอ!)
-- [ ] **Bedside DTX + Serum Electrolytes (Na⁺, K⁺, Cl⁻, HCO₃⁻)** — ตรวจหา Hypoglycemia, Hyponatremia และ Hyperkalemia
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **Bedside DTX / Plasma Glucose (STAT)** — คัดกรองและแก้ Hypoglycemia ทันทีหาก `< 70 mg/dL`
+- [ ] **Random Serum Cortisol + Plasma ACTH (เจาะก่อนฉีด Hydrocortisone แต่อย่ารอผล!)** — หากภาวะวิกฤตพบ Cortisol `< 10–18 mcg/dL` สนับสนุน AI; ACTH `> 100 pg/mL` ชี้ Primary AI
+- [ ] **Serum Electrolytes (Na⁺, K⁺, Cl⁻, HCO₃⁻) + VBG** — มองหา Hyponatremia (`Na⁺ < 135`), Hyperkalemia (`K⁺ > 5.0` ใน Primary AI) และ NAGMA
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
+- [ ] **8:00 AM Morning Cortisol (เมื่อพ้นวิกฤตและเว้นยาเช้าแล้ว)** — `< 3–5 mcg/dL` ยืนยัน AI, `> 15–18 mcg/dL` ตัด AI ออก, ค่ากลาง `5–15 mcg/dL` ให้ส่งทำ Stimulation test
+- [ ] **250 mcg Cosyntropin (ACTH) Stimulation Test** — ยืนยัน AI เมื่อ Peak Cortisol ที่ 30/60 นาที `< 18 mcg/dL` (ทำหลังพ้น Crisis หรือหากจำเป็นต้องทำระหว่างรักษาเคสไม่ช็อกอาจใช้ Dexamethasone ชั่วคราว)
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **Infection / Precipitant Workup (CXR, UA, Hemoculture 2 sets)** — การติดเชื้อคือตัวกระตุ้น Adrenal Crisis อันดับ 1!
 - [ ] **BUN / Cr + Serum Calcium** — คัดกรอง Prerenal AKI และ Mild Hypercalcemia
 - [ ] **CBC + Differential** — มักพบ Mild normocytic anemia, **Eosinophilia** และ Lymphocytosis
-- [ ] **Infection / Precipitant Workup** — CXR, UA, Hemoculture (การติดเชื้อคือตัวกระตุ้น Adrenal Crisis อันดับ 1!)
-- [ ] **8:00 AM Cortisol (± ACTH Stimulation Test)** — ตรวจยืนยันเมื่อพ้นภาวะวิกฤต (เว้น Hydrocortisone มื้อเช้าก่อนเจาะเลือด!)
 
 ## Treatment & Practical Order Set
 
-### 1. Acute Adrenal Crisis Order Set (Adult)
-| ลำดับ | รายการยา | ขนาดยา (Adult) | หมายเหตุ |
-|---|---|---|---|
-| **1 (STAT!)** | **Hydrocortisone IV** | **100 mg IV bolus** ทันที → **50 mg IV q6h** (หรือ 200 mg/24h IV infusion) นาน 24–48 ชม. | Hydrocortisone ขนาดสูง (>50 mg/day) มีฤทธิ์ Mineralocorticoid ในตัวเพียงพอ **ไม่ต้องให้ Fludrocortisone ช่วง Crisis!** |
-| **2** | **IV Fluid Resuscitation** | **0.9% NaCl** (หรือ **5%D/NSS** หากน้ำตาลต่ำ) **1,000 mL ใน 1 ชม. แรก** → 2–4 ลิตรใน 24 ชม. ตามสถานะหัวใจ/ไต | **เฝ้าระวัง Na⁺ ขึ้นเร็วเกิน 8 mEq/L/24h** เมื่อเริ่ม Hydrocortisone ในผู้ป่วยที่มี Hyponatremia รุนแรงร่วมด้วย! |
-| **3 (Step Down — Glucocorticoid)** | **Oral Hydrocortisone** หรือ **Prednisolone** | **Hydrocortisone 15–25 mg/day** (10–15 mg เช้า + 5–10 mg บ่าย) หรือ **Prednisolone 3–5 mg เช้า** | ค่อยๆ ลดขนาดลงภายใน 2–3 วันหลังคุมตัวกระตุ้นและพ้นช็อก |
-| **4 (Step Down — Mineralocorticoid)** | **Fludrocortisone** *(เฉพาะ **Primary AI** เท่านั้น!)* | **0.05–0.1 mg PO OD** | เริ่มเมื่อลด Hydrocortisone ลง `< 50 mg/day`; **ไม่ต้องให้ใน Secondary/Steroid-induced AI!** |
+### ลำดับความสำคัญในการรักษา (Priority Order)
+1. **Step 1 (STAT ภายในไม่กี่นาที)**: เจาะ Random Cortisol/ACTH + เช็ก DTX → ฉีด **Hydrocortisone 100 mg IV bolus ทันที** (ห้ามรอผลแล็บ!) + แก้ Hypoglycemia ด้วย 50% Glucose หาก `< 70 mg/dL`
+2. **Step 2 (ชั่วโมงแรก — Resuscitation & Precipitant)**: โหลดสารน้ำ **0.9% NaCl 1,000 mL IV** (หรือ **5%D/NSS** หากน้ำตาลต่ำ) + ให้ยาปฏิชีวนะ/รักษาตัวกระตุ้น (Sepsis) + ต่อ **Hydrocortisone 50 mg IV q6h**
+3. **Step 3 (24–72 ชม. — Step-Down & Prevention)**: เมื่อพ้นช็อกและคุมต้นเหตุได้ ค่อยๆ ลดเป็น Oral Glucocorticoid + เพิ่ม **Fludrocortisone เฉพาะ Primary AI** + สอน **Sick-Day Rules** และออก Steroid Alert Card ก่อนกลับบ้าน
+
+### 1. Acute Adrenal Crisis & Maintenance Order Set (Adult — 1 แถว = 1 รายการ)
+| ยา / สารน้ำ | ระดับคำแนะนำ (Line of Therapy) | ขนาดยาและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังสำคัญ |
+|---|---|---|---|---|
+| **Hydrocortisone IV** | **1st-Line (STAT Crisis)** | **100 mg IV bolus** ทันที → **50 mg IV q6h** (หรือ 200 mg/24h infusion) × 24–48 ชม. | ผู้ป่วย Adrenal Crisis ทุกราย (Shock, ซึม, อาเจียน, ตั้งครรภ์, หลังผ่าตัด) | ขนาด >50 mg/day มีฤทธิ์ Mineralocorticoid พอ **ไม่ต้องให้ Fludrocortisone ช่วง Crisis!** |
+| **Dexamethasone IV** | **Alternative (เฉพาะกรณีจำเป็น)** | **4 mg IV bolus** q24h (หรือ q12h) | กรณีไม่มี Hydrocortisone หรือ **ผู้ป่วยไม่ช็อกที่ยังไม่รู้วินิจฉัยและจำเป็นต้องทำ Cosyntropin test ทันที** | ไม่มีฤทธิ์ Mineralocorticoid — ในช็อกวิกฤตให้ใช้ **Hydrocortisone** เป็นหลักเสมอ |
+| **0.9% NaCl (NSS)** | **1st-Line (Resuscitation)** | **1,000 mL IV** ใน 1 ชม. แรก → 2–4 ลิตรใน 24 ชม. | Adrenal Crisis ที่มีความดันตก/ขาดน้ำ และ DTX ปกติ | ลดอัตราเร็วใน **HFrEF / CKD / ผู้สูงอายุ**; ระวัง **Na⁺ ขึ้นเกิน 8 mEq/L/24h** ใน Severe Hyponatremia! |
+| **5%D/NSS (ร่วมกับ 50% Glucose)** | **1st-Line (เมื่อ Hypoglycemia)** | **50% Glucose 50 mL IV** หาก DTX < 70 → ตามด้วย **5%D/NSS** | ผู้ป่วย Adrenal Crisis ที่มีภาวะน้ำตาลต่ำร่วมด้วย | ติดตาม DTX q1–2h จนคงที่ |
+| **Oral Hydrocortisone** | **1st-Line (Maintenance Step-Down)** | **15–25 mg/day** (แบ่ง 10–15 mg เช้า + 5–10 mg บ่าย) | ผู้ป่วย AI ทั่วไปหลังพ้น Crisis, **หญิงตั้งครรภ์** (ปลอดภัยไม่ผ่านรกมาก) และกลุ่มกำลัง Taper | ออกฤทธิ์ใกล้เคียงธรรมชาติ (Physiologic) แต่ต้องกินวันละ 2–3 มื้อ |
+| **Oral Prednisolone** | **Alternative / 2nd-Line (Maintenance)** | **3–5 mg PO OD** ตอนเช้า | ผู้ป่วยที่ลืมกินยาหลายมื้อ, บริบท รพ.ไทยที่สะดวกกว่า หรือกลุ่ม Glucocorticoid-Induced AI ที่กำลังค่อยๆ Taper | ห้ามเกิน 5 mg/day ในระยะยาวเพื่อลดพิษ Cushingoid |
+| **Fludrocortisone** | **1st-Line (เฉพาะ Primary AI)** | **0.05–0.1 mg PO OD** | **เฉพาะ Primary AI (Addison's)** เมื่อลด Hydrocortisone ลง `< 50 mg/day` | **ห้าม/ไม่ต้องให้ใน Secondary หรือ Steroid-Induced AI!** ติดตาม BP, K⁺ และ Plasma Renin |
 
 ### 2. Sick-Day Rules (กฎชีวิตที่ต้องสอนผู้ป่วยทุกรายก่อนจำหน่าย!)
 - **ป่วยเล็กน้อย / มีไข้ > 38°C / เป็นหวัด**: **เพิ่มขนาด Oral Steroid เป็น 2–3 เท่า** ("Double/Triple dose") นาน 2–3 วันจนหายป่วย
@@ -99,7 +120,7 @@ sources:
 ## Disposition & Follow-up
 
 - **ICU**: Adrenal Crisis ที่มี Refractory shock หรือซึม/ชักจาก Hypoglycemia/Hyponatremia
-- **Endocrine OPD Follow-up**: สำหรับ **Glucocorticoid-Induced AI (ESE 2024)** เมื่อโรคหลักหายและลด Prednisolone ลงถึงขนาด physiological (**5 mg/day** หรือ Hydrocortisone 15–20 mg/day) ให้ค่อยๆ **Taper ช้าๆ** เป็นเวลาหลายสัปดาห์–เดือน และประเมินการฟื้นตัวของ HPA axis ด้วย **8:00 AM Cortisol** (หาก > 10–15 mcg/dL แปลว่าต่อมหมวกไตเริ่มฟื้นตัว สามารถหยุดยาได้!)
+- **Endocrine OPD Follow-up**: สำหรับ **Glucocorticoid-Induced AI (ESE 2024)** เมื่อโรคหลักหายและลด Prednisolone ลงถึงขนาด physiological (**5 mg/day** หรือ Hydrocortisone 15–20 mg/day) ให้ค่อยๆ **Taper ช้าๆ** เป็นเวลาหลายสัปดาห์–เดือน และประเมินการฟื้นตัวของ HPA axis ด้วย **8:00 AM Cortisol** (หาก `> 10–15 mcg/dL` แปลว่าต่อมหมวกไตเริ่มฟื้นตัว สามารถหยุดยาได้!)
 
 ## What's New & Changelog
 

@@ -11,7 +11,7 @@ guidelineOrg: "ACG (American College of Gastroenterology)"
 guidelineYear: 2024
 thaiCpg: "GAT (Gastroenterological Association of Thailand) Pancreatitis Recommendations"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-08"
+lastReviewed: "2026-12-10"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl", "corrected-ca"]
@@ -59,49 +59,58 @@ sources:
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### 1. Revised Atlanta Criteria (ต้องครบอย่างน้อย **2 ใน 3 ข้อ**)
-1. **ปวดท้องลักษณะจำเพาะ**: ปวดเฉียบพลันรุนแรงบริเวณลิ้นปี่ (Epigastrium) มักร้าวทะลุหลัง
-2. **Serum Lipase** (หรือ Amylase) **≥ 3 เท่าของค่าปกติสูงสุด (ULN)** *(เลือก **Lipase** เสมอ เพราะไวกว่า จำเพาะกว่า และอยู่นานกว่า Amylase — ไม่ต้องส่งคู่กัน!)*
-3. **Imaging (CT / MRI / US)** พบลักษณะตับอ่อนอักเสบเฉียบพลัน
+### 1. Revised Atlanta Criteria (ต้องครบอย่างน้อย **2 ใน 3 ข้อ**) & เกณฑ์ประเมินความรุนแรง
+| ระบบเกณฑ์ / พารามิเตอร์ | เกณฑ์ตัวเลข / Cutoffs สำคัญ | ความหมายทางคลินิก |
+|---|---|---|
+| **Revised Atlanta (≥ 2/3 ข้อ)** | 1) ปวดลิ้นปี่ร้าวทะลุหลัง • 2) **Serum Lipase ≥ 3× ULN** • 3) Imaging พบตับอ่อนอักเสบ | เลือก **Lipase** เสมอ (ไวและจำเพาะกว่า Amylase — ไม่ต้องส่งคู่กัน!) |
+| **BISAP Score (0–5 ใน 24 ชม. แรก)** | **B**UN > 25 (+1) • **I**mpaired mental status (+1) • **S**IRS ≥ 2 (+1) • **A**ge > 60 (+1) • **P**leural effusion (+1) | **BISAP ≥ 3** = เสี่ยงเสียชีวิตสูง (5–20%) — พิจารณาใกล้ชิด/ICU |
+| **Severe Acute Pancreatitis** | **Persistent Organ Failure > 48 ชม.** (PaO₂/FiO₂ ≤ 300, SBP < 90, หรือ SCr ≥ 1.9) | อัตราตาย 20–30% — ต้องดูแลใน ICU |
+| **Gallstone Etiology Cutoff** | **ALT > 150 U/L** (PPV > 85%!) + US Abdomen พบ Gallstones / CBD dilation | พบบ่อยสุด (~40%) — วางแผน Cholecystectomy ใน Admission เดียวกัน |
+| **Hypertriglyceridemia Cutoff** | **Serum Triglycerides > 1,000 mg/dL** (ตรวจวันแรกรับก่อน NPO ลดค่า!) | พิจารณา Regular Insulin IV drip ลด TG สู่ < 500 mg/dL |
 
-### 2. ค้นหาสาเหตุทุกราย ("I GET SMASHED" — พบบ่อยสุด 3 อันดับในไทย)
-1. **Gallstones** (~40%): สงสัยมากหาก **ALT > 150 U/L** (PPV > 85%!) → ส่ง **US Abdomen** ทุกราย!
-2. **Alcohol** (~30%): ประวัติดื่มสุราหนักต่อเนื่อง
-3. **Hypertriglyceridemia**: **Serum TG > 1,000 mg/dL** (ตรวจตั้งแต่วันแรกก่อนค่า TG จะลดลงจากการงดอาหาร!)
-4. อื่นๆ: **Drugs** (Valproate, Azathioprine, Furosemide, Thiazide, GLP-1/DPP-4i), **Post-ERCP**, **Hypercalcemia**, **Tumor** (ผู้ป่วยอายุ > 40 ปีที่หาสาเหตุไม่พบ!)
-
-### 3. ประเมินความรุนแรงด้วย **BISAP Score** (ใน 24 ชม. แรก — ≥ 3 = เสี่ยงตายสูง!)
-- **B**UN > 25 mg/dL (+1) • **I**mpaired mental status (+1) • **S**IRS ≥ 2 ข้อ (+1) • **A**ge > 60 (+1) • **P**leural effusion on CXR (+1)
+### 2. ค้นหาสาเหตุทุกราย ("I GET SMASHED")
+- **พบบ่อยสุด 3 อันดับในไทย**: 1) **Gallstones** (~40%) • 2) **Alcohol** (~30%) • 3) **Hypertriglyceridemia** (TG > 1,000 mg/dL)
+- **สาเหตุอื่น**: Drugs (Valproate, Azathioprine, Furosemide, Thiazide, GLP-1/DPP-4i), Post-ERCP, Hypercalcemia, Tumor (ผู้ป่วยอายุ > 40 ปีที่หาสาเหตุไม่พบ!)
 
 ## Lab & Imaging Workup
 
-- [ ] **Serum Lipase** — วินิจฉัยเมื่อ ≥ 3× ULN *(ไม่จำเป็นต้องเจาะ Lipase ซ้ำทุกวันเพื่อตามอาการ เพราะระดับ Lipase ไม่สัมพันธ์กับความรุนแรงหรือการหาย!)*
-- [ ] **CBC (Hct) + BUN/Cr + Electrolytes** — **BUN และ Hct** เป็นตัวชี้วัดหลักในการประเมิน Fluid resuscitation (เป้าหมาย: **BUN ลดลง** และ Hct คงที่ใน 24 ชม.!)
-- [ ] **LFT (AST, ALT, ALP, Total/Direct Bilirubin)** — คัดกรอง Gallstone pancreatitis (`ALT > 150`) และ Biliary obstruction / Cholangitis
-- [ ] **Serum Triglycerides + Serum Calcium & Albumin** — คัดกรอง Hypertriglyceridemia (> 1,000) และ Hypercalcemia **ตั้งแต่วันแรกรับ!**
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **Serum Lipase** — วินิจฉัยเมื่อ **`≥ 3× ULN`** *(ไม่ต้องเจาะซ้ำทุกวันเพราะไม่สัมพันธ์กับความรุนแรงหรือการหาย!)*
+- [ ] **CBC (Hct) + BUN/Cr + Electrolytes** — **BUN (> 25 = BISAP) และ Hct** ใช้ติดตาม Fluid resuscitation (เป้าหมาย: **BUN ลดลงใน 24 ชม.**)
+- [ ] **12-Lead ECG + Upright CXR** — คัดกรอง Pleural effusion (BISAP) และแยก **Inferior STEMI / Perforated Peptic Ulcer (PPU)**
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
+- [ ] **LFT (AST, ALT, ALP, Total/Direct Bilirubin)** — คัดกรอง Gallstone pancreatitis (`ALT > 150 U/L`) และ Biliary obstruction / Acute Cholangitis
 - [ ] **Ultrasound Abdomen (ภายใน 24 ชม. ทุกราย!)** — ค้นหา Gallstones และ Common bile duct (CBD) dilation
-- [ ] **CT Abdomen with IV Contrast — ห้ามทำตั้งแต่วันแรกในเคสที่วินิจฉัยชัดแล้ว!** — ทำเฉพาะเมื่อ **ไม่ดีขึ้นหลัง 48–72 ชม.** เพื่อดู **Pancreatic Necrosis** (เพราะช่วง < 48 ชม. ยังมองไม่เห็น Necrosis ชัด!)
+- [ ] **CT Abdomen with IV Contrast (ห้ามทำวันแรกในเคสที่วินิจฉัยชัด!)** — ทำเฉพาะเมื่อ **ไม่ดีขึ้นหลัง 48–72 ชม.** เพื่อประเมิน **Pancreatic Necrosis**
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **Serum Triglycerides + Serum Calcium & Albumin (Corrected Ca)** — คัดกรอง Hypertriglyceridemia (`TG > 1,000 mg/dL`) และ Hypercalcemia **ตั้งแต่วันแรกรับ**
 
 ## Treatment & Practical Order Set
 
-### 1. Moderately Aggressive Fluid Resuscitation (2024 ACG / WATERFALL Standard)
-| ขั้นตอน | สูตรสารน้ำแนะนำ (**Lactated Ringer's / Acetar** เหนือกว่า 0.9% NaCl!) | ข้อควรระวัง |
-|---|---|---|
-| **กรณีขาดน้ำ (Hypovolemic)** | **LRS 10 mL/kg IV bolus** (ใน 1–2 ชม.) → ต่อด้วย **1.5 mL/kg/hr** *(เช่น นน. 60 kg ≈ 90–100 mL/hr)* | **LRS ลด SIRS และ Hyperchloremic acidosis ได้ดีกว่า NSS!** *(ระวัง LRS เฉพาะใน Hypercalcemia)* |
-| **กรณีไม่ขาดน้ำ (Normovolemic)** | **ไม่ต้อง bolus!** เริ่ม **LRS 1.5 mL/kg/hr** ได้เลย | — |
-| **การประเมินซ้ำ (ทุก 6–12 ชม. ใน 24–48 ชม. แรก)** | ดู **BUN, Hct, UOP (เป้า ≥ 0.5 mL/kg/hr), HR, ฟังปอด** → **ลด/หยุด IV fluid ทันที** หากมีสัญญาณ Fluid overload หรือผู้ป่วยเริ่มกินได้! | ห้ามให้สารน้ำเร็วเกิน 48 ชม. แรก! |
+### ลำดับความสำคัญในการรักษา (Priority Order)
+1. **Step 1 (Moderately Aggressive Fluid — WATERFALL / ACG 2024)**: เริ่ม **Lactated Ringer's (LRS/Acetar) 1.5 mL/kg/hr** (+ Bolus **10 mL/kg** เฉพาะเมื่อขาดน้ำ!) พร้อมประเมิน V/S, ฟังปอด, UOP (≥ 0.5 mL/kg/hr), BUN/Hct ทุก 6–12 ชม. เพื่อป้องกัน Fluid overload
+2. **Step 2 (Pain Control & Early Nutrition)**: คุมปวดด้วย **IV Opioids** + **Paracetamol** และเริ่ม **Low-fat solid oral diet ภายใน 24–48 ชม.** ทันทีที่ปวดทุเลาและไม่อาเจียน (เลิก NPO ยาว!)
+3. **Step 3 (Targeted Etiology & Complication Control)**: **ห้ามให้ Prophylactic Antibiotics** ใน Sterile necrosis — ให้ Meropenem เฉพาะ Infected necrosis/Cholangitis, ทำ **Urgent ERCP ≤ 24 ชม.** เฉพาะเมื่อมี Cholangitis และทำ Same-admission Cholecystectomy ใน Mild Gallstone Pancreatitis
 
-### 2. Pain Control, Nutrition, Antibiotics & Procedures (ACG 2024)
-| ด้านการดูแล | คำแนะนำตาม 2024 ACG Guideline | สิ่งที่ห้ามทำ (Pitfalls) |
-|---|---|---|
-| **Pain Control** | **IV Opioids** (**Fentanyl** / **Morphine** — ใช้ได้ปลอดภัย! ไม่ต้องกลัวเรื่อง Sphincter of Oddi spasm ในทางคลินิก) คู่กับ **Paracetamol** *(เลี่ยง NSAIDs หากมี AKI)* | อย่าปล่อยให้ผู้ป่วยปวดท้องรุนแรง เพราะความปวดกระตุ้น sympathetic & tachycardia |
-| **Nutrition (Mild — กินได้)** | **Low-fat solid oral diet ภายใน 24–48 ชม.** เมื่อปวดลดลงและไม่อาเจียน (ไม่ต้องรอ Lipase ลงหรือเริ่มจากน้ำใส) | **เลิกสั่ง NPO ยาว 5–7 วัน!** การกินเร็วช่วยลด Bacterial translocation และ Infected necrosis |
-| **Nutrition (กินไม่ได้ > 3–5 วัน)** | **Enteral Nutrition (NG / NJ tube)** เหนือกว่า TPN | เลี่ยง TPN ยกเว้นมีข้อห้ามทางลำไส้ (Ileus รุนแรง / Bowel ischemia) |
-| **Antibiotics (Sterile Necrosis)** | **ห้ามให้ Prophylactic Antibiotics!** แม้มี Sterile Necrosis หรือไข้จาก SIRS | การให้ยาปฏิชีวนะพร่ำเพรื่อเพิ่มความเสี่ยงเชื้อราและเชื้อดื้อยา |
-| **Antibiotics (Infected Necrosis / Cholangitis)** | ให้ **Meropenem** (แทรกซึมเนื้อตับอ่อนดี) เมื่อมีฟองแก๊สใน CT, อาการทรุดลงหลังวันที่ 7–10 หรือมี Cholangitis ร่วม | เจาะ Hemoculture ก่อนเริ่มยาเสมอ |
-| **ERCP (ภายใน 24 ชม.)** | ทำเฉพาะเมื่อมี **Acute Cholangitis** หรือ **Persistent CBD obstruction** เท่านั้น | ไม่ต้องทำ Urgent ERCP ใน Gallstone pancreatitis ที่ไม่มี Cholangitis |
-| **Cholecystectomy** | ใน Mild Gallstone Pancreatitis ควรทำ **Laparoscopic Cholecystectomy ใน Admission เดียวกัน** | ลดอัตราการกลับมาเป็นตับอ่อนอักเสบซ้ำอย่างมีนัยสำคัญ |
-| **Hypertriglyceridemia-Induced (TG > 1,000)** | **Regular Insulin IV drip** (`0.1–0.3 unit/kg/hr` + Dextrose กันน้ำตาลตก) เพื่อกระตุ้น LPL ลด TG สู่ **< 500 mg/dL** (หรือ Plasmapheresis หากวิกฤตมาก) | อย่าลืมให้ Fibrate / คุมเบาหวานระยะยาวหลังหาย |
+### 1. สารน้ำและการคุมอาการ (2024 ACG / WATERFALL Standard — 1 แถว = 1 รายการ)
+| ยา / สารน้ำ | Line of Therapy | ขนาดยา / อัตราการให้ | วิธีให้ / การติดตาม | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
+|---|---|---|---|---|
+| Lactated Ringer's (LRS / Acetar) | 1st-Line (Fluid Resuscitation) | 1.5 mL/kg/hr (+ 10 mL/kg bolus เฉพาะขาดน้ำ) | ประเมินซ้ำทุก 6–12 ชม. และลด/หยุดทันทีเมื่อพ้น 48 ชม. หรือมี overload | ผู้ป่วยทุกราย (ลด SIRS & Acidosis เหนือ NSS; ลด rate ใน HF/CKD/สูงอายุ) |
+| 0.9% NaCl (NSS) | Alternative (หาก LRS มีข้อห้าม) | 1.5 mL/kg/hr (+ 10 mL/kg bolus เฉพาะขาดน้ำ) | เฝ้าระวัง Hyperchloremic metabolic acidosis | **Hypercalcemia-induced Pancreatitis** (เพราะ LRS มีแคลเซียมผสมอยู่!) |
+| Fentanyl หรือ Morphine (IV) | 1st-Line (Pain Control) | Fentanyl 25–50 mcg IV หรือ Morphine 2–4 mg IV | PRN q2–4h (ปลอดภัย ไม่ต้องกลัว Sphincter of Oddi spasm!) | ผู้ป่วยปวดท้องรุนแรง (**เลือก Fentanyl ใน CKD/CrCl < 30** เพราะ Morphine สะสมเมแทบอไลต์!) |
+| Paracetamol + Ondansetron | Adjunctive (Pain & Nausea) | Paracetamol 500–1,000 mg q6h + Ondansetron 4–8 mg IV | ลดความต้องการ Opioid และคุมอาเจียน | ผู้ป่วยทั่วไป (**เลี่ยง NSAIDs หากมี AKI**; ลดขนาด Paracetamol ในตับแข็ง/แอลกอฮอล์) |
+
+### 2. โภชนาการ ยาปฏิชีวนะ และหัตถการจำเพาะ (1 แถว = 1 รายการ)
+| รายการดูแล / ยา | Line of Therapy | แนวทาง / ขนาดยา (ACG 2024) | ข้อห้าม / ข้อควรระวัง | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
+|---|---|---|---|---|
+| Early Low-Fat Solid Oral Diet | 1st-Line (Nutrition) | เริ่มภายใน **24–48 ชม.** เมื่อปวดลดลงและไม่อาเจียน | ไม่ต้องรอ Lipase ลง และไม่ต้องเริ่มจาก Clear liquid ช้าๆ | Mild–Moderate Pancreatitis ที่รับประทานได้ |
+| Enteral Nutrition (NG / NJ Tube) | 2nd-Line (Nutrition) | เริ่มเมื่อกินไม่ได้ **> 3–5 วัน** | เหนือกว่า TPN (ลด Bacterial translocation & Infected necrosis) | Severe Pancreatitis ที่กินไม่ได้ (ใช้ TPN เฉพาะเมื่อมี Ileus รุนแรง/Bowel ischemia) |
+| Meropenem | 1st-Line (เฉพาะ Infected Necrosis / Cholangitis) | 1 g IV q8h (ปรับตาม CrCl) | **ห้ามให้ Prophylactic Antibiotics ใน Sterile Necrosis!** | เฉพาะเมื่อ CT พบฟองแก๊ส, อาการทรุดหลังวัน 7–10 หรือมี **Acute Cholangitis** (เจาะ H/C ก่อนเริ่ม!) |
+| Urgent ERCP (≤ 24 ชม.) | 1st-Line (Biliary Decompression) | ทำภายใน ≤ 24 ชม. คู่กับ IV Antibiotics | ไม่ทำใน Gallstone Pancreatitis ที่ไม่มี Cholangitis | **Gallstone Pancreatitis + Acute Cholangitis** หรือ Persistent CBD obstruction |
+| Laparoscopic Cholecystectomy | 1st-Line (Secondary Prevention) | ทำใน **Admission เดียวกัน** | ลดการกลับเป็นซ้ำชัดเจน | Mild Gallstone Pancreatitis (ใน Severe/Necrotizing รอให้อักเสบยุบ ~6 สัปดาห์) |
+| Regular Insulin IV Drip | 1st-Line (Hypertriglyceridemia) | 0.1–0.3 unit/kg/hr + Dextrose IV กันน้ำตาลตก | เป้าลด TG **< 500 mg/dL** + เช็ก DTX/K⁺ ถี่ๆ | **Hypertriglyceridemia-Induced Pancreatitis (`TG > 1,000 mg/dL`)** (หรือ Plasmapheresis หากวิกฤตมาก) |
 
 ## Disposition & Follow-up
 

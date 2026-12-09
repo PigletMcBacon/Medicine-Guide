@@ -1,11 +1,43 @@
 import { useMemo } from 'react';
 import { marked } from 'marked';
 import DOMPurify from 'dompurify';
+import { MermaidDiagram } from './MermaidDiagram';
 
 marked.setOptions({
   gfm: true,
   breaks: false,
 });
+
+interface ContentSegment {
+  type: 'markdown' | 'mermaid';
+  content: string;
+}
+
+function splitMermaidSegments(markdown: string): ContentSegment[] {
+  const segments: ContentSegment[] = [];
+  const regex = /```mermaid\s*\r?\n([\s\S]*?)```/gi;
+  let lastIndex = 0;
+  let match: RegExpExecArray | null;
+
+  while ((match = regex.exec(markdown)) !== null) {
+    if (match.index > lastIndex) {
+      const before = markdown.slice(lastIndex, match.index).trim();
+      if (before) segments.push({ type: 'markdown', content: before });
+    }
+    const diagramCode = match[1].trim();
+    if (diagramCode) {
+      segments.push({ type: 'mermaid', content: diagramCode });
+    }
+    lastIndex = match.index + match[0].length;
+  }
+
+  if (lastIndex < markdown.length) {
+    const rest = markdown.slice(lastIndex).trim();
+    if (rest) segments.push({ type: 'markdown', content: rest });
+  }
+
+  return segments;
+}
 
 function enhanceTablesWithLabels(rawHtml: string): string {
   if (typeof DOMParser === 'undefined') {
@@ -41,12 +73,12 @@ function enhanceTablesWithLabels(rawHtml: string): string {
   return doc.body.innerHTML;
 }
 
-export function MarkdownRenderer({
+function MarkdownProseChunk({
   markdown,
-  variant = 'default',
+  variant,
 }: {
   markdown: string;
-  variant?: 'default' | 'danger';
+  variant: 'default' | 'danger';
 }) {
   const html = useMemo(() => {
     if (!markdown.trim()) return '';
@@ -64,5 +96,29 @@ export function MarkdownRenderer({
       className={`clinical-prose ${variant === 'danger' ? 'clinical-prose-danger' : ''}`}
       dangerouslySetInnerHTML={{ __html: html }}
     />
+  );
+}
+
+export function MarkdownRenderer({
+  markdown,
+  variant = 'default',
+}: {
+  markdown: string;
+  variant?: 'default' | 'danger';
+}) {
+  const segments = useMemo(() => splitMermaidSegments(markdown), [markdown]);
+
+  if (segments.length === 0) return null;
+
+  return (
+    <div className="space-y-3">
+      {segments.map((seg, idx) =>
+        seg.type === 'mermaid' ? (
+          <MermaidDiagram key={`mmd-${idx}`} code={seg.content} />
+        ) : (
+          <MarkdownProseChunk key={`md-${idx}`} markdown={seg.content} variant={variant} />
+        ),
+      )}
+    </div>
   );
 }

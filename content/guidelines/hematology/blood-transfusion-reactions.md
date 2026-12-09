@@ -11,7 +11,7 @@ guidelineOrg: "AABB (2023/2025) & Thai Red Cross National Blood Centre"
 guidelineYear: 2025
 thaiCpg: "แนวทางการใช้โลหิตและส่วนประกอบโลหิต (ศูนย์บริการโลหิตแห่งชาติ สภากาชาดไทย)"
 thaiCpgYear: 2023
-lastReviewed: "2026-12-08"
+lastReviewed: "2026-12-10"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: []
@@ -66,37 +66,75 @@ sources:
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### ตารางแยก 6 ภาวะ Transfusion Reaction ที่ Intern ต้องแยกให้ขาดใน 2 นาที!
-| ภาวะ | อาการเด่น & เวลาที่เกิด | จุดแยกสำคัญ | การจัดการฉุกเฉิน |
+### ตารางแยก 6 ภาวะ Transfusion Reaction และเกณฑ์วินิจฉัย (AABB / Hemovigilance)
+| ภาวะ | อาการเด่น & ช่วงเวลา | เกณฑ์ / จุดตรวจแยกสำคัญ | ความเสี่ยงและคำสั่งสำคัญ |
 |---|---|---|---|
-| **1. Acute Hemolytic (AHTR — ABO ผิดหมู่!)** *(อันตรายถึงชีวิต!)* | เกิดใน **ไม่กี่นาที–1 ชม.**: ไข้สูงหนาวสั่น, **ปวดหลัง/บั้นเอว**, แน่นหน้าอก, **ช็อก, ปัสสาวะสีแดงดำ (Hemoglobinuria)**, เลือดออกง่าย (DIC) | **Clerical error**, **DAT (+)**, Plasma สีแดง, LDH/Indirect Bili พุ่ง | **ห้ามให้เลือดถุงนี้ต่อเด็ดขาด!** อัด **0.9% NaCl** คง UOP ≥ 100 mL/hr ป้องกัน AKI + รักษา Shock/DIC |
-| **2. Bacterial Contamination (Sepsis)** *(พบบ่อยสุดใน Platelet!)* | ไข้พุ่งสูง > 2°C, หนาวสั่นรุนแรง (Rigors), **Septic shock** อย่างรวดเร็ว | เกล็ดเลือดเก็บที่อุณหภูมิห้องจึงโตเชื้อแบคทีเรียได้ง่าย! | **Hemoculture ผู้ป่วย + ส่งถุงเลือดเพาะเชื้อ** + ให้ **Broad-spectrum IV ATB** ทันที! |
-| **3. TACO (Fluid Overload)** *(พบบ่อยสุดที่ทำให้ตาย!)* | หอบเหนื่อย SpO₂ ตก ภายใน 6–12 ชม. + **BP สูง, JVP โป่ง, ขาบวม**, ประวัติผู้สูงอายุ/HF/CKD | **BNP สูงมาก**, CXR: Cardiomegaly + Pulmonary edema, ตอบสนองดีต่อ Diuretic | นั่งห้อยขา + O₂/NIV + **IV Furosemide 20–40 mg** (ให้เลือดครั้งต่อไปช้าลง 3–4 ชม./ถุง!) |
-| **4. TRALI (Acute Lung Injury)** | หอบเหนื่อยรุนแรง SpO₂ ตก **ภายใน ≤ 6 ชม.** + **BP มักปกติหรือต่ำ (Hypotension)**, ไม่มี JVP โป่ง, อาจมีไข้ | **CXR: Bilateral white-out (Non-cardiogenic pulmonary edema)**, BNP ไม่สูง, **ไม่ดีขึ้นด้วย Diuretic!** | O₂ / **Intubation + Lung-protective ventilation** + Supportive (**ห้ามให้ Diuretic ในคนช็อก!**) + แจ้งธนาคารเลือดกันผู้บริจาค! |
-| **5. Anaphylaxis** | เกิดในไม่กี่นาที: ผื่นลมพิษ, ปากบวม, **Wheezing/Stridor, Hypotension** (มักเกิดใน IgA deficiency) | มีอาการทางเดินหายใจหรือความดันตก | **Adrenaline 1:1,000 (0.3–0.5 mg) IM ทันที!** + NSS + O₂ (ครั้งต่อไปใช้ Washed RBC!) |
-| **6a. FNHTR (Febrile Non-Hemolytic)** | ไข้ขึ้น ≥ 1°C หรือหนาวสั่นเล็กน้อย V/S ปกติ ไม่มี hemolysis | แยก AHTR และ Sepsis ออกแล้ว (DAT ลบ) | หยุดเลือดถุงนี้ + Paracetamol (ครั้งหน้าสั่ง **Leukoreduced / LPRC**) |
-| **6b. Mild Allergic (Urticaria เฉพาะผิวหนัง)** | ผื่นลมพิษ/คันเท่านั้น ไม่มีไข้ ไม่มีหอบ BP ปกติ | ไม่มีอาการทางเดินหายใจหรือความดันตก | พักเลือด + **CPM 10 mg IV / Cetirizine PO** → หากผื่นยุบใน 30 นาที **เปิดให้เลือดถุงเดิมต่อได้!** *(ชนิดเดียวที่ให้ต่อได้!)* |
+| **1. Acute Hemolytic (AHTR — ABO ผิดหมู่!)** | เกิดใน **ไม่กี่นาที–1 ชม.**: ไข้สูงหนาวสั่น, ปวดหลัง/บั้นเอว, **ช็อก, ปัสสาวะสีแดงดำ (Hemoglobinuria)**, DIC | **Clerical error**, **DAT (+)**, Free Hb/Plasma สีแดง, LDH/Indirect Bili พุ่ง, Haptoglobin ต่ำ | **ห้ามให้เลือดถุงนี้ต่อเด็ดขาด!** อัด NSS คง UOP ≥ 100 mL/hr |
+| **2. Bacterial Contamination (Sepsis)** | เกิดเร็ว (พบบ่อยสุดใน **Platelet**): **ไข้พุ่ง ≥ 2°C (> 39°C)**, หนาวสั่นรุนแรง (Rigors), **Septic shock** | เกล็ดเลือดเก็บอุณหภูมิห้องโตแบคทีเรียได้ง่าย; Hemoculture + Culture ถุงเลือดบวก | ห้ามให้ต่อ! สตาร์ท Broad-spectrum IV ATB ทันที |
+| **3. TACO (Fluid Overload)** | หอบเหนื่อย SpO₂ ตก **ภายใน ≤ 6–12 ชม.** + **BP สูง, JVP โป่ง, ขาบวม** | **BNP / NT-proBNP สูงมาก**, CXR: Cardiomegaly + Pulmonary edema, ตอบสนองดีต่อ Diuretic | สาเหตุการตายอันดับ 1 จากการให้เลือด! |
+| **4. TRALI (Acute Lung Injury)** | หอบเหนื่อยรุนแรง **ภายใน ≤ 6 ชม.** + **PaO₂/FiO₂ ≤ 300 หรือ SpO₂ < 90%**, **BP ปกติหรือต่ำ**, ไม่มี JVP โป่ง | CXR: **Bilateral white-out (Non-cardiogenic)**, BNP ไม่สูง, **ไม่ดีขึ้นด้วย Diuretic** | **ห้ามให้ Diuretic ในคนช็อก!** แจ้งธนาคารเลือดกันผู้บริจาค |
+| **5. Anaphylaxis** | เกิดใน **ไม่กี่นาที**: ลมพิษ, ปาก/ลิ้นบวม, **Wheezing / Stridor / Hypotension** | อาการทางเดินหายใจหรือความดันตก (มักพบใน IgA deficiency) | ฉีด **Adrenaline 1:1,000 IM ทันที!** ครั้งหน้าใช้ Washed RBC |
+| **6a. FNHTR (Febrile Non-Hemolytic)** | **ไข้ขึ้น ≥ 1°C (และ ≥ 38°C)** หรือหนาวสั่นเล็กน้อย V/S ปกติ | ตัด AHTR และ Sepsis ออกแล้ว (**DAT ลบ**, ไม่มี Hemolysis) | หยุดถุงนี้ + Paracetamol; ครั้งหน้าใช้ **LPRC** |
+| **6b. Mild Allergic (Urticaria เฉพาะผิวหนัง)** | ผื่นลมพิษ/คันผิวหนัง **อย่างเดียว** (ไม่มีไข้ ไม่หอบ BP ปกติ) | ไม่มีอาการทางเดินหายใจและไม่มีความดันตก | **ชนิดเดียวที่พักเลือด + ยาแก้แพ้ แล้วเปิดให้ถุงเดิมต่อได้ถ้าผื่นยุบใน 30 นาที!** |
+
+### แผนภูมิแยกภาวะ Acute Transfusion Reactions ข้างเตียง
+```mermaid
+flowchart TD
+    A["เกิดอาการขณะหรือหลังให้เลือด: STOP ทันที + เปลี่ยนสาย NSS + Clerical Check"] --> B{"ผื่นลมพิษอย่างเดียว ไม่มีไข้ ไม่หอบ BP ปกติ?"}
+    B -->|"ใช่ / Yes"| C["Mild Allergic: ให้ Antihistamine - หากยุบใน 30 นาที เปิดให้ถุงเดิมต่อได้"]
+    B -->|"ไม่ใช่ / No"| D["ห้ามให้เลือดถุงเดิมต่อเด็ดขาด + ส่ง Blood Bank Workup"]
+    D --> E{"มี Stridor / Wheezing / ปากบวม / Shock ในไม่กี่นาที?"}
+    E -->|"ใช่ / Yes"| F["Anaphylaxis: Adrenaline 1:1000 IM ทันที + NSS + O2"]
+    E -->|"ไม่ใช่ / No"| G{"อาการเด่นคือ หอบเหนื่อย SpO2 ตก ภายใน 6-12 ชม.?"}
+    G -->|"ใช่ / Yes"| H{"BP สูง + JVP โป่ง + BNP สูงมาก?"}
+    H -->|"ใช่ / Yes"| I["TACO Fluid Overload: O2/NIV + IV Furosemide"]
+    H -->|"ไม่ใช่ / No"| J["TRALI Acute Lung Injury: O2/Intubation + Supportive ห้าม Diuretic ถ้าช็อก"]
+    G -->|"ไม่ใช่ / No"| K{"ไข้สูงมาก >= 2C / Rigors / Shock / ปวดหลัง / ฉี่สีโค้ก?"}
+    K -->|"ใช่ / Yes"| L["แยก AHTR DAT บวก vs Bacterial Sepsis: อัด NSS + Broad-spectrum IV ATB + Culture ถุงเลือด"]
+    K -->|"ไม่ใช่ / No"| M["ไข้ขึ้น >= 1C V/S ปกติ DAT ลบ: FNHTR ให้ Paracetamol + ครั้งหน้าสั่ง LPRC"]
+```
 
 ## Lab & Imaging Workup
 
-- [ ] **Clerical Verification (ข้างเตียงทันที)** — ตรวจเช็กชื่อ, HN, ABO/Rh และเลขถุงเลือดซ้ำ 2 คน
-- [ ] **Transfusion Reaction Panel ส่งธนาคารเลือด** — ส่งถุงเลือดพร้อมสาย + เลือด EDTA ใหม่เพื่อทำ **Direct Coombs Test (DAT)**, ตรวจหมู่เลือดซ้ำ และดู Free Hemoglobin ในพลาสมา
-- [ ] **CBC, Indirect Bilirubin, LDH, Haptoglobin, Urinalysis (Hemoglobinuria)** — ยืนยันหรือ Rule out Intravascular Hemolysis (AHTR)
-- [ ] **PT / INR, aPTT, Fibrinogen, BUN/Cr** — คัดกรอง DIC และ Acute Kidney Injury จาก AHTR
-- [ ] **CXR + NT-proBNP / BNP** — แยก **TACO** (หัวใจโต, BNP สูง, น้ำเกิน) vs **TRALI** (หัวใจปกติ, Non-cardiogenic ARDS)
-- [ ] **Hemoculture ผู้ป่วย 2 Sets + Culture จากถุงเลือด** — ส่งเมื่อมีไข้สูง > 39°C, หนาวสั่นรุนแรง หรือ Hypotension
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **Clerical Verification ข้างเตียง (2 คน)** — ตรวจชื่อ, HN, ABO/Rh และเลขถุงเลือดซ้ำทันที (จับ ABO mismatch)
+- [ ] **Transfusion Reaction Panel ส่งธนาคารเลือด** — ส่งถุงเลือด+สาย และเลือด EDTA ใหม่เพื่อตรวจ **Direct Coombs Test (DAT)**, Repeat ABO/Rh และตรวจ Free Hemoglobin ในพลาสมา
+- [ ] **SpO₂ + Vital Signs + ตรวจสีปัสสาวะ (Hemoglobinuria)** — คัดกรอง Hypoxemia (`SpO₂ < 90%`), Shock และ AHTR
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
+- [ ] **CBC + Indirect Bilirubin + LDH + Haptoglobin + Urinalysis** — ยืนยันหรือ Rule out Intravascular Hemolysis (AHTR)
+- [ ] **CXR + NT-proBNP / BNP** — แยก **TACO** (Cardiomegaly, BNP สูงมาก, น้ำเกิน) vs **TRALI** (Bilateral infiltrates, ไม่มีน้ำเกิน, BNP ปกติ/ต่ำ)
+- [ ] **Hemoculture ผู้ป่วย 2 Sets + Culture จากถุงเลือด** — ส่งเมื่อมีไข้พุ่ง `≥ 2°C (> 39°C)`, Rigors หรือ Hypotension
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **PT / INR, aPTT, Fibrinogen, BUN / Cr** — คัดกรอง DIC และ Acute Kidney Injury จาก AHTR
 
 ## Treatment & Practical Order Set
 
-### เกณฑ์การสั่งส่วนประกอบโลหิตที่ถูกต้อง (AABB 2023/2025 & สภากาชาดไทย)
-| ส่วนประกอบโลหิต | ข้อบ่งชี้ (Threshold) | ขนาดสั่ง & ผลคาดหวัง (Adult) | ข้อควรระวังสำคัญ |
-|---|---|---|---|
-| **PRC / LPRC (ผู้ป่วยทั่วไป)** | **Hb < 7.0 g/dL** (ในผู้ป่วยอาการคงที่) | ทีละ **1 unit** หยดใน 2–4 ชม. (1 unit เพิ่ม Hb ~1 g/dL / Hct ~3%) | เลือก **LPRC** ในคนไข้ที่รับเลือดบ่อย/เคยเกิด FNHTR |
-| **PRC / LPRC (ACS / ผ่าตัดใหญ่)** | **Hb < 8.0 g/dL** (ACS, ผ่าตัดหัวใจ/กระดูก) หรือ Active massive bleeding | ทีละ **1 unit** แล้วประเมินซ้ำ (ห้ามเกิน 4 ชม./ถุง) | ระวัง TACO ในผู้สูงอายุ/HF/CKD |
-| **Platelet (Prophylaxis / หัตถการเล็ก)** | **Plt < 10,000** (ไขกระดูกฝ่อ/คีโม) หรือ **< 20,000** (ก่อนใส่ Central line) | **1 unit SDP** หรือ **LPPC 1 pool** (เพิ่ม Plt ~30,000–50,000) | **ห้ามให้ Prophylactic ใน Dengue, ITP, TTP, HIT!** |
-| **Platelet (Bleeding / ผ่าตัดใหญ่)** | **Plt < 50,000** (Active bleeding, ผ่าตัดใหญ่, LP) หรือ **< 100,000** (สมอง/ตา) | **1 unit SDP** หรือ **LPPC 1 pool / PC 4–6 units** | เก็บอุณหภูมิห้องจึงเสี่ยง Bacterial contamination สูงสุด |
-| **FFP (Fresh Frozen Plasma)** | Active bleeding + **INR > 1.5–2.0** หรือ Massive transfusion / Plasmapheresis | **10–15 mL/kg** (~3–4 units) | **ห้ามสั่ง FFP แก้ INR 1.8 ในคนไข้ตับแข็งที่ไม่มีเลือดออกหรือก่อนเจาะท้อง!** |
-| **Cryoprecipitate** | Active bleeding + **Fibrinogen < 100–150 mg/dL** (DIC, Massive bleed, ICH หลัง rt-PA) | **10 units** (เพิ่ม Fibrinogen ~70–100 mg/dL) | ให้ซ้ำหาก Fibrinogen ยังต่ำกว่าเป้าหมาย |
+### ลำดับความสำคัญในการรักษา (Priority Order)
+1. **Step 1 (STAT ภายใน 1 นาที)**: **STOP เลือดทันที** + ปลดสายเปลี่ยนเป็น **0.9% NaCl สายใหม่** + ประเมิน ABC/V/S + ทำ **Clerical Check**
+2. **Step 2 (จำเพาะตามชนิด Reaction)**: Anaphylaxis → **Adrenaline IM**; AHTR → **NSS คง UOP ≥ 100 mL/hr**; Sepsis → **IV ATB**; TACO → **IV Furosemide**; TRALI → **O₂/Lung-protective ventilation**; Mild Urticaria → **CPM/Cetirizine**
+3. **Step 3 (Prevent Recurrence & Restrictive Transfusion)**: สั่งเลือดครั้งต่อไปตามเกณฑ์ **AABB 2023/2025** ทีละ **1 unit** และเลือกชนิดพิเศษที่เหมาะสม (**LPRC / Washed RBC / Irradiated**)
+
+### 1. การรักษาเฉพาะแต่ละภาวะ Transfusion Reaction (Adult — 1 แถว = 1 ยา/ภาวะ)
+| ภาวะ / ยา | ระดับคำแนะนำ (Line of Therapy) | ขนาดยาและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังสำคัญ |
+|---|---|---|---|---|
+| **Adrenaline 1:1,000** | **1st-Line (Anaphylaxis)** | **0.3–0.5 mg IM ต้นขาด้านข้าง** ซ้ำ q5–15min | Anaphylaxis (Wheezing/Stridor/Shock) — ครั้งต่อไปสั่ง **Washed RBC** | ห้ามฉีด 1:1,000 IV bolus ตรงๆ! |
+| **0.9% NaCl (Aggressive Hydration)** | **1st-Line (AHTR)** | โหลด NSS คง **UOP ≥ 100 mL/hr** ± Vasopressor หากช็อก | Acute Hemolytic Transfusion Reaction (ป้องกัน AKI/ATN) | ระวัง Fluid overload ใน CKD/HF และตรวจ DIC panel ร่วมด้วย |
+| **Broad-Spectrum IV ATB (เช่น Cefepime/Meropenem + Vancomycin)** | **1st-Line (Bacterial Sepsis)** | สตาร์ททันทีหลังเจาะ Hemoculture + Culture ถุงเลือด | สงสัย Bacterial Contamination (โดยเฉพาะจากการรับ Platelet) | ห้ามรอผลเพาะเชื้อก่อนให้ยา! |
+| **Furosemide IV** | **1st-Line (TACO)** | **20–40 mg IV** + นั่งห้อยขา + O₂/NIV | **TACO (Fluid Overload)** ที่ BP ปกติหรือสูง | **ห้ามให้ Diuretic ใน TRALI ที่มี Hypotension!** |
+| **Chlorpheniramine / Cetirizine** | **1st-Line (Mild Allergic)** | **CPM 10 mg IV** หรือ **Cetirizine 10 mg PO** | ผื่นลมพิษ/คันเฉพาะผิวหนัง (ไม่มีไข้ ไม่หอบ BP ปกติ) | หากผื่นยุบใน 30 นาที **เปิดให้เลือดถุงเดิมต่อได้** |
+| **Paracetamol** | **1st-Line (FNHTR)** | **500–1,000 mg PO** | FNHTR (หลังแยก AHTR/Sepsis แล้ว) — ครั้งหน้าสั่ง **LPRC** | **ห้ามสั่ง Paracetamol + CPM pre-med routine** ในคนไม่เคยแพ้เลือด! |
+
+### 2. เกณฑ์การสั่งส่วนประกอบโลหิตที่ถูกต้อง (AABB 2023/2025 & สภากาชาดไทย — 1 แถว = 1 ชนิด)
+| ส่วนประกอบโลหิต | ระดับคำแนะนำ (Line of Therapy) | ข้อบ่งชี้ (Threshold) & ขนาดสั่ง | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อห้าม / ข้อควรระวังสำคัญ |
+|---|---|---|---|---|
+| **PRC / LPRC (Restrictive)** | **1st-Line (ทั่วไป)** | **Hb < 7.0 g/dL** — สั่งทีละ **1 unit** หยด 2–4 ชม. (เพิ่ม Hb ~1 g/dL) | ผู้ป่วยทั่วไปอาการคงที่; เลือก **LPRC** ในผู้รับเลือดประจำ/เคย FNHTR | ลดอัตราเร็ว 3–4 ชม./ถุง ในผู้สูงอายุ/HF/CKD กัน TACO |
+| **PRC / LPRC (ACS / ผ่าตัดใหญ่)** | **1st-Line (กลุ่มเสี่ยงสูง)** | **Hb < 8.0 g/dL** — สั่งทีละ **1 unit** แล้วประเมินซ้ำ | ACS / หัวใจขาดเลือด / ผ่าตัดหัวใจ-กระดูก / Active massive bleed | ห้ามแขวนเลือดเกิน 4 ชม./ถุง |
+| **Platelet (Prophylaxis / Minor)** | **1st-Line (AABB 2025)** | **Plt < 10,000** (คีโม/ไขกระดูกฝ่อ) หรือ **< 20,000** (ก่อนใส่ Central line) — 1 SDP / 1 LPPC pool | ผู้ป่วย Thrombocytopenia จากการสร้างน้อย | **ห้ามให้ Prophylactic ใน Dengue, ITP, TTP, HIT!** |
+| **Platelet (Bleeding / Major)** | **1st-Line (Active Bleed)** | **Plt < 50,000** (Active bleed, ผ่าตัดใหญ่, LP) หรือ **< 100,000** (สมอง/ตา) | Active bleeding หรือเตรียมผ่าตัดใหญ่/ระบบประสาท | เก็บอุณหภูมิห้อง เสี่ยง Bacterial contamination สูงสุด |
+| **FFP (Fresh Frozen Plasma)** | **1st-Line (Coagulopathic Bleed)** | Active bleeding + **INR > 1.5–2.0** — **10–15 mL/kg** (~3–4 units) | Massive transfusion, Warfarin bleed (หากไม่มี 4F-PCC), TPE ใน TTP | **ห้ามสั่ง FFP แก้ INR 1.8 ในตับแข็งที่ไม่มีเลือดออกหรือก่อนเจาะท้อง!** |
+| **Cryoprecipitate** | **1st-Line (Hypofibrinogenemia)** | Active bleeding + **Fibrinogen < 100–150 mg/dL** — **10 units** | DIC, Massive bleed, ICH หลัง rt-PA (เพิ่ม Fibrinogen ~70–100) | น้ำน้อยกว่า FFP ช่วยลดความเสี่ยง TACO |
 
 ## Disposition & Follow-up
 

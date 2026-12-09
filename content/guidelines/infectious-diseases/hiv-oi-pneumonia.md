@@ -11,7 +11,7 @@ guidelineOrg: "NIH / CDC / HIVMA / IDSA & Thai National HIV CPG"
 guidelineYear: 2025
 thaiCpg: "แนวทางการตรวจรักษาและป้องกันการติดเชื้อเอชไอวี ประเทศไทย (Thai National HIV/AIDS Guidelines)"
 thaiCpgYear: 2024
-lastReviewed: "2026-12-08"
+lastReviewed: "2026-12-10"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -57,6 +57,32 @@ sources:
 
 ## Diagnostic Criteria & Differential Diagnosis
 
+### HIV Pneumonia & Core OI Diagnostic Flowchart
+```mermaid
+flowchart TD
+    A["HIV Patient with Fever / Cough / Dyspnea"] --> B["Airborne Isolation + CXR + Room-Air ABG + Sputum AFB/GeneXpert"]
+    B --> C{"Sputum AFB or GeneXpert MTB/RIF Positive?"}
+    C -->|"Yes"| D["Start Anti-TB 2HRZE/4HR -> Start ART within 2 Weeks + DTG BID"]
+    C -->|"No / Pending"| E{"CD4 < 200 + Dry Cough / Bilateral GGO / Exercise Desat?"}
+    E -->|"Yes - Suspected PCP"| F{"Room-Air PaO2 < 70 or A-a >= 35 mmHg?"}
+    F -->|"Yes - Moderate-Severe"| G["IV TMP-SMX + Adjunctive Steroid within 72 hr"]
+    F -->|"No - Mild"| H["PO TMP-SMX 21 Days + Check Induced Sputum/BAL"]
+    E -->|"No"| I{"Focal Consolidation / Acute Fever?"}
+    I -->|"Yes"| J["Treat Bacterial CAP: Ceftriaxone + Azithromycin - Avoid FQ!"]
+    I -->|"CD4 < 100"| K["Check Serum CrAg & Skin Scraping / Fungal Blood Culture"]
+    K --> L{"CrAg Positive or Headache?"}
+    L -->|"Yes"| M["LP + OP -> AmB + 5-FC + Defer ART 4-6 Weeks"]
+    L -->|"Umbilicated Papules"| N["Wright Stain for Talaromyces marneffei -> IV AmB 14d"]
+```
+
+### เกณฑ์ความรุนแรงของ PCP และเกณฑ์สำคัญของ HIV OIs (Formal Cutoffs)
+| โรค / เกณฑ์ | ตัวเลข Cutoff ที่ใช้ตัดสินใจ | ความสำคัญทางคลินิก |
+|---|---|---|
+| Moderate–Severe PCP | **Room-air PaO₂ < 70 mmHg** หรือ **A-a gradient ≥ 35 mmHg** | **ข้อบ่งชี้บังคับให้ Adjunctive Steroid** ภายใน ≤ 72 ชม. |
+| Early PCP Exercise Desaturation | SpO₂ ตกลง **≥ 3–5%** หลังเดิน 1–2 นาที | ไวมากใน Early PCP ที่ CXR และ SpO₂ ตอนพักยังปกติ |
+| Cryptococcal Increased ICP | CSF Opening Pressure **≥ 25 cmH₂O** | บังคับทำ **Daily Therapeutic LP** จน OP < 20 cmH₂O |
+| Serum CrAg Screening | **CD4 < 100–200 cells/µL** | หากบวกต้องเจาะ LP เสมอแม้ไม่มีอาการปวดหัว |
+
 ### แนวทางคิดหาสาเหตุ HIV-Associated Pneumonia ตามระดับ CD4
 | ระดับ CD4 | เชื้อก่อโรคหลัก (บริบทประเทศไทย) | ลักษณะเด่นทางคลินิก & CXR |
 |---|---|---|
@@ -68,32 +94,45 @@ sources:
 
 ## Lab & Imaging Workup
 
-- [ ] **ABG (Room Air) หรือ SpO₂ at Rest & Exertion** — คำนวณ `PaO₂` และ `A-a gradient` เพื่อตัดสินใจให้ **Adjunctive Steroid ใน PCP!**
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **ABG (Room Air) หรือ SpO₂ at Rest & Exertion** — คำนวณ `PaO₂ < 70 mmHg` และ `A-a gradient ≥ 35 mmHg` เพื่อตัดสินใจให้ **Adjunctive Steroid ใน PCP ทันที!**
 - [ ] **Chest X-Ray (+ HRCT Chest หาก CXR ปกติแต่ Hypoxemia เด่น)** — แยก Focal consolidation (Bacterial) vs Bilateral ground-glass (PCP) vs Cavitary/Lymphadenopathy (TB)
-- [ ] **Sputum AFB (×2–3 วัน) + GeneXpert MTB/RIF** — **ส่งทุกราย!** เพื่อคัดกรองวัณโรคและ Rifampicin resistance
-- [ ] **Induced Sputum / BAL for PCP (GMS / Giemsa / Immunofluorescence / PCR)** — อย่าชะลอการเริ่ม TMP-SMX เพื่อรอทำ BAL! (เชื้อ PCP ยังคงตรวจเจอได้หลายวันหลังเริ่มยา)
-- [ ] **CD4 Count, HIV Viral Load, CBC, BUN/Cr, Electrolytes, LFT, Serum LDH** — ประเมินระดับภูมิคุ้มกัน, ตรวจ LDH (ไวแต่ไม่จำเพาะสำหรับ PCP), และเช็ก baseline ก่อนให้ยา (TMP-SMX ทำให้ K⁺ สูงและ Cr ขึ้นปลอมได้!)
-- [ ] **Serum Cryptococcal Antigen (CrAg)** — **คัดกรองทุกรายที่ CD4 < 100–200** (หากบวกต้องทำ **LP** เสมอแม้ไม่ปวดหัว!)
-- [ ] **Hemoculture (Bacterial + Fungal/Mycobacterial — Myco/F Lytic)** — ในผู้ป่วย CD4 < 100 เพื่อหา *T. marneffei*, MAC, *Salmonella*
-- [ ] **G6PD Screening** — สำคัญมากหากต้องใช้ **Primaquine** หรือ **Dapsone** (ทางเลือกเมื่อแพ้ TMP-SMX)
+- [ ] **Sputum AFB (×2–3 วัน) + GeneXpert MTB/RIF** — **ส่งทุกรายใต้ Airborne Isolation!** เพื่อคัดกรองวัณโรคและ Rifampicin resistance
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
+- [ ] **Induced Sputum / BAL for PCP (GMS / Giemsa / IF / PCR)** — อย่าชะลอการเริ่ม TMP-SMX เพื่อรอทำ BAL! (เชื้อ PCP ยังคงตรวจเจอได้หลายวันหลังเริ่มยา)
+- [ ] **Serum Cryptococcal Antigen (CrAg)** — **คัดกรองทุกรายที่ CD4 < 100–200** (หากบวกต้องทำ **LP + วัด OP** เสมอแม้ไม่ปวดหัว!)
+- [ ] **Hemoculture (Bacterial + Fungal/Mycobacterial — Myco/F Lytic)** — ในผู้ป่วย CD4 < 100 เพื่อหา *T. marneffei*, MAC, *Salmonella* (+ Skin scraping Wright stain หากมีตุ่มบุ๋มกลาง)
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **CD4 Count, HIV Viral Load, CBC, BUN/Cr, Electrolytes, LFT, Serum LDH** — ประเมินระดับภูมิคุ้มกัน, LDH (ไวแต่ไม่จำเพาะสำหรับ PCP) และเช็ก baseline (TMP-SMX ทำให้ K⁺ สูงและ Cr ขึ้นปลอมได้!)
+- [ ] **G6PD Screening** — บังคับตรวจก่อนให้ **Primaquine** หรือ **Dapsone** (ทางเลือกเมื่อแพ้ Sulfa/TMP-SMX)
 
 ## Treatment & Practical Order Set
 
-### 1. Pneumocystis Pneumonia (PCP) — ระยะเวลารักษา **21 วัน**
-| รายการ | ขนาดยา (Adult) | วิธีให้ / ระยะเวลา | ข้อควรระวังสำคัญ |
-|---|---|---|---|
-| **First-Line: TMP-SMX (Moderate–Severe)** | **15–20 mg/kg/day (ส่วน TMP)** *(เช่น 60 kg ≈ IV TMP 300 mg q8h)* | IV แบ่ง q6–8h × **21 วัน** (สลับ PO เมื่ออาการดีขึ้น) | **ปรับขนาดเมื่อ CrCl < 30**; ระวัง Hyperkalemia, ผื่นแพ้ยา, Cytopenia, Cr ขึ้นปลอม |
-| **First-Line: TMP-SMX (Mild)** | **Bactrim DS (160/800) 2 เม็ด** (ตาม นน. 15–20 mg/kg/day TMP) | PO q8h × **21 วัน** | เฝ้าระวังผื่นแพ้ยา (พบ 30–50% ใน HIV) และ K⁺ สูง |
-| **Adjunctive Steroid (PO)** | **Prednisolone 40 mg BID × 5d → 40 mg OD × 5d → 20 mg OD × 11d** | ให้เมื่อ **`PaO₂ < 70` หรือ `A-a ≥ 35`** ภายใน ≤ 72 ชม. | ลดอัตราตายเกือบครึ่งใน Moderate–Severe PCP |
-| **Adjunctive Steroid (IV — กินไม่ได้)** | **Methylprednisolone IV** (75% ของขนาด Prednisolone) | IV ตามลำดับ taper รวม 21 วัน | ให้ก่อนหรือพร้อม TMP-SMX โดสแรก 15–30 นาที |
-| **Alternative (แพ้ Sulfa / ดื้อยา)** | **Clindamycin 600 mg + Primaquine 30 mg base** | Clinda IV/PO q8h + Primaquine PO OD × 21 วัน | **ต้องตรวจ G6PD ก่อนให้ Primaquine!** (หรือใช้ Atovaquone / Pentamidine) |
+### ลำดับความสำคัญในการรักษา (Priority Order)
+1. **Step 1 (Isolate & Stabilize Oxygen)**: แยกห้อง Airborne Isolation ทันที → ประเมิน Room-Air ABG → หากสงสัย Moderate–Severe PCP (`PaO₂ < 70` หรือ `A-a ≥ 35`) ฉีด **Steroid ก่อน/พร้อม TMP-SMX โดสแรกภายใน ≤ 72 ชม.**
+2. **Step 2 (Definitive OI Regimen)**: รักษา PCP ครบ **21 วัน** (เลือก Alternative ทันทีหากแพ้ Sulfa รุนแรง) หรือให้ Amphotericin B + 5-FC ใน Cryptococcal Meningitis พร้อม Serial LP หาก `OP ≥ 25 cmH₂O`
+3. **Step 3 (Safe ART Timing & Prophylaxis)**: เริ่ม ART ภายใน **2 สัปดาห์** ใน PCP / Pulmonary TB แต่ **ต้องชะลอ 4–6 สัปดาห์** ใน Cryptococcal Meningitis และ **4–8 สัปดาห์** ใน TB Meningitis เพื่อป้องกัน Fatal CNS-IRIS!
 
-### 2. Core HIV OIs ที่ Intern พบบ่อยคู่กันบนวอร์ด
-| โรคติดเชื้อฉวยโอกาส | สูตรยามาตรฐาน (Adult) | หมายเหตุสำคัญ |
-|---|---|---|
-| **Bacterial Pneumonia ใน HIV** | เหมือน CAP ทั่วไป (**Ceftriaxone 2 g IV OD + Azithromycin 500 mg OD**) | ห้ามใช้ Fluoroquinolone เดี่ยวก่อน Rule out TB! |
-| **Cryptococcal Meningitis** | **Induction**: **Amphotericin B** (Deoxycholate 0.7–1 mg/kg/day หรือ Liposomal 3–4 mg/kg/day) **+ Flucytosine (5-FC) 100 mg/kg/day** (แบ่ง q6h) × 1–2 สัปดาห์ *(หรือ AMBITION: Liposomal AmB 10 mg/kg single dose + 5-FC + Fluconazole 1,200 mg/d × 14d)* → **Consolidation**: Fluconazole 400–800 mg/d × 8 wks → **Maintenance**: Fluconazole 200 mg/d | **ให้ NSS 1 L + KCl/MgSO₄ pre-hydration** ป้องกันพิษไตและ K⁺/Mg²⁺ ตกจาก Amphotericin B + ทำ **Serial LP** หาก OP ≥ 25! |
-| ***Talaromyces marneffei* (ภาคเหนือ/อีสาน)** | **Amphotericin B 0.7 mg/kg/day IV × 14 วัน** → **Itraconazole 200 mg PO BID × 10 สัปดาห์** | ตรวจผิวหนัง (Wright stain ของ skin scraping) เห็นเชื้อแบ่งตัวแบบ binary fission (มีเส้นแบ่งกลาง) |
+### 1. Pneumocystis Pneumonia (PCP) — ระยะเวลารักษา **21 วัน** (1 แถว = 1 ยา)
+| ยา (Drug) | Line of Therapy | ขนาดยา (Adult) | วิธีให้ / ระยะเวลา | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
+|---|---|---|---|---|
+| TMP-SMX (IV — Moderate–Severe) | 1st-Line | 15–20 mg/kg/day (ส่วน TMP) *(เช่น 60 kg ≈ 300 mg q8h)* | IV แบ่ง q6–8h × 21 วัน (สลับ PO เมื่อดีขึ้น) | Moderate–Severe PCP (`PaO₂ < 70` / `A-a ≥ 35`) — **ลดขนาด 50% เมื่อ CrCl 15–30**; ระวัง Hyperkalemia, ผื่นแพ้ยา, Cytopenia |
+| TMP-SMX (PO — Mild) | 1st-Line | Bactrim DS (160/800) 2 เม็ด | PO q8h × 21 วัน (ปรับตาม นน.) | Mild PCP (`PaO₂ ≥ 70` & `A-a < 35`) กินได้ ไม่อาเจียน |
+| Prednisolone (PO) | Adjunctive (1st-Line) | 40 mg BID × 5d → 40 mg OD × 5d → 20 mg OD × 11d | PO taper รวม 21 วัน (เริ่ม ≤ 72 ชม.) | บังคับให้เมื่อ **`PaO₂ < 70` หรือ `A-a ≥ 35`** (ลดอัตราตายเกือบครึ่ง) |
+| Methylprednisolone (IV) | Adjunctive (IV Option) | 75% ของขนาด Prednisolone (เช่น 30 mg IV q12h × 5d) | IV taper รวม 21 วัน | ผู้ป่วย Moderate–Severe PCP ที่กินไม่ได้หรือใส่ท่อช่วยหายใจ |
+| Clindamycin + Primaquine | Alternative (แพ้ Sulfa / ดื้อ TMP-SMX) | Clindamycin 600 mg + Primaquine 30 mg base | Clinda IV/PO q8h + Primaquine PO OD × 21 วัน | **แพ้ Sulfa / แพ้ TMP-SMX รุนแรง** (Moderate–Severe หรือ Mild) — **ต้องตรวจ G6PD ปกติก่อนให้ Primaquine!** และห้ามใช้ Primaquine ในหญิงตั้งครรภ์ |
+| Atovaquone (Suspension) | Alternative (แพ้ Sulfa — Mild) | 750 mg | PO BID พร้อมอาหารไขมัน × 21 วัน | แพ้ Sulfa ใน Mild–Moderate PCP หรือมีภาวะพร่อง G6PD |
+| IV Pentamidine | 2nd-Line / Alternative (แพ้ Sulfa — Severe) | 4 mg/kg | IV หยดช้าๆ 1–2 ชม. OD × 21 วัน | Severe PCP ที่แพ้ Sulfa รุนแรงและให้ Primaquine ไม่ได้ (เช่น G6PD deficiency / ตั้งครรภ์) — ระวัง Hypoglycemia, QTc ยาว, AKI, Pancreatitis |
+
+### 2. Core HIV OIs ที่ Intern พบบ่อยคู่กันบนวอร์ด (1 แถว = 1 โรค/สูตร)
+| โรคติดเชื้อฉวยโอกาส | Line of Therapy | สูตรยามาตรฐาน (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน & ข้อควรระวัง |
+|---|---|---|---|
+| Bacterial Pneumonia ใน HIV | 1st-Line | Ceftriaxone 2 g IV OD + Azithromycin 500 mg OD | HIV ทุกระดับ CD4 (**ห้ามใช้ Fluoroquinolone เดี่ยวก่อน Rule out TB!**; หากแพ้ Beta-lactam รุนแรง ปรึกษา ID และตรวจ TB ก่อน) |
+| Cryptococcal Meningitis (AMBITION) | 1st-Line (WHO/NIH Preferred) | Liposomal AmB 10 mg/kg IV single dose + 5-FC 100 mg/kg/d + Fluconazole 1,200 mg/d × 14 วัน | ลดพิษไตจาก AmB มากที่สุด — ปรับขนาด 5-FC ตาม CrCl + ทำ Serial LP หาก OP ≥ 25 |
+| Cryptococcal Meningitis (Conventional) | 1st-Line (รพ.ไทยไม่มี Liposomal) | Amphotericin B Deoxycholate 0.7–1 mg/kg/d IV + 5-FC 100 mg/kg/d (หรือ Fluconazole 800–1,200 mg/d) × 14 วัน | **Pre-hydrate NSS 1 L + KCl/MgSO₄** ป้องกัน AKI และ K⁺/Mg²⁺ ตก → ต่อ Fluconazole 400–800 mg/d × 8 wks → 200 mg/d |
+| *Talaromyces marneffei* (ภาคเหนือ/อีสาน) | 1st-Line | Amphotericin B 0.7 mg/kg/d IV × 14 วัน → Itraconazole 200 mg PO BID × 10 สัปดาห์ | HIV CD4 < 100 ที่มีตุ่มบุ๋มกลาง/ตับม้ามโต (ขูดผื่นย้อม Wright stain เห็น binary fission) |
 
 ### 3. Timing การเริ่มยาต้านไวรัส (ART — เช่น TLD: TDF/3TC/DTG) เพื่อป้องกัน **IRIS**!
 | โรคติดเชื้อฉวยโอกาส (OI) | จังหวะเวลาที่ควรเริ่มยาต้าน ART (NIH / Thai HIV CPG) |

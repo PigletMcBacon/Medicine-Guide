@@ -11,7 +11,7 @@ guidelineOrg: "KDIGO & European Resuscitation Council (ERC)"
 guidelineYear: 2024
 thaiCpg: "Nephrology Society of Thailand Electrolyte Handbook"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-08"
+lastReviewed: "2026-12-10"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -48,39 +48,64 @@ references: []
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### ระดับความรุนแรงของ Hyperkalemia
-| ระดับ | Serum K⁺ (mEq/L) | แนวทางหลัก |
-|---|---|---|
-| Mild | 5.5 – 5.9 | หยุดยาเพิ่ม K⁺ + คุมอาหาร + Diuretic หรือ GI K⁺ Binder |
-| Moderate | 6.0 – 6.4 (ไม่มี ECG change) | Shift K⁺ + Remove K⁺ + ติดตาม K⁺ ซ้ำใน 1–2 ชม. |
-| Severe / Emergency | ≥ 6.5 หรือมี ECG changes ทุกระดับ | Stabilize (Calcium) + Shift + Remove + เตรียม Emergent HD |
+### Acute Hyperkalemia Resuscitation Flowchart (KDIGO / ERC)
+```mermaid
+flowchart TD
+    A["Serum K+ >= 5.5 mEq/L"] --> B["STAT 12-Lead ECG + Cardiac Monitor"]
+    B --> C{"ECG Changes Present OR Serum K+ >= 6.5 mEq/L?"}
+    C -->|"Yes - Emergency"| D["STEP 1 STABILIZE: 10% Calcium Gluconate 10 mL IV over 2-5 min"]
+    D --> E["Repeat ECG in 5-10 min -> Repeat Ca Gluconate if Still Abnormal"]
+    E --> F["STEP 2 SHIFT: Regular Insulin 10U - or 5U in CKD + 50% Glucose 50 mL + Salbutamol NB 10-20 mg"]
+    F --> G["STEP 3 REMOVE: Check Urine Output & Renal Function"]
+    G --> H{"Anuria / ESRD / Refractory High K+?"}
+    H -->|"Yes"| I["Emergent Hemodialysis + Oral K+ Binder SZC or Kalimate"]
+    H -->|"No - Making Urine"| J["IV Furosemide 40-80 mg + Oral K+ Binder + NaHCO3 if Acidosis"]
+    C -->|"No - K+ 5.5-6.4 & Normal ECG"| K{"Suspect Pseudohyperkalemia? Hemolysis / WBC > 100k / Plt > 1M"}
+    K -->|"Yes"| L["Recheck Heparinized Plasma K+ Carefully"]
+    K -->|"No - True HyperK"| M["Stop K+-Raising Drugs + Shift if K+ >= 6.0 + Remove via Diuretic / Binder"]
+```
 
-### ตัด Pseudohyperkalemia ออกก่อน (เฉพาะเมื่อไม่มี ECG changes และผู้ป่วยสบายดี!)
-- Hemolysis จากเจาะเลือดยาก / รัด tourniquet นาน / บีบปลายนิ้ว
-- Severe Leukocytosis (`WBC > 100,000`) หรือ Severe Thrombocytosis (`Plt > 1,000,000`) → ส่งเจาะ **Heparinized Plasma K⁺**
+### ระดับความรุนแรงและเกณฑ์คัดแยก Pseudohyperkalemia (Formal Cutoffs)
+| ระดับ / ภาวะ | เกณฑ์ตัวเลข (Serum K⁺ & Lab Cutoffs) | แนวทางจัดการหลัก |
+|---|---|---|
+| **Mild Hyperkalemia** | **5.5 – 5.9 mEq/L** (ECG ปกติ) | หยุดยาเพิ่ม K⁺ + คุมอาหาร + Diuretic หรือ GI K⁺ Binder |
+| **Moderate Hyperkalemia** | **6.0 – 6.4 mEq/L** (ECG ปกติ) | Shift K⁺ (RI + Glucose ± Salbutamol) + Remove K⁺ + เจาะ K⁺ ซ้ำใน 1–2 ชม. |
+| **Severe / Emergency** | **≥ 6.5 mEq/L** หรือ **มี ECG changes ทุกระดับ K⁺** | **1. Stabilize (Calcium) → 2. Shift → 3. Remove + เตรียม Emergent HD** |
+| **Pseudohyperkalemia** | Hemolysis, **WBC > 100,000/µL**, หรือ **Plt > 1,000,000/µL** (ECG ปกติ & สบายดี) | ยืนยันด้วย **Heparinized Plasma K⁺** ก่อนให้ยาแรง |
 
 ## Lab & Imaging Workup
 
-- [ ] **12-Lead ECG (STAT)** — ทำทันทีและทำซ้ำใน 5–10 นาทีหลังฉีด Calcium Gluconate
-- [ ] **Serum Electrolytes (K⁺, Na⁺, HCO₃⁻) + BUN/Cr** — ประเมิน AKI/ESRD และ Metabolic acidosis ร่วม
-- [ ] **Serial DTX (30, 60, 120, 180, 240 นาที)** — บังคับติดตามทุกรายหลังฉีด Regular Insulin เพื่อจับ Delayed Hypoglycemia
-- [ ] **Medication & Diet Review** — หยุด KCl, Spironolactone, ACEi/ARB (ชั่วคราวช่วงวิกฤต), NSAIDs, TMP-SMX และยาสมุนไพร/น้ำผลไม้
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **12-Lead ECG (STAT และซ้ำใน 5–10 นาทีหลังฉีด Calcium Gluconate)** — มองหา Peaked T, Prolonged PR, Loss of P, Widened QRS, Sine wave
+- [ ] **Serum Electrolytes (K⁺, Na⁺, HCO₃⁻) + VBG** — ยืนยันระดับ K⁺ (`≥ 5.5 / 6.0 / 6.5`) และคัดกรอง Metabolic acidosis (`HCO₃⁻ < 22`)
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
+- [ ] **BUN / Cr (CrCl)** — แยก AKI vs CKD/ESRD เพื่อวางแผนปรับขนาด RI (5 units) และเตรียม Emergent HD
+- [ ] **CBC + Platelet (ตัด Pseudohyperkalemia เมื่อ ECG ปกติ)** — ตรวจหา `WBC > 100,000` หรือ `Plt > 1,000,000`
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **Serial DTX (ที่ 30, 60, 120, 180, 240 นาที)** — บังคับติดตามทุกรายหลังฉีด Regular Insulin เพื่อจับ Delayed Hypoglycemia (`< 70 mg/dL`)
+- [ ] **Medication & Diet Review + CPK (หากสงสัย Rhabdomyolysis)** — หยุด KCl, Spironolactone, ACEi/ARB (ชั่วคราวช่วงวิกฤต), NSAIDs, TMP-SMX และสมุนไพร/น้ำผลไม้
 
 ## Treatment & Practical Order Set
 
-### Acute Hyperkalemia Order Set (Adult — 1 แถว = 1 ยา)
-| ยา (Drug) | ขนาดยา (Dose) | วิธีให้ / Onset | ข้อควรระวัง / หมายเหตุ |
-|---|---|---|---|
-| 10% Calcium Gluconate | 10 mL (1 g) | IV ช้าๆ 2–5 นาที (Onset 1–3 นาที) | ซ้ำได้ใน 5 นาทีหาก ECG ยังผิดปกติ; ไม่ลดค่า K⁺ |
-| Regular Insulin (RI) | 10 units (ลดเหลือ 5 units ใน CKD/ESRD) | IV push คู่กับ 50% Glucose (Onset 15–30 นาที) | ลด K⁺ ~0.5–1.2 mEq/L; ต้องเจาะ DTX ถึง 4 ชม. |
-| 50% Glucose | 50 mL (25 g) | IV push พร้อม RI (หาก DTX < 250) | ไม่ต้องให้หาก DTX ≥ 250 mg/dL |
-| Salbutamol (Nebulized) | 10–20 mg | พ่นใน 10–15 นาที (Onset 15–30 นาที) | ขนาดสูงกว่าพ่นหอบหืด 4 เท่า; ระวัง Tachycardia/ACS |
-| Furosemide | 40–80 mg | IV bolus (เฉพาะคนยังมีปัสสาวะ) | ห้ามใช้ในผู้ป่วยที่ขาดน้ำหรือ Anuria |
-| Sodium Zirconium Cyclosilicate (Lokelma) | 10 g | PO TID × 48 ชม. (Onset 1 ชม.) | ปลอดภัยกว่า SPS และลด K⁺ เร็วกว่า Kalimate |
-| Kalimate (CPS) | 15–30 g | PO หรือสวนทวาร q6–8h | ยาหลักใน รพ.ไทย; เลี่ยง Kayexalate + Sorbitol |
-| 7.5% Sodium Bicarbonate | 50 mL (44.6 mEq) | IV over 5–10 นาที (เฉพาะมี Acidosis) | ประสิทธิภาพต่ำหากไม่มี Metabolic acidosis |
+### ลำดับความสำคัญในการรักษา (Priority Order — "Stabilize → Shift → Remove")
+1. **Step 1 — Stabilize Myocardium (Onset 1–3 นาที)**: ฉีด **10% Calcium Gluconate 10 mL IV** ช้าๆ 2–5 นาทีทันทีเมื่อมี ECG changes หรือ `K⁺ ≥ 6.5` (ซ้ำได้ใน 5–10 นาทีหาก ECG ยังผิดปกติ; ห้ามให้สายเดียวกับ NaHCO₃!)
+2. **Step 2 — Shift K⁺ Into Cells (Onset 15–30 นาที)**: ฉีด **Regular Insulin** (10 units; **ลดเหลือ 5 units ใน CKD/ESRD!**) + **50% Glucose 50 mL** (เมื่อ DTX < 250) ± พ่น **Salbutamol 10–20 mg NB**
+3. **Step 3 — Remove K⁺ From Body**: ขับออกทางปัสสาวะ (**Furosemide** เฉพาะคนยังมีปัสสาวะ), ทางลำไส้ (**SZC / Kalimate**) หรือ **Emergent Hemodialysis** ใน Anuria / ESRD / Refractory HyperK
 
-- **Emergent Hemodialysis**: วิธีขับ K⁺ ออกจากร่างกายที่เร็วและแน่นอนที่สุด — เรียกทีมฟอกไตทันทีในผู้ป่วย **Anuria / ESRD / Refractory Hyperkalemia**
+### Acute Hyperkalemia Order Set (Adult — 1 แถว = 1 ยา)
+| ยา (Drug) | Line of Therapy / ขั้นตอน | ขนาดยา (Dose) | วิธีให้ / Onset | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
+|---|---|---|---|---|
+| 10% Calcium Gluconate | 1st-Line (Step 1: Stabilize) | 10 mL (1 g) | IV ช้าๆ 2–5 นาที (Onset 1–3 นาที; ฤทธิ์ 30–60 นาที) | **มี ECG changes ทุกระดับ K⁺ หรือ K⁺ ≥ 6.5** (ซ้ำได้ใน 5 นาที; ห้ามให้สายเดียวกับ NaHCO₃; ไม่ลดค่า K⁺) |
+| Regular Insulin (RI) | 1st-Line (Step 2: Shift) | 10 units (**ลดเหลือ 5 units ใน CKD/ESRD!**) | IV push คู่ 50% Glucose (Onset 15–30 นาที; ลด K⁺ 0.5–1.2) | Moderate–Severe HyperK ทุกราย (**ต้องลดเหลือ 5 units ใน CKD/ESRD/ผอม** ป้องกัน Delayed Hypoglycemia + เช็ก DTX 4 ชม.) |
+| 50% Glucose | 1st-Line (คู่กับ RI) | 50 mL (25 g) | IV push พร้อม RI | ผู้ป่วยที่ **DTX < 250 mg/dL** (ไม่ต้องให้หาก DTX ≥ 250 mg/dL) |
+| Salbutamol (Nebulized) | 1st-Line Add-on (Step 2: Shift) | 10–20 mg | พ่นใน 10–15 นาที (Onset 15–30 นาที) | เสริมฤทธิ์ RI (ขนาดสูงกว่าหอบหืด 4 เท่า; **เลี่ยง/ระวังใน ACS, Tachyarrhythmia หรือได้ Non-selective Beta-blocker**) |
+| Furosemide | 1st-Line (Step 3: Renal Remove) | 40–80 mg | IV bolus | เฉพาะผู้ป่วยที่ **ยังมีปัสสาวะและไม่ขาดน้ำ** (**ห้ามใช้ใน Anuria / Hypovolemia!**) |
+| Sodium Zirconium Cyclosilicate (Lokelma) | 1st-Line (Step 3: GI Binder) | 10 g | PO TID × 48 ชม. (Onset 1 ชม.) | Acute/Chronic HyperK — ออกฤทธิ์เร็วและปลอดภัยกว่า SPS (ช่วยคงยา RASi ใน CKD/HF — KDIGO 2024) |
+| Kalimate (Calcium Polystyrene Sulfonate) | 2nd-Line / รพ.ไทย (Step 3: GI Binder) | 15–30 g | PO หรือสวนทวาร q6–8h | ยาหลักที่มีใน รพ.ไทย (เลี่ยง SPS/Kayexalate + Sorbitol เพราะเสี่ยงลำไส้เน่าในผู้ป่วยหลังผ่าตัด/ท้องผูก) |
+| 7.5% Sodium Bicarbonate | Conditional (เฉพาะมี Acidosis) | 50 mL (44.6 mEq) | IV over 5–10 นาที (ห้ามสายเดียวกับ Calcium!) | **เฉพาะผู้ป่วยที่มี Metabolic Acidosis ร่วม (`HCO₃ < 18–20` / `pH < 7.2`)** (ไม่ช่วยหากไม่มี Acidosis) |
+| Emergent Hemodialysis | Definitive (Refractory / ESRD) | ฟอกไตฉุกเฉิน | วิธีขับ K⁺ ที่เร็วและแน่นอนที่สุด | **ESRD, Anuria, หรือ Refractory Hyperkalemia** ที่ดื้อต่อยา |
 
 ## Disposition & Follow-up
 

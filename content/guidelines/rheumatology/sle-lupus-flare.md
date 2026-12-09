@@ -11,7 +11,7 @@ guidelineOrg: "EULAR (2023/2024 SLE) & KDIGO (2024 Lupus Nephritis)"
 guidelineYear: 2024
 thaiCpg: "Thai Rheumatism Association SLE & Lupus Nephritis CPG"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-08"
+lastReviewed: "2026-12-10"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -61,43 +61,69 @@ sources:
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### 1. แยก **Active SLE Flare** vs **Bacterial Infection** บนหอผู้ป่วย
+### 1. เกณฑ์แยก Active SLE Flare vs Bacterial Infection (Lab Cutoffs บนหอผู้ป่วย)
 | พารามิเตอร์ | สนับสนุน **Active SLE Flare** | สนับสนุน **Infection (ติดเชื้อ!)** |
 |---|---|---|
-| **CRP** | มักปกติหรือขึ้นเล็กน้อย *(ยกเว้นมี Serositis / Arthritis เด่น)* | **สูงมาก! (CRP > 50–100 mg/L)** *(ESR สูงได้ทั้งคู่!)* |
-| **Procalcitonin (PCT)** | มักปกติ (< 0.5 ng/mL) | **สูงขึ้นชัด!** |
-| **WBC / Neutrophils** | มัก **Leukopenia / Lymphopenia** | มัก **Leukocytosis + Neutrophilia (Left shift)** |
-| **Complement (C3, C4) & Anti-dsDNA** | **C3 / C4 ลดต่ำลง + Anti-dsDNA พุ่งสูงขึ้น!** | มักคงที่จาก baseline เดิม |
+| **CRP** | ปกติหรือสูงเล็กน้อย (`< 50 mg/L`) *(ยกเว้นมี Serositis / Arthritis เด่น)* | **สูงมาก (`CRP > 50–100 mg/L`)** *(หมายเหตุ: ESR สูงได้ทั้งคู่!)* |
+| **Procalcitonin (PCT)** | **ปกติ (`< 0.5 ng/mL`)** | **สูงขึ้นชัด (`≥ 0.5 ng/mL`)** |
+| **WBC / Neutrophils** | มัก **Leukopenia (`< 4,000`) / Lymphopenia (`< 1,500`)** | มัก **Leukocytosis + Neutrophilia (Left shift)** |
+| **Complement (C3, C4) & Anti-dsDNA** | **C3 / C4 ลดต่ำกว่าปกติ + Anti-dsDNA พุ่งสูงขึ้น** | มักคงที่จาก baseline เดิม |
 | **อาการแสดง** | ผื่นใหม่, แผลในปาก, ปวดข้อ, ผมร่วง, ปัสสาวะเป็นฟอง/RBC cast | หนาวสั่น (Rigors), ไข้สูงลอย, มีอาการเฉพาะระบบ (ไอมีเสมหะ/ปัสสาวะแสบขัด/ฝี) |
 
-### 2. การจำแนก Lupus Nephritis (ต้องทำ **Kidney Biopsy** เมื่อ UPCR ≥ 500 mg/g หรือ Active sediment!)
-- **Class III / IV (Proliferative LN)** และ **Class V (Membranous LN ที่โปรตีนรั่วมาก)**: ต้องได้รับ **Immunosuppressive Induction + Maintenance Therapy**!
+### 2. เกณฑ์คัดกรองและจำแนก Lupus Nephritis (KDIGO 2024)
+| เกณฑ์ | ค่า Cutoff / ข้อบ่งชี้ | การดำเนินการ |
+|---|---|---|
+| **ข้อบ่งชี้ทำ Kidney Biopsy** | **UPCR ≥ 500 mg/g** (หรือ Protein ≥ 0.5 g/day) หรือ **Active urine sediment** (Dysmorphic RBC / RBC casts) หรือ Cr สูงขึ้นไม่ทราบสาเหตุ | ปรึกษา Nephrology ทำ Kidney Biopsy เพื่อแยก Class |
+| **Class III / IV (Proliferative LN) & Class V (โปรตีนรั่วมาก)** | พบจากชิ้นเนื้อไต | ต้องให้ **Immunosuppressive Induction + Maintenance Therapy** ทุกราย |
+
+### แผนภูมิประเมินผู้ป่วย SLE ที่มีไข้หรืออาการกำเริบ (EULAR 2024 / KDIGO 2024)
+```mermaid
+flowchart TD
+    A["ผู้ป่วย SLE มีไข้หรืออาการทรุด: ส่ง STAT Hemoculture + CXR + UA + CBC + CRP/PCT + C3/C4/Anti-dsDNA"] --> B{"CRP > 50-100 หรือ PCT >= 0.5 หรือมีแหล่งติดเชื้อ / ช็อก?"}
+    B -->|"ใช่ / Yes"| C["สงสัย Infection / Sepsis: เริ่ม Empirical IV ATB ทันที + หา TB / Melioidosis / Opportunistic"]
+    B -->|"ไม่ใช่ / No"| D{"C3/C4 ต่ำ + Anti-dsDNA สูง + ตัดการติดเชื้อแล้ว?"}
+    C --> E["ประเมินซ้ำว่ามี SLE Flare ร่วมหรือไม่ - ห้ามอัด Pulse Steroid ก่อนคุมเชื้อ"]
+    D -->|"ใช่ / Yes"| F{"มี Organ-Threatening: DAH / RPGN / UPCR >= 500 + RBC Casts / NPSLE / Severe Cytopenia?"}
+    F -->|"ใช่ / Yes"| G["Severe Flare / Active LN: คัดกรอง HBV + ให้ Ivermectin แล้วให้ Pulse MP 250-500 mg x 3d + MMF หรือ CYC"]
+    F -->|"ไม่ใช่ / No"| H["Mild-Moderate Flare: คง HCQ + Prednisolone ระยะสั้น + Steroid-Sparing แล้วรีบ Taper <= 5 mg/day"]
+    D -->|"ไม่ใช่ / No"| I["หาสาเหตุอื่น: Drug fever / Malignancy / VTE / APS"]
+```
 
 ## Lab & Imaging Workup
 
-- [ ] **Infection Workup ทุกรายที่มีไข้!** — Hemoculture 2 sets, CXR, Urinalysis + C/S, Sputum AFB/GeneXpert (TB พบบ่อยมากใน SLE ไทย!)
-- [ ] **CBC + Reticulocyte Count + Direct Coombs (DAT)** — คัดกรอง AIHA, ITP, Leukopenia/Lymphopenia (หรือ MAS หาก Pancytopenia + Ferritin พุ่งสูงมาก!)
-- [ ] **Urinalysis + Urine Microscopy + Spot UPCR** — **ตรวจทุกรายที่ Admit!** มองหา **Dysmorphic RBC, RBC casts** และโปรตีนรั่ว (Lupus Nephritis มักไม่มีอาการจนกว่าจะบวมหรือไตวาย!)
-- [ ] **BUN / Cr + Electrolytes + Albumin + LFT** — ประเมินไตอักเสบและ Nephrotic syndrome
-- [ ] **Complement C3, C4 + Anti-dsDNA + ESR + CRP (+ Procalcitonin)** — ประเมิน Disease Activity และแยก Infection vs Flare
-- [ ] **Antiphospholipid Antibodies (LAC, aCL, anti-β2GP1)** — ตรวจเมื่อมีลิ่มเลือดอุดตัน (DVT/PE/Stroke), แท้งซ้ำ หรือเกล็ดเลือดต่ำ
-- [ ] **HBsAg, Anti-HBc, Anti-HCV (ก่อนเริ่ม High-dose Steroid / Rituximab / CYC!)** — ป้องกัน **HBV Reactivation** ที่ทำให้ตับวายเฉียบพลัน!
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **Infection Workup ทุกรายที่มีไข้!** — Hemoculture 2 sets, CXR, Urinalysis + C/S, Sputum AFB/GeneXpert (TB และ Melioidosis พบบ่อยมากใน SLE ไทย!)
+- [ ] **CBC + Reticulocyte Count + Direct Coombs (DAT)** — คัดกรอง AIHA, ITP, Leukopenia (`< 4,000`) หรือ MAS (Pancytopenia + Ferritin พุ่งสูงมาก)
+- [ ] **CRP + Procalcitonin (PCT) + BUN / Cr + Electrolytes** — แยก Infection (`CRP > 50–100`, `PCT ≥ 0.5`) vs Flare และจับ RPGN ทันที
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
+- [ ] **Urinalysis + Urine Microscopy + Spot UPCR (บังคับตรวจทุกรายที่ Admit!)** — มองหา **Dysmorphic RBC, RBC casts** และ **`UPCR ≥ 500 mg/g`** (ข้อบ่งชี้ Kidney Biopsy!)
+- [ ] **Complement C3, C4 + Anti-dsDNA + ESR** — ประเมิน Disease Activity (`C3/C4 ต่ำ + Anti-dsDNA สูง` สนับสนุน Active Flare)
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **HBsAg, Anti-HBc, Anti-HCV (ก่อนเริ่ม High-dose Steroid / Rituximab / CYC!)** — ป้องกัน **HBV Reactivation** ที่ทำให้ตับวายเฉียบพลัน
+- [ ] **Stool Exam / Strongyloides Screening (หรือ Empirical Ivermectin ในไทย)** — ก่อนให้ Pulse Methylprednisolone เพื่อกัน Hyperinfection Syndrome
+- [ ] **Antiphospholipid Antibodies (LAC, aCL, anti-β2GP1) + Albumin + LFT** — คัดกรอง APS (ลิ่มเลือด/แท้งซ้ำ) และ Nephrotic syndrome
 
 ## Treatment & Practical Order Set
 
-### 1. Anchor Drug สำหรับผู้ป่วย SLE ทุกคน (EULAR 2023/2024)
-- **Hydroxychloroquine (HCQ)**: **≤ 5 mg/kg/day (actual body weight)** (ทั่วไป 200 mg OD–BID) — **ต้องให้ผู้ป่วย SLE ทุกรายที่ไม่มีข้อห้าม!** ลด Flare ลดอวัยวะเสื่อม และเพิ่มอัตราการรอดชีวิต! *(นัดตรวจตา Maculopathy Baseline และทุกปีหลังกินครบ 5 ปี!)*
+### ลำดับความสำคัญในการรักษา (Priority Order)
+1. **Step 1 (Infection Check & Anchor Drug)**: **Rule out Infection ก่อนเสมอ** (ให้ Empirical IV ATB หากไม่แน่ใจ/ช็อก) + **คง Hydroxychloroquine (HCQ ≤ 5 mg/kg/day)** ในผู้ป่วย SLE ทุกรายที่ไม่มีข้อห้าม (ห้ามหยุดตอน Admit!)
+2. **Step 2 (Tiered Immunosuppression — Steroid Minimization EULAR/KDIGO 2024)**: Mild/Mod → Prednisolone ระยะสั้น + Steroid-sparing; Severe/Active LN → **IV Pulse MP 250–500 mg/day × 3d** + **MMF** (หรือ **Euro-Lupus CYC**) + รีบ Taper Prednisolone เหลือ **`≤ 5 mg/day`**
+3. **Step 3 (Prophylaxis, Renoprotection & Special Groups)**: ให้ **Ivermectin** ก่อน Pulse Steroid (ไทย), **PCP prophylaxis (TMP-SMX)**, **Ca + Vit D**, **ACEi/ARB** ใน LN, คุมกำเนิด (ห้ามตั้งครรภ์ขณะกิน MMF/CYC/MTX!), และใช้ **Warfarin** ใน APS (ห้าม DOAC!)
 
-### 2. การรักษาตามความรุนแรงของ Flare & Lupus Nephritis (EULAR / KDIGO 2024)
-| ระดับความรุนแรง | สูตรยาหลัก (Adult) | ข้อควรระวัง / การป้องกันภาวะแทรกซ้อน |
-|---|---|---|
-| **Mild Flare** (ผื่น ปวดข้อ แผลในปาก) | คง **HCQ** + **Prednisolone ขนาดต่ำ** (5–15 mg/day ระยะสั้น) ± Methotrexate / Azathioprine | **เป้าหมาย EULAR 2024**: ลด Prednisolone ให้เหลือ **≤ 5 mg/day** (หรือหยุดเลย) ให้เร็วที่สุด! |
-| **Moderate Flare** (Serositis, ข้ออักเสบมาก, ผื่นรุนแรง) | **Prednisolone 0.3–0.5 mg/kg/day** + เพิ่ม Steroid-sparing agent (**Azathioprine / MMF / MTX / Belimumab**) | ให้ **Calcium + Vitamin D** ป้องกันกระดูกพรุนทุกรายที่ได้ Steroid! |
-| **Severe Flare / Active LN — Step 1 (Pulse Steroid)** | **IV Pulse Methylprednisolone 250–500 mg/day × 3 วัน** → ต่อ **Oral Prednisolone 0.3–0.5 mg/kg/day** (max 40 mg) | KDIGO 2024 ลดขนาด Pulse เพื่อลดการติดเชื้อ; รีบ Taper ลง ≤ 5–7.5 mg ภายใน 3–6 เดือน |
-| **Severe Flare / Active LN — Step 2 (MMF)** | **Mycophenolate Mofetil (MMF) 2–3 g/day** *(Preferred ในคนไทย/เอเชีย & หญิงวัยเจริญพันธุ์ที่ไม่ตั้งครรภ์)* | คุมกำเนิดเคร่งครัด (Teratogenic); พิจารณา Triple Therapy เพิ่ม Belimumab / Voclosporin / Tacrolimus ในรายเสี่ยงสูง |
-| **Severe Flare / Active LN — Step 2 (CYC)** | **Low-dose IV Cyclophosphamide (Euro-Lupus) 500 mg IV q2wk × 6 doses** | ทางเลือกหากกินยาไม่สม่ำเสมอ หรือมีอาการรุนแรงมาก (NPSLE / RPGN) |
-| **Infection Prophylaxis (ก่อน/ระหว่างกดภูมิ)** | **PCP Prophylaxis (TMP-SMX)** เมื่อได้ Prednisolone ≥ 20 mg/day > 4 สัปดาห์ + **Ivermectin 200 mcg/kg PO × 2d** | ป้องกัน **Strongyloides Hyperinfection Syndrome** ในคนไทยต่างจังหวัดก่อนให้ Pulse Steroid! |
-| **Renoprotection ใน Lupus Nephritis** | **ACEi / ARB** (ลด Proteinuria) + คุม BP `< 120–130/80` + Statin + พิจารณา SGLT2i หลังพ้นช่วง Active flare | หลีกเลี่ยง NSAIDs |
+### การรักษา SLE Flare, Lupus Nephritis และกลุ่มพิเศษ (EULAR 2023/2024 & KDIGO 2024 — 1 แถว = 1 ยา)
+| ยา / สูตรการรักษา | ระดับคำแนะนำ (Line of Therapy) | ขนาดยาและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อห้าม / ข้อควรระวังสำคัญ |
+|---|---|---|---|---|
+| **Hydroxychloroquine (HCQ)** | **Anchor 1st-Line (ทุกราย!)** | **≤ 5 mg/kg/day** (actual BW; ทั่วไป 200 mg OD–BID) | ผู้ป่วย SLE ทุกรายที่ไม่มีข้อห้าม (รวม **หญิงตั้งครรภ์!**) | ลด Flare และเพิ่มอัตราการรอดชีวิต; นัดตรวจตา Maculopathy Baseline และทุกปีหลังครบ 5 ปี |
+| **IV Pulse Methylprednisolone** | **1st-Line (Severe Flare / Active LN)** | **250–500 mg IV OD × 3 วัน** → ต่อ Oral Prednisolone 0.3–0.5 mg/kg/day (max 40 mg) | Organ-threatening flare (DAH, RPGN, Active Class III/IV LN, NPSLE) **หลังตัด Infection แล้ว** | KDIGO 2024 ลดขนาด Pulse ลงเพื่อลดติดเชื้อ; รีบ Taper เหลือ `≤ 5 mg/day` ใน 3–6 เดือน |
+| **Oral Prednisolone (Mild–Mod Flare)** | **1st-Line (Bridge ระยะสั้น)** | Mild: **5–15 mg/day**; Mod: **0.3–0.5 mg/kg/day** + เพิ่ม Steroid-sparing | ผื่น ปวดข้อ แผลในปาก หรือ Serositis | เป้า EULAR 2024: ลดเหลือ **`≤ 5 mg/day`** (หรือหยุด) ให้เร็วที่สุด + ให้ **Ca/Vit D** |
+| **Mycophenolate Mofetil (MMF)** | **1st-Line (Induction Active LN)** | **2–3 g/day PO** (แบ่ง BID) | **Preferred ในคนไทย/เอเชีย & หญิงวัยเจริญพันธุ์ที่ไม่ตั้งครรภ์** (Class III/IV/V LN) | **ห้ามใช้ในหญิงตั้งครรภ์ (Teratogenic)!** ต้องคุมกำเนิดเคร่งครัด |
+| **IV Cyclophosphamide (Euro-Lupus)** | **1st-Line Alternative (Active LN / NPSLE)** | **500 mg IV q2wk × 6 doses** | รายที่กินยาไม่สม่ำเสมอ, ทน MMF ไม่ได้, หรือรุนแรงมาก (NPSLE / RPGN) | **ห้ามใช้ในหญิงตั้งครรภ์**; เฝ้าระวัง Neutropenia, Infection, Hemorrhagic cystitis |
+| **Azathioprine** | **1st-Line (Pregnancy / Steroid-Sparing)** | **1–2 mg/kg/day PO** (เริ่ม 50 mg OD) | **หญิงตั้งครรภ์หรือวางแผนตั้งครรภ์** (คู่ HCQ + Low-dose Aspirin) และ Moderate flare/Maintenance | ตรวจ CBC/LFT เป็นระยะ; ปลอดภัยในตั้งครรภ์ |
+| **Belimumab / Voclosporin / Tacrolimus** | **2nd-Line / Triple Therapy Adjunct** | ตามข้อบ่งชี้เฉพาะทาง (ร่วมกับ MMF + Steroid) | Active LN ความเสี่ยงสูง/โปรตีนรั่วมาก หรือดื้อต่อ Standard therapy | ปรึกษา Rheumatology / Nephrology; ระวัง Calcineurin nephrotoxicity (Voclosporin/Tacrolimus) |
+| **Ivermectin + TMP-SMX (Prophylaxis)** | **1st-Line Prophylaxis (บริบทไทย)** | **Ivermectin 200 mcg/kg PO × 2 วัน** (ก่อน Pulse); **TMP-SMX** เมื่อได้ Pred ≥ 20 mg > 4 สัปดาห์ | ผู้ป่วย SLE ไทยที่รับ Pulse Steroid / High-dose Immunosuppression | ป้องกัน **Strongyloides Hyperinfection** และ **PCP Pneumonia** |
+| **ACEi / ARB (± SGLT2i)** | **1st-Line (Renoprotection ใน LN)** | Titrate ตาม BP (เป้า `< 120–130/80`) | Lupus Nephritis ที่มี Proteinuria / HTN (SGLT2i เสริมหลังพ้น Active flare) | **ห้ามใช้ ACEi/ARB ในหญิงตั้งครรภ์!** และหลีกเลี่ยง NSAIDs |
 
 ## Disposition & Follow-up
 

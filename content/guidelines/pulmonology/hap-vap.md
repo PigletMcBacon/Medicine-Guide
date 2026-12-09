@@ -11,7 +11,7 @@ guidelineOrg: "IDSA / ATS & ERS / ESICM"
 guidelineYear: 2024
 thaiCpg: "IDAT / Thoracic Society of Thailand HAP/VAP CPG"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-08"
+lastReviewed: "2026-12-10"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -57,49 +57,77 @@ sources:
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### เกณฑ์วินิจฉัย (IDSA / ATS)
-- **HAP**: ปอดอักเสบที่เกิด **≥ 48 ชั่วโมงหลัง Admit** (และไม่ได้อยู่ในระยะฟักตัวก่อนเข้า รพ.)
-- **VAP**: ปอดอักเสบที่เกิด **≥ 48 ชั่วโมงหลังใส่ท่อช่วยหายใจ (Endotracheal Intubation)**
-- **Criteria**: **CXR พบ New หรือ Progressive pulmonary infiltrate** ร่วมกับ **≥ 2 ใน 3 ข้อ**:
-  1. ไข้ **> 38.0°C** (หรืออุณหภูมิต่ำ < 36.0°C)
-  2. เม็ดเลือดขาว **> 12,000** หรือ **< 4,000 cells/µL**
-  3. **Purulent respiratory secretions** (เสมหะขุ่น/เขียวมากขึ้น) ± ออกซิเจนแย่ลง (ต้องเพิ่ม FiO₂ / PEEP)
+### 1. เกณฑ์วินิจฉัย Formal HAP & VAP Criteria (IDSA / ATS)
+| องค์ประกอบเกณฑ์วินิจฉัย | เกณฑ์ตัดตัดสิน (Exact Cutoffs) | ข้อควรระวังในการแปลผล |
+|---|---|---|
+| **ระยะเวลาการเกิดโรค** | **HAP**: เกิด **≥ 48 ชม. หลัง Admit**; **VAP**: เกิด **≥ 48 ชม. หลังใส่ท่อช่วยหายใจ** | ต้องไม่ได้อยู่ในระยะฟักตัวก่อนเข้า รพ. |
+| **ภาพรังสีทรวงอก (บังคับต้องมี!)** | **CXR พบ New หรือ Progressive pulmonary infiltrate** | แยกจาก Atelectasis, Pulmonary edema, ARDS, Effusion (ไม่มี infiltrate = ไม่ใช่ HAP/VAP!) |
+| **อาการแสดงทางคลินิก (≥ 2 ใน 3 ข้อ)** | (1) ไข้ **> 38.0°C** หรือ **< 36.0°C**, (2) **WBC > 12,000** หรือ **< 4,000 cells/µL**, (3) **Purulent secretions** ± ออกซิเจนแย่ลง (ต้องเพิ่ม FiO₂/PEEP) | ผลเสมหะที่เชื่อถือได้ควรมี **PMN > 25** และ **Squamous epithelial cells < 10/LPF** |
 
-### ปัจจัยเสี่ยงเชื้อดื้อยาหลายขนาน (MDR Pathogens Risk Factors)
-- ได้รับ **IV Antibiotics ภายใน 90 วันก่อนหน้า** *(ปัจจัยเสี่ยงสำคัญที่สุด!)*
-- **Septic shock** ขณะวินิจฉัย VAP หรือมี **ARDS** นำมาก่อน
-- นอน รพ. **≥ 5 วัน** ก่อนเกิด VAP หรือกำลังทำ **Acute RRT**
-- อยู่ในหอผู้ป่วย/ICU ที่มีความชุกของ **MRSA > 10–20%** หรือ **CRAB / CRE** สูง (พบบ่อยมากใน ICU รพ.รัฐในไทย!)
+### 2. ปัจจัยเสี่ยงเชื้อดื้อยาหลายขนาน (MDR Pathogens Risk Factors)
+| กลุ่มเชื้อดื้อยา (Pathogen) | ปัจจัยเสี่ยงสำคัญที่ต้องเพิ่มยาคลุม |
+|---|---|
+| **MDR Gram-Negative (*P. aeruginosa*, ESBL, CRAB)** | ได้ **IV Antibiotics ใน 90 วันก่อนหน้า**, **Septic shock**, **ARDS** นำมาก่อน, นอน รพ. **≥ 5 วัน**, กำลังทำ **Acute RRT**, หรือ ICU มีความชุก ESBL/CRAB สูง |
+| **MRSA** | ได้ **IV Antibiotics ใน 90 วันก่อนหน้า**, ICU ที่ความชุก **MRSA > 10–20%** (หรือไม่ทราบความชุก), หรือมีประวัติ MRSA colonization/infection |
+
+### 3. แผนผังการวินิจฉัยและเลือก Empirical Antibiotics (HAP/VAP Flowchart)
+```mermaid
+flowchart TD
+    A["Hospital >= 48h HAP or Intubated >= 48h VAP: Fever / Purulent Secretions / Hypoxemia"] --> B{"CXR Shows New or Progressive Infiltrate + >= 2/3 Clinical Criteria?"}
+    B -->|"No"| C["Evaluate Colonization / Tracheobronchitis / Atelectasis / Edema / CRBSI"]
+    B -->|"Yes - Confirmed HAP/VAP"| D["Collect ETA or Sputum C/S + Hemoculture x2 Before Antibiotics"]
+    D --> E{"Septic Shock / High Mortality Risk / IV ATB in 90d?"}
+    E -->|"No - Low Risk HAP"| F["Single Anti-Pseudomonal Beta-Lactam: Pip-Tazo or Cefepime or Meropenem"]
+    E -->|"Yes - High Risk / VAP / Shock"| G["Anti-Pseudomonal Beta-Lactam + 2nd GNB Agent Amikacin / Levofloxacin / Colistin"]
+    G --> H{"MRSA Risk or ICU Prevalence > 10-20%?"}
+    H -->|"Yes"| I["Add Vancomycin or Linezolid if AKI"]
+    H -->|"No"| J["No MRSA Agent Needed"]
+    F --> K["48-72h Antibiotic Time-Out: De-escalate by Culture + Treat 7 Days"]
+    I --> K
+    J --> K
+```
 
 ## Lab & Imaging Workup
 
-- [ ] **Portable Chest X-Ray** — เปรียบเทียบกับฟิล์มก่อนหน้าเพื่อยืนยัน New/Progressive infiltrate และแยก Atelectasis/Pulmonary edema/Effusion
-- [ ] **Respiratory Tract Culture (ก่อนเริ่ม/เปลี่ยนยา!)** — ส่ง **Non-invasive Endotracheal Aspirate (ETA)** (ใน VAP) หรือ Sputum Gram stain & C/S (ใน HAP) *(ดูคุณภาพเสมหะ: PMN > 25, Squamous epithelial cell < 10/LPF)*
-- [ ] **Hemoculture 2 Sets** — ส่งทุกรายเพื่อตรวจหา Bacteremia และแหล่งติดเชื้อร่วม (เช่น CRBSI)
-- [ ] **ABG / VBG + Serum Lactate** — คำนวณ PaO₂/FiO₂ ratio และประเมินความรุนแรงของ Sepsis
-- [ ] **CBC, BUN/Cr, Electrolytes, LFT** — คำนวณ CrCl ปรับขนาดยาปฏิชีวนะ (โดยเฉพาะ Vancomycin, Cefepime, Meropenem, Colistin)
-- [ ] **Procalcitonin (Optional)** — **ไม่ใช้ตัดสินใจเริ่มยา** แต่ใช้ช่วย **หยุดยาปฏิชีวนะ** ได้เมื่ออาการดีขึ้นและค่าลดลง > 80% หรือ < 0.5 ng/mL
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **Portable Chest X-Ray** — เปรียบเทียบกับฟิล์มก่อนหน้าเพื่อยืนยัน New/Progressive infiltrate และแยก Atelectasis / Pulmonary edema / Effusion
+- [ ] **Respiratory Tract Culture (ก่อนเริ่ม/เปลี่ยนยา!)** — ส่ง **Non-invasive Endotracheal Aspirate (ETA)** (ใน VAP) หรือ Sputum Gram stain & C/S (ใน HAP) โดยเช็กคุณภาพเสมหะ (**PMN > 25, Squamous epithelial cells < 10/LPF**)
+- [ ] **Hemoculture 2 Sets** — ส่งทุกรายเพื่อตรวจหา Bacteremia และคัดกรองแหล่งติดเชื้อร่วม (เช่น CRBSI)
+- [ ] **ABG / VBG + Serum Lactate** — คำนวณ **PaO₂/FiO₂ ratio** (ARDS ≤ 300) และประเมิน Sepsis (**Lactate > 2.0 mmol/L**)
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
+- [ ] **CBC with Differential** — ตรวจเกณฑ์ **WBC > 12,000 หรือ < 4,000 cells/µL** และติดตามแนวโน้ม
+- [ ] **Local Hospital / ICU Antibiogram Review** — ตรวจสอบอัตราเชื้อดื้อยา **MRSA, ESBL, CRAB และ CRE** ประจำหอผู้ป่วยก่อนสั่งยา
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **BUN / Cr (คำนวณ CrCl) + Electrolytes + LFT** — ปรับขนาดยาตามไต (Vancomycin, Cefepime, Pip-Tazo, Meropenem, Colistin) และเฝ้าระวัง Drug-induced AKI
+- [ ] **Procalcitonin (Optional — ใช้ช่วยหยุดยาเท่านั้น)** — **ไม่ใช้ตัดสินใจเริ่มยา** แต่ช่วยสนับสนุนการหยุดยาเมื่ออาการดีขึ้นและค่าลดลง **> 80%** หรือ **< 0.5 ng/mL**
 
 ## Treatment & Practical Order Set
 
-### 1. Empirical IV Antibiotic Selection (Adult — ปรับตามความเสี่ยง MDR & Local Antibiogram)
-| กลุ่มผู้ป่วย | ยาหลัก (Anti-Pseudomonal / MRSA) | ขนาดยาและวิธีให้ | หมายเหตุสำคัญ |
-|---|---|---|---|
-| **HAP เสี่ยงต่ำ (No Shock / No IV ATB 90d)** | **Piperacillin-Tazobactam** หรือ **Cefepime** | **Pip-Tazo 4.5 g IV q6h** หรือ **Cefepime 2 g IV q8h** | ให้แบบ Extended Infusion (3–4 ชม.) หลัง loading dose แรก |
-| **HAP เสี่ยง ESBL สูง** | **Meropenem** | **1 g IV q8h** (Extended infusion 3 ชม.) | คลุมทั้ง *P. aeruginosa* และ ESBL ใน รพ.ไทย |
-| **VAP / HAP เสี่ยงสูง (Double GNB เสริมในช็อก)** | **Amikacin** หรือ **Levofloxacin** *(หรือ **Colistin** หาก ICU มี CRAB ชุก)* | **Amikacin 15–20 mg/kg IV OD** หรือ **Levofloxacin 750 mg IV OD** | ใช้คู่ Anti-pseudomonal Beta-lactam; **หยุดตัวที่ 2 ใน 48–72 ชม.** หากไม่พบ MDR |
-| **MRSA Coverage (เสี่ยง MRSA — ไตปกติ)** | **Vancomycin IV** | **25–30 mg/kg IV load** → **15–20 mg/kg q8–12h** (เป้า AUC/MIC 400–600) | หยุดภายใน 48–72 ชม. หากผล ETA/Hemoculture ไม่พบ MRSA |
-| **MRSA Coverage (มี AKI / ไตเสื่อม)** | **Linezolid IV** | **600 mg IV q12h** | แทรกซึมเนื้อปอดดีกว่าและไม่เป็นพิษต่อไต |
+### ลำดับความสำคัญในการรักษา (Priority Order)
+1. **Step 1 — Cultures & ≤ 1-Hour Empirical IV ATB**: เก็บ ETA/Sputum + Hemoculture 2 sets แล้วเริ่ม **Extended-Infusion Anti-Pseudomonal Beta-Lactam** (± Double GNB หากช็อก/เสี่ยง MDR ± MRSA coverage)
+2. **Step 2 — 48–72 Hour Antibiotic Time-Out & De-escalation**: ทบทวนผลเพาะเชื้อทันทีเพื่อ **หยุด Vancomycin/Linezolid** (หากไม่ขึ้น MRSA), **หยุดยา GNB ตัวที่ 2** และปรับให้ตรงเชื้อ (เช่น CRAB/CRE)
+3. **Step 3 — 7-Day Short Course & VAP Bundle**: ระยะเวลามาตรฐาน **7 วัน** สำหรับ HAP/VAP ส่วนใหญ่ที่ตอบสนองดี (รวม *P. aeruginosa* และ *A. baumannii*)
 
-### 2. การจัดการเชื้อดื้อยาที่พบบ่อยใน ICU ไทย (IDSA 2024 AMR Guidance)
-| เชื้อดื้อยา (Confirmed Culture) | แนวทางการรักษาหลัก (บริบทไทย) |
-|---|---|
-| **CRAB** (*Carbapenem-resistant A. baumannii*) | **IDSA 2024**: แนะนำ **Sulbactam-based regimen** — ใช้ **High-dose Ampicillin-Sulbactam** (รวม Sulbactam **6–9 g/day**, เช่น Amp-Sulbactam 3 g IV q4h หรือ 9 g q8h extended infusion 4 ชม.) **ร่วมกับ** ยาตัวที่ 2 ตามความไว เช่น **Colistin** (Loading 300 mg CBA → 150 mg CBA q12h ปรับตามไต) หรือ **Tigecycline** (High-dose 200 mg load → 100 mg q12h) *(หากมี Sulbactam-Durlobactam เป็น preferred)* |
-| **CRE** (*Carbapenem-resistant Enterobacterales*) | ปรับตามกลไก Carbapenemase: **Ceftazidime-Avibactam** (KPC/OXA-48) หรือ **Ceftazidime-Avibactam + Aztreonam** (NDM/MBL — พบบ่อยในไทย!) หรือ Colistin/Fosfomycin combination |
+### 1. Empirical IV Antibiotic Selection (Adult — 1 แถว = 1 ยา)
+| ยา (Drug) | ระดับการเลือก (Line) | ขนาดยาและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / ปรับไต / ทางเลือกกรณีแพ้ยา |
+|---|---|---|---|---|
+| Piperacillin-Tazobactam | 1st-Line (HAP/VAP เสี่ยง ESBL ต่ำ) | **4.5 g IV q6h** (Extended infusion 3–4 ชม. หลัง loading dose) | HAP เสี่ยงต่ำ–ปานกลาง ที่ความชุก ESBL ไม่สูง | ปรับไตหาก CrCl < 40; **ระวัง AKI เพิ่มขึ้นเมื่อให้คู่ Vancomycin!** |
+| Cefepime | 1st-Line (Anti-pseudomonal) | **2 g IV q8h** (Extended infusion 3 ชม.) | HAP/VAP ที่ต้องการเลี่ยง Pip-Tazo + Vancomycin nephrotoxicity | **ปรับไตเคร่งครัดหาก CrCl < 60!** (เสี่ยง Cefepime neurotoxicity/ชักใน CKD!) |
+| Meropenem | 1st-Line (เสี่ยง ESBL สูง / Septic Shock) | **1 g IV q8h** (Extended infusion 3 ชม.) | HAP/VAP ใน ICU/วอร์ดไทยที่มีความชุก **ESBL สูง** หรือ Septic shock | ปรับไตหาก CrCl ≤ 50 (CrCl 26–50: 1 g q12h) |
+| Aztreonam | Alternative (แพ้ Penicillin/Beta-lactam รุนแรง) | **2 g IV q8h** (ให้คู่ Vancomycin หรือ Linezolid เสมอ!) | ผู้ป่วย **Anaphylaxis ต่อ Penicillin/Cephalosporin** (Aztreonam ไม่มี cross-reactivity ยกเว้น Ceftazidime!) | **ไม่มีฤทธิ์คลุม Gram-positive หรือ Anaerobes!** ต้องให้คู่ Vancomycin/Linezolid เสมอ |
+| Amikacin (2nd GNB) | 1st-Line Add-on (Double GNB ในช็อก) | **15–20 mg/kg IV OD** | VAP / Septic shock ที่ต้องคลุม Double GNB ระหว่างรอผลเพาะเชื้อ (หลีกเลี่ยงใน AKI!) | **หยุดภายใน 48–72 ชม.** หากไม่พบ MDR; ระวัง Nephrotoxicity/Ototoxicity |
+| Levofloxacin (2nd GNB) | 1st-Line Alternative Add-on (Double GNB) | **750 mg IV OD** | VAP / Septic shock ที่มี **AKI** (เลี่ยง Aminoglycoside) หรือแพ้ Beta-lactam | ปรับไตหาก CrCl < 50 (750 mg q48h); เช็ก QTc และประวัติ TB |
+| Vancomycin IV | 1st-Line (MRSA — ไตปกติ) | **25–30 mg/kg IV load** → **15–20 mg/kg q8–12h** (เป้า AUC/MIC 400–600) | เสี่ยง MRSA ที่การทำงานของไตปกติ | หยุดใน 48–72 ชม. หากไม่พบ MRSA; ติดตาม Cr และระดับยา |
+| Linezolid IV | 1st-Line Alternative (MRSA + AKI) | **600 mg IV q12h** | เสี่ยง MRSA ในผู้ป่วย **AKI / CKD / ใช้ Pip-Tazo อยู่** หรือแพ้ Vancomycin | แทรกซึมเนื้อปอดดี ไม่เป็นพิษต่อไต; ระวัง Thrombocytopenia หากให้ > 14 วัน และ Serotonin syndrome |
 
-### 3. ระยะเวลาการรักษา & Antibiotic Time-Out
-- **ระยะเวลามาตรฐาน**: **7 วัน** สำหรับ HAP/VAP ส่วนใหญ่ (รวมถึง *P. aeruginosa* และ *A. baumannii* หากผู้ป่วยอาการดีขึ้นชัดและไม่มีภาวะแทรกซ้อน เช่น Lung abscess/Empyema!)
-- **De-escalation ที่ 48–72 ชม.**: ทบทวนผล ETA/Hemoculture ทุกเคสเพื่อ **ลดสเปกตรัมยาให้แคบลงทันที!**
+### 2. การจัดการเชื้อดื้อยาที่พบบ่อยใน ICU ไทย (IDSA 2024 AMR Guidance — 1 แถว = 1 สูตร)
+| เชื้อดื้อยา (Confirmed Culture) | ระดับการเลือก (Line) | สูตรยาและขนาดยา (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / ปรับไต |
+|---|---|---|---|---|
+| **CRAB** (*Carbapenem-resistant A. baumannii*) | 1st-Line (IDSA 2024 ในบริบทไทย) | **High-dose Ampicillin-Sulbactam** (รวม Sulbactam **6–9 g/day**, เช่น 3 g IV q4h หรือ 9 g q8h extended infusion 4 ชม.) **+ ยาตัวที่ 2** (Colistin หรือ High-dose Tigecycline) | Confirmed CRAB HAP/VAP ใน ICU ไทย *(หากมี **Sulbactam-Durlobactam** เป็น Preferred ใน IDSA 2024)* | **ไม่ให้ Colistin เดี่ยวๆ!** ปรับ Sulbactam และ Colistin ตาม CrCl (Colistin: Load 300 mg CBA ทุกรายแม้ไตวาย → 150 mg CBA q12h ปรับไต) |
+| **CRE (KPC / OXA-48)** | 1st-Line (IDSA 2024) | **Ceftazidime-Avibactam** 2.5 g IV q8h (infusion 2–3 ชม.) | Confirmed CRE ที่ตรวจพบกลไก KPC หรือ OXA-48 | ปรับขนาดตาม CrCl (CrCl 31–50: 1.25 g q8h) |
+| **CRE (NDM / MBL — พบบ่อยในไทย!)** | 1st-Line (IDSA 2024) | **Ceftazidime-Avibactam** 2.5 g IV q8h **+ Aztreonam** 2 g IV q8h (หยดพร้อมกัน!) | Confirmed NDM / Metallo-β-lactamase CRE (พบบ่อยใน รพ.ไทย) | ปรับขนาดตาม CrCl; หากไม่มียาพิจารณา Colistin/Fosfomycin combination |
 
 ## Disposition & Follow-up
 

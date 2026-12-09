@@ -11,7 +11,7 @@ guidelineOrg: "ESC 2026 • AHA/ACC/HFSA"
 guidelineYear: 2026
 thaiCpg: "Heart Failure Council of Thailand (HFCT) CPG"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-08"
+lastReviewed: "2026-12-10"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl", "cha2ds2-va"]
@@ -44,52 +44,89 @@ references: []
 
 ## Red Flags & Immediate Stabilization
 
-- **Acute Pulmonary Edema (SCAPE — หอบหนัก + BP สูง)**: นั่งห้อยขา + เริ่ม **NIV (CPAP/BiPAP)** ทันที + **IV Nitroglycerin** (เมื่อ SBP ≥ 110) + **IV Furosemide**
-- **Cardiogenic Shock ("Cold & Wet")**: ห้ามให้ Beta-blocker หรือ Vasodilator! เริ่ม **Norepinephrine** (คุม MAP ≥ 65) ± **Dobutamine**
+- **Acute Pulmonary Edema (SCAPE — หอบหนัก + BP สูง)**: นั่งห้อยขา + เริ่ม **NIV (CPAP/BiPAP)** ทันที + **IV Nitroglycerin** (เมื่อ SBP ≥ 110 mmHg) + **IV Furosemide**
+- **Cardiogenic Shock ("Cold & Wet")**: ห้ามให้ Beta-blocker หรือ Vasodilator! เริ่ม **Norepinephrine** (คุม MAP ≥ 65 mmHg) ± **Dobutamine**
 - **ค้นหาตัวกระตุ้นเฉียบพลัน ("CHAMPIT")**: **C**oronary (ACS), **H**TN emergency, **A**rrhythmia (AFib RVR), **M**echanical, **P**E, **I**nfection, **T**amponade
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### Hemodynamic Profile & การแบ่ง LVEF (ESC 2026)
-- **ESC 2026 LVEF Classification**: กลุ่ม **LVEF < 50%** (รวม HFrEF และ HFmrEF เดิมเข้าด้วยกัน) vs **HFpEF (LVEF ≥ 50%)**
-- **NT-proBNP Rule-Out (Acute)**: `< 300 pg/mL` (BNP `< 100 pg/mL`) ช่วย rule out Acute HF
+### 1. Universal Definition of Heart Failure & Exact Biomarker / LVEF Cutoffs (ESC 2026)
+- **Universal Criteria**: อาการ/อาการแสดงของ HF (Framingham Major: PND, Orthopnea, JVP โป่ง, Rales, S3 gallop, Acute pulmonary edema, Cardiomegaly) **ร่วมกับ** ความผิดปกติทางโครงสร้าง/การทำงานของหัวใจ **และ** ≥ 1 ข้อต่อไปนี้: (1) Natriuretic peptide สูงเกินเกณฑ์ หรือ (2) หลักฐาน Congestion เชิงประจักษ์ (CXR/Lung US/Echo)
 
+| เกณฑ์วินิจฉัย (Parameter) | Cutoff สำหรับ Rule-Out | Cutoff สำหรับ Rule-In / Classification | หมายเหตุสำคัญ |
+|---|---|---|---|
+| **Acute NT-proBNP (ER/IPD)** | **< 300 pg/mL** | อายุ <50 ปี **> 450**, 50–75 ปี **> 900**, >75 ปี **> 1,800 pg/mL** | ค่าอาจสูงลวงใน CKD, AFib, Sepsis; ต่ำลวงในคนอ้วน (BMI ≥ 30) |
+| **Acute BNP (ER/IPD)** | **< 100 pg/mL** | **> 400 pg/mL** (100–400 = Gray zone) | ใช้แทน NT-proBNP ได้ (ระวัง ARNI ทำให้ BNP สูงแต่ไม่กระทบ NT-proBNP!) |
+| **Chronic / OPD NT-proBNP** | **< 125 pg/mL** | **≥ 125 pg/mL** (BNP **≥ 35 pg/mL**) | ส่ง Echo ยืนยันหากเกินเกณฑ์ |
+| **ESC 2026 LVEF Group 1** | — | **LVEF < 50%** (รวม HFrEF และ HFmrEF เดิมเข้าด้วยกัน) | ใช้ 4 Foundational Therapies (ARNI/ACEi + BB + MRA + SGLT2i) |
+| **ESC 2026 LVEF Group 2 (HFpEF)** | — | **LVEF ≥ 50%** + หลักฐาน Diastolic dysfunction / LVH / LA enlargement / Elevated E/e' > 9–14 | SGLT2i + **Finerenone (Class I)** + Diuretics ตามอาการ |
+
+### 2. Hemodynamic Profile (Forrester Bedside Classification)
 | Profile | อาการแสดงข้างเตียง | แนวทางหลัก |
 |---|---|---|
-| Warm & Wet (พบบ่อยสุด ~80%) | แขนขาอุ่น + ฟังปอดมี rales / ขาบวม / JVP โป่ง | IV Loop Diuretic ± IV Vasodilator (หาก BP สูง) |
-| Cold & Wet (Cardiogenic Shock) | แขนขาเย็น, CRT > 3 วิ, ซึม, Lactate สูง + น้ำเกิน | Norepinephrine ± Dobutamine ก่อนขับปัสสาวะ |
-| Cold & Dry | แขนขาเย็น + ขาดน้ำ | ทดลองให้สารน้ำทีละน้อยอย่างระมัดระวัง ± Inotrope |
+| **Warm & Wet (พบบ่อยสุด ~80%)** | แขนขาอุ่น + ฟังปอดมี rales / ขาบวม / JVP โป่ง | IV Loop Diuretic ± IV Vasodilator (หาก SBP ≥ 110) |
+| **Cold & Wet (Cardiogenic Shock)** | แขนขาเย็น, CRT > 3 วิ, ซึม, Lactate > 2 mmol/L + น้ำเกิน | **Norepinephrine ± Dobutamine** ก่อนขับปัสสาวะ |
+| **Cold & Dry** | แขนขาเย็น + ขาดน้ำ / JVP แฟบ | ทดลองให้สารน้ำทีละน้อยอย่างระมัดระวัง ± Inotrope |
+
+### 3. แผนผังการวินิจฉัยและคัดแยก ADHF (Diagnostic & Stabilization Flowchart)
+```mermaid
+flowchart TD
+    A["Acute Dyspnea + Suspected HF: ECG + SpO2 + CXR / Lung US"] --> B{"Cardiogenic Shock or Respiratory Failure?"}
+    B -->|"Yes - Cold and Wet"| C["Norepinephrine +/- Dobutamine + ICU + Search CHAMPIT"]
+    B -->|"Yes - SCAPE / Hypoxia"| D["Immediate NIV CPAP/BiPAP + IV NTG if SBP >= 110 + IV Furosemide"]
+    B -->|"No - Stable"| E["Check NT-proBNP or BNP"]
+    E --> F{"Acute NT-proBNP < 300 or BNP < 100?"}
+    F -->|"Yes"| G["HF Unlikely: Evaluate Pneumonia / PE / COPD / Asthma"]
+    F -->|"No"| H["Confirmed ADHF: IV Loop Diuretic + Check 2h Spot Urine Na"]
+    H --> I["Perform TTE to Classify LVEF"]
+    I --> J{"LVEF < 50% or >= 50%?"}
+    J -->|"LVEF < 50%"| K["Start 4 Foundational Therapies: ARNI/ACEi + BB + MRA + SGLT2i"]
+    J -->|"LVEF >= 50% HFpEF"| L["Start SGLT2i + Finerenone Class I + Comorbidity Control"]
+```
 
 ## Lab & Imaging Workup
 
-- [ ] **12-Lead ECG + hs-Troponin** — คัดกรอง ACS และ AFib with RVR (CHAMPIT)
-- [ ] **Chest X-Ray** — ดู Pulmonary congestion, Cardiomegaly, Pleural effusion และแยก Pneumonia
-- [ ] **NT-proBNP / BNP** — ยืนยัน Acute HF เมื่ออาการเหนื่อยไม่ชัด
-- [ ] **CBC, BUN/Cr, Electrolytes (Na⁺, K⁺, Mg²⁺), LFT, TSH** — ติดตามการขับปัสสาวะและหาโรคร่วม
-- [ ] **Iron Studies (Serum Ferritin & TSAT)** — คัดกรองขาดธาตุเหล็ก (Ferritin <100 หรือ 100–299 + TSAT <20% → IV Iron ใน HFrEF)
-- [ ] **Spot Urine Na (2 ชม. หลังให้ IV Furosemide)** — เป้า `Urine Na > 50–70 mEq/L` หรือ UOP `> 100–150 mL/hr`
-- [ ] **Transthoracic Echocardiogram (TTE)** — ประเมิน LVEF, ลิ้นหัวใจ และ RV function
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **12-Lead ECG + hs-Troponin** — คัดกรอง **ACS** และ **AFib with RVR** (ตัวกระตุ้น CHAMPIT)
+- [ ] **Chest X-Ray (หรือ Bedside Lung Ultrasound)** — ยืนยัน Pulmonary congestion (B-lines, Kerley B, Cephalization, Pleural effusion) และแยก Pneumonia/Pneumothorax
+- [ ] **SpO₂ + ABG / VBG + Serum Lactate** — ส่งในรายหอบหนัก/ใช้ NIV หรือสงสัย Cold & Wet (Lactate > 2.0 mmol/L = Hypoperfusion)
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
+- [ ] **NT-proBNP หรือ BNP** — Rule-out Acute HF เมื่อ **NT-proBNP < 300 pg/mL** (BNP < 100 pg/mL); Rule-in ตามอายุ (>450 / >900 / >1,800 pg/mL)
+- [ ] **Transthoracic Echocardiogram (TTE)** — แบ่ง **LVEF < 50% vs ≥ 50%**, ประเมินโรคลิ้นหัวใจ, RV function และ Diastolic dysfunction (E/e')
+- [ ] **Spot Urine Na (2 ชม. หลังให้ IV Furosemide)** — เป้าการตอบสนอง **Urine Na > 50–70 mEq/L** หรือ **UOP > 100–150 mL/hr**
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **CBC, BUN/Cr (eGFR), Electrolytes (Na⁺, K⁺, Mg²⁺), LFT, TSH** — ติดตามการทำงานของไต/เกลือแร่ระหว่างขับปัสสาวะและคัดกรอง Thyrotoxicosis/Anemia
+- [ ] **Iron Studies (Serum Ferritin & TSAT)** — คัดกรองภาวะขาดธาตุเหล็ก (**Ferritin < 100 ng/mL** หรือ **100–299 ng/mL + TSAT < 20%** → ข้อบ่งชี้ให้ IV Iron ใน HFrEF!)
 
 ## Treatment & Practical Order Set
 
-### 1. Acute Decongestion (ADHF — 1 แถว = 1 ยา)
-| ยา (Drug) | ขนาดยา (Dose) | วิธีให้ / การประเมิน | ข้อควรระวัง |
-|---|---|---|---|
-| IV Furosemide (Diuretic-naive) | 20–40 mg | IV bolus q12h | ประเมินที่ 2 ชม.: ถ้า UOP < 100 mL/hr ให้เพิ่มขนาดเป็น 2 เท่า |
-| IV Furosemide (กินยาเดิมอยู่) | 1–2.5× ขนาดยากินต่อวัน | IV bolus q12h (max 160–200 mg/dose) | ระวัง Hypokalemia; ยอมรับ Cr ขึ้นเล็กน้อย (<30%) หากน้ำยุบดี |
-| Acetazolamide (Diuretic Resistance) | 500 mg | IV OD × 3 วัน (ADVOR trial) | เสริมฤทธิ์ Furosemide ช่วยขับน้ำเร็วขึ้น |
-| HCTZ / Metolazone (Sequential Blockade) | HCTZ 25–50 mg หรือ Metolazone 2.5–5 mg | PO ก่อน IV Furosemide 30 นาที | เฝ้าระวัง Severe Hypokalemia และ Hyponatremia |
-| IV Nitroglycerin (NTG) | 10–20 mcg/min (titrate ถึง 100–200) | IV drip (เฉพาะเมื่อ SBP ≥ 110) | ดีเยี่ยมใน Hypertensive acute pulmonary edema (SCAPE) |
+### ลำดับความสำคัญในการรักษา (Priority Order)
+1. **Step 1 — Stabilize & Unload (0–60 นาที)**: จัดการ **CHAMPIT** + พยุงการหายใจ (**NIV** หากหอบหนัก/SCAPE) + **IV Nitroglycerin** (เมื่อ SBP ≥ 110) หรือ **Vasopressor/Inotrope** (เมื่อ Cold & Wet)
+2. **Step 2 — Aggressive Decongestion & Check 2h Response**: ให้ **IV Furosemide** แล้วประเมินที่ 2 ชม. (ถ้า Urine Na < 50–70 หรือ UOP < 100 mL/hr → เพิ่มขนาดเป็น 2 เท่า หรือเสริม **Acetazolamide / Thiazide**)
+3. **Step 3 — Start & Uptitrate Foundational Therapy (STRONG-HF)**: เริ่ม **SGLT2i + ARNI/ACEi + Beta-blocker (เมื่อแห้งแล้ว) + MRA/Finerenone** ตั้งแต่ก่อนจำหน่ายและนัดปรับยาเร็วภายใน 6 สัปดาห์
 
-### 2. Foundational Medical Therapy (ESC 2026 — เริ่มและปรับเร็วภายใน 6 สัปดาห์ตาม STRONG-HF!)
-| ยา (Drug) | ขนาดเริ่มต้น → เป้าหมาย | กลุ่ม LVEF ที่แนะนำ (ESC 2026) | ข้อควรระวัง |
-|---|---|---|---|
-| Sacubitril/Valsartan (ARNI) | 24/26 หรือ 49/51 mg → 97/103 mg BID | LVEF < 50% (Class I) | **ต้องหยุด ACEi อย่างน้อย 36 ชม. ก่อนเริ่ม ARNI!** |
-| Enalapril (ACEi) | 2.5 mg → 10–20 mg BID | LVEF < 50% (เมื่อใช้ ARNI ไม่ได้) | เช็ก Cr + K⁺ ใน 2 สัปดาห์; ระวังไอแห้ง/Angioedema |
-| Bisoprolol / Carvedilol | Bisoprolol 1.25→10 mg OD; Carvedilol 3.125→25 mg BID | LVEF < 50% (เริ่มเมื่อ Euvolemic) | **ห้ามหยุด Beta-blocker เดิมตอน Admit** เว้น Shock/Bradycardia |
-| Spironolactone (Steroidal MRA) | 12.5–25 mg → 50 mg OD | LVEF < 50% (Class I) | เช็ก K⁺ < 5.0 และ eGFR > 30; ระวัง Gynecomastia |
-| Finerenone (Non-Steroidal MRA) | 10–20 mg → 40 mg OD | **LVEF > 40% / HFpEF (Class I Level A — ESC 2026!)** | ลด HF hospitalization (FINEARTS-HF); ไม่เกิด Gynecomastia |
-| Dapagliflozin / Empagliflozin (SGLT2i) | 10 mg OD | **ทุก LVEF ทั้ง <50% และ ≥50% (Class I!)** | เริ่มได้ตั้งแต่ยังนอน รพ. (EMPULSE) แม้ไม่ได้เป็นเบาหวาน! |
+### 1. Acute Decongestion & Vasoactive Agents (ADHF — 1 แถว = 1 ยา)
+| ยา (Drug) | ระดับการเลือก (Line) | ขนาดยาและวิธีให้ | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / ทางเลือกกรณีแพ้ยา |
+|---|---|---|---|---|
+| IV Furosemide (Diuretic-naive) | 1st-Line | 20–40 mg IV bolus q12h | ผู้ป่วย ADHF ที่ไม่เคยกินยาขับปัสสาวะมาก่อน | ประเมินที่ 2 ชม.: หาก UOP < 100 mL/hr ให้เพิ่มเป็น 2 เท่า; แพ้ Sulfa รุนแรงให้ปรึกษาใช้ **Ethacrynic acid** (cross-reactivity ของ Furosemide กับยาปฏิชีวนะ Sulfa ต่ำมาก) |
+| IV Furosemide (Chronic Diuretic) | 1st-Line | **1–2.5× ขนาดยากินต่อวัน** IV bolus q12h (max 160–200 mg/dose) | ผู้ป่วยที่กิน Furosemide เดิมอยู่แล้ว | ยอมรับ Cr ขึ้นเล็กน้อย (< 30%) หากขับน้ำออกได้ดี; เฝ้าระวัง Hypokalemia |
+| Acetazolamide | 2nd-Line (Add-on Diuretic) | 500 mg IV OD × 3 วัน (ADVOR trial) | ADHF ที่มี Congestion มากหรือตอบสนองต่อ Loop diuretic ช้า | เลี่ยงใน Severe Metabolic Acidosis หรือแพ้ Sulfonamide รุนแรง |
+| HCTZ / Metolazone | 2nd-Line (Sequential Blockade) | HCTZ 25–50 mg หรือ Metolazone 2.5–5 mg PO ก่อน IV Furosemide 30 นาที | **Diuretic Resistance** แม้ได้ High-dose IV Furosemide | เฝ้าระวัง **Severe Hypokalemia, Hyponatremia และ AKI** อย่างใกล้ชิด |
+| IV Nitroglycerin (NTG) | 1st-Line (Vasodilator ใน SCAPE) | 10–20 mcg/min IV drip (titrate ถึง 100–200 mcg/min) | **Hypertensive Acute Pulmonary Edema (SCAPE)** เมื่อ **SBP ≥ 110 mmHg** | ห้ามใช้เมื่อ SBP < 90, RV infarction, หรือใช้ PDE-5i ใน 24–48 ชม. |
+| Norepinephrine IV | 1st-Line (Vasopressor) | 0.05–0.5 mcg/kg/min IV drip (เป้า MAP ≥ 65 mmHg) | **Cardiogenic Shock ("Cold & Wet")** ที่ SBP < 90 mmHg | เสริม **Dobutamine 2.5–10 mcg/kg/min** หาก Cardiac output ยังต่ำ |
+
+### 2. Foundational Medical Therapy (ESC 2026 — ปรับสู่เป้าหมายใน 6 สัปดาห์ตาม STRONG-HF!)
+| ยา (Drug) | ระดับการเลือก (Line) | ขนาดเริ่มต้น → เป้าหมาย | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / ปรับไต / ทางเลือกกรณีแพ้ยา |
+|---|---|---|---|---|
+| Sacubitril/Valsartan (ARNI) | 1st-Line (Preferred) | 24/26 หรือ 49/51 mg → 97/103 mg PO BID | **LVEF < 50% (Class I)** ที่มี SBP ≥ 100 mmHg | **ต้องหยุด ACEi อย่างน้อย 36 ชม. ก่อนเริ่ม ARNI!** ห้ามใช้หากเคย Angioedema หรือตั้งครรภ์ |
+| Enalapril (ACEi) | 1st-Line (เมื่อใช้ ARNI ไม่ได้) | 2.5 mg → 10–20 mg PO BID | **LVEF < 50%** ในบริบทข้อจำกัดสิทธิ/ราคา | เช็ก Cr + K⁺ ใน 2 สัปดาห์; หาก**ไอแห้ง/แพ้** เปลี่ยนเป็น **ARB (Losartan/Candesartan)**; ห้ามใช้ในตั้งครรภ์/Angioedema |
+| Hydralazine + ISDN | Alternative (CKD/Angioedema/Pregnancy) | Hydralazine 25–75 mg TID + ISDN 20–40 mg TID | ผู้ป่วย **LVEF < 50% ที่ทน ACEi/ARB/ARNI ไม่ได้** (เช่น Severe CKD/HyperK, Angioedema, ตั้งครรภ์) | ระวังความดันตกและปวดศีรษะ |
+| Bisoprolol / Carvedilol | 1st-Line | Bisoprolol 1.25→10 mg OD; Carvedilol 3.125→25 mg BID | **LVEF < 50% (Class I)** เริ่มเมื่อ Euvolemic (เลือก **Bisoprolol** ใน COPD/Asthma อ่อนๆ) | **ห้ามหยุด Beta-blocker เดิมตอน Admit** เว้น Shock/Bradycardia |
+| Spironolactone (Steroidal MRA) | 1st-Line (LVEF < 50%) | 12.5–25 mg → 50 mg PO OD | **LVEF < 50% (Class I)** ที่ **eGFR > 30** และ **K⁺ < 5.0 mEq/L** | ระวัง Hyperkalemia / Gynecomastia (เปลี่ยนเป็น Eplerenone หากมี Gynecomastia) |
+| Finerenone (Non-Steroidal MRA) | 1st-Line (LVEF > 40% / HFpEF) | 10–20 mg → 40 mg PO OD | **LVEF > 40% / HFpEF (Class I Level A — ESC 2026!)** ที่ **eGFR ≥ 25** และ **K⁺ ≤ 5.0** | ลด HF hospitalization (FINEARTS-HF); ไม่เกิด Gynecomastia |
+| Dapagliflozin / Empagliflozin | 1st-Line (ทุก LVEF!) | 10 mg PO OD | **ทุก LVEF ทั้ง < 50% และ ≥ 50% (Class I!)** แม้ไม่เป็นเบาหวาน (เริ่มได้ตั้งแต่ eGFR ≥ 20–25) | ระวัง Genital mycotic infection และ Euglycemic DKA (หยุดชั่วคราวช่วงป่วยหนัก/งดน้ำอาหาร) |
 
 ## Disposition & Follow-up
 
@@ -104,24 +141,40 @@ references: []
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### AHA/ACC/HFSA Stage & LVEF Classification
-- **Stages of HF**: Stage A (At-risk), Stage B (Pre-HF), Stage C (Symptomatic HF), Stage D (Advanced HF)
-- **LVEF Categories**: **HFrEF (≤ 40%)**, **HFimpEF** (เคย ≤40% แล้วดีขึ้น >40% — **ห้ามหยุด GDMT!**), **HFmrEF (41–49%)**, **HFpEF (≥ 50%)**
+### AHA/ACC/HFSA Stages & 4 LVEF Categories
+| การแบ่งกลุ่ม (AHA/ACC/HFSA) | นิยาม / เกณฑ์ LVEF | แนวทางหลัก |
+|---|---|---|
+| **Stage A (At-Risk)** / **Stage B (Pre-HF)** | มีปัจจัยเสี่ยง (HTN/DM/CAD) หรือ Structural disease / BNP สูงแต่ยังไม่มีอาการ | คุมปัจจัยเสี่ยง + ACEi/SGLT2i ใน DM/Pre-HF |
+| **HFrEF (Stage C)** | **LVEF ≤ 40%** + อาการ HF | 4 Pillars of GDMT (Class I ครบทุกกลุ่ม) |
+| **HFimpEF** | เคย **LVEF ≤ 40%** แล้วดีขึ้นเป็น **> 40%** | **ห้ามหยุด GDMT เด็ดขาด!** (TRED-HF พบว่ากลับมาแย่ลงสูง) |
+| **HFmrEF (41–49%)** | **LVEF 41–49%** | SGLT2i (Class IIa) + พิจารณา ARNI/BB/MRA (Class IIb) |
+| **HFpEF (≥ 50%)** | **LVEF ≥ 50%** | SGLT2i + Diuretics + Finerenone (FINEARTS-HF) + คุมโรคร่วม |
 
 ## Lab & Imaging Workup
 
-- [ ] **BNP / NT-proBNP + TTE** — ยืนยันการวินิจฉัยและแบ่ง LVEF Stage
-- [ ] **CBC, CMP, Iron Studies, TSH, Lipid, HbA1c** — หาสาเหตุที่แก้ไขได้และโรคร่วม
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **12-Lead ECG + CXR + Troponin** — คัดกรอง ACS, Arrhythmia และ Pulmonary edema
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
+- [ ] **BNP / NT-proBNP + TTE** — ยืนยันการวินิจฉัยและแบ่ง LVEF Category (HFrEF ≤ 40%, HFmrEF 41–49%, HFpEF ≥ 50%)
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **CBC, CMP (eGFR, K⁺, LFT), Iron Studies (Ferritin/TSAT), TSH, Lipid, HbA1c** — หาสาเหตุที่แก้ไขได้และวางแผน GDMT
 
 ## Treatment & Practical Order Set
 
+### ลำดับความสำคัญในการรักษา (AHA/ACC GDMT Priority)
+1. **Step 1 — Decongestion**: ขับน้ำส่วนเกินด้วย IV Loop Diuretic จนใกล้ Euvolemic
+2. **Step 2 — Initiate 4 Pillars Simultaneously (Low-Dose)**: เริ่ม ARNI (หรือ ACEi/ARB) + Evidence-based BB + MRA + SGLT2i เร็วที่สุด
+3. **Step 3 — Uptitrate & Device Evaluation**: ปรับยาทุก 1–2 สัปดาห์ และประเมิน **ICD / CRT** หลังได้ GDMT เต็มที่ ≥ 3 เดือนหาก LVEF ยัง ≤ 35%
+
 ### 4 Pillars of GDMT (AHA/ACC/HFSA — 1 แถว = 1 กลุ่มยา)
-| กลุ่มยา (GDMT Pillar) | ข้อแนะนำใน HFrEF (≤ 40%) | ข้อแนะนำใน HFmrEF / HFpEF (> 40%) | ข้อควรระวัง |
-|---|---|---|---|
-| ARNI (เหนือ ACEi/ARB) | Class I (แนะนำ ARNI ก่อน ACEi ใน NYHA II–III) | Class IIb (เฉพาะ LVEF ใกล้ 40–50%) | หยุด ACEi ≥ 36 ชม. ก่อน ARNI |
-| Evidence-Based Beta-Blocker | Class I (Bisoprolol, Carvedilol, Metoprolol succinate) | ใช้เมื่อมีโรคร่วม (AFib, CAD, HTN) | ห้ามใช้ Atenolol หรือ Metoprolol tartrate แทน |
-| MRA (Spironolactone / Finerenone) | Class I (Spironolactone/Eplerenone) | Class IIb (Spironolactone) / Finerenone (FINEARTS-HF) | เช็ก K⁺ และ eGFR |
-| SGLT2 Inhibitor | Class I (Dapagliflozin / Empagliflozin) | Class IIa (และ Class I ในอัปเดตล่าสุด) | ประโยชน์เด่นในการลด HF hospitalization |
+| กลุ่มยา (GDMT Pillar) | ระดับการเลือก (Line) | ข้อแนะนำใน HFrEF (≤ 40%) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง |
+|---|---|---|---|---|
+| ARNI (Sacubitril/Valsartan) | 1st-Line (เหนือ ACEi/ARB) | Class I (แนะนำ ARNI ก่อน ACEi ใน NYHA II–III) | HFrEF (≤ 40%) และพิจารณาใน HFmrEF (Class IIb); ใช้ ARB หากไอจาก ACEi | หยุด ACEi ≥ 36 ชม. ก่อน ARNI; ห้ามใช้ใน Angioedema/ตั้งครรภ์ |
+| Evidence-Based Beta-Blocker | 1st-Line | Class I (Bisoprolol, Carvedilol, Metoprolol succinate) | HFrEF ทุกรายที่พ้นภาวะช็อก/น้ำท่วมปอดรุนแรง | **ห้ามใช้ Atenolol หรือ Metoprolol tartrate แทน!** |
+| MRA (Spironolactone / Finerenone) | 1st-Line | Class I (Spironolactone/Eplerenone ใน HFrEF) | HFrEF (eGFR > 30, K⁺ < 5.0) และ **Finerenone** ใน LVEF > 40% (FINEARTS-HF) | ติดตาม K⁺ และ Cr ที่ 1 และ 4 สัปดาห์ |
+| SGLT2 Inhibitor | 1st-Line (ทุก LVEF) | Class I (Dapagliflozin / Empagliflozin 10 mg OD) | **ทั้ง HFrEF, HFmrEF และ HFpEF** (eGFR ≥ 20–25) แม้ไม่เป็นเบาหวาน | ลด HF hospitalization และ CV death เด่นชัด |
 
 <!-- source: comparison -->
 

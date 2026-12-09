@@ -1,7 +1,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { lintMarkdownTables, parseGuidelineMarkdown } from '../src/lib/markdownParser';
+import {
+  lintMarkdownTables,
+  lintMermaidBlocks,
+  parseGuidelineMarkdown,
+} from '../src/lib/markdownParser';
 import { computeStaleness } from '../src/types/guideline';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -81,6 +85,13 @@ for (const file of files) {
         console.error(`❌ Table cleanliness error in ${rel}: ${issue.message}`);
         hasError = true;
       }
+    }
+
+    // Validate Mermaid diagnostic flowchart blocks
+    const mermaidIssues = lintMermaidBlocks(parsed.rawBody);
+    for (const issue of mermaidIssues) {
+      console.error(`❌ Mermaid flowchart error in ${rel}: ${issue.message}`);
+      hasError = true;
     }
 
     const checklistCount = parsed.sections.reduce((acc, s) => acc + s.checklistItems.length, 0);

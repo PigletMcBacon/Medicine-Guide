@@ -1,84 +1,99 @@
 ---
-id: {{id}}
-slug: {{slug}}
-title: "{{title}}"
-titleTh: "{{titleTh}}"
-specialty: {{specialty}}
-aliases: ["{{title}}", "{{titleTh}}"]
-setting: ["ER", "IPD"]
+id: template-disease
+slug: template-disease
+title: "Disease Name in English (Guideline Org Year)"
+titleTh: "ชื่อโรคภาษาไทย"
+specialty: cardiology
+aliases: ["Abbreviation", "คำค้นหาภาษาไทย"]
+setting: ["ER", "IPD", "OPD"]
 urgency: urgent
-guidelineOrg: "{{guidelineOrg}}"
-guidelineYear: {{guidelineYear}}
-thaiCpg: ""
-thaiCpgYear: {{guidelineYear}}
-lastReviewed: "{{lastReviewed}}"
-nextReviewDue: "{{nextReviewDue}}"
-status: draft
+guidelineOrg: "Organization Name"
+guidelineYear: 2025
+thaiCpg: "Thai Society CPG (if available)"
+thaiCpgYear: 2024
+lastReviewed: "2026-12-10"
+nextReviewDue: "2027-12-10"
+status: current
 calculators: []
-drugs: []
-labs: []
-symptoms: []
-summary: "สรุปสั้น 1-2 บรรทัดสำหรับแสดงในการ์ดค้นหา"
+drugs: ["First-Line Drug", "Second-Line Drug"]
+labs: ["STAT Lab", "Core Diagnostic Lab", "Baseline Lab"]
+symptoms: ["symptom 1", "อาการนำภาษาไทย"]
+summary: "สรุปใจความสำคัญ 1–2 บรรทัดสำหรับ Extern/Intern"
 sources:
-  - id: primary-guideline
-    label: "{{guidelineOrg}} {{guidelineYear}}"
-    org: "{{guidelineOrg}}"
-    year: {{guidelineYear}}
-    title: "{{guidelineOrg}} Clinical Practice Guideline"
-    url: "https://pubmed.ncbi.nlm.nih.gov/"
+  - id: primary-guideline-2025
+    label: "Org 2025"
+    org: "Primary Guideline Organization"
+    year: 2025
+    title: "Exact Published Guideline Title"
+    url: "https://pubmed.ncbi.nlm.nih.gov/00000000/"
     region: international
 changelog:
-  - year: {{guidelineYear}}
-    summary: "สร้างสรุปเริ่มต้นตาม {{guidelineOrg}} {{guidelineYear}}"
-references: []
+  - year: 2025
+    summary: "สรุปการเปลี่ยนแปลงสำคัญจากฉบับก่อนหน้า"
+references:
+  - title: "Exact Published Guideline Title"
+    org: "Primary Guideline Organization"
+    year: 2025
+    url: "https://pubmed.ncbi.nlm.nih.gov/00000000/"
 ---
 
 ## Red Flags & Immediate Stabilization
 
-- **Airway / Breathing / Circulation**: ระบุภาวะวิกฤตที่ต้องจัดการใน 5–10 นาทีแรก
-- **Do Not Miss**: ภาวะแทรกซ้อนหรือข้อห้ามสำคัญ
+- ภาวะวิกฤตที่ต้องจัดการก่อนเป็นอันดับแรก (ABC / Life-threatening signs)
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### เกณฑ์การวินิจฉัย
-- ระบุเกณฑ์หลักจาก Guideline ฉบับนี้
+### 1. เกณฑ์การวินิจฉัยอย่างเป็นทางการ (Formal Criteria & Numeric Cutoffs)
+| เกณฑ์ / ตัวชี้วัด | ค่า Cutoff ที่ใช้วินิจฉัย | ความหมายทางคลินิก |
+|---|---|---|
+| **Major / Primary Criteria** | ระบุตัวเลข Cutoff ชัดเจน | ยืนยันการวินิจฉัย |
+| **Minor / Supportive Criteria** | ระบุตัวเลข Cutoff ชัดเจน | สนับสนุนการวินิจฉัย |
 
-### Differential Diagnosis ที่ต้องแยกออก
-| โรคที่คล้ายกัน | จุดแยกสำคัญทางคลินิก / Lab |
-|---|---|
-| ตัวอย่างโรค A | ลักษณะเฉพาะ |
+### 2. แผนผังช่วยวินิจฉัย (Diagnostic Flowchart)
+```mermaid
+flowchart TD
+  A["Suspected Disease"] --> B{"Primary Diagnostic Cutoff?"}
+  B -- "Yes" --> C["Confirm Diagnosis & Severity"]
+  B -- "No" --> D["Evaluate Differential Diagnosis"]
+```
 
 ## Lab & Imaging Workup
 
-- [ ] **CBC, BUN/Cr, Electrolytes** — ประเมิน baseline organ function และเกลือแร่
-- [ ] **Specific Diagnostic Lab** — ระบุจุดแปลผลและ cutoff สำคัญ
-- [ ] **Imaging** — ระบุข้อบ่งชี้และสิ่งที่ต้องมองหา
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **STAT Lab / Imaging** — เหตุผลและค่า Cutoff ที่ต้องรีบเช็ก
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
+- [ ] **Diagnostic Test** — เกณฑ์ยืนยันโรค (ระบุตัวเลข Cutoff ชัดเจน)
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **Baseline Organ Function** — ตรวจก่อนเริ่มยาและหาโรคร่วม
 
 ## Treatment & Practical Order Set
 
-### ยาและขนาดยา (1 แถว = 1 ยา ห้ามใส่ `<br>` ในตาราง)
-| ยา (Drug) | ขนาดยา (Dose) | วิธีให้ / ความถี่ | ข้อควรระวัง / ปรับไต |
-|---|---|---|---|
-| ตัวอย่างยา A | 1 g | IV q12h × 7 วัน | ปรับขนาดเมื่อ CrCl < 30 |
+### ลำดับขั้นการรักษา (Priority Order: Step 1 → Step 2 → Step 3)
+1. **Step 1 (ทำทันที / สำคัญที่สุด)**: ระบุหัตถการหรือยาเร่งด่วน
+2. **Step 2 (การรักษาหลัก — Definitive Therapy)**: เลือกตาม Line of Therapy และกลุ่มผู้ป่วยด้านล่าง
+3. **Step 3 (Supportive & Secondary Prevention)**: การป้องกันภาวะแทรกซ้อนและติดตามผล
 
-### หมายเหตุการรักษาและ Monitoring
-- แยกคำอธิบายเพิ่มเติมหรือเกณฑ์เลือกยาออกมาเป็นข้อๆ นอกตาราง
+| ลำดับ / Line | ยา / การรักษา | ขนาดยาและวิธีให้ | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / กรณีแพ้ยา |
+|---|---|---|---|---|
+| **1st-Line** | **Drug A** | Dose + Route + Freq | ผู้ป่วยทั่วไปที่ไม่มีข้อห้าม | ระบุข้อห้ามและผลข้างเคียงหลัก |
+| **2nd-Line / Add-on** | **Drug B** | Dose + Route + Freq | ใช้เสริมเมื่อไม่ถึงเป้า หรือมีโรคร่วมเฉพาะ | ปรับขนาดใน CKD / ตับ |
+| **Alternative (หากแพ้ยา)** | **Drug C** | Dose + Route + Freq | ใช้แทนเมื่อแพ้ 1st-Line หรือมีข้อห้าม | ข้อควรระวังเฉพาะ |
 
 ## Disposition & Follow-up
 
-- **ICU / Critical Care**: เกณฑ์การรับไว้ใน ICU
-- **General Ward (IPD)**: เกณฑ์การ Admit
-- **Discharge & Follow-up**: เกณฑ์กลับบ้านและนัดติดตาม
+- เกณฑ์ ICU / IPD / OPD และแผนการนัดติดตาม
 
 ## What's New & Changelog
 
-- **{{guidelineYear}} ({{guidelineOrg}})**: สรุปประเด็นสำคัญที่เปลี่ยนแปลงจากฉบับก่อนหน้า
+- สรุปจุดเปลี่ยนสำคัญของ Guideline ฉบับล่าสุด
 
 ## Thai CPG & Local Context
 
-- จุดต่างหรือแนวทางประยุกต์ใช้ในบริบท รพ.ไทย
+- บริบท รพ.ไทย สิทธิการรักษา ยาในบัญชียาหลัก หรือระบาดวิทยาในไทย
 
 ## Clinical Pearls & Pitfalls
 
-- **Pearl**: ทริคจำง่ายและข้อคิดทางคลินิกสำหรับ Extern / Intern
-- **Pitfall**: ความผิดพลาดที่เจอบ่อยตอนอยู่เวรและวิธีเลี่ยง
+- **Pearl**: ข้อคิดวิเคราะห์เสริมที่ใช้บ่อยบนวอร์ด
+- **Pitfall**: ข้อผิดพลาดที่พบบ่อยและวิธีเลี่ยง

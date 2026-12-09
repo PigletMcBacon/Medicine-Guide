@@ -11,7 +11,7 @@ guidelineOrg: "GINA"
 guidelineYear: 2026
 thaiCpg: "Thai Asthma Council (TAC) CPG"
 thaiCpgYear: 2023
-lastReviewed: "2026-12-08"
+lastReviewed: "2026-12-10"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: []
@@ -60,49 +60,87 @@ sources:
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### 1. การประเมินความรุนแรงของ Acute Asthma Exacerbation (ER/Ward)
-| ระดับความรุนแรง | อาการแสดงสำคัญ | PEF (% best/predicted) |
-|---|---|---|
-| **Mild to Moderate** | พูดเป็นวลีได้, ชอบนั่งมากกว่านอน, ไม่กระสับกระส่าย, RR เพิ่มขึ้น, HR 100–120, SpO₂ ≥ 92% | > 50% |
-| **Severe** | พูดได้เป็นคำๆ, นั่งโน้มตัวไปข้างหน้า, กระสับกระส่าย, **RR > 30/min**, ใช้กล้ามเนื้อช่วยหายใจ, **HR > 120/min**, SpO₂ < 90–92% | ≤ 50% |
-| **Life-Threatening** | **ซึม สับสน, Silent chest**, หายใจแผ่ว, Bradycardia/Hypotension | วัดไม่ได้ |
+### 1. เกณฑ์วินิจฉัย Asthma (Chronic / OPD — GINA 2026)
+- ต้องมีครบ 2 องค์ประกอบ: **(1) ประวัติอาการทางเดินหายใจแปรปรวน** (หายใจมีเสียงหวีด, หอบเหนื่อย, แน่นอก, ไอมากกลางคืน/เช้ามืด) **ร่วมกับ (2) ยืนยัน Variable Expiratory Airflow Limitation**:
 
-### 2. Differential Diagnosis ของ Wheezing ที่ไม่ใช่ Asthma
-- **Anaphylaxis** (มีผื่นลมพิษ ปากบวม ความดันตก → ฉีด Adrenaline IM ทันที!)
-- **Acute Pulmonary Edema ("Cardiac Asthma")** (ผู้สูงอายุ ประวัติโรคหัวใจ ขาบวม ฟังมี rales ร่วม)
-- **Upper Airway Obstruction / Foreign Body / Vocal Cord Dysfunction** (Inspiratory stridor เด่น)
-- **COPD Exacerbation** (ประวัติสูบบุหรี่จัด อายุ > 40 ปี)
+| การตรวจยืนยัน (GINA Formal Test) | เกณฑ์ตัดตัดสินในผู้ใหญ่ (Exact Cutoff) |
+|---|---|
+| **Positive Bronchodilator (BD) Responsiveness** | หลังพ่น SABA 200–400 mcg ค่า **FEV₁ เพิ่มขึ้น > 12% และ > 200 mL** จาก baseline |
+| **Twice-Daily PEF Variability (2 สัปดาห์)** | ค่าเฉลี่ย **Diurnal PEF Variability > 10%** |
+| **Significant Lung Function Increase หลัง ICS 4 สัปดาห์** | **FEV₁ เพิ่มขึ้น > 12% และ > 200 mL** (หรือ PEF เพิ่ม > 20%) |
+| **Type 2 Biomarkers (Severe Asthma Phenotyping)** | **Blood Eosinophils ≥ 150–300 cells/µL** หรือ **FeNO ≥ 20–25 ppb** (ช่วยวางแผน Biologics) |
+
+### 2. การประเมินความรุนแรงของ Acute Asthma Exacerbation (ER/Ward)
+| ระดับความรุนแรง | อาการแสดงและสัญญาณชีพ (Exact Cutoffs) | PEF (% best/predicted) |
+|---|---|---|
+| **Mild to Moderate** | พูดเป็นวลีได้, ชอบนั่งมากกว่านอน, ไม่กระสับกระส่าย, RR เพิ่มขึ้น (< 30), HR 100–120 bpm, SpO₂ ≥ 92% | **> 50%** |
+| **Severe** | พูดได้เป็นคำๆ, นั่งโน้มตัวไปข้างหน้า, กระสับกระส่าย, **RR > 30/min**, ใช้กล้ามเนื้อช่วยหายใจ, **HR > 120 bpm**, **SpO₂ < 90–92%** | **≤ 50%** |
+| **Life-Threatening** | **ซึม สับสน, Silent chest**, หายใจแผ่ว, Bradycardia/Hypotension, **PaCO₂ ≥ 42–45 mmHg** | วัดไม่ได้ |
+
+### 3. แผนผังการคัดแยกและกู้ชีพ Acute Asthma (GINA 2026 Flowchart)
+```mermaid
+flowchart TD
+    A["Acute Asthma Exacerbation: Check Speech, RR, HR, SpO2, PEF"] --> B{"Life-Threatening? Drowsy / Silent Chest / SpO2 < 90%"}
+    B -->|"Yes"| C["Call ICU + Prepare Intubation + O2 Target 93-95%"]
+    C --> D["SABA + Ipratropium NB + IV Steroid + IV MgSO4 2 g"]
+    B -->|"No"| E{"Severe? Words Only / RR > 30 / HR > 120 / PEF <= 50%"}
+    E -->|"Yes"| F["SABA + Ipratropium q20min x3 + Steroid <= 1h + O2 if SpO2 < 92%"]
+    E -->|"No - Mild to Moderate"| G["SABA MDI + Spacer 4-10 puffs q20min + Oral Prednisolone 40-50 mg"]
+    F --> H["Reassess at 1 Hour: Clinical + PEF + VBG/Lactate if Still Tachypneic"]
+    G --> H
+    H --> I{"PEF < 60% or No Improvement?"}
+    I -->|"Yes"| J["Give IV MgSO4 2 g if Not Given + Admit IPD / ICU"]
+    I -->|"No - PEF >= 60-80% & Stable"| K["Discharge: Prednisolone 5-7d + Start Track 1 ICS-Formoterol + F/U 2-7d"]
+```
+
+### 4. Differential Diagnosis ของ Wheezing ที่ไม่ใช่ Asthma
+| ภาวะที่คล้าย Asthma | จุดสังเกตและการตรวจแยก |
+|---|---|
+| Anaphylaxis | มีผื่นลมพิษ ปากบวม ความดันตก อาการเกิดเร็วหลังสัมผัสสารกระตุ้น → **ฉีด Epinephrine IM ทันที!** |
+| Acute Pulmonary Edema ("Cardiac Asthma") | ผู้สูงอายุ ประวัติโรคหัวใจ ขาบวม Orthopnea ฟังมี rales ร่วม → CXR / NT-proBNP |
+| Upper Airway Obstruction / Vocal Cord Dysfunction | **Inspiratory stridor** เด่นกว่า expiratory wheeze, ไม่ตอบสนองต่อ SABA |
+| COPD Exacerbation | ประวัติสูบบุหรี่จัด อายุ > 40 ปี, Post-BD FEV₁/FVC < 0.70 ถาวร |
 
 ## Lab & Imaging Workup
 
-- [ ] **Continuous SpO₂ Monitoring + Peak Expiratory Flow (PEF)** — วัดก่อนและหลังพ่นยา 1 ชม. เพื่อประเมินการตอบสนอง (ห้ามฝืนเป่า PEF ในรายหอบรุนแรงมาก!)
-- [ ] **ABG / VBG + Serum Lactate** — ส่งใน **Severe / Life-threatening asthma**, SpO₂ < 92%, หรือสงสัย SABA-induced Lactic Acidosis *(ค่า **PaCO₂ ปกติ 40–45 mmHg** ในคนหอบหนักคือ Red Flag!)*
-- [ ] **Electrolytes (K⁺)** — SABA ขนาดสูงทำให้ K⁺ ย้ายเข้าเซลล์เกิด Hypokalemia
-- [ ] **Chest X-Ray (ไม่จำเป็นต้องทำ Routine ทุกราย!)** — ส่งเฉพาะเมื่อสงสัย **Pneumothorax / Pneumomediastinum**, **Pneumonia** (ไข้สูง), หรือไม่ตอบสนองต่อการรักษาใน 1–2 ชม.
-- [ ] **CBC (Blood Eosinophils) / FeNO (ช่วง OPD)** — ประเมิน Type 2 inflammation สำหรับวางแผน Biologics ใน Severe Asthma (GINA 2025/2026)
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **Continuous SpO₂ Monitoring + Peak Expiratory Flow (PEF)** — เริ่ม O₂ เมื่อ **SpO₂ < 92%** (เป้า 93–95%); วัด PEF ก่อนและหลังพ่นยา 1 ชม. (**PEF ≤ 50%** = Severe; ห้ามฝืนเป่าในรายหอบวิกฤต!)
+- [ ] **ABG / VBG + Serum Lactate** — ส่งใน **Severe / Life-threatening asthma**, SpO₂ < 92%, หรือยังหายใจเร็วหลังปอดโล่ง (**PaCO₂ ≥ 42–45 mmHg** = Red Flag; Lactate สูง = คัดกรอง SABA-induced Lactic Acidosis)
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
+- [ ] **Chest X-Ray (ไม่ทำ Routine ทุกราย!)** — ส่งเฉพาะเมื่อสงสัย **Pneumothorax / Pneumomediastinum**, **Pneumonia** (ไข้สูง), หรือไม่ตอบสนองต่อการรักษาใน 1–2 ชม.
+- [ ] **Spirometry (ทำช่วง OPD หลังพ้นระยะกำเริบ)** — ยืนยัน BD reversibility (**FEV₁ เพิ่ม > 12% และ > 200 mL**)
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **Electrolytes (K⁺)** — เฝ้าระวัง **Hypokalemia (< 3.5 mEq/L)** จากการพ่น SABA ขนาดสูง
+- [ ] **CBC (Blood Eosinophils ≥ 150–300 cells/µL) / FeNO (ช่วง OPD)** — ประเมิน Type 2 inflammation สำหรับวางแผน Biologics ใน Severe Asthma (GINA 2025/2026)
 
 ## Treatment & Practical Order Set
 
-### 1. Acute Asthma Exacerbation Order Set (GINA 2026)
-| ลำดับ | รายการยา | ขนาดยา (Adult) | หมายเหตุสำคัญ |
-|---|---|---|---|
-| **1a. SABA (Mild–Mod — Preferred)** | **Salbutamol MDI + Spacer** | **4–10 puffs** ทุก 20 นาทีในชั่วโมงแรก (จากนั้นห่างเป็น q2–4h) | ประเมินซ้ำหลังชั่วโมงแรก; ลดขนาดพ่นเกินจำเป็นเพื่อเลี่ยง Lactic Acidosis (GINA 2026) |
-| **1b. SABA (Severe / พ่น MDI ไม่ไหว)** | **Salbutamol Nebulizer** | **2.5–5 mg NB** q20min × 3 doses ในชั่วโมงแรก | หลีกเลี่ยงการพ่น continuous เกินจำเป็นเพื่อลด SABA-induced Lactic Acidosis และ Hypokalemia |
-| **2. SAMA (เพิ่มใน Moderate–Severe)** | **Ipratropium bromide** | **0.5 mg NB** (หรือ 4–8 puffs MDI) ทุก 20 นาที × **3 doses เฉพาะชั่วโมงแรก** *(นิยมใช้ Berodual NB ในไทย)* | ช่วยลดอัตรา Admit ใน Moderate–Severe Asthma (ไม่มีประโยชน์หากให้ต่อเนื่องหลังพ้น ER) |
-| **3a. Systemic Steroid (PO — กินได้)** | **Prednisolone PO** *(ประสิทธิภาพเท่า IV!)* | **40–50 mg PO OD × 5–7 วัน** (ให้ภายใน ≤ 1 ชม. ไม่ต้อง taper) | ลดอัตราการ Admit และป้องกันการกำเริบซ้ำชัดเจน |
-| **3b. Systemic Steroid (IV — วิกฤต/กินไม่ได้)** | **Hydrocortisone IV** หรือ **Methylprednisolone IV** | **Hydrocortisone 100 mg IV q6h** หรือ **Methylprednisolone 40–60 mg IV q12h** | สลับเป็น Oral Prednisolone เมื่อพ้นวิกฤตและกินได้ รวม 5–7 วัน |
-| **4. Severe / Refractory Asthma** | **Magnesium Sulfate (MgSO₄) IV** | **2 g IV infusion ใน 20 นาที** *(ให้ครั้งเดียวเมื่อไม่ดีขึ้นหลังพ่นยาใน 1 ชม. แรก หรือ PEF < 25–30%)* | ช่วยขยายหลอดลมและลดอัตรา Admit (ระวังความดันตก/ร้อนวูบวาบ) |
-| **5. ไม่แนะนำ (Avoid!)** | Routine Antibiotics, Sedatives, Aminophylline | **ห้ามให้ Sedative!** และ **ไม่ให้ยาปฏิชีวนะ** เว้นมีหลักฐาน Pneumonia/ติดเชื้อแบคทีเรียชัด | IV Aminophylline พิษสูงและไม่ได้ดีกว่า SABA |
+### ลำดับความสำคัญในการรักษา (GINA 2026 Priority Order)
+1. **Step 1 — Airway, Controlled O₂ & Immediate Bronchodilator (0–20 นาที)**: ให้ O₂ เมื่อ **SpO₂ < 92%** (เป้า 93–95%) + พ่น **SABA** (+ เพิ่ม **Ipratropium** ใน Moderate–Severe) โดยระวังไม่พ่น SABA เกินจำเป็น
+2. **Step 2 — Early Systemic Corticosteroid (ภายใน ≤ 1 ชม.)**: ให้ **Oral Prednisolone 40–50 mg** (เท่า IV ในคนกินได้!) หรือ IV Steroid ในรายวิกฤต + **IV MgSO₄ 2 g** หากยังไม่ดีขึ้นหลังชั่วโมงแรก
+3. **Step 3 — Discharge with ICS-Containing Controller (Track 1)**: **ห้ามจ่าย SABA เดี่ยว!** เริ่ม **ICS-Formoterol (AIR/MART)** + Prednisolone 5–7 วัน + นัด F/U 2–7 วัน
 
-### 2. Controller & Reliever Therapy หลังพ้นระยะเฉียบพลัน (GINA Track 1 — Preferred!)
-> **กฎเหล็ก GINA**: **ห้ามจ่าย SABA (Salbutamol) เดี่ยวๆ โดยไม่มี ICS!** เพราะเพิ่มความเสี่ยงกำเริบรุนแรงและเสียชีวิต
+### 1. Acute Asthma Exacerbation Order Set (GINA 2026 — 1 แถว = 1 ยา)
+| ยา (Drug) | ระดับการเลือก (Line) | ขนาดยาและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / ข้อห้าม |
+|---|---|---|---|---|
+| Salbutamol MDI + Spacer | 1st-Line (Mild–Mod) | **4–10 puffs** ทุก 20 นาทีในชั่วโมงแรก → ห่างเป็น q2–4h | Mild–Moderate Asthma ที่ร่วมมือพ่นยาได้ (ลด aerosol และได้ผลเท่า NB) | ลดขนาดพ่นเกินจำเป็นเพื่อเลี่ยง **SABA-induced Lactic Acidosis** (GINA 2026) |
+| Salbutamol Nebulizer | 1st-Line (Severe / พ่น MDI ไม่ไหว) | **2.5–5 mg NB** q20min × 3 doses ในชั่วโมงแรก | Severe / Life-threatening Asthma หรือพ่น MDI ไม่ได้ | เลี่ยงการพ่น continuous เกินจำเป็น; ติดตาม K⁺ และ Lactate |
+| Ipratropium bromide (SAMA) | 1st-Line Add-on (Mod–Severe) | **0.5 mg NB** (หรือ 4–8 puffs MDI) q20min × **3 doses เฉพาะชั่วโมงแรก** | **Moderate–Severe Asthma** (นิยมใช้ Berodual NB ในไทย) | ลดอัตรา Admit; หยุดได้หลังพ้นชั่วโมงแรกใน ER |
+| Prednisolone PO | 1st-Line (กินได้) | **40–50 mg PO OD × 5–7 วัน** (ให้ภายใน ≤ 1 ชม. ไม่ต้อง taper) | ผู้ป่วยที่กินยาได้ (ประสิทธิภาพเทียบเท่า IV ทุกประการ!) | ปลอดภัยในหญิงตั้งครรภ์; ติดตามน้ำตาลในผู้ป่วยเบาหวาน |
+| Hydrocortisone / Methylprednisolone IV | 1st-Line (วิกฤต/กินไม่ได้) | Hydrocortisone 100 mg IV q6h หรือ Methylprednisolone 40–60 mg IV q12h | Life-threatening, อาเจียน, หรือใส่ท่อช่วยหายใจ | เปลี่ยนเป็น Oral Prednisolone เมื่อกินได้ รวมครบ 5–7 วัน |
+| Magnesium Sulfate (MgSO₄) IV | 2nd-Line (Refractory / Severe) | **2 g IV infusion ใน 20 นาที** (ให้ครั้งเดียว) | ไม่ดีขึ้นหลังพ่นยา 1 ชม. หรือ **PEF < 25–30%** | ระวังความดันตก/ร้อนวูบวาบ และระวังสะสมใน **CKD รุนแรง** |
+| Epinephrine IM | Alternative (สงสัย Anaphylaxis / Near-fatal) | 0.3–0.5 mg (1:1,000) IM ต้นขาด้านนอก | เฉพาะกรณี **สงสัย Anaphylaxis ร่วม** หรือหอบวิกฤตที่ไม่ตอบสนองต่อ SABA เลย | ไม่ใช้เป็น Routine ใน Asthma ทั่วไป (ระวัง Arrhythmia ในผู้สูงอายุ/CAD) |
 
-- **Track 1 (Preferred — ทุก Step 1–5)**: ใช้ **Low-dose ICS-Formoterol** (เช่น **Budesonide/Formoterol — Symbicort 160/4.5 mcg**) เป็นทั้ง **Reliever (AIR)** และ **Maintenance (MART)**:
-  - **Step 1–2**: พ่น **ICS-Formoterol PRN** เมื่อมีอาการ (ไม่ต้องพ่นทุกวัน)
-  - **Step 3**: พ่น **Low-dose ICS-Formoterol** ทุกวัน (1 puff BID) + พ่น PRN เมื่อมีอาการ (**MART**)
-  - **Step 4**: พ่น **Medium-dose ICS-Formoterol** (2 puffs BID) + พ่น PRN
-  - **Step 5**: ส่งพบ Pulmonologist → เพิ่ม LAMA (tiotropium), ประเมิน Type 2 phenotype (EOS/FeNO/IgE) พิจารณา **Biologics** (Omalizumab, Mepolizumab, Dupilumab, Tezepelumab) และ **หลีกเลี่ยง Oral Steroid ระยะยาว**
-- **Track 2 (Alternative เมื่อเข้าถึง ICS-Formoterol ไม่ได้)**: ICS ทุกวัน (เช่น Budesonide/Fluticasone) + SABA PRN (หรือ ICS + SABA ทุกครั้งที่พ่น SABA)
+### 2. Controller & Reliever Therapy หลังพ้นระยะเฉียบพลัน (GINA 2026 — 1 แถว = 1 สูตร)
+> **กฎเหล็ก GINA**: **ห้ามจ่าย SABA (Salbutamol) เดี่ยวๆ โดยไม่มี ICS!** และระวังการแพ้ **NSAIDs / Aspirin (AERD)** ในผู้ป่วย Asthma ที่มีริดสีดวงจมูกร่วมด้วย (เลือก Paracetamol หรือ COX-2 inhibitor อย่างระมัดระวังแทน!)
+
+| แนวทาง (Regimen) | ระดับการเลือก (Line) | ขนาดยาและการใช้ (Step 1–5) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง |
+|---|---|---|---|---|
+| Budesonide-Formoterol (ICS-Formoterol — Track 1) | 1st-Line (Preferred ทุก Step!) | Step 1–2: 160/4.5 mcg **PRN (AIR)**; Step 3: 1 puff BID + PRN (**MART**); Step 4: 2 puffs BID + PRN | **ผู้ใหญ่และวัยรุ่นทุกราย** (ปลอดภัยในหญิงตั้งครรภ์ — Budesonide เป็น Preferred ICS!) | สูงสุดไม่เกิน 12 puffs/วัน (Formoterol 72 mcg/วัน); บ้วนปากหลังพ่น |
+| ICS Daily + SABA PRN (Track 2) | 2nd-Line / Alternative (รพช. ไม่มี Symbicort) | Budesonide 200 mcg 1–2 puffs BID + Salbutamol PRN | รพช. ที่ไม่มี ICS-Formoterol หรือผู้ป่วยที่คุมอาการดีมากและสม่ำเสมอ | ต้องย้ำพ่น ICS ทุกวัน ห้ามหยุดเหลือแค่ SABA |
+| LAMA Add-on / Biologics (Step 5) | 3rd-Line (Severe Asthma) | เพิ่ม Tiotropium และส่ง Pulmonologist ประเมิน Biologics (Omalizumab/Mepolizumab/Dupilumab/Tezepelumab) | Severe Asthma ที่คุมไม่ได้แม้ได้ Medium–High dose ICS-LABA + ตรวจ Type 2 biomarkers | **หลีกเลี่ยง Oral Steroid ระยะยาว!** |
 
 ## Disposition & Follow-up
 

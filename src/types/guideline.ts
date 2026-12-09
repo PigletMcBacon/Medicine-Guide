@@ -33,7 +33,7 @@ export const SPECIALTIES: SpecialtyMeta[] = [
     nameEn: 'Cardiology',
     nameTh: 'โรคหัวใจและหลอดเลือด',
     shortName: 'Cardio',
-    descriptionTh: 'ACS, Heart Failure, Arrhythmias, Hypertensive Crisis',
+    descriptionTh: 'ACS, Heart Failure, AFib, Arrhythmias, HTN (OPD & Crisis), Dyslipidemia',
     accentHex: '#e11d48',
     icon: 'HeartPulse',
     badgeBg: 'bg-rose-50 dark:bg-rose-950/50',
@@ -55,7 +55,7 @@ export const SPECIALTIES: SpecialtyMeta[] = [
     nameEn: 'Infectious Diseases & Tropical',
     nameTh: 'โรคติดเชื้อและอายุรศาสตร์เขตร้อน',
     shortName: 'ID / Tropical',
-    descriptionTh: 'Sepsis, HIV, TB, Dengue, Melioidosis, Leptospirosis, UTI, CNS',
+    descriptionTh: 'Sepsis, IE, HIV, TB, Dengue, Melioidosis, Leptospirosis, UTI, CNS',
     accentHex: '#059669',
     icon: 'ShieldAlert',
     badgeBg: 'bg-emerald-50 dark:bg-emerald-950/50',
@@ -66,7 +66,7 @@ export const SPECIALTIES: SpecialtyMeta[] = [
     nameEn: 'Endocrinology & Metabolism',
     nameTh: 'ต่อมไร้ท่อและเมแทบอลิซึม',
     shortName: 'Endo',
-    descriptionTh: 'DKA/HHS, Type 2 DM, Thyroid Storm, Adrenal Crisis',
+    descriptionTh: 'DKA/HHS, Type 2 DM, Thyroid Storm, Hypothyroidism, Adrenal Crisis',
     accentHex: '#d97706',
     icon: 'Activity',
     badgeBg: 'bg-amber-50 dark:bg-amber-950/50',
@@ -77,7 +77,7 @@ export const SPECIALTIES: SpecialtyMeta[] = [
     nameEn: 'Nephrology & Electrolytes',
     nameTh: 'โรคไตและสมดุลเกลือแร่',
     shortName: 'Nephro',
-    descriptionTh: 'AKI, Hyperkalemia, Hypokalemia, Hyponatremia, Ca/Mg, CKD',
+    descriptionTh: 'AKI, CKD, Na/K/Ca/Mg Imbalance, Acid-Base Disorders',
     accentHex: '#0d9488',
     icon: 'Droplets',
     badgeBg: 'bg-teal-50 dark:bg-teal-950/50',
@@ -88,7 +88,7 @@ export const SPECIALTIES: SpecialtyMeta[] = [
     nameEn: 'Gastroenterology & Hepatology',
     nameTh: 'ระบบทางเดินอาหารและตับ',
     shortName: 'GI / Hepato',
-    descriptionTh: 'Acute UGIB, SBP, Hepatic Encephalopathy, Acute Pancreatitis',
+    descriptionTh: 'Acute UGIB, GERD/PUD/H. pylori, SBP, Hepatic Encephalopathy, Pancreatitis',
     accentHex: '#ea580c',
     icon: 'Flame',
     badgeBg: 'bg-orange-50 dark:bg-orange-950/50',
@@ -207,10 +207,14 @@ export const GuidelineFrontmatterSchema = z.object({
 
 export type GuidelineFrontmatter = z.infer<typeof GuidelineFrontmatterSchema>;
 
+export type LabPriority = 'stat' | 'diagnostic' | 'baseline';
+
 export interface ChecklistItem {
   id: string;
   text: string;
   subtext?: string;
+  priority?: LabPriority;
+  groupLabel?: string;
 }
 
 export type SectionKind =

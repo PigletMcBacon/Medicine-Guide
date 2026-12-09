@@ -11,7 +11,7 @@ guidelineOrg: "ESCMID & IDSA"
 guidelineYear: 2024
 thaiCpg: "IDAT / Neurological Society of Thailand Bacterial Meningitis CPG"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-08"
+lastReviewed: "2026-12-10"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -49,43 +49,79 @@ references: []
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### ข้อบ่งชี้ที่ต้องทำ CT Brain ก่อน Lumbar Puncture (IDSA Criteria)
-- หากไม่มีข้อใดเลย → สามารถเจาะ LP ได้ทันทีโดยไม่ต้องรอ CT:
-  1. ภูมิคุ้มกันบกพร่องรุนแรง (HIV, ได้ยากดภูมิ)
-  2. มีประวัติโรคทางสมองเดิม (Mass, Stroke, Focal infection)
-  3. ชักใหม่ภายใน 1 สัปดาห์
-  4. Papilledema
-  5. ระดับความรู้สึกตัวผิดปกติ (GCS < 15)
-  6. Focal neurologic deficit
+### Diagnostic & Triage Flowchart (IDSA / ESCMID)
+```mermaid
+flowchart TD
+    A["Suspected Acute Bacterial Meningitis"] --> B["STAT Hemoculture 2 sets + Check IDSA CT Criteria"]
+    B --> C{"Any IDSA CT Criterion? GCS < 15 / Focal Deficit / Papilledema / New Seizure / Immunocompromised / CNS History"}
+    C -->|"No"| D["Immediate Lumbar Puncture + Paired Blood Glucose"]
+    D --> E["Dexamethasone 10 mg IV + Empiric Meningeal ATB within 1 hr"]
+    C -->|"Yes"| F["STAT Dexamethasone 10 mg IV + Empiric Meningeal ATB FIRST"]
+    F --> G["Non-Contrast CT Brain"]
+    G --> H{"Mass Effect or Herniation?"}
+    H -->|"No"| I["Perform Lumbar Puncture"]
+    H -->|"Yes"| J["Defer LP + Neuro ICU / Neurosurgery Consult"]
+    I --> K{"CSF: PMN > 80% / Glucose < 40 / Ratio < 0.4 / Protein > 100"}
+    E --> K
+    K -->|"Yes"| L["Continue Targeted Meningeal ATB + Tailor by C/S & PCR"]
+    K -->|"No - Lymphocytic"| M["Evaluate Viral HSV/JE vs TB vs Fungal Meningitis"]
+```
 
-### ตารางแปลผลน้ำไขสันหลัง (CSF Interpretation)
+### ข้อบ่งชี้ที่ต้องทำ CT Brain ก่อน Lumbar Puncture (IDSA Formal Criteria)
+| ข้อบ่งชี้ (IDSA Criteria) | เกณฑ์จำเพาะ | การจัดการก่อนทำ CT |
+|---|---|---|
+| ภูมิคุ้มกันบกพร่องรุนแรง | HIV/AIDS, ได้ยากดภูมิคุ้มกัน, Post-transplant | ให้ Dexamethasone + IV ATB ทันทีก่อนส่ง CT |
+| ประวัติโรคทางสมองเดิม | Mass lesion, Stroke, Focal CNS infection | ให้ Dexamethasone + IV ATB ทันทีก่อนส่ง CT |
+| ชักใหม่ (New-onset Seizure) | ชักภายใน 1 สัปดาห์ก่อนมารพ. | คุมชัก + ให้ Dexamethasone + IV ATB ก่อน CT |
+| Papilledema | ตรวจ Fundus พบ Optic disc บวม | ให้ Dexamethasone + IV ATB ก่อน CT |
+| ระดับความรู้สึกตัวผิดปกติ | GCS < 15 หรือซึมสับสนชัดเจน | ปกป้องทางเดินหายใจ + ให้ยา ก่อน CT |
+| Focal Neurologic Deficit | แขนขาอ่อนแรงครึ่งซีก, Cranial nerve palsy, Gaze palsy | ให้ Dexamethasone + IV ATB ก่อน CT |
+
+### ตารางแปลผลน้ำไขสันหลังและเกณฑ์ตัด (CSF Interpretation Cutoffs)
 | พารามิเตอร์ | Normal | Bacterial Meningitis | Viral Meningitis | TB / Fungal Meningitis |
 |---|---|---|---|---|
-| Opening Pressure | 10–20 cmH₂O | สูงมาก (> 20–30) | ปกติ–สูงเล็กน้อย | สูงมาก (> 25–30) |
-| WBC (cells/µL) | 0–5 | > 500–1,000+ (PMN >80%) | 10–500 (Lymphocyte) | 50–500 (Lymphocyte) |
-| CSF Glucose (Ratio) | ≥ 45 (≥ 0.6) | ต่ำมาก (< 40; Ratio < 0.4) | ปกติ (Ratio ≥ 0.5) | ต่ำ (< 40; Ratio < 0.4) |
-| CSF Protein | 15–45 mg/dL | สูงมาก (> 100–500) | 50–100 | สูงมาก (> 100–500) |
+| Opening Pressure | 10–20 cmH₂O | สูงมาก (> 20–30 cmH₂O) | ปกติ–สูงเล็กน้อย (< 25 cmH₂O) | สูงมาก (> 25–30 cmH₂O) |
+| WBC (cells/µL) | 0–5 | > 500–1,000+ (PMN > 80%) | 10–500 (Lymphocyte เด่น) | 50–500 (Lymphocyte เด่น) |
+| CSF Glucose (mg/dL) | ≥ 45 | ต่ำมาก (< 40 mg/dL) | ปกติ (≥ 45 mg/dL) | ต่ำ (< 40 mg/dL) |
+| CSF/Blood Glucose Ratio | ≥ 0.6 | < 0.4 (จำเพาะสูง!) | ≥ 0.5 | < 0.4 |
+| CSF Protein (mg/dL) | 15–45 | สูงมาก (> 100–500 mg/dL) | 50–100 mg/dL | สูงมาก (> 100–500 mg/dL) |
 
 ## Lab & Imaging Workup
 
-- [ ] **Hemoculture 2 Sets (เจาะก่อนให้ ATB ทุกราย!)** — บวกถึง 50–80% ช่วยยืนยันเชื้อแม้ได้ยาก่อน LP
-- [ ] **Lumbar Puncture + Paired Blood Glucose** — วัด Opening pressure, ส่ง Cell count/Diff, Glucose, Protein, Gram stain, Bacterial C/S และ Multiplex Meningitis PCR (ส่ง AFB/GeneXpert/CrAg เพิ่มตามกลุ่มเสี่ยง)
-- [ ] **Non-Contrast CT Brain** — เฉพาะผู้ที่เข้าเกณฑ์ IDSA ข้างต้น
-- [ ] **CBC + Platelet, Coagulogram (PT/INR, aPTT)** — เช็กความปลอดภัยก่อนเจาะ LP (Plt ≥ 50,000, INR ≤ 1.5)
-- [ ] **BUN / Cr + Electrolytes (Na⁺)** — คัดกรอง SIADH และปรับขนาด Vancomycin
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **Hemoculture 2 Sets (เจาะก่อนให้ ATB ทุกราย!)** — บวกถึง 50–80% ช่วยยืนยันเชื้อแม้ต้องให้ยาก่อนเจาะ LP
+- [ ] **Paired Blood Glucose (DTX) พร้อมเจาะ LP** — ใช้คำนวณ CSF/Blood Glucose ratio (Bacterial < 0.4)
+- [ ] **Non-Contrast CT Brain (เฉพาะเข้าเกณฑ์ IDSA 6 ข้อ)** — ห้ามชะลอ IV Dexamethasone และ ATB เพื่อรอผล CT
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
+- [ ] **Lumbar Puncture (CSF Full Panel)** — วัด Opening Pressure (ปกติ 10–20 cmH₂O), Cell Count/Diff (Bacterial WBC > 500–1,000, PMN > 80%), Glucose (< 40; Ratio < 0.4), Protein (> 100–500), Gram Stain, Bacterial C/S และ Multiplex Meningitis PCR
+- [ ] **CSF AFB / GeneXpert MTB/RIF & CSF CrAg** — ส่งเพิ่มเมื่อ CSF เป็น Lymphocytic predominance หรือผู้ป่วย HIV/ภูมิคุ้มกันต่ำ
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **CBC + Platelet & Coagulogram (PT/INR, aPTT)** — ประเมินความปลอดภัยก่อน LP (เป้าหมาย Plt ≥ 50,000/µL, INR ≤ 1.5) และคัดกรอง DIC
+- [ ] **BUN / Cr + Electrolytes (Na⁺)** — คัดกรอง SIADH (Na⁺ < 135) และคำนวณ CrCl เพื่อปรับขนาด Vancomycin / Beta-lactam
 
 ## Treatment & Practical Order Set
 
-### Empirical CNS Penetration Order Set (Adult — ต้องใช้ Meningeal Dose! 1 แถว = 1 ยา)
-| ยา (Drug) | ขนาดยา (Meningeal Dose) | วิธีให้ / ระยะเวลา | ข้อบ่งชี้จำเพาะ |
-|---|---|---|---|
-| Dexamethasone | 10 mg | IV q6h × 4 วัน | ให้ก่อน/พร้อม ATB โดสแรกทุกราย (หยุดถ้าไม่ใช่ *S. pneumoniae / S. suis / H. influenzae*) |
-| Ceftriaxone | 2 g | IV q12h | First-line คลุม *S. pneumoniae*, *N. meningitidis* และ *S. suis* |
-| Vancomycin | 15–20 mg/kg (load 25–30) | IV q8–12h (Trough 15–20) | คลุม Penicillin/Cephalosporin-resistant *S. pneumoniae* & MRSA |
-| Ampicillin | 2 g | IV q4h | **บังคับเพิ่ม** เมื่ออายุ ≥ 50 ปี, ตั้งครรภ์, ดื่มสุรา หรือภูมิคุ้มกันต่ำ (คลุม *Listeria*!) |
-| Cefepime (หรือ Meropenem) | 2 g | IV q8h | ใช้แทน Ceftriaxone ใน Post-neurosurgery / Shunt / Head trauma (คลุม *P. aeruginosa*) |
+### ลำดับความสำคัญในการรักษา (Priority Order)
+1. **Step 1 (นาทีที่ 0–15)**: เจาะ Hemoculture 2 sets + ให้ **Droplet Isolation** หากสงสัย *N. meningitidis* + ประเมิน IDSA CT Criteria
+2. **Step 2 (ภายใน ≤ 60 นาที)**: ฉีด **Dexamethasone 10 mg IV** ก่อน (15–20 นาที) หรือพร้อมกับ **Empirical Meningeal-Dose IV Antibiotics** โดสแรกทันที (ห้ามรอผล CT/LP!)
+3. **Step 3 (หลังได้ผล CSF/C/S/PCR)**: ปรับยาให้จำเพาะตามเชื้อ (De-escalate), หยุด Dexamethasone หากไม่ใช่ *S. pneumoniae / S. suis / H. influenzae* และให้ Chemoprophylaxis แก่ผู้สัมผัสใกล้ชิดหากเป็น *N. meningitidis*
 
-- **Chemoprophylaxis (*N. meningitidis*)**: ให้ **Ciprofloxacin 500 mg PO single dose** แก่ผู้สัมผัสใกล้ชิด/บุคลากรที่สัมผัสเสมหะโดยไม่สวมหน้ากาก
+### Empirical CNS Penetration Order Set (Adult — ต้องใช้ Meningeal Dose! 1 แถว = 1 ยา)
+| ยา (Drug) | Line of Therapy | ขนาดยา (Meningeal Dose) | วิธีให้ / ระยะเวลา | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
+|---|---|---|---|---|
+| Dexamethasone | Adjunctive (1st-Line) | 10 mg | IV q6h × 4 วัน | ผู้ใหญ่ทุกราย (ให้ก่อน/พร้อม ATB โดสแรก; หยุดถ้าไม่ใช่ *S. pneumoniae / S. suis / H. influenzae*) |
+| Ceftriaxone | 1st-Line | 2 g | IV q12h (7–14 วันตามเชื้อ) | Community-acquired ทุกราย คลุม *S. pneumoniae*, *N. meningitidis*, *S. suis* (ไม่ต้องปรับใน CKD) |
+| Vancomycin | 1st-Line (คู่ Ceftriaxone) | 15–20 mg/kg (load 25–30) | IV q8–12h (Trough 15–20) | ทุกรายที่สงสัย Pneumococcal/MRSA (ปรับ interval ตาม CrCl และเช็ก trough ก่อนโดส 4) |
+| Ampicillin | 1st-Line (Add-on) | 2 g | IV q4h (21 วันหากเป็น *Listeria*) | **บังคับเพิ่ม** ในอายุ ≥ 50 ปี, ตั้งครรภ์, ดื่มสุราหนัก หรือภูมิคุ้มกันต่ำ (ปรับขนาดเมื่อ CrCl < 50) |
+| Cefepime | 1st-Line (Healthcare-Assoc.) | 2 g | IV q8h | Post-neurosurgery, Shunt, Head trauma คลุม *P. aeruginosa* (ปรับขนาดตาม CrCl ระวัง Neurotoxicity!) |
+| Meropenem | 1st-Line (Healthcare-Assoc.) / 2nd-Line | 2 g | IV q8h | Post-neurosurgery, ESBL risk หรือแพ้ Penicillin แบบไม่รุนแรง (คลุม *Listeria* ได้ด้วย; ปรับตาม CrCl) |
+| Moxifloxacin | Alternative (หากแพ้ยา Beta-lactam รุนแรง) | 400 mg | IV OD (คู่ Vancomycin) | แพ้ Penicillin/Cephalosporin รุนแรง (Anaphylaxis/SJS) — ใช้แทน Ceftriaxone คลุม *S. pneumoniae / N. meningitidis* |
+| Aztreonam | Alternative (หากแพ้ยา Beta-lactam รุนแรง) | 2 g | IV q6–8h (คู่ Vancomycin) | แพ้ Penicillin รุนแรง (ยกเว้นแพ้ Ceftazidime) — คลุม Gram-negative / *N. meningitidis* (ปรับเมื่อ CrCl < 30) |
+| TMP-SMX (Co-trimoxazole) | Alternative (หากแพ้ Penicillin + เสี่ยง *Listeria*) | 5 mg/kg (ส่วน TMP) | IV q6–8h × 21 วัน | แทน Ampicillin ในผู้ป่วยอายุ ≥ 50 ปี/ภูมิคุ้มกันต่ำที่แพ้ Penicillin รุนแรง (ปรับเมื่อ CrCl < 30; หลีกเลี่ยงไตรมาส 1/3 ของการตั้งครรภ์) |
+
+- **Chemoprophylaxis (*N. meningitidis*)**: ให้ **Ciprofloxacin 500 mg PO single dose** (หรือ **Ceftriaxone 250 mg IM single dose** ในหญิงตั้งครรภ์) แก่ผู้สัมผัสใกล้ชิด/บุคลากรที่สัมผัสเสมหะโดยไม่สวมหน้ากาก
 
 ## Disposition & Follow-up
 
@@ -100,4 +136,4 @@ references: []
 
 - **Pearl**: แม้จะให้ IV Ceftriaxone ไปแล้ว 1–2 ชม. ก่อนเจาะ LP แต่ค่า CSF WBC/Glucose/Protein ยังคงบอก Bacterial meningitis ชัดเจน และ PCR/Hemoculture ยังจับเชื้อได้ → อย่าชะลอยาเพื่อรอ LP!
 - **Pitfall 1**: สั่ง Ceftriaxone 2 g OD (ขนาด CAP) แทน **2 g IV q12h** (Meningeal dose)
-- **Pitfall 2**: ลืมเพิ่ม **Ampicillin** ในผู้ป่วยอายุ ≥ 50 ปี (Ceftriaxone + Vancomycin ไม่คลุม *Listeria*!)
+- **Pitfall 2**: ลืมเพิ่ม **Ampicillin** (หรือ **TMP-SMX** หากแพ้ Penicillin รุนแรง) ในผู้ป่วยอายุ ≥ 50 ปี (Ceftriaxone + Vancomycin ไม่คลุม *Listeria*!)

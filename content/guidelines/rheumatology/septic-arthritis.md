@@ -11,7 +11,7 @@ guidelineOrg: "BSR / IDSA-Aligned Clinical Consensus & Thai IDAT"
 guidelineYear: 2024
 thaiCpg: "IDAT / Thai Rheumatism Association Septic Arthritis Recommendations"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-08"
+lastReviewed: "2026-12-10"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -42,38 +42,47 @@ references: []
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### ตารางแปลผลน้ำไขข้อ (Synovial Fluid Analysis)
-| ชนิดของน้ำไขข้อ | ลักษณะ | WBC (cells/µL) | % PMN |
-|---|---|---|---|
-| Normal | ใส | < 200 | < 25% |
-| Non-inflammatory (OA) | ใส–เหลืองอ่อน | 200 – 2,000 | < 25% |
-| Inflammatory (Gout / CPPD / RA) | ขุ่นเล็กน้อย–มาก | 2,000 – 50,000 | > 50–75% |
-| Septic Arthritis | ขุ่นมาก / เป็นหนอง | **> 50,000** (ในภูมิคุ้มกันต่ำอาจ < 50,000) | **> 85–90%** |
-
-- **ข้อควรระวัง**: Gram stain ไวเพียง ~50% (ผลลบไม่ได้ rule out!) และการพบผลึก MSU (Gout) **ไม่ได้ตัด Septic Arthritis ออก** เพราะเกิดร่วมกันได้!
+### ตารางแปลผลน้ำไขข้อและเกณฑ์คัดกรอง (Synovial Fluid Analysis — Formal Cutoffs)
+| ชนิดของน้ำไขข้อ | ลักษณะ (Clarity) | Synovial WBC (cells/µL) | % PMN | ข้อสังเกตสำคัญ |
+|---|---|---|---|---|
+| **Normal** | ใส ไม่มีสี | **< 200** | **< 25%** | — |
+| **Non-inflammatory (OA / Trauma)** | ใส–เหลืองอ่อน | **200 – 2,000** | **< 25%** | — |
+| **Inflammatory (Gout / CPPD / RA)** | ขุ่นเล็กน้อย–มาก | **2,000 – 50,000** | **50% – 75%** | พบผลึก MSU/CPPD **ไม่ได้ Rule out Septic Arthritis ร่วม!** |
+| **Septic Arthritis** | ขุ่นมาก / เป็นหนอง | **> 50,000** *(ในภูมิคุ้มกันต่ำ/Gonococcal อาจ < 50,000)* | **> 85% – 90%** | Gram stain ไวเพียง ~50% (ผลลบไม่ได้ rule out!); ฉีดลงขวด Hemoculture เพิ่มความไว! |
 
 ## Lab & Imaging Workup
 
-- [ ] **Arthrocentesis (ก่อนให้ ATB ทุกราย!)** — ส่งครบ "4 C's": **Cell count & diff**, **Culture & Gram stain** (ฉีดใส่ขวด Hemoculture เพิ่มความไว!), **Crystals (Polarized)**, **Clarity**
-- [ ] **Hemoculture 2 Sets** — พบเชื้อในเลือดร่วมได้ 30–50%
-- [ ] **CBC, ESR, CRP, BUN/Cr** — ใช้ติดตามการตอบสนองต่อการรักษา (ESR/CRP ปกติระยะแรกไม่ได้ rule out)
-- [ ] **Plain X-Ray ข้อที่ปวด** — ดู Osteomyelitis ร่วม, Fracture หรือ Chondrocalcinosis
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **Arthrocentesis (ก่อนให้ ATB ทุกราย! เว้นข้อเทียมให้ Ortho เจาะ)** — ส่งครบ "4 C's": **Cell count & diff** (`WBC > 50,000`, `PMN > 90%`), **Culture & Gram stain** (**ฉีดลงขวด Hemoculture เพิ่มความไว!**), **Crystals (Polarized)**, **Clarity**
+- [ ] **Hemoculture 2 Sets (ก่อนให้ ATB)** — พบเชื้อในเลือดร่วมได้ 30–50%
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
+- [ ] **Plain X-Ray ข้อที่ปวด** — ดู Osteomyelitis ร่วม, Fracture, Gas in joint หรือ Chondrocalcinosis (และเป็น Baseline)
 - [ ] **NAAT Swab (Urine / Cervical / Throat)** — หากสงสัย **Gonococcal Arthritis** ในคนหนุ่มสาว (Triad: Tenosynovitis + ตุ่มหนอง + ปวดข้อย้ายที่)
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **CBC, ESR, CRP, BUN / Cr (CrCl), LFT** — ใช้ CRP ติดตามการตอบสนองทุกวัน (ESR/CRP ปกติระยะแรกไม่ได้ rule out) และคำนวณ CrCl ปรับขนาด Vancomycin/Beta-lactam
 
 ## Treatment & Practical Order Set
 
-### Empirical IV Antibiotics (เริ่มทันทีหลังเจาะน้ำไขข้อ + Hemoculture — 1 แถว = 1 ยา)
-| ยา (Drug) | ขนาดยา (Dose) | วิธีให้ / ความถี่ | ข้อบ่งชี้จำเพาะ |
-|---|---|---|---|
-| Cloxacillin | 2 g | IV q4h | First-line เมื่อ Gram (+) cocci หรือสงสัย MSSA |
-| Cefazolin | 2 g | IV q8h | ทางเลือกสำหรับ MSSA (สะดวกกว่า Cloxacillin) |
-| Vancomycin | 15–20 mg/kg (load 25–30) | IV q8–12h | เมื่อมีความเสี่ยง MRSA (รพ./ฟอกไต/IVDU/ช็อก) |
-| Ceftriaxone | 2 g (Gonococcal: 1 g) | IV OD | คลุม Gram-negative (สูงอายุ/DM/UTI) และ Gonococcal arthritis |
-| Ceftazidime | 2 g | IV q8h | บริบทไทย: สงสัย **Melioidosis** (เบาหวาน/อีสาน) หรือ *Pseudomonas* |
-| Meropenem | 1 g | IV q8h | Septic shock หรือสงสัย Melioidosis/ESBL รุนแรง |
+### ลำดับความสำคัญในการรักษา (Priority Order)
+1. **Step 1 (STAT — เจาะก่อนให้ยา!)**: ทำ **Arthrocentesis + Hemoculture 2 sets** ก่อนให้ยาปฏิชีวนะ (ยกเว้น Septic shock) — **ห้ามเจาะ Prosthetic joint เองที่ ER!**
+2. **Step 2 (Empirical IV ATB + Urgent Joint Drainage)**: สตาร์ท IV ATB ทันทีหลังเจาะ (คลุม **MSSA/MRSA + GNB** หรือ **Melioidosis** ในกลุ่มเสี่ยงไทย; หากแพ้ Beta-lactam รุนแรงใช้ **Vancomycin + Aztreonam/Ciprofloxacin**) พร้อมปรึกษา **Orthopedics** ล้างข้อด่วน
+3. **Step 3 (Targeted De-escalation & Duration)**: ปรับยาแคบลงตามผลเพาะเชื้อ ให้ยาปฏิชีวนะรวม **3–4 สัปดาห์** (IV ~2 สัปดาห์แล้วพิจารณา step-down ยากินตาม OVIVA; Gonococcal ให้ 7–14 วัน)
 
-- **แนวทาง Empiric เมื่อ Gram stain ไม่เห็นเชื้อ**: ให้ **Vancomycin (หรือ Cloxacillin) + Ceftriaxone 2 g IV OD** แล้วปรับยาแคบลงทันทีเมื่อผลเพาะเชื้อออก
-- **ระยะเวลาการรักษา**: ให้ IV 2 สัปดาห์ + ต่อยากินรวม **3–4 สัปดาห์** (Gonococcal ให้สั้นแค่ 7–14 วัน) ควบคู่กับ **Joint Drainage**
+### Empirical IV Antibiotics (เริ่มทันทีหลังเจาะน้ำไขข้อ + Hemoculture — 1 แถว = 1 ยา/สูตร)
+| ยา / สูตรยา | ระดับคำแนะนำ (Line of Therapy) | ขนาดยาและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังสำคัญ |
+|---|---|---|---|---|
+| **Cloxacillin** | **1st-Line (MSSA)** | **2 g IV q4h** | Gram (+) cocci หรือสงสัย MSSA โดยไม่มีความเสี่ยง MRSA | ระวัง Phlebitis และต้องปรับให้ถี่ทุก 4 ชม. |
+| **Cefazolin** | **1st-Line Alternative (MSSA)** | **2 g IV q8h** | MSSA ที่ไม่มีความเสี่ยง MRSA (สะดวกกว่า Cloxacillin และปลอดภัยในแพ้ Penicillin แบบไม่รุนแรง) | ปรับขนาดเมื่อ CrCl < 55 |
+| **Vancomycin** | **1st-Line (MRSA Risk / แพ้ Beta-Lactam)** | **25–30 mg/kg IV load** → **15–20 mg/kg q8–12h** | **เสี่ยง MRSA** (รพ./ฟอกไต/IVDU/ช็อก), Gram stain ไม่เห็นเชื้อ (ให้คู่ Ceftriaxone), หรือ **แพ้ Beta-lactam รุนแรง** | ติดตาม Trough / AUC และ CrCl เพื่อป้องกัน Nephrotoxicity |
+| **Ceftriaxone** | **1st-Line (GNB / Gonococcal / Empiric คู่)** | **2 g IV OD** (Gonococcal: **1 g IV OD**) | คลุม Gram-negative (**ผู้สูงอายุ, DM, UTI**), **Gonococcal arthritis**, และ Empiric คู่ Vancomycin เมื่อ Gram stain ลบ | เพิ่ม Azithromycin/Doxycycline หากสงสัย Chlamydia ร่วมใน Gonococcal |
+| **Ceftazidime** | **1st-Line (Thai Melioidosis / *Pseudomonas*)** | **2 g IV q8h** | **บริบทไทย**: ผู้ป่วยเบาหวาน/เกษตรกร/ภาคอีสานที่สงสัย **Melioidosis** หรือ *Pseudomonas* | ปรับขนาดใน CKD |
+| **Meropenem** | **1st-Line (Septic Shock / ESBL / Severe Melioidosis)** | **1 g IV q8h** | **Septic shock** หรือสงสัย Melioidosis/ESBL รุนแรง | ปรับขนาดเมื่อ CrCl < 50 |
+| **Vancomycin + Aztreonam** | **Alternative (แพ้ Beta-Lactam รุนแรง — Empiric)** | **Vancomycin 15–20 mg/kg q8–12h** + **Aztreonam 2 g IV q8h** | **ผู้ป่วยที่แพ้ Penicillin / Cephalosporin รุนแรง (Anaphylaxis / SJS)** ต้องการคลุมทั้ง Gram (+) และ Gram (-) | เลี่ยง Aztreonam เฉพาะกรณีแพ้ **Ceftazidime** |
+| **Vancomycin + Ciprofloxacin** | **Alternative (แพ้ Beta-Lactam — เมื่อไม่มี Aztreonam)** | **Vancomycin 15–20 mg/kg q8–12h** + **Ciprofloxacin 400 mg IV q12h** | **แพ้ Beta-lactam รุนแรง** เมื่อไม่มี Aztreonam (และใช้ Ciprofloxacin PO ต่อช่วง step-down ได้ดี) | เช็ก QTc, CrCl และระวัง Tendinopathy ในผู้สูงอายุ |
+
+- **สรุปสูตร Empiric เมื่อ Gram stain ไม่เห็นเชื้อ**: ให้ **Vancomycin (หรือ Cloxacillin) + Ceftriaxone 2 g IV OD** (หรือ **Vancomycin + Aztreonam/Ciprofloxacin** หากแพ้ Beta-lactam รุนแรง) แล้วปรับยาแคบลงทันทีเมื่อผลเพาะเชื้อออก
 
 ## Disposition & Follow-up
 

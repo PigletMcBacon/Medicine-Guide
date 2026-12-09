@@ -11,7 +11,7 @@ guidelineOrg: "IDSA & International Encephalitis Consortium"
 guidelineYear: 2024
 thaiCpg: "Neurological Society of Thailand Encephalitis Recommendations"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-08"
+lastReviewed: "2026-12-10"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -42,44 +42,55 @@ references: []
 
 ## Red Flags & Immediate Stabilization
 
-- **สตาร์ท `IV Acyclovir 10 mg/kg (IBW) q8h` ทันที!** ในผู้ป่วยที่มี **ไข้ + ซึม / สับสน / พฤติกรรมเปลี่ยน / ชัก / Focal deficit** (HSV-1 Encephalitis หากไม่รักษามีอัตราตาย **70%** — ห้ามรอผล CSF PCR หรือ MRI!)
+- **สตาร์ท `IV Acyclovir 10 mg/kg (IBW) q8h` ทันที (ภายใน ≤ 6 ชม.)!** ในผู้ป่วยที่มี **ไข้ + ซึม / สับสน / พฤติกรรมเปลี่ยน / ชัก / Focal deficit** (HSV-1 Encephalitis หากไม่รักษามีอัตราตาย **70%** — ห้ามรอผล CSF PCR หรือ MRI!)
 - **ปกป้องทางเดินหายใจ & คุมชัก**: ใส่ท่อช่วยหายใจหาก GCS ≤ 8 และคุมชักตามแนวทาง Status Epilepticus
 - **ให้ IV Antibiotics คลุม Bacterial Meningitis ควบคู่ไปก่อน** จนกว่าผล CSF/LP จะยืนยันว่าไม่ใช่แบคทีเรีย
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### เกณฑ์วินิจฉัย Encephalitis (IEC Consensus)
-- **Major Criterion (ต้องมี)**: ระดับความรู้สึกตัวเปลี่ยน (ซึม, พฤติกรรม/บุคลิกภาพเปลี่ยน) นาน **≥ 24 ชม.** โดยหาสาเหตุอื่นไม่ได้
-- **Minor Criteria (≥ 2 ข้อ = Possible; ≥ 3 ข้อ = Probable/Confirmed)**:
-  1. ไข้ ≥ 38°C ภายใน 72 ชม.
-  2. ชัก (Generalized หรือ Focal) ที่ไม่เคยเป็นมาก่อน
-  3. Focal neurologic findings ใหม่
-  4. CSF WBC ≥ 5 cells/µL
-  5. Brain imaging (MRI) พบความผิดปกติของเนื้อสมอง (เช่น Temporal lobe ใน HSV หรือ Thalamus/Basal ganglia ใน JE)
-  6. EEG ผิดปกติเข้าได้กับ Encephalitis
+### เกณฑ์วินิจฉัย Encephalitis (International Encephalitis Consortium — Formal Criteria)
+| ระดับเกณฑ์ | รายละเอียดและตัวเลข Cutoff จำเพาะ | การแปลผล |
+|---|---|---|
+| **Major Criterion (บังคับต้องมี)** | ระดับความรู้สึกตัวเปลี่ยน (ซึม, บุคลิกภาพ/พฤติกรรมเปลี่ยน) นาน **≥ 24 ชม.** โดยหาสาเหตุอื่นไม่ได้ | ต้องมีข้อนี้เสมอ |
+| **Minor Criterion 1–3 (Clinical)** | 1) ไข้ **≥ 38.0°C** ภายใน 72 ชม. • 2) ชักใหม่ (Focal/Generalized) • 3) Focal neurologic findings ใหม่ | **≥ 2 Minor** = Possible Encephalitis |
+| **Minor Criterion 4–6 (Lab/Imaging)** | 4) **CSF WBC ≥ 5 cells/µL** • 5) Brain MRI ผิดปกติเข้าได้ • 6) EEG ผิดปกติเข้าได้ | **≥ 3 Minor** = Probable / Confirmed Encephalitis |
 
 ### Differential Diagnosis ที่ต้องคิดถึงในไทย
-- **HSV-1 Encephalitis** (พบบ่อยสุดที่รักษาได้ด้วยยาเฉพาะทาง — รอยโรคที่ **Temporal lobe**, CSF มักมี **RBC สูง**!)
-- **Japanese Encephalitis (JE) / Dengue Encephalitis** (ไทย: JE มักพบความผิดปกติที่ **Bilateral Thalamus** + Parkinsonism/Dystonia)
-- **Autoimmune Encephalitis (Anti-NMDAR)** (หญิงอายุน้อย พฤติกรรมคลุ้มคลั่ง ประสาทหลอน ชัก ขยับปาก/หน้าผิดปกติ — มักพบร่วมกับ Ovarian teratoma!)
+| สาเหตุ Encephalitis | ลักษณะ CSF & MRI เด่น | จุดสังเกตเฉพาะทางคลินิก |
+|---|---|---|
+| **HSV-1 Encephalitis** *(รักษาได้!)* | CSF Lymphocyte เด่น, **RBC สูง**, Glucose ปกติ; MRI **Medial temporal / Inferior frontal** | พบบ่อยสุดที่รักษาได้ด้วย IV Acyclovir (CSF HSV PCR ไว > 95%) |
+| **Japanese Encephalitis (JE)** | CSF Lymphocyte เด่น, **JE IgM (+)**; MRI **Bilateral Thalamus / Basal ganglia** | ภาคเหนือ/ชนบทไทย; มักมี Parkinsonism, Dystonia, Acute flaccid paralysis |
+| **Autoimmune Encephalitis (Anti-NMDAR)** | CSF Lymphocyte เล็กน้อยหรือปกติ; MRI อาจปกติ | หญิงอายุน้อย พฤติกรรมคลุ้มคลั่ง ประสาทหลอน ชัก ขยับปาก/หน้าผิดปกติ (**ตรวจหา Ovarian teratoma!**) |
+| **Dengue / Melioidosis / TB CNS** | TB: CSF Glucose < 40, Protein > 100; Melioidosis: Brainstem lesions | คัดกรองในบริบทเขตร้อนไทยเสมอ |
 
 ## Lab & Imaging Workup
 
-- [ ] **Non-Contrast CT Brain (ก่อน LP)** — คัดกรอง Mass effect / เลือดออกในสมอง
-- [ ] **Lumbar Puncture** — ส่ง Cell count/Diff (**ดู RBC สูงใน HSV!**), Glucose/Protein, **CSF HSV-1/2 PCR** (Gold standard — ไว > 95%!), CSF JE IgM, Bacterial/TB/Crypto workup
-- [ ] **MRI Brain with Contrast (ทำหลังเริ่ม Acyclovir แล้ว)** — ไวกว่า CT มาก! HSV พบ T2/FLAIR hyperintensity ที่ **Medial temporal / Inferior frontal lobe**
-- [ ] **BUN / Cr + Electrolytes (ติดตาม Cr ทุกวันระหว่างได้ Acyclovir!)** — ป้องกัน Acyclovir crystal nephropathy
-- [ ] **EEG** — คัดกรอง Non-convulsive seizures และดู Lateralized Periodic Discharges (LPDs) ที่ Temporal lobe
-- [ ] **CSF/Serum Autoimmune Encephalitis Panel (Anti-NMDAR)** — ส่งเมื่อ HSV PCR ลบหรือมีอาการทางจิตเวช/Movement disorder เด่น
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **Non-Contrast CT Brain (ก่อน LP ทุกรายที่มีซึม/ชัก/Focal deficit)** — คัดกรอง Mass effect / เลือดออกในสมอง (ห้ามชะลอ IV Acyclovir!)
+- [ ] **BUN / Cr (คำนวณ CrCl) + Electrolytes + Bedside DTX** — ตัด Hypoglycemia/Hyponatremia และปรับขนาด Acyclovir (ต้องติดตาม Cr ทุกวัน!)
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
+- [ ] **Lumbar Puncture (CSF Full Panel)** — ส่ง Cell count/Diff (`WBC ≥ 5`, **ดู RBC สูงใน HSV!**), Glucose/Protein, **CSF HSV-1/2 PCR** (Gold standard — ไว > 95%!), CSF JE IgM และ Bacterial/TB/Crypto workup
+- [ ] **MRI Brain with Contrast (ทำหลังเริ่ม Acyclovir แล้ว)** — ไวกว่า CT มาก! ดู T2/FLAIR hyperintensity ที่ **Medial temporal lobe** (HSV) หรือ **Bilateral thalamus** (JE)
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **EEG** — คัดกรอง Non-convulsive status epilepticus และมองหา Lateralized Periodic Discharges (LPDs) ที่ Temporal lobe
+- [ ] **CSF/Serum Autoimmune Encephalitis Panel (Anti-NMDAR)** — ส่งเมื่อ CSF HSV PCR ลบ หรือมีอาการทางจิตเวช/Movement disorder เด่น (+ US/CT Pelvis หา Ovarian teratoma ในหญิง)
 
 ## Treatment & Practical Order Set
 
+### ลำดับความสำคัญในการรักษา (Priority Order)
+1. **Step 1 (Immediate Empiric Acyclovir + Bacterial Coverage)**: สตาร์ท **IV Acyclovir 10 mg/kg (IBW) q8h** พร้อม **NSS hydration** และให้ **Empiric Meningeal ATB** ควบคู่จนกว่าผล CSF จะตัด Bacterial meningitis ออก
+2. **Step 2 (Airway, Seizure & ICP Control)**: ปกป้องทางเดินหายใจ (GCS ≤ 8), คุมชักด้วย **Levetiracetam** (เฉพาะเมื่อมีชัก) และลดสมองบวมหากมี Increased ICP
+3. **Step 3 (Confirm Diagnosis & Avoid Premature Stop)**: ให้ Acyclovir ครบ **14–21 วัน** ใน HSV Encephalitis (หากเจาะ LP เร็ว < 72 ชม. แล้ว PCR ลบแต่ยังสงสัยสูง → **Repeat LP ใน 3–7 วัน** ก่อนหยุดยา!); หากตัดติดเชื้อแล้วสงสัย Autoimmune → ปรึกษา Neuro ให้ IV Methylprednisolone / IVIG
+
 ### ยารักษา Acute Viral Encephalitis (Adult — 1 แถว = 1 ยา)
-| ยา (Drug) | ขนาดยา (Dose) | วิธีให้ / ระยะเวลา | ข้อควรระวังสำคัญ |
-|---|---|---|---|
-| IV Acyclovir | 10 mg/kg (ใช้ IBW ในคนอ้วน!) | IV หยดช้าๆ ใน 1 ชม. q8h × 14–21 วัน | **ต้องให้ NSS hydration** ป้องกันผลึกอุดท่อไต; ปรับขนาดตาม CrCl! |
-| Ceftriaxone + Vancomycin | 2 g q12h + 15–20 mg/kg q8–12h | IV Empiric ช่วงแรก | หยุดได้เมื่อผล CSF และเพาะเชื้อตัด Bacterial meningitis ออกแล้ว |
-| Levetiracetam | 500–1,000 mg | IV/PO q12h (เฉพาะเมื่อมีอาการชัก) | ไม่จำเป็นต้องให้ป้องกันในผู้ป่วยที่ไม่เคยชัก |
+| ยา (Drug) | Line of Therapy | ขนาดยา (Dose) | วิธีให้ / ระยะเวลา | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
+|---|---|---|---|---|
+| IV Acyclovir | 1st-Line (HSV / VZV) | 10 mg/kg (**ใช้ IBW ในคนอ้วน!**) | IV หยดช้าๆ 1 ชม. q8h × 14–21 วัน | ผู้ป่วยสงสัย Viral encephalitis ทุกราย (**ต้องเปิด NSS hydration** กัน Crystal nephropathy; **ปรับขนาดเมื่อ CrCl < 50**: CrCl 25–50 q12h, 10–25 q24h, < 10/HD ลดเหลือ 5 mg/kg q24h หลัง HD) |
+| Ceftriaxone + Vancomycin | 1st-Line Empiric (Bacterial Co-coverage) | Ceftriaxone 2 g q12h + Vanco 15–20 mg/kg q8–12h | IV ช่วงแรกรอผล CSF (± Ampicillin อายุ ≥ 50) | ทุกรายที่ยังแยก Bacterial meningitis ไม่ได้ (**หากแพ้ Beta-lactam รุนแรง** ใช้ Moxifloxacin หรือ Aztreonam + Vancomycin; หยุดเมื่อผล CSF ตัดแบคทีเรียแล้ว) |
+| Levetiracetam | 1st-Line (Seizure Control) | Load 1,000–1,500 mg → 500–1,000 mg | IV/PO q12h (ปรับลดเมื่อ CrCl < 50) | เฉพาะผู้ป่วยที่มีอาการชักหรือตรวจ EEG พบชัก (ไม่ให้ Prophylaxis หากไม่เคยชัก; ปลอดภัยในโรคตับ) |
+| IV Foscarnet | 2nd-Line / Alternative (Acyclovir-Resistant HSV) | 60 mg/kg IV q8h (หรือ 40 mg/kg q8h) | IV หยดช้าๆ × 14–21 วัน (ปรึกษา ID) | เฉพาะ Acyclovir-resistant HSV ในผู้ป่วยภูมิคุ้มกันบกพร่องรุนแรง (ระวังพิษไต & Hypocalcemia/Hypomagnesemia) |
 
 - **ข้อควรระวังเมื่อ HSV PCR รอบแรกเป็นลบ**: หากเจาะ LP เร็วมาก (< 72 ชม. หลังเริ่มอาการ) แต่ MRI หรืออาการยังสงสัย HSV สูงมาก → **ห้ามเพิ่งหยุด Acyclovir!** ให้เจาะ **Repeat LP ส่ง HSV PCR ซ้ำในอีก 3–7 วัน**!
 

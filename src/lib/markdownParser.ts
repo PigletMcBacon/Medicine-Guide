@@ -3,6 +3,7 @@ import {
   ChecklistItem,
   GuidelineFrontmatterSchema,
   GuidelineSection,
+  type LabPriority,
   ParsedGuideline,
   type SectionKind,
 } from '../types/guideline';
@@ -43,6 +44,13 @@ function classifyHeading(heading: string): { tier: 'ward' | 'review'; kind: Sect
   return { tier: 'ward', kind: 'other' };
 }
 
+function detectLabPriority(heading: string): LabPriority | undefined {
+  if (/stat|immediate|ทำทันที|ฉุกเฉิน|priority\s*1|\b1\./i.test(heading)) return 'stat';
+  if (/diagnostic|confirm|ยืนยัน|วินิจฉัย|priority\s*2|\b2\./i.test(heading)) return 'diagnostic';
+  if (/baseline|supportive|follow|หาสาเหตุ|ติดตาม|priority\s*3|\b3\./i.test(heading)) return 'baseline';
+  return undefined;
+}
+
 function extractChecklistItems(sectionId: string, markdown: string): {
   items: ChecklistItem[];
   cleanedMarkdown: string;
@@ -51,9 +59,34 @@ function extractChecklistItems(sectionId: string, markdown: string): {
   const items: ChecklistItem[] = [];
   const keptLines: string[] = [];
 
+  let currentGroupLabel: string | undefined;
+  let currentPriority: LabPriority | undefined;
+  let pendingHeadingLine: string | null = null;
+  let pendingHeadingUsedForChecklist = false;
+
+  const flushPendingHeading = () => {
+    if (pendingHeadingLine !== null && !pendingHeadingUsedForChecklist) {
+      keptLines.push(pendingHeadingLine);
+    }
+    pendingHeadingLine = null;
+    pendingHeadingUsedForChecklist = false;
+  };
+
   for (const line of lines) {
+    const h3Match = line.match(/^\s*###\s+(.+)$/);
+    if (h3Match) {
+      flushPendingHeading();
+      const label = h3Match[1].trim();
+      currentGroupLabel = label;
+      currentPriority = detectLabPriority(label);
+      pendingHeadingLine = line;
+      pendingHeadingUsedForChecklist = false;
+      continue;
+    }
+
     const taskMatch = line.match(/^\s*-\s+\[\s*\]\s+(.+)$/);
     if (taskMatch) {
+      pendingHeadingUsedForChecklist = true;
       const fullText = taskMatch[1].trim();
       const splitIdx = fullText.indexOf(' — ');
       if (splitIdx !== -1) {
@@ -61,17 +94,25 @@ function extractChecklistItems(sectionId: string, markdown: string): {
           id: `${sectionId}-item-${items.length}`,
           text: fullText.slice(0, splitIdx).replace(/\*\*/g, '').trim(),
           subtext: fullText.slice(splitIdx + 3).trim(),
+          priority: currentPriority,
+          groupLabel: currentGroupLabel,
         });
       } else {
         items.push({
           id: `${sectionId}-item-${items.length}`,
           text: fullText.replace(/\*\*/g, '').trim(),
+          priority: currentPriority,
+          groupLabel: currentGroupLabel,
         });
       }
     } else {
+      if (line.trim() !== '') {
+        flushPendingHeading();
+      }
       keptLines.push(line);
     }
   }
+  flushPendingHeading();
 
   return {
     items,
@@ -113,6 +154,61 @@ export function lintMarkdownTables(markdown: string): TableLintIssue[] {
         message: `Line ${i + 1}: Found <br> inside Markdown table row — split into separate rows (1 row = 1 drug/item).`,
       });
     }
+  }
+
+  return issues;
+}
+
+export interface MermaidLintIssue {
+  lineNumber: number;
+  message: string;
+}
+
+export function lintMermaidBlocks(markdown: string): MermaidLintIssue[] {
+  const issues: MermaidLintIssue[] = [];
+  const lines = markdown.split(/\r?\n/);
+  let inMermaid = false;
+  let blockStart = 0;
+  let blockLines: string[] = [];
+
+  for (let i = 0; i < lines.length; i++) {
+    const trimmed = lines[i].trim();
+    if (!inMermaid && /^```mermaid\s*$/i.test(trimmed)) {
+      inMermaid = true;
+      blockStart = i + 1;
+      blockLines = [];
+      continue;
+    }
+    if (inMermaid && /^```\s*$/.test(trimmed)) {
+      inMermaid = false;
+      const nonEmpty = blockLines.map((l) => l.trim()).filter(Boolean);
+      if (nonEmpty.length === 0) {
+        issues.push({ lineNumber: blockStart, message: `Line ${blockStart}: Empty mermaid block.` });
+      } else if (!/^(flowchart|graph|sequenceDiagram|stateDiagram)/i.test(nonEmpty[0])) {
+        issues.push({
+          lineNumber: blockStart,
+          message: `Line ${blockStart}: Mermaid diagram must start with flowchart/graph/sequenceDiagram/stateDiagram.`,
+        });
+      }
+      // Check for unquoted parentheses inside square brackets A[Foo (Bar)] which break Mermaid
+      blockLines.forEach((rawLine, idx) => {
+        const unquotedParen = rawLine.match(/[A-Za-z0-9_]+\[[^"\]]*[()][^"\]]*\]/);
+        if (unquotedParen) {
+          issues.push({
+            lineNumber: blockStart + idx + 1,
+            message: `Line ${blockStart + idx + 1}: Quote Mermaid node label containing parentheses: ${unquotedParen[0]} -> wrap in ["..."]`,
+          });
+        }
+      });
+      continue;
+    }
+    if (inMermaid) {
+      blockLines.push(lines[i]);
+    }
+  }
+
+  if (inMermaid) {
+    issues.push({ lineNumber: blockStart, message: `Line ${blockStart}: Unclosed mermaid code fence.` });
   }
 
   return issues;

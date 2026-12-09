@@ -1,5 +1,9 @@
 import { describe, expect, it } from 'vitest';
-import { lintMarkdownTables, parseGuidelineMarkdown } from '../markdownParser';
+import {
+  lintMarkdownTables,
+  lintMermaidBlocks,
+  parseGuidelineMarkdown,
+} from '../markdownParser';
 
 const MULTI_SOURCE_SAMPLE = `---
 id: sample-acs
@@ -85,5 +89,28 @@ describe('Multi-Source Markdown Parser & Table Linter', () => {
     const issues = lintMarkdownTables(dirty);
     expect(issues).toHaveLength(1);
     expect(issues[0].kind).toBe('br-in-table');
+  });
+
+  it('groups checklist items by Lab Priority subheadings (STAT -> Diagnostic -> Baseline)', () => {
+    const sampleWithPriority = MULTI_SOURCE_SAMPLE.replace(
+      `- [ ] **12-Lead ECG** — within 10 min`,
+      `### 1. STAT / ทำทันที\n- [ ] **12-Lead ECG** — within 10 min\n\n### 2. Core Diagnostic / ยืนยันโรค\n- [ ] **hs-Troponin** — >99th percentile URL\n\n### 3. Baseline & Supportive\n- [ ] **CBC & Cr** — baseline`,
+    );
+    const parsed = parseGuidelineMarkdown(sampleWithPriority, 'content/guidelines/cardiology/sample.md');
+    const workup = parsed.sourceBundles['acc-aha-2025'][2];
+    expect(workup.checklistItems).toHaveLength(3);
+    expect(workup.checklistItems[0].priority).toBe('stat');
+    expect(workup.checklistItems[1].priority).toBe('diagnostic');
+    expect(workup.checklistItems[2].priority).toBe('baseline');
+    expect(workup.markdown).toBe('');
+  });
+
+  it('validates Mermaid flowchart blocks and flags unquoted parentheses in square brackets', () => {
+    const valid = `\`\`\`mermaid\nflowchart TD\n  A["Office BP >= 140/90"] --> B["Confirm HBPM/ABPM"]\n\`\`\``;
+    expect(lintMermaidBlocks(valid)).toHaveLength(0);
+
+    const broken = `\`\`\`mermaid\nflowchart TD\n  A[BP (mmHg)] --> B[Next]\n\`\`\``;
+    const issues = lintMermaidBlocks(broken);
+    expect(issues.length).toBeGreaterThan(0);
   });
 });

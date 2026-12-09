@@ -11,7 +11,7 @@ guidelineOrg: "ATA (American Thyroid Association) & JTA"
 guidelineYear: 2024
 thaiCpg: "Endocrine Society of Thailand Thyroid CPG"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-08"
+lastReviewed: "2026-12-10"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["cha2ds2-va"]
@@ -60,48 +60,72 @@ sources:
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### Burch-Wartofsky Point Scale (BWPS) สำหรับวินิจฉัย Thyroid Storm
-- **≥ 45 คะแนน**: Highly suggestive of **Thyroid Storm** (รักษาเต็มรูปแบบทันที!)
-- **25 – 44 คะแนน**: Impending Storm (เฝ้าระวังใกล้ชิดและเริ่มรักษาเร็ว)
-- **องค์ประกอบหลัก (จำง่าย — "5 ระบบ + ตัวกระตุ้น")**:
-  - **Thermoregulatory** (ไข้ 37.2→≥40°C: 5–30 pts)
-  - **CNS** (กระสับกระส่าย 10 / เพ้อ-ซึม 20 / ชัก-โคม่า 30 pts)
-  - **GI/Hepatic** (ท้องเสีย-อาเจียน-ปวดท้อง 10 / **ตัวเหลือง 20 pts**)
-  - **Cardiovascular** (HR 99→≥140: 5–25 pts; **AFib +10**; **CHF +5 ถึง +15**)
-  - **Precipitant History** (+10 pts): **ขาดยาไทรอยด์ (พบบ่อยสุด!)**, ติดเชื้อ/Sepsis, ผ่าตัด, อุบัติเหตุ, ได้สารทึบแสงไอโอดีน (CT contrast), DKA, คลอดบุตร
+### 1. Burch-Wartofsky Point Scale (BWPS) สำหรับวินิจฉัย Thyroid Storm
+*(การแปลผลรวม: **≥ 45 คะแนน** = Highly suggestive of **Thyroid Storm** รักษาเต็มรูปแบบทันที | **25–44 คะแนน** = Impending Storm | **< 25 คะแนน** = Unlikely)*
+
+| หมวดอาการ (Category) | เกณฑ์และคะแนน (Points) | รายละเอียดสำคัญ |
+|---|---|---|
+| **Thermoregulatory (อุณหภูมิ)** | 37.2–37.7°C (+5), 37.8–38.2°C (+10), 38.3–38.8°C (+15), 38.9–39.4°C (+20), 39.5–39.9°C (+25), **≥ 40.0°C (+30)** | สูงสุด 30 คะแนน |
+| **CNS Effects (ระบบประสาท)** | Mild: กระสับกระส่าย (+10); Moderate: เพ้อ/สับสน/ซึม (+20); **Severe: ชัก/โคม่า (+30)** | จุดแยกสำคัญที่สุดของ Thyroid Storm |
+| **GI / Hepatic Dysfunction** | Moderate: ท้องเสีย/คลื่นไส้/อาเจียน/ปวดท้อง (+10); **Severe: ตัวเหลืองไม่ทราบสาเหตุ (+20)** | ตัวเหลืองบ่งชี้ความรุนแรงสูง |
+| **Cardiovascular — Tachycardia** | HR 99–109 (+5), 110–119 (+10), 120–129 (+15), 130–139 (+20), **≥ 140/min (+25)** | สูงสุด 25 คะแนน |
+| **Cardiovascular — CHF** | Mild: ขาบวม (+5); Moderate: ฟังปอดมี Bibasilar rales (+10); **Severe: Pulmonary edema (+15)** | ระวัง Cardiogenic shock เมื่อให้ Beta-blocker |
+| **Cardiovascular — Atrial Fibrillation** | ไม่มี (0) / **มี AFib (+10)** | บวกเพิ่มจากคะแนน HR |
+| **Precipitant History** | ไม่มี (0) / **มีตัวกระตุ้น (+10)** | ขาดยา (บ่อยสุด), ติดเชื้อ, ผ่าตัด, CT contrast, DKA, คลอดบุตร |
+
+### 2. เกณฑ์ทางห้องปฏิบัติการ (Thyroid Function Tests)
+| ภาวะ | TSH | Free T4 / Free T3 | ข้อสังเกตสำคัญ |
+|---|---|---|---|
+| **Overt Hyperthyroidism** | **< 0.01 mIU/L** (Suppressed) | **สูงเกินค่าปกติ** | ระดับ FT4/FT3 **ไม่ได้แยก Storm จากไม่ Storm** — ต้องใช้ BWPS! |
+| **Subclinical Hyperthyroidism** | **< 0.1–0.4 mIU/L** | ปกติ | พิจารณารักษาในอายุ ≥ 65 ปี, AFib, Osteoporosis หรือ TSH < 0.1 |
+| **Agranulocytosis (จาก ATD)** | — | — | **ANC < 500 cells/µL** (พบไข้ + เจ็บคอ → หยุด ATD ทันที!) |
 
 ## Lab & Imaging Workup
 
-- [ ] **TSH, Free T4, Free T3** — ยืนยัน Thyrotoxicosis (TSH ต่ำมาก < 0.01, FT4/FT3 สูง — *ระดับ FT4 ไม่แยก Storm จากไม่ Storm ต้องใช้ BWPS!*)
-- [ ] **12-Lead ECG** — ตรวจหา **AFib with RVR** หรือ Sinus tachycardia รุนแรง
-- [ ] **CBC + Differential & LFT (AST, ALT, Bilirubin)** — Baseline ก่อนให้ PTU/MMI และคัดกรอง Agranulocytosis / Cholestasis
-- [ ] **Electrolytes (เช็ก K⁺!) + BUN/Cr + Glucose** — คัดกรอง **Thyrotoxic Periodic Paralysis (TPP)** ที่พบได้บ่อยมากในชายไทย/เอเชีย!
-- [ ] **Urine Pregnancy Test** — สำคัญมากในการเลือก **PTU (ไตรมาส 1)** vs **MMI (ไตรมาส 2–3)**!
-- [ ] **Precipitant Workup** — CXR, UA, Hemoculture (หาแหล่งติดเชื้อที่กระตุ้น Storm!)
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **12-Lead ECG** — ตรวจหา **AFib with RVR** (`HR ≥ 140/min`) หรือ Sinus tachycardia รุนแรง และคัดกรอง Ischemia
+- [ ] **Electrolytes (เช็ก K⁺!) + DTX + BUN/Cr** — คัดกรอง **Thyrotoxic Periodic Paralysis (TPP — `K⁺ < 3.0 mEq/L`)** ที่พบบ่อยมากในชายไทย
+- [ ] **CBC + Manual Differential** — Baseline ก่อนให้ ATD และ **STAT หากมีไข้+เจ็บคอเพื่อจับ Agranulocytosis (`ANC < 500/µL`)**
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
+- [ ] **TSH, Free T4, Free T3** — ยืนยัน Overt Thyrotoxicosis (`TSH < 0.01 mIU/L`, FT4/FT3 สูง) — **ห้ามรอผลก่อนรักษา Thyroid Storm!**
+- [ ] **Urine Pregnancy Test** — บังคับส่งในหญิงวัยเจริญพันธุ์ทุกรายเพื่อเลือก **PTU (ไตรมาส 1)** vs **MMI (ไตรมาส 2–3)**
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **LFT (AST, ALT, Total/Direct Bilirubin)** — Baseline ก่อนให้ PTU/MMI และคัดกรอง Cholestasis/ตัวเหลือง (BWPS +20)
+- [ ] **Precipitant Workup (CXR, UA, Hemoculture 2 sets)** — ค้นหาการติดเชื้อหรือต้นเหตุที่กระตุ้น Storm
+- [ ] **Bedside Echocardiogram (เมื่อมี CHF/Shock)** — ประเมิน LVEF ก่อนให้ Propranolol ขนาดสูง (ป้องกัน Cardiogenic shock)
 
 ## Treatment & Practical Order Set
 
-### 1. Thyroid Storm Order Set — จำง่าย "5 B's" (Adult — ICU!)
-| ลำดับ | ยา (กลไก) | ขนาดยาใน Thyroid Storm (Adult) | ข้อควรระวังสำคัญ |
-|---|---|---|---|
-| **1. Block Synthesis (Preferred)** | **PTU (Propylthiouracil)** *(บล็อกทั้งสร้างและ T4→T3)* | **500–1,000 mg PO/NG loading** → **250 mg PO/NG q4h** | ให้ก่อน Iodine ≥ 1 ชม.; หากกินไม่ได้และใส่ NG ไม่ได้ ให้ทาง Rectal enema ได้ |
-| **1. Block Synthesis (ทางเลือก)** | **Methimazole (MMI)** *(หากไม่มี PTU / ตับอักเสบ)* | **20 mg PO/NG q4–6h** | ใช้แทนเมื่อไม่มี PTU แต่ไม่บล็อก T4→T3 โดยตรง |
-| **2. Block Beta-Receptor (ทั่วไป)** | **Propranolol** *(บล็อก T4→T3 ด้วย)* | **60–80 mg PO/NG q4–6h** *(หรือ 1–2 mg IV ช้าๆ q10–15min)* | ระวังอย่างยิ่งในผู้ป่วย Severe HFrEF / Cardiogenic Shock หรือ Severe Asthma |
-| **2. Block Beta-Receptor (HFrEF / Asthma)** | **Esmolol IV Drip** *(Ultra-short-acting)* | **250–500 mcg/kg IV load** → **50–100 mcg/kg/min IV drip** | ปรับขนาดและหยุดได้เร็วหากความดันตกหรือหลอดลมตีบ |
-| **3. Block Release** *(**รอ ≥ 1 ชม. หลัง PTU!**)* | **Lugol's Solution (5%)** *(นิยมในไทย)* หรือ **SSKI** | **Lugol's solution 8–10 drops PO/NG q8h** *(หรือ SSKI 5 drops q6h)* × 5–7 วัน | **ห้ามให้ก่อน PTU/MMI อย่างน้อย 1 ชั่วโมงเด็ดขาด!** |
-| **4. Block T4→T3 & Relative AI** | **Hydrocortisone IV** *(หรือ Dexamethasone 2 mg IV q6h)* | **Hydrocortisone 300 mg IV load** → **100 mg IV q8h** | ลดอัตราตาย + บล็อก T4→T3 + ครอบคลุม Relative Adrenal Insufficiency |
-| **5. Block Enterohepatic & Supportive** | **Cholestyramine 4 g PO/NG q6h** (เสริมในรายดื้อยา) + **Paracetamol** + IV Fluid + รักษาต้นเหตุกระตุ้น (ATB หากติดเชื้อ!) | แก้ไขภาวะขาดน้ำและเกลือแร่ | **ห้ามให้ Aspirin!** |
+### ลำดับความสำคัญในการรักษา Thyroid Storm (Priority Order — ห้ามสลับลำดับ!)
+1. **Step 1 (Block Synthesis & Adrenergic + Steroid — ทันที)**: ให้ **PTU Loading** (หรือ MMI) + **Beta-blocker** (Propranolol หรือ Esmolol ใน HFrEF/Asthma) + **Hydrocortisone 300 mg IV load**
+2. **Step 2 (รออย่างน้อย ≥ 1 ชั่วโมงหลัง ATD → Block Release)**: ให้ **Lugol's Solution 8–10 drops PO/NG q8h** (ห้ามให้ก่อน ATD เด็ดขาด!)
+3. **Step 3 (Supportive & Treat Precipitant)**: ลดไข้ด้วย **Paracetamol + เช็ดตัว** (**ห้าม Aspirin!**) + สารน้ำ + ยาปฏิชีวนะหากติดเชื้อ ± **Cholestyramine** ในรายดื้อยา
 
-### 2. Uncomplicated Hyperthyroidism (OPD — Graves' Disease)
-- **First-Line (คนทั่วไป & ตั้งครรภ์ไตรมาส 2–3)**: **Methimazole (MMI) 10–30 mg PO OD** (สะดวกกว่าและพิษต่อตับน้อยกว่า PTU มาก!)
-- **ตั้งครรภ์ไตรมาสที่ 1 (First Trimester)**: ใช้ **PTU 50–150 mg PO TID** (เพราะ MMI เสี่ยงความพิการทารกในไตรมาส 1 → พอขึ้นไตรมาส 2 ค่อยสลับกลับเป็น MMI!)
-- **คุมอาการใจสั่น/มือสั่น**: **Propranolol 10–40 mg PO TID–QID** (หรือ Atenolol 25–50 mg OD)
-- **Follow-up**: ตรวจ **FT4 / FT3** ทุก 4–6 สัปดาห์ (TSH จะยังถูกกดต่ำอยู่นานหลายเดือน อย่ายึดแต่ TSH ในช่วงแรก!)
+### 1. Thyroid Storm Order Set — "5 B's" (Adult — ICU, 1 แถว = 1 ยา)
+| ยาและกลไก | ระดับคำแนะนำ (Line of Therapy) | ขนาดยา (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังสำคัญ |
+|---|---|---|---|---|
+| **PTU (Propylthiouracil)** *(Block synthesis + T4→T3)* | **1st-Line (Storm)** | **500–1,000 mg PO/NG load** → **250 mg q4h** | Thyroid Storm ทุกราย และ **หญิงตั้งครรภ์ไตรมาส 1** | ให้ก่อน Iodine ≥ 1 ชม.; หากกิน/ใส่ NG ไม่ได้ ให้ทาง Rectal enema ได้ |
+| **Methimazole (MMI)** *(Block synthesis)* | **Alternative / 2nd-Line (Storm)** | **20 mg PO/NG q4–6h** | กรณีไม่มี PTU หรือมีตับอักเสบจาก PTU (แต่ไม่บล็อก T4→T3 โดยตรง) | ห้ามใช้หากมีประวัติ Agranulocytosis จาก Thionamide |
+| **Propranolol** *(Block Beta + T4→T3)* | **1st-Line (Rate Control)** | **60–80 mg PO/NG q4–6h** (หรือ 1–2 mg IV ช้าๆ q10–15min) | ผู้ป่วย Thyroid Storm ที่ **ไม่มี Severe HFrEF/Shock และไม่มี Severe Asthma** | ระวังความดันตก/Cardiogenic shock ใน Thyrotoxic cardiomyopathy |
+| **Esmolol IV Drip** *(Ultra-short Beta-1)* | **Alternative (HFrEF / Asthma)** | **250–500 mcg/kg IV load** → **50–100 mcg/kg/min** | ผู้ป่วย **HFrEF / Borderline BP / Asthma / COPD** ที่ต้องปรับขนาดไว | หยุดยาได้ทันทีหากความดันตกหรือหลอดลมตีบ |
+| **Lugol's Solution (5%)** *(Block Release)* | **1st-Line (หลัง ATD ≥ 1 ชม.)** | **8–10 drops PO/NG q8h** × 5–7 วัน (หรือ SSKI 5 drops q6h) | Thyroid Storm ทุกราย **เฉพาะเมื่อได้ PTU/MMI ไปแล้ว ≥ 1 ชม.** | **ห้ามให้ก่อน ATD เด็ดขาด!** (กระตุ้น Jod-Basedow effect) |
+| **Hydrocortisone IV** *(Block T4→T3 & AI)* | **1st-Line (Storm)** | **300 mg IV load** → **100 mg IV q8h** (หรือ Dexa 2 mg IV q6h) | Thyroid Storm ทุกราย | ลดอัตราตาย + ครอบคลุม Relative Adrenal Insufficiency |
+| **Cholestyramine** *(Block Enterohepatic)* | **2nd-Line / Adjunct** | **4 g PO/NG q6h** | รายที่รุนแรงดื้อยา หรือ **แพ้/ห้ามใช้ ATD (Agranulocytosis/ตับวาย)** | ให้ห่างจากยาอื่น 1–2 ชม. เพื่อไม่ให้ลดการดูดซึม; เตรียมส่งต่อ TPE/ผ่าตัดหากห้ามใช้ ATD |
+| **Paracetamol** *(Antipyretic)* | **1st-Line (ลดไข้)** | **500–1,000 mg PO/IV q6h** + Cooling blanket | Thyroid Storm ที่มีไข้สูงทุกราย | **ห้ามใช้ Aspirin เด็ดขาด!** (แย่งจับ TBG ทำให้ Free T4 พุ่ง!) |
+
+### 2. Uncomplicated Hyperthyroidism (OPD — Graves' Disease, 1 แถว = 1 ยา)
+| ยา (Drug) | ระดับคำแนะนำ (Line of Therapy) | ขนาดยาเริ่มต้น (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังสำคัญ |
+|---|---|---|---|---|
+| **Methimazole (MMI)** | **1st-Line (คนทั่วไป & Pregnancy T2–T3)** | **10–30 mg PO OD** | ผู้ใหญ่ Graves' ทั่วไป และ **หญิงตั้งครรภ์ไตรมาสที่ 2–3** | พิษต่อตับน้อยกว่า PTU มาก; นัดตรวจ FT4/FT3 ทุก 4–6 สัปดาห์ |
+| **Propylthiouracil (PTU)** | **1st-Line (เฉพาะ Pregnancy T1)** | **50–150 mg PO TID** | **หญิงตั้งครรภ์ไตรมาสที่ 1** (ป้องกัน MMI embryopathy) | พอเข้าสู่ **ไตรมาสที่ 2 ให้สลับกลับเป็น MMI** เพื่อลดพิษต่อตับมารดา! |
+| **Propranolol / Atenolol** | **1st-Line (Symptom Control)** | Propranolol **10–40 mg PO TID–QID** (หรือ Atenolol 25–50 mg OD) | ผู้ป่วยที่ใจสั่น มือสั่น HR > 90/min | เลือก Cardioselective (Atenolol/Metoprolol) ในผู้ป่วย Asthma/COPD อ่อนๆ |
 
 ## Disposition & Follow-up
 
 - **ICU**: Thyroid Storm ทุกราย (BWPS ≥ 45) หรือ Impending storm ที่มี AFib RVR / Heart failure / Delirium
-- **Definitive Therapy (หลังคุม Euthyroid แล้ว)**: ปรึกษาอายุรแพทย์ต่อมไร้ท่อพิจารณา **Radioactive Iodine (RAI / I-131)** หรือ **Thyroidectomy** ในผู้ป่วยที่รอดจาก Thyroid storm หรือกลับเป็นซ้ำ
+- **Definitive Therapy (หลังคุม Euthyroid แล้ว)**: ปรึกษาอายุรแพทย์ต่อมไร้ท่อพิจารณา **Radioactive Iodine (RAI / I-131)** หรือ **Thyroidectomy** ในผู้ป่วยที่รอดจาก Thyroid storm, แพ้ยา ATD (Agranulocytosis) หรือกลับเป็นซ้ำ
 
 ## What's New & Changelog
 

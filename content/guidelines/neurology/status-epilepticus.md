@@ -11,7 +11,7 @@ guidelineOrg: "AES (American Epilepsy Society) & NCS"
 guidelineYear: 2024
 thaiCpg: "Epilepsy Society of Thailand Status Epilepticus CPG"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-08"
+lastReviewed: "2026-12-10"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl", "corrected-ca"]
@@ -59,36 +59,81 @@ sources:
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### หาสาเหตุที่แก้ไขได้ทันที (Reversible Etiologies — "VITAMINS")
-- **Metabolic**: **Hypoglycemia**, **Severe Hyponatremia (< 115–120)**, Hypocalcemia, Hypomagnesemia, Uremia, Hepatic failure
-- **Drugs / Toxins**: **ขาดยากันชัก (AED non-adherence — พบบ่อยสุด!)**, **Alcohol withdrawal**, **Isoniazid (INH) overdose** *(ไม่ตอบสนองต่อ BZD → ต้องแก้ด้วย **Pyridoxine [Vit B6] IV**!)*, Tramadol, Cefepime neurotoxicity, ยาบ้า/Cocaine
-- **Structural / CNS**: Stroke (AIS/ICH), Brain tumor, CNS Infection (Meningitis / Encephalitis / Brain abscess), Trauma
-- **Mimics**: **PNES (Psychogenic Non-Epileptic Seizures)** — มักหลับตาแน่น ต้านการเปิดตา ส่ายหัวซ้ายขวา ขาถีบสลับข้าง ไม่เขียว ไม่มี post-ictal confusion นาน *(ระวังอย่าใส่ท่อช่วยหายใจโดยไม่จำเป็น!)*
+### 1. เกณฑ์วินิจฉัย Operational Criteria (ILAE / AES Status Epilepticus)
+| ระยะ / นิยาม (Operational Definition) | เกณฑ์เวลาและนิยามชัดเจน (Exact Cutoffs) | ความสำคัญทางคลินิก |
+|---|---|---|
+| **Convulsive Status Epilepticus (t₁ = 5 นาที)** | ชักเกร็งกระตุกต่อเนื่อง **≥ 5 นาที** หรือชัก **≥ 2 ครั้ง** โดยไม่ฟื้นคืนสติระหว่างครั้ง | **จุดเริ่มให้ยา Stage 1 (Benzodiazepine) ทันที** |
+| **Risk of Neuronal Injury (t₂ = 30 นาที)** | ชักต่อเนื่องนาน **≥ 30 นาที** | เกิดความเสียหายถาวรต่อเซลล์สมองและภาวะแทรกซ้อนรุนแรง |
+| **Refractory Status Epilepticus (RSE)** | ยังไม่หยุดชักแม้ได้ **Full-dose BZD (Stage 1)** + **Second-line AED (Stage 2)** ครบขนาด | เข้าสู่ **Stage 3 (ICU + Intubation + Anesthetic Drip + Continuous EEG)** |
+| **Super-Refractory SE (SRSE)** | ชักต่อเนื่องหรือกลับมาชักซ้ำหลังเริ่ม Anesthetic drip นาน **≥ 24 ชม.** | ต้องปรึกษา Neurologist/ICU ปรับยาเฉพาะทางและหาสาเหตุภูมิคุ้มกัน (Autoimmune encephalitis) |
+| **Non-Convulsive SE (NCSE)** | ไม่ตื่น/สับสนต่อเนื่อง **> 30–60 นาที** หลังหยุดชักเกร็ง ± ตากระตุก/มุมปากกระตุก | ยืนยันด้วย **EEG Monitoring** |
+
+### 2. แผนผังการกู้ชีพตามนาที (AES / ESETT Time-Critical Flowchart)
+```mermaid
+flowchart TD
+    A["0-5 min: Seizure >= 5 min or Repeated Without Recovery"] --> B["Airway / O2 / Suction + Bedside DTX STAT + Check Pregnancy"]
+    B --> C{"DTX < 60 or Pregnant Eclampsia or INH Overdose?"}
+    C -->|"DTX < 60"| D["Thiamine 100 mg IV + 50% Glucose 50 mL IV"]
+    C -->|"Eclampsia"| E["IV MgSO4 4-6 g over 15-20 min then 1-2 g/hr"]
+    C -->|"INH Overdose"| F["IV Pyridoxine Vitamin B6 5 g"]
+    C -->|"No / Still Seizing"| G["5-20 min Stage 1: Full-Dose Benzodiazepine"]
+    G --> H{"IV Access Available?"}
+    H -->|"No IV"| I["Midazolam 10 mg IM or 5 mg if < 40 kg"]
+    H -->|"IV Ready"| J["Diazepam 10 mg IV or Lorazepam 4 mg IV - May Repeat x1 in 5 min"]
+    I --> K{"Seizure Continues at 20 min?"}
+    J --> K
+    K -->|"No - Stopped"| L["Post-Ictal Care + CT / Lab / LP + Check Awakening for NCSE"]
+    K -->|"Yes - 20-40 min Stage 2"| M["Full-Dose IV AED: Levetiracetam 60 mg/kg or Valproate 40 mg/kg or Phenytoin 20 mg/kg"]
+    M --> N{"Still Seizing at 40+ min - Refractory SE?"}
+    N -->|"Yes"| O["ICU + Intubate + Midazolam or Propofol Drip + Continuous EEG"]
+    N -->|"No"| L
+```
+
+### 3. หาสาเหตุที่แก้ไขได้ทันที (Reversible Etiologies) & แยก PNES
+| กลุ่มสาเหตุ / Mimic | ตัวอย่างและค่าตัดตัดสินสำคัญ |
+|---|---|
+| **Metabolic (แก้ได้ทันที!)** | **Hypoglycemia (< 60 mg/dL)**, **Severe Hyponatremia (< 115–120 mEq/L)**, Hypocalcemia, Hypomagnesemia, Uremia, Hepatic failure |
+| **Drugs / Toxins** | **ขาดยากันชัก (พบบ่อยสุด!)**, **Alcohol withdrawal**, **Isoniazid (INH) overdose** *(แก้ด้วย **Pyridoxine [Vit B6] IV**!)*, Tramadol, Cefepime neurotoxicity, ยาบ้า/Cocaine |
+| **Structural / CNS Infection** | Stroke (AIS/ICH), Brain tumor, Meningitis / Encephalitis / Brain abscess, Trauma |
+| **Mimic: PNES (Psychogenic)** | หลับตาแน่นต้านการเปิดตา, ส่ายหัวซ้ายขวา, ขาถีบสลับข้าง, ไม่เขียว, ไม่มี post-ictal confusion นาน *(ระวังอย่าใส่ท่อช่วยหายใจโดยไม่จำเป็น!)* |
 
 ## Lab & Imaging Workup
 
-- [ ] **Bedside DTX (STAT — ภายใน 2 นาทีแรก)** — Rule out Hypoglycemia ทันที
-- [ ] **Electrolytes (Na⁺, K⁺, Ca²⁺, Mg²⁺) + BUN/Cr + LFT** — คัดกรอง Severe Hyponatremia, Hypocalcemia, Hypomagnesemia และ Uremia
-- [ ] **CBC + Serum Lactate / VBG** — หมายเหตุ: หลังชักเกร็งกระตุก Lactate จะพุ่งสูงมาก (10+ mmol/L) และจะลงเองเร็วมากภายใน 1–2 ชม. หลังหยุดชัก!
-- [ ] **AED Drug Levels** — ส่งหากผู้ป่วยกิน Phenytoin / Valproate / Carbamazepine อยู่เดิม
-- [ ] **Urine Pregnancy Test** — ตรวจในหญิงวัยเจริญพันธุ์ทุกราย (คัดกรอง Eclampsia!)
-- [ ] **Non-Contrast CT Brain** — ทำทันทีหลังควบคุมการชักได้แล้ว (ในผู้ป่วย New-onset seizure, มีไข้, อุบัติเหตุศีรษะ, Focal deficit, มะเร็ง หรือภูมิคุ้มกันต่ำ)
-- [ ] **Lumbar Puncture** — ทำเมื่อมีไข้ คอแข็ง หรือสงสัย Meningitis/Encephalitis (**สตาร์ท Ceftriaxone + Acyclovir IV ทันทีหากสงสัย อย่ารอผล LP!**)
-- [ ] **EEG Monitoring** — จำเป็นมากหากผู้ป่วย **ยังไม่ฟื้นคืนสติภายใน 30–60 นาทีหลังหยุดชักเกร็ง** เพื่อคัดกรอง **Non-Convulsive Status Epilepticus (NCSE)!**
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **Bedside DTX (STAT — ภายใน 2 นาทีแรก)** — Rule out Hypoglycemia (`DTX < 60 mg/dL`) ทันที
+- [ ] **Urine Pregnancy Test (หญิงวัยเจริญพันธุ์ทุกราย)** — คัดกรอง **Eclampsia** (ต้องให้ MgSO₄ และห้ามให้ Valproate!)
+- [ ] **Electrolytes (Na⁺, K⁺, Ca²⁺, Mg²⁺)** — คัดกรอง **Severe Hyponatremia (< 115–120 mEq/L)**, Hypocalcemia และ Hypomagnesemia
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
+- [ ] **Non-Contrast CT Brain (ทำทันทีหลังคุมชักได้)** — ส่งใน New-onset seizure, ไข้, อุบัติเหตุศีรษะ, Focal deficit, มะเร็ง หรือภูมิคุ้มกันต่ำ
+- [ ] **Lumbar Puncture (หากมีไข้ คอแข็ง หรือสงสัย CNS Infection)** — **สตาร์ท Ceftriaxone + Acyclovir IV ทันทีหากสงสัย อย่ารอผล LP!**
+- [ ] **EEG Monitoring** — จำเป็นมากหากผู้ป่วย **ยังไม่ฟื้นคืนสติภายใน 30–60 นาทีหลังหยุดชักเกร็ง** เพื่อยืนยัน/ตัดออก **Non-Convulsive Status Epilepticus (NCSE)**
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **CBC, BUN/Cr (CrCl), LFT** — คัดกรอง Uremia/Hepatic failure (ห้ามใช้ Valproate ในโรคตับรุนแรง!) และปรับ Maintenance Levetiracetam
+- [ ] **AED Drug Levels (Phenytoin / Valproate / Carbamazepine)** — ส่งเฉพาะผู้ป่วยที่กินยาเดิมอยู่เพื่อยืนยัน Subtherapeutic level
+- [ ] **Serum Lactate / VBG** — หมายเหตุ: หลังชักเกร็งกระตุก Lactate จะพุ่งสูงมาก (> 10 mmol/L) และลดลงเองเร็วใน 1–2 ชม. หลังหยุดชัก
 
 ## Treatment & Practical Order Set
 
-### Stepwise Time-Critical Protocol (AES / ESETT)
-| ระยะเวลา | ยา (เลือก 1 ตัวต่อขั้น) | ขนาดยาที่ถูกต้อง (Adult) | ข้อควรระวัง / บริบท รพ.ไทย |
-|---|---|---|---|
-| **Stage 1 (5–20 นาที — ไม่มีเส้น IV)** | **Midazolam IM** | **10 mg IM** *(นน. < 40 kg ใช้ 5 mg IM)* | เร็วและได้ผลดีมาก (RAMPART); เตรียม BVM + Suction ข้างเตียงเสมอ |
-| **Stage 1 (5–20 นาที — มีเส้น IV)** | **Diazepam IV** *(นิยมสุดในไทย)* | **10 mg IV ช้าๆ** (2–5 mg/min; ซ้ำได้ 1 ครั้งใน 5 นาที max 20 mg) | เฝ้าระวัง Respiratory depression / Hypotension |
-| **Stage 1 (5–20 นาที — มีเส้น IV)** | **Lorazepam IV** *(หากมี)* | **4 mg IV** (ซ้ำได้ 1 ครั้งใน 5 นาที) | ออกฤทธิ์คุมชักยาวกว่า Diazepam |
-| **Stage 2 (20–40 นาที — Preferred)** | **Levetiracetam (Keppra)** | **60 mg/kg IV** *(3,000–4,500 mg, max 4,500 mg)* หยดใน 15 นาที | ปลอดภัยสุด ไม่กดหัวใจ/ความดัน ไม่ตีกับยาอื่น (ESETT ~47%) |
-| **Stage 2 (20–40 นาที — ทางเลือก)** | **Sodium Valproate (Depakine)** | **40 mg/kg IV** *(max 3,000 mg)* หยดใน 10–15 นาที | **ห้ามใช้ในหญิงวัยเจริญพันธุ์/ตั้งครรภ์ หรือโรคตับรุนแรง!** |
-| **Stage 2 (20–40 นาที — มีทุก รพ.)** | **Phenytoin (Dilantin)** | **20 mg/kg IV** *(max 1,500 mg)* ผสม **NSS เท่านั้น!** หยด **≤ 50 mg/min** | **ห้ามผสม D5W!** ติด ECG + BP monitor (เสี่ยง Arrhythmia / Hypotension / Purple glove); หยด ≤ 25 mg/min ในผู้สูงอายุ |
-| **Stage 3 (40+ นาที — Refractory SE)** | **Midazolam IV Infusion** *(ICU + ETT)* | Load **0.2 mg/kg** → **0.05–2 mg/kg/hr** | ใส่ท่อช่วยหายใจ + Continuous EEG + ให้คู่ Maintenance AED |
-| **Stage 3 (40+ นาที — Refractory SE)** | **Propofol IV Infusion** *(ICU + ETT)* | Load **1–2 mg/kg** → **20–200 mcg/kg/min** | ระวัง Propofol Infusion Syndrome (PRIS) หากให้ขนาดสูง > 48 ชม.; ทางเลือกอื่นคือ Ketamine / Pentobarbital |
+### ลำดับความสำคัญในการรักษา (AES / ESETT Time-Critical Priority Order)
+1. **Step 1 — 0–5 นาที Stabilization & Specific Antidotes**: Airway/O₂ + แก้ **Hypoglycemia** (Thiamine + 50% Glucose), **Eclampsia** (IV MgSO₄), **INH** (IV Pyridoxine)
+2. **Step 2 — 5–20 นาที Stage 1 (Full-Dose Benzodiazepine)**: **ห้าม Under-dose!** ให้ **IM Midazolam 10 mg** (หากไม่มี IV) หรือ **IV Diazepam 10 mg / Lorazepam 4 mg** (ซ้ำได้ 1 ครั้งใน 5 นาที)
+3. **Step 3 — 20–40 นาที Stage 2 (ESETT IV AED) → 40+ นาที Stage 3 (Anesthetic Drip)**: โหลด **Levetiracetam 60 mg/kg** (Preferred) หรือ **Valproate 40 mg/kg** หรือ **Phenytoin 20 mg/kg** เต็มขนาด; หากยังไม่หยุด → ICU + ETT + Midazolam/Propofol drip + Continuous EEG
+
+### Stepwise Time-Critical Protocol (AES / ESETT — 1 แถว = 1 ยา)
+| ยา (Drug) | ระยะ & ระดับการเลือก (Stage / Line) | ขนาดยาที่ถูกต้อง (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / ข้อห้าม / บริบทไทย |
+|---|---|---|---|---|
+| Midazolam IM | Stage 1 (5–20 น.) — 1st-Line (ไม่มี IV) | **10 mg IM** (นน. < 40 kg ใช้ 5 mg IM) | ผู้ป่วยที่ยังเปิดเส้น IV ไม่ได้ภายใน 1–2 นาทีแรก (RAMPART trial) | เตรียม BVM + Suction ข้างเตียงเสมอ |
+| Diazepam IV | Stage 1 (5–20 น.) — 1st-Line (มี IV — นิยมสุดในไทย) | **10 mg IV ช้าๆ** (2–5 mg/min; ซ้ำได้ 1 ครั้งใน 5 นาที max 20 mg) | ผู้ป่วยที่มีเส้น IV พร้อม (มีทุก รพ.ไทย) | เฝ้าระวัง Respiratory depression / Hypotension; **ห้าม under-dose เหลือ 2–5 mg!** |
+| Lorazepam IV | Stage 1 (5–20 น.) — 1st-Line (มี IV หากมี) | **4 mg IV** (ซ้ำได้ 1 ครั้งใน 5 นาที) | ผู้ป่วยที่มีเส้น IV และ รพ.มียา (ออกฤทธิ์คุมชักยาวกว่า Diazepam) | ต้องเก็บแช่เย็นใน รพ. |
+| Levetiracetam (Keppra) IV | Stage 2 (20–40 น.) — **1st-Line Preferred** | **60 mg/kg IV** (3,000–4,500 mg, **max 4,500 mg**) หยดใน 15 นาที | **ตัวเลือกแรกในผู้สูงอายุ, โรคตับ, หญิงตั้งครรภ์/วัยเจริญพันธุ์, ความดันต่ำ, กินยาหลายชนิด** | ปลอดภัยสุด ไม่กดหัวใจ/ความดัน (ESETT ~47%); โหลดเต็มขนาดได้ใน CKD แล้วค่อยปรับ Maintenance ตาม CrCl |
+| Sodium Valproate (Depakine) IV | Stage 2 (20–40 น.) — 1st-Line Alternative | **40 mg/kg IV** (**max 3,000 mg**) หยดใน 10–15 นาที | ผู้ชาย/หญิงหมดประจำเดือนที่ไม่มีโรคตับและต้องการเลี่ยง Phenytoin (ดีใน Generalized epilepsy) | **ห้ามใช้เด็ดขาดในหญิงตั้งครรภ์/วัยเจริญพันธุ์ หรือโรคตับรุนแรง/Mitochondrial disease!** |
+| Phenytoin (Dilantin) IV | Stage 2 (20–40 น.) — 1st-Line Alternative (มีทุก รพ.) | **20 mg/kg IV** (**max 1,500 mg**) ผสม **NSS เท่านั้น!** หยด **≤ 50 mg/min** | รพช./รพท. ที่ไม่มี Levetiracetam/Valproate ในผู้ป่วยอายุน้อยที่หัวใจปกติ | **ห้ามผสม D5W!** หยด ≤ 25 mg/min ในผู้สูงอายุ; **ห้ามใช้ใน Alcohol withdrawal / Toxin-induced seizure**; ระวัง Arrhythmia/Hypotension/Purple glove |
+| Midazolam IV Infusion | Stage 3 (40+ น. — Refractory SE) — 1st-Line | Load **0.2 mg/kg** → **0.05–2 mg/kg/hr** | **Refractory SE** ใน ICU ที่ใส่ท่อช่วยหายใจ (BP ต่ำกว่า Propofol น้อยกว่า) | ต้องใส่ท่อช่วยหายใจ + Continuous EEG + ให้คู่ Maintenance AED |
+| Propofol IV Infusion | Stage 3 (40+ น. — Refractory SE) — 1st-Line Alternative | Load **1–2 mg/kg** → **20–200 mcg/kg/min** | Refractory SE ที่ต้องการออกฤทธิ์และตื่นเร็ว (BP ปกติ) | ระวัง **Propofol Infusion Syndrome (PRIS)** หากให้ขนาดสูง > 48 ชม. (ตรวจ Lactate/CK/TG); ทางเลือกอื่นคือ Ketamine |
+| Magnesium Sulfate (MgSO₄) IV | Specific 1st-Line (Eclampsia) | **4–6 g IV over 15–20 min** → **1–2 g/hr** | **หญิงตั้งครรภ์ / หลังคลอด ≤ 6 สัปดาห์** (Eclampsia) | ติดตาม DTR, RR และ Urine output (ระวังพิษ Mg²⁺ ในไตวาย) |
+| Pyridoxine (Vitamin B6) IV | Specific 1st-Line (INH Toxicity) | เท่าขนาด INH ที่กิน (หรือไม่ทราบขนาดให้ **5 g IV** over 5–10 min) | สงสัย **Isoniazid (INH) Overdose** (ชักไม่หยุดแม้ได้ BZD!) | ซ้ำได้หากยังชักต่อ |
 
 ## Disposition & Follow-up
 

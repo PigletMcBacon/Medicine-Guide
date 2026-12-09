@@ -11,7 +11,7 @@ guidelineOrg: "NCCN / IDSA / ASCO / ESMO"
 guidelineYear: 2025
 thaiCpg: "Thai Society of Hematology / IDAT FN Recommendations"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-08"
+lastReviewed: "2026-12-10"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["anc-mascc", "crcl"]
@@ -57,54 +57,74 @@ sources:
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### เกณฑ์วินิจฉัย Febrile Neutropenia (IDSA / NCCN)
-1. **Fever**: อุณหภูมิทางปากครั้งเดียว **≥ 38.3°C (101°F)** หรือ **≥ 38.0°C (100.4°F)** ต่อเนื่องนาน **≥ 1 ชั่วโมง**
-2. **Neutropenia**: **ANC < 500 cells/µL** *(หรือ ANC < 1,000 ที่คาดว่าจะลดลงต่ำกว่า 500 ภายใน 48 ชั่วโมง)*
-   - $\text{ANC} = \text{WBC} \times \frac{\%\text{Neutrophils} + \%\text{Bands}}{100}$
-   - **Profound Neutropenia**: `ANC < 100 cells/µL` (ความเสี่ยงติดเชื้อและเสียชีวิตสูงมาก!)
+### 1. เกณฑ์วินิจฉัย Febrile Neutropenia (IDSA / NCCN 2025)
+| องค์ประกอบ | เกณฑ์ตัวเลข (Formal Cutoff) | รายละเอียดและสูตรคำนวณ |
+|---|---|---|
+| **Fever (ไข้)** | Oral Temp **≥ 38.3°C (101°F)** ครั้งเดียว หรือ **≥ 38.0°C (100.4°F)** นาน **≥ 1 ชั่วโมง** | ห้ามวัดไข้ทางทวารหนัก! |
+| **Neutropenia** | **ANC < 500 cells/µL** (หรือ `< 1,000` ที่คาดว่าจะลด `< 500` ใน 48 ชม.) | `ANC = WBC × (%Neutrophils + %Bands) / 100` |
+| **Profound Neutropenia** | **ANC < 100 cells/µL** | ความเสี่ยง Bacteremia และอัตราตายสูงมาก (High-Risk เสมอ) |
 
-### Risk Stratification (แยกกลุ่ม Admit IV vs พิจารณา OPD)
+### 2. Risk Stratification (แยกกลุ่ม Admit IV vs พิจารณา OPD)
 | เกณฑ์ | High-Risk (ต้อง Admit + IV ATB ทุกราย) | Low-Risk (พิจารณา PO + 4h Obs เฉพาะเมื่อครบทุกข้อ) |
 |---|---|---|
 | **MASCC Score** | **< 21 คะแนน** | **≥ 21 คะแนน** (และ CISNE low risk ใน solid tumor) |
-| **คาดการณ์ระยะ Neutropenia** | **> 7 วัน** และ/หรือ **ANC ≤ 100** | ≤ 7 วัน |
+| **คาดการณ์ระยะ Neutropenia** | **> 7 วัน** และ/หรือ **ANC ≤ 100 cells/µL** | **≤ 7 วัน** |
 | **อาการร่วม / โรคมะเร็ง** | Acute leukemia, Post-HSCT, Hypotension, Pneumonia, Severe mucositis, Abdominal pain, Neuro change, CrCl < 30, ตับวาย | Solid tumor, สัญญาณชีพปกติ, กินยาได้, มีญาติดูแลและมา รพ.ได้ใน 1 ชม. |
+
+### แผนภูมิวินิจฉัยและคัดกรองความเสี่ยง Febrile Neutropenia (NCCN / IDSA)
+```mermaid
+flowchart TD
+    A["ผู้ป่วยเคมีบำบัดมีไข้ >= 38.3C หรือ >= 38.0C นาน >= 1 ชม."] --> B["เจาะ CBC Diff + Hemoculture 2 sets ทันที - เป้า Door-to-ATB <= 1 ชม."]
+    B --> C{"ANC < 500 หรือคาดว่าจะ < 500 ใน 48 ชม.?"}
+    C -->|"ไม่ใช่ / No"| D["ประเมินการติดเชื้อทั่วไปตามระบบ - ไม่ใช่ FN"]
+    C -->|"ใช่ / Yes"| E{"High-Risk: MASCC < 21 หรือ ANC <= 100 > 7 วัน หรือ Shock / Leukemia / Organ Dysfunction?"}
+    E -->|"ใช่ / Yes"| F{"แพ้ Beta-Lactam รุนแรง Anaphylaxis / SJS?"}
+    F -->|"ไม่ใช่ / No"| G["Admit + IV Monotherapy: Cefepime / Pip-Tazo / Meropenem +/- Vancomycin ตามข้อบ่งชี้"]
+    F -->|"ใช่ / Yes"| H["Admit + Aztreonam + Vancomycin หรือ Ciprofloxacin + Clindamycin / Vancomycin"]
+    E -->|"ไม่ใช่ / No"| I["Low-Risk MASCC >= 21: Ciprofloxacin + Amox-Clav PO หรือ Cipro + Clinda หากแพ้ Penicillin + สังเกตอาการ >= 4 ชม."]
+```
 
 ## Lab & Imaging Workup
 
-- [ ] **CBC with Manual Differential (คำนวณ ANC)** — ยืนยันภาวะ Neutropenia และดูระดับ Hb/Platelet (อาจต้องเติมเลือด/เกล็ดเลือด)
-- [ ] **Hemoculture 2 Sets (ก่อนให้ยาปฏิชีวนะ)** — หากมี Central line / Port-a-Cath ให้เจาะ **1 set จากสาย + 1 set จาก Peripheral** เพื่อคำนวณ Differential Time to Positivity (DTTP)
-- [ ] **BUN / Cr, Electrolytes, LFT (AST/ALT/TB)** — ประเมิน Organ dysfunction และคำนวณ CrCl ปรับขนาดยา
-- [ ] **Serum Lactate** — ส่งทุกรายที่มี Tachycardia, Hypotension หรือดูซึม/เหนื่อย
-- [ ] **Urinalysis & Urine Culture** — *หมายเหตุ: ผู้ป่วย Neutropenia อาจ **ไม่มี Pyuria (WBC ในปัสสาวะน้อย)** แม้จะมี UTI จริง!*
-- [ ] **Chest X-Ray** — ส่งเมื่อมีอาการทางเดินหายใจหรือในผู้ป่วย High-risk ที่ Admit *(CXR อาจปกติในระยะแรกเพราะไม่มีเม็ดเลือดขาวไปสร้าง infiltrate — หากสงสัยให้พิจารณา CT Chest)*
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **CBC with Manual Differential (คำนวณ ANC)** — ยืนยัน `ANC < 500 cells/µL` (`< 100` = Profound) และดูระดับ Hb/Platelet (**ห้ามรอผลนานเกิน 30–60 นาทีก่อนให้ยาในรายอาการหนัก!**)
+- [ ] **Hemoculture 2 Sets (เจาะก่อนให้ ATB ทันที)** — หากมี Central line / Port-a-Cath เจาะ **1 set จากสาย + 1 set จาก Peripheral** เพื่อคำนวณ Differential Time to Positivity (DTTP)
+- [ ] **Serum Lactate + VBG** — ส่งทุกรายที่มี Tachycardia, Hypotension หรือดูซึม/เหนื่อย
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
+- [ ] **Chest X-Ray** — ส่งเมื่อมีอาการทางเดินหายใจหรือ High-Risk ที่ Admit *(CXR อาจปกติในระยะแรกเพราะไม่มีเม็ดเลือดขาวสร้าง infiltrate — หากไข้ไม่ลงพิจารณา HRCT Chest)*
+- [ ] **Urinalysis & Urine Culture** — *หมายเหตุ: ผู้ป่วย Neutropenia อาจ **ไม่มี Pyuria** แม้จะมี UTI จริง!*
 - [ ] **Targeted Cultures** — Sputum, Stool (*C. difficile* หากท้องเสีย), Skin lesion swab/biopsy, Respiratory viral panel
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **BUN / Cr (คำนวณ CrCl), Electrolytes, LFT (AST/ALT/TB)** — ประเมิน Organ dysfunction และปรับขนาด **Cefepime / Vancomycin** ตามไต (ป้องกัน Cefepime neurotoxicity เมื่อ `CrCl < 60`!)
+- [ ] **HRCT Chest + Serum Galactomannan (เฉพาะเมื่อไข้ไม่ลง ≥ 4–7 วัน)** — คัดกรอง Invasive Fungal Infection (Aspergillosis)
 
 ## Treatment & Practical Order Set
 
-### 1. Initial Empirical IV Monotherapy (High-Risk FN — ภายใน ≤ 1 ชั่วโมง)
-| ยา First-Line (เลือก 1 ตัว) | ขนาดยา (Adult — Normal Renal Function) | จุดเด่น / ข้อควรระวัง |
-|---|---|---|
-| **Cefepime** *(Preferred ในหลายสถาบัน)* | **2 g IV q8h** (Extended infusion 3 ชม. ในรายวิกฤต) | คลุม *Pseudomonas* ดีมาก; **ระวัง Cefepime neurotoxicity (ซึม/ชัก)** หากไม่ปรับขนาดใน CrCl < 60! |
-| **Piperacillin-Tazobactam** | **4.5 g IV q6h** (Extended infusion 3–4 ชม.) | คลุม Anaerobes ดีเยี่ยม → **เหมาะมากหากมีช่องท้อง/Perianal/Severe mucositis** |
-| **Meropenem** | **1 g IV q8h** (Extended infusion 3 ชม.) | เลือกใช้ทันทีหาก **Septic shock**, มีประวัติติดเชื้อ **ESBL**, หรือสงสัย **Melioidosis** |
-| **Ceftazidime** *(ทางเลือกใน รพ.ไทย)* | **2 g IV q8h** | คลุม Gram-positive ได้น้อยกว่าตัวอื่น — ระวังหากสงสัย Viridans streptococci / Mucositis |
+### ลำดับความสำคัญในการรักษา (Priority Order)
+1. **Step 1 (STAT ≤ 1 ชม. — Door-to-Antibiotic)**: เจาะ Hemoculture 2 sets + CBC → สตาร์ท **IV Anti-pseudomonal Beta-lactam** ทันที (หรือ **Aztreonam + Vancomycin** หากแพ้ Beta-lactam รุนแรง!)
+2. **Step 2 (Targeted Gram-Positive Add-on — ไม่ใช่ Routine)**: เพิ่ม **Vancomycin** เฉพาะเมื่อมี Septic shock, สงสัยติดเชื้อที่สายสวน (CRBSI), Severe mucositis/SSTI, Severe pneumonia หรือประวัติ MRSA — และ **หยุดภายใน 48 ชม.** หากเพาะเชื้อไม่พบ MRSA/GPC!
+3. **Step 3 (Reassessment Day 2–7)**: ไข้ไม่ลงที่ 48–72 ชม. แต่อาการคงที่ **ไม่ต้องรีบเปลี่ยนยา**; หากไข้ไม่ลง **≥ 4–7 วัน** ใน High-risk ส่ง **HRCT + Galactomannan** และเพิ่ม **Empirical Antifungal**
 
-### 2. ข้อบ่งชี้ในการเพิ่ม Vancomycin ตั้งแต่แรก (ห้ามให้ Routine ทุกราย!)
-เพิ่ม **Vancomycin 25–30 mg/kg IV loading → 15–20 mg/kg q8–12h** เฉพาะเมื่อมีข้อใดข้อหนึ่ง:
-1. Hemodynamic instability / Septic shock
-2. สงสัย **Catheter-related infection** (บวมแดงหนองรอบ Port/PICC/Central line หรือหนาวสั่นหลังล้างสาย)
-3. **Skin / Soft tissue infection** หรือ **Severe mucositis**
-4. Pneumonia ที่รุนแรง หรือมีประวัติ **MRSA colonization** / ผลเบื้องต้นขึ้น Gram-positive cocci
-*(หากผล Hemoculture 48 ชม. ไม่พบ MRSA/Resistant Gram-positive → **ต้องหยุด Vancomycin ทันที!**)*
+### 1. Initial Empirical Antibiotics — High-Risk IV & Low-Risk Oral (NCCN 2025 / IDSA — 1 แถว = 1 สูตร)
+| ยา / สูตรยา | ระดับคำแนะนำ (Line of Therapy) | ขนาดยา (Adult — Normal Renal Function) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังสำคัญ |
+|---|---|---|---|---|
+| **Cefepime** | **1st-Line (High-Risk IV)** | **2 g IV q8h** (Extended infusion 3 ชม. ในรายวิกฤต) | High-Risk FN ทั่วไป คลุม *Pseudomonas* ดีมาก | **ปรับขนาดเมื่อ CrCl < 60** เพื่อป้องกัน Cefepime neurotoxicity (ซึม/ชัก)! |
+| **Piperacillin-Tazobactam** | **1st-Line (High-Risk IV)** | **4.5 g IV q6h** (Extended infusion 3–4 ชม.) | High-Risk FN ที่มี **อาการช่องท้อง (Typhlitis), Perianal cellulitis หรือ Severe mucositis** (คลุม Anaerobes ดี) | ระวัง AKI เมื่อให้ร่วมกับ Vancomycin! |
+| **Meropenem** | **1st-Line (Shock / ESBL)** | **1 g IV q8h** (Extended infusion 3 ชม.) | **Septic shock**, ประวัติติดเชื้อ **ESBL**, หรือสงสัย **Melioidosis** ในไทย | ปรับขนาดเมื่อ CrCl < 50 |
+| **Ceftazidime** | **2nd-Line / Thai Option (IV)** | **2 g IV q8h** | บริบท รพ.ไทยที่ไม่มี Cefepime/Pip-Tazo และไม่มี mucositis | คลุม Gram-positive น้อย (ระวัง Viridans streptococci ใน severe mucositis) |
+| **Aztreonam + Vancomycin** | **Alternative (แพ้ Beta-Lactam รุนแรง — IV)** | **Aztreonam 2 g IV q8h** + **Vancomycin 15–20 mg/kg q8–12h** (load 25–30) | **ผู้ป่วย High-Risk ที่แพ้ Penicillin / Beta-lactam แบบรุนแรง (Anaphylaxis / SJS)** | หลีกเลี่ยง Aztreonam เฉพาะกรณีแพ้ **Ceftazidime** (side chain เหมือนกัน); ตรวจ Vanco trough/AUC |
+| **Ciprofloxacin + Clindamycin (หรือ + Vancomycin)** | **Alternative (แพ้ Beta-Lactam — IV)** | **Ciprofloxacin 400 mg IV q8–12h** + **Clindamycin 600 mg IV q8h** (หรือ Vancomycin) | **แพ้ Beta-lactam รุนแรง** เมื่อไม่มี Aztreonam **และไม่ได้กิน FQ prophylaxis อยู่ก่อน!** | ห้ามใช้หากผู้ป่วยกิน Fluoroquinolone prophylaxis อยู่เดิม |
+| **Vancomycin (Adjunct)** | **Conditional 1st-Line (เสริมตามข้อบ่งชี้)** | **25–30 mg/kg IV load** → **15–20 mg/kg q8–12h** | **เฉพาะเมื่อมี**: Shock, Catheter infection, SSTI/Severe mucositis, Severe pneumonia, ประวัติ MRSA/GPC | **ห้ามให้ Routine!** หยุดภายใน **48 ชม.** หากผลเพาะเชื้อไม่พบ MRSA/Resistant GPC |
+| **Ciprofloxacin + Amoxicillin-Clavulanate** | **1st-Line (Low-Risk Oral)** | **Cipro 500–750 mg PO q12h** + **Amox-Clav 875/125 mg PO q12h** | **Low-Risk (`MASCC ≥ 21`)** Solid tumor, V/S ปกติ, กินยาได้, ไม่ได้กิน FQ prophylaxis | สังเกตอาการใน ER อย่างน้อย **4 ชั่วโมง** หลังกินยาเม็ดแรก! |
+| **Ciprofloxacin + Clindamycin (PO)** | **Alternative (Low-Risk Oral แพ้ Penicillin)** | **Cipro 500–750 mg PO q12h** + **Clindamycin 300–450 mg PO q8h** | **Low-Risk (`MASCC ≥ 21`) ที่แพ้ Penicillin** | เฝ้าระวังท้องเสีย/*C. difficile* และห้ามใช้หากกิน FQ prophylaxis อยู่เดิม |
 
-### 3. Low-Risk Oral Regimen (เฉพาะ MASCC ≥ 21 ที่ผ่านเกณฑ์ครบ)
-- **Ciprofloxacin 500–750 mg PO q12h** + **Amoxicillin-Clavulanate 875/125 mg PO q12h** (สังเกตอาการใน ER อย่างน้อย **4 ชั่วโมง** หลังกินยาเม็ดแรก!)
-
-### 4. การดูแลกรณีไข้ไม่ลง (Persistent Fever ≥ 4–7 วัน) & G-CSF
-- **ไข้ไม่ลงที่ 48–72 ชม. แต่อาการคงที่**: **ไม่ต้องรีบเปลี่ยนยาปฏิชีวนะ** หากไม่มีหลักฐานการติดเชื้อใหม่ (ค่าเฉลี่ยไข้ลงใน FN ใช้เวลา 2–5 วัน!)
-- **ไข้ไม่ลง ≥ 4–7 วัน (ใน High-risk prolonged neutropenia)**: ส่ง **HRCT Chest** + **Serum Galactomannan** และเริ่ม **Empirical Antifungal** (เช่น Voriconazole / Liposomal Amphotericin B / Caspofungin)
-- **Therapeutic G-CSF (Filgrastim 5 mcg/kg SC OD)**: ไม่แนะนำให้ routine ใน FN ทุกราย พิจารณาเฉพาะกลุ่มเสี่ยงสูงต่อภาวะแทรกซ้อน (เช่น ANC < 100 คาดว่าจะนาน > 10 วัน, อายุ > 65 ปี, Pneumonia, Hypotension, Invasive fungal infection)
+### 2. Persistent Fever ≥ 4–7 วัน & Therapeutic G-CSF (1 แถว = 1 รายการ)
+| รายการ | ระดับคำแนะนำ (Line of Therapy) | ขนาดยา / แนวทาง (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังสำคัญ |
+|---|---|---|---|---|
+| **Empirical Antifungal (Voriconazole / L-AmB / Caspofungin)** | **1st-Line (ไข้ไม่ลง ≥ 4–7 วัน)** | เริ่มตามผล HRCT/Galactomannan (ปรึกษา ID/Heme) | **High-Risk Prolonged Neutropenia** ที่ไข้ไม่ลง ≥ 4–7 วันหลังได้ IV ATB | ไข้ไม่ลงที่ 48–72 ชม. แต่อาการคงที่ **ไม่ต้องรีบเปลี่ยน ATB** (ค่าเฉลี่ยไข้ลง 2–5 วัน) |
+| **Filgrastim (G-CSF)** | **Conditional / 2nd-Line** | **5 mcg/kg SC OD** จน ANC ฟื้นตัว | **ไม่ให้ Routine!** พิจารณาเฉพาะ ANC < 100 คาดนาน > 10 วัน, อายุ > 65 ปี, Pneumonia, Shock, IFI | ระวังปวดกระดูก; อาจกระตุ้นไข้ต่ำๆ ได้ |
 
 ## Disposition & Follow-up
 

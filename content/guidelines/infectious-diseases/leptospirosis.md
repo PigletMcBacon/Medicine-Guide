@@ -11,7 +11,7 @@ guidelineOrg: "WHO & Thailand DDC"
 guidelineYear: 2024
 thaiCpg: "แนวทางการวินิจฉัยและดูแลรักษาโรคเลปโตสไปโรสิส (กรมควบคุมโรค ประเทศไทย)"
 thaiCpgYear: 2023
-lastReviewed: "2026-12-08"
+lastReviewed: "2026-12-10"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -42,9 +42,13 @@ references: []
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### อาการและลักษณะจำเพาะ (ประวัติลุยน้ำท่วม/ทำนา/จับปลาใน 5–14 วัน)
-- **Anicteric Leptospirosis (90%)**: ไข้สูงเฉียบพลัน, ปวดหัว, ปวดกล้ามเนื้อน่องเด่น (**Calf tenderness**), ตาแดงไม่มีขี้ตา (**Conjunctival suffusion**)
-- **Weil's Disease (Severe — 10%)**: **ตัวเหลืองตาเหลืองเข้ม** (Direct hyperbilirubinemia สูงมาก แต่ AST/ALT ขึ้นไม่มาก) + **Non-oliguric AKI ร่วมกับ Hypokalemia** + **Thrombocytopenia** ± Pulmonary hemorrhage / Myocarditis
+### เกณฑ์จำแนกระดับความรุนแรงและเกณฑ์ยืนยันทางห้องปฏิบัติการ (WHO / Thailand DDC)
+| กลุ่มอาการ / เกณฑ์ยืนยัน | ลักษณะทางคลินิก & ค่า Lab Cutoff สำคัญ | การดำเนินการ |
+|---|---|---|
+| **Anicteric Leptospirosis (90%)** | ประวัติลุยน้ำท่วม/ทำนา/จับปลาใน **5–14 วัน** + ไข้สูงเฉียบพลัน, **Calf tenderness**, **Conjunctival suffusion** (ตาแดงไม่มีขี้ตา) | เริ่ม Empirical Antibiotic ทันที (OPD หรือ IPD ตามอาการ) |
+| **Weil's Disease (Severe — 10%)** | **Direct Bilirubin สูงเด่นมาก** (AST/ALT มัก < 200 U/L) + **Non-oliguric AKI (SCr สูง) ร่วมกับ Hypokalemia (K⁺ < 3.5)** + **Thrombocytopenia (< 100,000)** | Admit IPD/ICU + IV Antibiotics + เติม KCl + เฝ้าระวัง LPHS |
+| **LPHS (Pulmonary Hemorrhage)** | Hemoptysis, SpO₂ < 92%, PaO₂/FiO₂ < 300, CXR Bilateral alveolar infiltrates | ICU + Early Intubation + Lung-protective ventilation |
+| **Laboratory Confirmation** | **Blood PCR (+)** (วันไข้ 1–7), **MAT ≥ 1:400** (หรือเพิ่มขึ้น ≥ 4 เท่าใน Paired sera), หรือ **IgM (+)** (วันไข้ ≥ 5) | ใช้ยืนยันย้อนหลัง — **ห้ามรอผลก่อนเริ่มยา!** |
 
 ### Differential Diagnosis ในไทย (AUFI)
 | โรคที่คล้ายกัน | จุดแยกสำคัญ |
@@ -56,22 +60,35 @@ references: []
 
 ## Lab & Imaging Workup
 
-- [ ] **CBC + Platelet** — มักพบ Thrombocytopenia เด่นโดยไม่มี DIC ชัดเจน
-- [ ] **BUN / Cr + Electrolytes (ดู K⁺!)** — **AKI + Hypokalemia** เป็นเอกลักษณ์สำคัญ (Tubular K⁺ wasting)
-- [ ] **LFT (Total/Direct Bilirubin, AST, ALT) + CPK** — Direct bilirubin สูงมากร่วมกับ CPK สูง (Myositis/Rhabdomyolysis)
-- [ ] **Chest X-Ray** — ส่งทุกรายที่ Admit เพื่อคัดกรอง Pulmonary hemorrhage ตั้งแต่ระยะเริ่มต้น
-- [ ] **Leptospira Blood PCR (วันไข้ 1–7) / IgM Rapid Test (วันไข้ ≥ 5)** — ใช้ยืนยันการวินิจฉัย (ห้ามรอผลก่อนให้ยา!)
-- [ ] **Hemoculture 2 Sets + Dengue NS1** — คัดกรอง Bacterial sepsis และไข้เลือดออกร่วม
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **Chest X-Ray (STAT ทุกรายที่ Admit)** — คัดกรอง Pulmonary hemorrhage (LPHS — Bilateral alveolar infiltrates) ตั้งแต่ระยะเริ่มต้น
+- [ ] **BUN / Cr + Electrolytes (ดู K⁺!)** — **Non-oliguric AKI + Hypokalemia (K⁺ < 3.5 mEq/L)** เป็นเอกลักษณ์สำคัญ (Tubular K⁺ wasting)
+- [ ] **Hemoculture 2 Sets (ก่อนให้ IV ATB)** — คัดกรอง Bacterial sepsis และ Melioidosis ร่วม
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
+- [ ] **Leptospira Blood PCR (วันไข้ 1–7) / IgM Rapid Test (วันไข้ ≥ 5) / MAT** — ยืนยันการวินิจฉัย (ห้ามรอผลก่อนเริ่มยา!)
+- [ ] **Dengue NS1 Ag ± Blood Film for Malaria** — คัดกรองโรคไข้เฉียบพลันในเขตร้อน (AUFI) ร่วม
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **CBC + Platelet** — มักพบ Thrombocytopenia (< 100,000/µL) เด่นโดยไม่มี DIC ชัดเจน
+- [ ] **LFT (Total/Direct Bilirubin, AST, ALT) + CPK** — Direct bilirubin สูงมาก (AST/ALT ขึ้นไม่มาก) ร่วมกับ CPK สูง (Myositis/Rhabdomyolysis)
+- [ ] **12-Lead ECG** — คัดกรอง Myocarditis, AV block หรือภาวะแทรกซ้อนจาก Hypokalemia
 
 ## Treatment & Practical Order Set
 
+### ลำดับความสำคัญในการรักษา (Priority Order)
+1. **Step 1 (Immediate Antibiotics — ห้ามรอผลแล็บ)**: สตาร์ท **IV Ceftriaxone** (หรือ PGS; หรือ **Doxycycline IV/Azithromycin** หากแพ้ Penicillin/Beta-lactam รุนแรง) ทันทีเมื่อสงสัย Severe Leptospirosis
+2. **Step 2 (Airway & Hemodynamics)**: เฝ้าระวัง **LPHS** ใกล้ชิด (Early intubation หาก SpO₂ ตก/ไอเป็นเลือด), หลีกเลี่ยง Fluid overload และเตรียมรับมือ Jarisch-Herxheimer reaction
+3. **Step 3 (Renal & Electrolyte Care)**: เติม **KCl** แก้ Hypokalemia และเริ่ม RRT เร็วหากมี AKI รุนแรง/น้ำท่วมปอด
+
 ### ยาปฏิชีวนะสำหรับ Leptospirosis (Adult — 1 แถว = 1 ยา)
-| ยา (Drug) | ขนาดยา (Dose) | วิธีให้ / ระยะเวลา | ข้อบ่งชี้ / หมายเหตุ |
-|---|---|---|---|
-| Ceftriaxone | 1–2 g | IV OD × 7 วัน | First-line สำหรับผู้ป่วยใน (IPD / Weil's disease / LPHS) |
-| Penicillin G Sodium (PGS) | 1.5 million units | IV q6h × 7 วัน | ทางเลือกมาตรฐานใน Severe Leptospirosis (ปรับตาม CrCl) |
-| Doxycycline | 100 mg | PO BID × 7 วัน | First-line ในผู้ป่วยนอก (Mild) หรือให้คู่ Ceftriaxone เพื่อคลุม Scrub typhus |
-| Azithromycin | 500 mg | PO OD × 3 วัน | ทางเลือกสำหรับผู้ป่วยนอกที่ตั้งครรภ์หรือแพ้ Doxycycline |
+| ยา (Drug) | Line of Therapy | ขนาดยา (Dose) | วิธีให้ / ระยะเวลา | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
+|---|---|---|---|---|
+| Ceftriaxone | 1st-Line (Severe / IPD) | 1–2 g | IV OD × 7 วัน | ผู้ป่วยใน, Weil's disease, LPHS, ตั้งครรภ์ หรือ CKD (ไม่ต้องปรับขนาดตามไตและคลุม Bacterial sepsis อื่นร่วม) |
+| Penicillin G Sodium (PGS) | 1st-Line (Alternative Severe) | 1.5 million units | IV q6h × 7 วัน | Severe Leptospirosis / Weil's disease (**ต้องปรับลดขนาดเมื่อ CrCl < 50 mL/min**; ระวัง Jarisch-Herxheimer) |
+| Doxycycline (PO) | 1st-Line (Mild / OPD) & Co-therapy | 100 mg | PO BID × 7 วัน | ผู้ป่วยนอก (Anicteric) หรือให้คู่ Ceftriaxone เพื่อคลุม Scrub typhus (**ห้ามใช้ในหญิงตั้งครรภ์**) |
+| Doxycycline (IV) | Alternative (หากแพ้ Penicillin/Beta-lactam รุนแรง — Severe) | 200 mg load → 100 mg | IV q12h × 7 วัน | Severe Leptospirosis ที่แพ้ Penicillin/Cephalosporin รุนแรง (ไม่ต้องปรับใน CKD; ห้ามใช้ในหญิงตั้งครรภ์) |
+| Azithromycin | Alternative (ตั้งครรภ์ / แพ้ Beta-lactam & Doxycycline) | 500 mg (Day 1: 1 g หรือ 500 mg IV/PO) | PO/IV OD × 3–5 วัน | **หญิงตั้งครรภ์** หรือผู้ที่แพ้ทั้ง Beta-lactam และ Doxycycline (คลุม Scrub typhus ร่วมได้ด้วย) |
 
 - **Supportive Care**: เติม **KCl** แก้ Hypokalemia, ระวัง Fluid overload ในผู้ป่วยที่มีแนวโน้ม Pulmonary hemorrhage, และเริ่ม RRT เร็วหากมี AKI รุนแรง/น้ำท่วมปอด
 

@@ -11,7 +11,7 @@ guidelineOrg: "Endocrine Society / ESE & AHA ACLS"
 guidelineYear: 2024
 thaiCpg: "Nephrology / Endocrine Society of Thailand Electrolyte Handbook"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-08"
+lastReviewed: "2026-12-10"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["corrected-ca", "crcl"]
@@ -43,30 +43,50 @@ references: []
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### เกณฑ์วินิจฉัย
-- **True Hypocalcemia**: `Corrected Ca < 8.5 mg/dL` (`Ca + 0.8 × [4.0 - Albumin]`) หรือ `Ionized Ca < 1.12 mmol/L`
-- **Hypomagnesemia**: `Serum Mg²⁺ < 1.7 mg/dL` (Severe `< 1.0 mg/dL`)
-- **สาเหตุพบบ่อยบนวอร์ด**:
-  - **Hypocalcemia**: หลังผ่าตัดไทรอยด์/พาราไทรอยด์ (Hypoparathyroidism / Hungry bone), ขาด Vitamin D, CKD, Acute Pancreatitis, Tumor Lysis Syndrome, **Severe Hypomagnesemia** (ยับยั้งการหลั่ง PTH!)
-  - **Hypomagnesemia**: ดื่มสุราเรื้อรัง, ท้องเสีย, ยา (**PPI ระยะยาว, Furosemide/Thiazide, Amphotericin B, Aminoglycoside, Cisplatin, Tacrolimus**)
+### 1. เกณฑ์วินิจฉัยและระดับความรุนแรง (Formal Cutoffs)
+| ภาวะ | เกณฑ์ปกติ / Mild | เกณฑ์ Severe / Emergency | สูตร / หมายเหตุสำคัญ |
+|---|---|---|---|
+| **True Hypocalcemia** | Corrected Ca **< 8.5 mg/dL** หรือ iCa **< 1.12 mmol/L** | Corrected Ca **< 7.5 mg/dL** หรือ iCa **< 0.8 mmol/L** (หรือมี Tetany/ชัก/QTc ยาว) | `Corrected Ca = Total Ca + 0.8 × (4.0 - Albumin)` — ใน ICU/Acid-Base ผิดปกติให้ดู **Ionized Ca**! |
+| **Hypomagnesemia** | Serum Mg²⁺ **< 1.7 mg/dL** | Serum Mg²⁺ **< 1.0 mg/dL** (หรือมี Torsades / ชัก / Refractory HypoCa/HypoK) | Mg²⁺ ต่ำยับยั้งการหลั่ง PTH ทำให้แก้ Ca ไม่ขึ้นและทำให้ไตรั่ว K⁺! |
+
+### 2. แยกสาเหตุ True Hypocalcemia & Hypomagnesemia บนวอร์ด
+| สาเหตุ | Intact PTH | Serum Phosphate | จุดสังเกตทางคลินิก |
+|---|---|---|---|
+| **Hypoparathyroidism** | ต่ำ (หรือต่ำไม่เหมาะสม) | **สูง** | หลังผ่าตัดไทรอยด์/พาราไทรอยด์ (หรือ Hungry bone syndrome) |
+| **Vitamin D Deficiency** | **สูง** (Secondary hyperPTH) | **ต่ำ** | 25-OH Vitamin D ต่ำ (< 20 ng/mL), ขาดแสงแดด/Malabsorption |
+| **CKD (Stage G3b–G5)** | **สูง** | **สูง** | ขาดเอนไซม์ 1α-hydroxylase สร้าง Active Vitamin D ไม่ได้ |
+| **Severe Hypomagnesemia** | ต่ำ (ถูกกดการหลั่ง PTH) | ปกติ/ต่ำ | ดื่มสุรา, ท้องเสีย, **PPI ระยะยาว, Loop/Thiazide, Amphotericin B, Aminoglycoside, Cisplatin, Tacrolimus** |
+| **Acute Pancreatitis / TLS** | สูง | สูงมากใน TLS (> 7–8) | ระวังการเติม Ca ใน TLS เมื่อ Phosphate สูงมาก (ตกตะกอน!) |
 
 ## Lab & Imaging Workup
 
-- [ ] **Serum Calcium + Serum Albumin (คำนวณ Corrected Ca)** — ห้ามรักษาตัวเลข Total Ca ต่ำในผู้ป่วย Albumin ต่ำโดยไม่ได้ปรับแก้ (หรือส่ง **Ionized Ca** ใน ICU!)
-- [ ] **Serum Magnesium (Mg²⁺)** — ต้องตรวจคู่เสมอเพราะ Mg ต่ำทำให้แก้ Ca ไม่ขึ้น!
-- [ ] **12-Lead ECG** — วัด **QTc** (ทั้ง HypoCa และ HypoMg ทำให้ QTc ยาวและเสี่ยง Torsades!)
-- [ ] **Intact PTH + Serum Phosphate + 25-OH Vitamin D + BUN/Cr** — แยกสาเหตุของ True Hypocalcemia (PTH ต่ำ + PO₄ สูง = Hypoparathyroidism; PTH สูง + PO₄ ต่ำ = ขาด Vit D!)
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **12-Lead ECG** — วัด **QTc** ทันที (`QTc > 500 ms` เสี่ยง Torsades de Pointes ทั้งจาก HypoCa และ HypoMg!)
+- [ ] **Serum Calcium + Serum Albumin (คำนวณ Corrected Ca) หรือ Ionized Calcium (iCa)** — ห้ามรักษา Total Ca ต่ำในผู้ป่วย Albumin ต่ำโดยไม่ได้ปรับแก้!
+- [ ] **Serum Magnesium (Mg²⁺)** — บังคับตรวจคู่เสมอ (`< 1.7` / Severe `< 1.0 mg/dL`) เพราะ Mg ต่ำทำให้แก้ Ca และ K⁺ ไม่ขึ้น!
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
+- [ ] **Intact PTH + Serum Phosphate + 25-OH Vitamin D** — แยก Hypoparathyroidism (PTH ต่ำ + PO₄ สูง) vs ขาด Vit D (PTH สูง + PO₄ ต่ำ) vs CKD
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **BUN / Cr (CrCl) + Electrolytes (K⁺)** — จำเป็นก่อนให้ **MgSO₄** (**ลดขนาด 50% เมื่อ CrCl < 30** และเช็ก DTR!) และคัดกรอง Hypokalemia ร่วม
 
 ## Treatment & Practical Order Set
 
+### ลำดับความสำคัญในการรักษา (Priority Order)
+1. **Step 1 (Acute Stabilization & ECG)**: ตรวจ 12-Lead ECG → หากมี Tetany / ชัก / Laryngospasm / QTc ยาว / `Corrected Ca < 7.5` ให้ **10% Calcium Gluconate 1–2 g IV ช้าๆ ใน 10–20 นาที** (แยกสายจาก Ceftriaxone/NaHCO₃!); หากมี **Torsades de Pointes** ฉีด **50% MgSO₄ 2 g IV ใน 5–15 นาที**
+2. **Step 2 (Replete Magnesium & Continuous Ca if Needed)**: แก้ **Hypomagnesemia ควบคู่เสมอ** (หยดช้าๆ 1–2 ชม. เพื่อให้เซลล์ดูดซึมทัน ไม่ถูกขับทิ้งทางไต) และเปิด Calcium continuous drip หากอาการไม่หายหรือเป็น Hungry Bone
+3. **Step 3 (Oral Maintenance & Active Vitamin D)**: เปลี่ยนเป็น **Calcium Carbonate PO** + **Calcitriol** (ใน Hypoparathyroidism / CKD) หรือ **Magnesium Oxide PO** พร้อมหยุดยาที่ทำให้เสีย Mg (เช่น PPI ที่ไม่จำเป็น)
+
 ### ยารักษา Hypocalcemia & Hypomagnesemia (Adult — 1 แถว = 1 ยา)
-| ยา (Drug) | ขนาดยา (Dose) | วิธีให้ / อัตราเร็ว | ข้อควรระวังสำคัญ |
-|---|---|---|---|
-| 10% Calcium Gluconate (Bolus) | 10–20 mL (1–2 g = 90–180 mg elem. Ca) | ผสม D5W/NSS 50 mL หยด IV ใน 10–20 นาที | ใช้ใน Symptomatic / Severe HypoCa; ติด ECG monitor; ห้ามผสม NaHCO₃/Ceftriaxone |
-| 10% Calcium Gluconate (Continuous Drip) | 100 mL (10 amps) ใน D5W/NSS 900 mL | หยด IV 50 mL/hr (~45 mg elem. Ca/hr) | ใช้เมื่ออาการไม่หายหรือ Hungry Bone Syndrome; เจาะ Ca q4–6h |
-| Calcium Carbonate (Oral) | 1,000–1,500 mg (400–600 mg elem. Ca) | PO TID พร้อมอาหาร | ใช้ใน Mild/Asymptomatic หรือ Maintenance คู่กับ Vitamin D / Calcitriol |
-| 50% MgSO₄ (Severe / Symptomatic) | 2 g (4 mL) ใน NSS/D5W 100 mL | หยด IV ช้าๆ ใน 1–2 ชม. (10–15 นาทีใน Torsades) | หยดช้าๆ ลดการขับทิ้งทางไต; **ลดขนาด 50% ใน CrCl < 30** และเช็ก DTR! |
-| Magnesium Oxide (Oral) | 400 mg | PO BID–TID | ใช้ใน Mild Asymptomatic HypoMg (ระวังท้องเสีย) |
+| ยา (Drug) | Line of Therapy | ขนาดยา (Dose) | วิธีให้ / อัตราเร็ว | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
+|---|---|---|---|---|
+| 10% Calcium Gluconate (IV Bolus) | 1st-Line (Acute / Severe HypoCa) | 10–20 mL (1–2 g = 90–180 mg elem. Ca) | ผสม D5W/NSS 50 mL หยด IV 10–20 นาที | Symptomatic / `Corrected Ca < 7.5` / `iCa < 0.8` / QTc ยาว (ติด ECG monitor; ห้ามผสม NaHCO₃/Ceftriaxone; ระวังใน **TLS ที่มี PO₄ > 7–8** ให้เฉพาะเมื่อมีอาการรุนแรง!) |
+| 10% Calcium Gluconate (Continuous Drip) | 2nd-Line (Refractory / Persistent HypoCa) | 100 mL (10 amps) ใน D5W/NSS 900 mL | หยด IV 50 mL/hr (~45 mg elem. Ca/hr) | อาการไม่หายหลัง Bolus, หลังผ่าตัดพาราไทรอยด์ หรือ **Hungry Bone Syndrome** (เจาะ Ca q4–6h) |
+| Calcium Carbonate (Oral) | 1st-Line (Mild / Maintenance) | 1,000–1,500 mg (400–600 mg elem. Ca) | PO TID พร้อมอาหาร | Mild/Asymptomatic HypoCa หรือ Maintenance (หากได้ PPI ให้เปลี่ยนเป็น **Calcium Citrate** เพื่อดูดซึมดีขึ้น) |
+| Calcitriol (Active Vitamin D) | 1st-Line Add-on (HypoPTH / CKD) | 0.25–0.5 mcg | PO OD–BID | **Hypoparathyroidism หรือ CKD** ที่ขาดเอนไซม์ 1α-hydroxylase (จำเป็นเพื่อให้ลำไส้ดูดซึม Ca ได้จริง) |
+| 50% MgSO₄ (IV) | 1st-Line (Severe HypoMg / Torsades) | 2 g (4 mL) ใน NSS/D5W 100 mL | หยด IV ช้าๆ 1–2 ชม. (**5–15 นาทีใน Torsades**) | `Mg < 1.0`, Symptomatic, Refractory HypoCa/HypoK หรือ Torsades (**ลดขนาด 50% ใน CrCl < 30** และเช็ก DTR/RR ทุกครั้ง!) |
+| Magnesium Oxide (Oral) | 1st-Line (Mild / Asymptomatic HypoMg) | 400 mg | PO BID–TID | Mild HypoMg (`1.0–1.6 mg/dL`) ที่กินได้ (ระวังท้องเสีย; เลี่ยง/ลดขนาดใน CKD Stage G4–G5) |
 
 ## Disposition & Follow-up
 

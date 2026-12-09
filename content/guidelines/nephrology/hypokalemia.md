@@ -11,7 +11,7 @@ guidelineOrg: "Clinical Nephrology / AHA ACLS"
 guidelineYear: 2024
 thaiCpg: "Nephrology Society of Thailand Electrolyte Handbook"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-08"
+lastReviewed: "2026-12-10"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -43,34 +43,50 @@ references: []
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### แยกสาเหตุ Hypokalemia ด้วย Spot Urine K⁺/Cr และ Acid-Base
-| กลุ่มสาเหตุ | จุดสังเกต Lab | ตัวอย่างโรคที่พบบ่อยในไทย |
+### 1. ระดับความรุนแรงของ Hypokalemia (Formal Cutoffs)
+| ระดับ | Serum K⁺ (mEq/L) | แนวทางหลัก & เป้าหมาย |
 |---|---|---|
-| Renal K⁺ Loss | Spot Urine K/Cr > 13 mEq/g หรือ Urine K > 20 | Diuretics (Furosemide/HCTZ), Amphotericin B, Leptospirosis, Hyperaldosteronism, RTA |
-| GI / Extra-renal Loss | Spot Urine K/Cr < 13 mEq/g | ท้องเสียเรื้อรัง, อาเจียน / NG suction (เกิด Metabolic alkalosis ร่วม) |
-| Transcellular Shift | K⁺ ย้ายเข้าเซลล์ชั่วคราว (ระวัง Rebound High K!) | Insulin, Salbutamol NB, **Thyrotoxic Periodic Paralysis (TPP)** |
+| **Mild** | **3.0 – 3.4** | Oral KCl (Elixir / Tablet) + หยุด/ลดสาเหตุ (เป้าทั่วไป **≥ 3.5**; ใน **ACS / HF / Arrhythmia** ตั้งเป้า **4.0–4.5 mEq/L**) |
+| **Moderate** | **2.5 – 2.9** (ไม่มี ECG change) | Oral KCl ขนาดสูง (± Peripheral IV KCl ≤ 10 mEq/hr) + ตรวจ/แก้ Mg²⁺ |
+| **Severe / Emergency** | **< 2.5** หรือมี **ECG changes / กล้ามเนื้ออ่อนแรง / หายใจลำบาก** | Telemetry/ICU + **IV KCl ใน NSS** (± Oral KCl ร่วม) + แก้ Mg²⁺ + เจาะซ้ำทุก 2–4 ชม. |
+
+### 2. แยกสาเหตุ Hypokalemia ด้วย Spot Urine K⁺/Cr และ Acid-Base (Numeric Cutoffs)
+| กลุ่มสาเหตุ | จุดสังเกต Lab Cutoff | ตัวอย่างโรคที่พบบ่อยในไทย |
+|---|---|---|
+| **Renal K⁺ Loss** | **Spot Urine K/Cr > 13 mEq/g** (หรือ Urine K > 20 mEq/L) | Diuretics (Furosemide/HCTZ), Amphotericin B, Leptospirosis, Hyperaldosteronism, RTA (Metabolic acidosis) |
+| **GI / Extra-renal Loss** | **Spot Urine K/Cr < 13 mEq/g** (หรือ Urine K < 20 mEq/L) | ท้องเสียเรื้อรัง (Metabolic acidosis), อาเจียน / NG suction (Metabolic alkalosis) |
+| **Transcellular Shift** | Urine K ต่ำ + K⁺ ย้ายเข้าเซลล์ชั่วคราว (**ระวัง Rebound High K!**) | Insulin, Salbutamol NB, **Thyrotoxic Periodic Paralysis (TPP)** |
 
 ## Lab & Imaging Workup
 
-- [ ] **12-Lead ECG** — ตรวจหา U wave, ST depression, QTc prolongation หรือ PVC
-- [ ] **Electrolytes (Na⁺, K⁺, Cl⁻, HCO₃⁻) + BUN/Cr** — ประเมิน Acid-Base ร่วมและเช็กการทำงานไตก่อนเติม KCl
-- [ ] **Serum Magnesium (Mg²⁺ — บังคับส่งคู่!)** — Hypomagnesemia ทำให้ไตรั่ว K⁺ ไม่หยุด เติม KCl เท่าไหร่ก็ไม่ขึ้น!
-- [ ] **Spot Urine K⁺ & Urine Cr** — แยก Renal vs Extra-renal K⁺ loss (เจาะก่อนเติม KCl)
-- [ ] **TSH / Free T4** — ส่งในชายไทยอายุน้อยที่มาด้วยแขนขาอ่อนแรงเฉียบพลัน + Hypokalemia (Rule out TPP!)
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **12-Lead ECG (STAT เมื่อ K⁺ < 3.0 หรือมีอาการ)** — ตรวจหา T flattening, ST depression, Prominent U wave, QTc prolongation หรือ PVC
+- [ ] **Serum Electrolytes (Na⁺, K⁺, Cl⁻, HCO₃⁻) + BUN/Cr** — ประเมินความรุนแรง (`< 2.5` / `2.5–2.9` / `3.0–3.4`), Acid-Base ร่วม และเช็ก CrCl ก่อนเติม KCl
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
+- [ ] **Serum Magnesium (Mg²⁺ — บังคับส่งคู่ทุกเคส!)** — Hypomagnesemia (`< 1.7 mg/dL`) ทำให้ไตรั่ว K⁺ ไม่หยุด เติม KCl เท่าไหร่ก็ไม่ขึ้น!
+- [ ] **Spot Urine K⁺ & Urine Cr (เจาะก่อนเติม KCl)** — แยก Renal loss (`> 13 mEq/g`) vs Extra-renal loss (`< 13 mEq/g`)
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **TSH / Free T4** — ส่งในชายไทยอายุน้อยที่มาด้วยแขนขาอ่อนแรงเฉียบพลัน + Hypokalemia (Rule out **TPP**!)
+- [ ] **Serial Serum K⁺ (ทุก 2–4 ชม. หรือหลังเติมทุก 40–60 mEq)** — เฝ้าระวังทั้งการฟื้นตัวและ Rebound Hyperkalemia (โดยเฉพาะใน CKD & TPP)
 
 ## Treatment & Practical Order Set
 
-### สูตรการเติมโพแทสเซียม (Adult — 1 แถว = 1 รูปแบบ; K⁺ ลดลง 0.3 ≈ ขาด ~100 mEq)
-| ยา (Drug) | ขนาดยา (Dose) | วิธีให้ / อัตราเร็ว | ข้อควรระวังสำคัญ |
-|---|---|---|---|
-| Elixir KCl 10% (20 mEq / 15 mL) | 15–30 mL (20–40 mEq) | PO q4–6h ผสมน้ำเย็นหลังอาหาร | **ทางเลือกแรกที่ปลอดภัยและเร็วสุด** เมื่อกินได้ ไม่มี ECG change |
-| KCl Tablet (500–750 mg = 6.7–10 mEq) | 2–4 เม็ด (20–40 mEq) | PO BID–TID หลังอาหาร | ระวังระคายเคืองกระเพาะ (เลี่ยงในคนกลืนลำบาก/GI ulcer) |
-| IV KCl (Peripheral Line) | 20–40 mEq ใน NSS 1,000 mL | อัตรา **≤ 10 mEq/hr** (≤ 250 mL/hr ของ 40 mEq/L) | ห้ามผสม D5W; เกิน 10 mEq/hr จะแสบเส้นและเกิด Phlebitis |
-| IV KCl (Central Line — ICU) | 20 mEq ใน NSS 100 mL | อัตรา **10–20 mEq/hr** (max 40 ในวิกฤต) | ต้องติด Continuous ECG Monitor และเจาะ K⁺ ซ้ำทุก 2 ชม. |
-| 50% MgSO₄ (เมื่อ Mg²⁺ ต่ำร่วม) | 2 g (4 mL) ใน NSS 100 mL | IV หยดช้าๆ ใน 1–2 ชม. | ลดขนาด 50% หาก CrCl < 30 |
+### ลำดับความสำคัญในการรักษา (Priority Order)
+1. **Step 1 (ECG Safety & Choose Route)**: ตรวจ ECG → หากกินได้และไม่มี ECG change เลือก **Oral Elixir KCl** เป็นทางเลือกแรก (เร็วและปลอดภัยสุด!); หากกินไม่ได้หรือมี ECG change/Severe ให้ **IV KCl ผสมใน NSS เท่านั้น** ตามเพดานความปลอดภัย
+2. **Step 2 (Correct Magnesium Simultaneously)**: ตรวจและเติม **MgSO₄** เสมอหาก Mg²⁺ ต่ำ (ลดขนาด 50% เมื่อ CrCl < 30) เพื่อหยุด Renal K⁺ wasting
+3. **Step 3 (Special Populations & Re-check)**: ลดขนาดและเจาะถี่ใน **CKD (`CrCl < 30`)** และ **TPP** (ให้ Propranolol 40–80 mg PO + จำกัด KCl ≤ 60–90 mEq กัน Rebound Hyperkalemia!) + เจาะ K⁺ ซ้ำหลังเติมทุก 40–60 mEq
 
-- **เป้าหมาย K⁺**: คนทั่วไป **≥ 3.5 mEq/L**; ใน **ACS / Heart Failure / Arrhythmia** ตั้งเป้า **4.0–4.5 mEq/L**
-- **ลดขนาดและตรวจถี่ในผู้ป่วย CKD (CrCl < 30)** และ **TPP** (ใน TPP ให้ Propranolol 40–80 mg PO + จำกัด KCl ไม่เกิน 60–90 mEq กัน Rebound Hyperkalemia!)
+### สูตรการเติมโพแทสเซียม (Adult — 1 แถว = 1 รูปแบบ; K⁺ ลดลง 0.3 ≈ ขาด ~100 mEq)
+| ยา (Drug) | Line of Therapy | ขนาดยา (Dose) | วิธีให้ / อัตราเร็ว | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
+|---|---|---|---|---|
+| Elixir KCl 10% (20 mEq / 15 mL) | 1st-Line (Oral — เร็วและปลอดภัยสุด) | 15–30 mL (20–40 mEq) | PO q4–6h ผสมน้ำเย็นหลังอาหาร | Mild–Moderate HypoK ที่กินได้ ไม่มี ECG change (ใช้เสริมคู่ Peripheral IV KCl ได้ในรายที่ต้องดัน K⁺ เร็วแต่ไม่มี Central line) |
+| KCl Tablet (500–750 mg = 6.7–10 mEq) | 1st-Line Alternative (Oral) | 2–4 เม็ด (20–40 mEq) | PO BID–TID หลังอาหาร | Mild HypoK / Maintenance (เลี่ยงในผู้ป่วยกลืนลำบาก, ลำไส้อุดตัน หรือ Active GI ulcer) |
+| IV KCl (Peripheral Line) | 1st-Line (IV — กินไม่ได้ / Moderate–Severe) | 20–40 mEq ใน **0.9% NaCl 1,000 mL** | อัตรา **≤ 10 mEq/hr** (≤ 250 mL/hr ของ 40 mEq/L) | กินไม่ได้, Ileus, หรือ Moderate–Severe HypoK (**ห้ามผสม D5W! ห้าม IV push!**; ลดขนาดและเช็กถี่ใน CrCl < 30) |
+| IV KCl (Central Line — ICU) | 1st-Line (Severe / Life-Threatening) | 20 mEq ใน **0.9% NaCl 100 mL** | อัตรา **10–20 mEq/hr** (max 40 ในวิกฤต) | `K⁺ < 2.5` ที่มี **ECG changes, กล้ามเนื้อหายใจอ่อนแรง, หรือ ACS/VT** (ต้องติด Continuous ECG monitor + เจาะ K⁺ ทุก 2 ชม.) |
+| 50% MgSO₄ (IV) | Adjunctive (Mandatory if HypoMg) | 2 g (4 mL) ใน NSS 100 mL | IV หยดช้าๆ 1–2 ชม. | Hypokalemia ที่มี **Hypomagnesemia (`< 1.7`)** หรือ Refractory HypoK (**ลดขนาด 50% เมื่อ CrCl < 30** + เช็ก DTR) |
+| Propranolol (PO — เฉพาะ TPP) | 1st-Line (Specific for TPP) | 40–80 mg | PO single/divided dose คู่กับ KCl จำกัด ≤ 60–90 mEq | **Thyrotoxic Periodic Paralysis (TPP)** — หยุดการดึง K⁺ เข้าเซลล์และลดความเสี่ยง Rebound Hyperkalemia! |
 
 ## Disposition & Follow-up
 

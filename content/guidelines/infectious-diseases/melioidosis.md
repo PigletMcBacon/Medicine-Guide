@@ -11,7 +11,7 @@ guidelineOrg: "Darwin Melioidosis Guideline & Thailand DDC / IDAT"
 guidelineYear: 2024
 thaiCpg: "แนวทางการวินิจฉัยและดูแลรักษาโรคเมลิออยโดสิส (กรมควบคุมโรค / สมาคมโรคติดเชื้อฯ)"
 thaiCpgYear: 2023
-lastReviewed: "2026-12-08"
+lastReviewed: "2026-12-10"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -44,43 +44,56 @@ references: []
 
 - **ดื้อต่อ Ceftriaxone โดยธรรมชาติ (Intrinsic Resistance)!**: *B. pseudomallei* ดื้อต่อ Ceftriaxone, Cefotaxime, Penicillin, Gentamicin และ Macrolides
 - **สงสัยทันทีและสตาร์ท `Meropenem` หรือ `Ceftazidime` ภายใน ≤ 1 ชั่วโมง** เมื่อผู้ป่วย **เบาหวาน / CKD / เกษตรกร (โดยเฉพาะภาคอีสาน/หน้าฝน)** มาด้วย Severe CAP + Septic shock หรือฝีหลายตำแหน่ง
-- **จัดการ Septic Shock**: ทำตาม Sepsis Hour-1 Bundle + ค้นหาฝีที่ต้องเจาะระบาย (เช่น Prostatic abscess, Septic arthritis)
+- **จัดการ Septic Shock**: ทำตาม Sepsis Hour-1 Bundle + ค้นหาฝีที่ต้องเจาะระบาย (เช่น Prostatic abscess > 1–1.5 cm, Septic arthritis)
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### ลักษณะเด่นทางคลินิก ("The Great Mimicker")
-- **กลุ่มเสี่ยงหลัก**: เบาหวาน (DM — เสี่ยงเพิ่ม 12 เท่า!), CKD, ดื่มสุราหนัก, Thalassemia, สัมผัสดิน/น้ำ
-- **อาการแสดงหลัก**: Bacteremic pneumonia (พบบ่อยสุด ~50%), **ฝีในตับ / ม้าม / ไต / ต่อมลูกหมาก / ต่อมน้ำลาย**, Septic arthritis, Neuromelioidosis (Brainstem encephalitis)
-- **Gold Standard**: **Culture** (Hemoculture, Sputum, Pus, Urine, Throat/Rectal swab) — ย้อม Gram พบ **Gram-negative bipolar safety-pin rod**
+### เกณฑ์วินิจฉัยและจัดระดับความรุนแรงเพื่อกำหนดระยะเวลาการรักษา (Darwin Guideline)
+| หัวข้อ / ลักษณะทางคลินิก | เกณฑ์จำเพาะ / ลักษณะสำคัญ | ระยะเวลา Intensive IV & Eradication |
+|---|---|---|
+| **Definitive Diagnosis (Gold Standard)** | เพาะเชื้อขึ้น ***Burkholderia pseudomallei*** จาก Hemoculture, Sputum, Pus, Urine หรือ Throat/Rectal swab (ย้อม Gram พบ **Bipolar safety-pin Gram-negative rod**) | บังคับให้ครบทั้ง **2 ระยะ** (Intensive IV + Oral Eradication) |
+| **Major Risk Factors** | **เบาหวาน (เสี่ยงเพิ่ม 12 เท่า!)**, CKD, ดื่มสุราหนัก, Thalassemia, สัมผัสดิน/น้ำ | สงสัยเชิงประจักษ์ทันทีหากเข้ากลุ่มเสี่ยง + Septic shock / ฝี |
+| **Uncomplicated Pneumonia / Bacteremia** | ปอดอักเสบหรือติดเชื้อในกระแสเลือด ไม่มีฝีลึก | Intensive IV **≥ 14 วัน** → Oral Eradication **3 เดือน** |
+| **Deep-Seated Abscess / Bone & Joint** | ฝีในตับ/ม้าม/ต่อมลูกหมากที่ระบายไม่หมด, Osteomyelitis, Septic arthritis | Intensive IV **4–6 สัปดาห์** → Oral Eradication **3–6 เดือน** |
+| **CNS / Arterial Infection** | Neuromelioidosis (Brainstem encephalitis / Brain abscess), Mycotic aneurysm | Intensive IV **≥ 8 สัปดาห์** (Meropenem 2 g q8h + TMP-SMX) → Oral Eradication **6 เดือน** |
 
 ## Lab & Imaging Workup
 
-- [ ] **Hemoculture 2 Sets + Site-Specific Culture** — แจ้งห้องแล็บหากสงสัย Melioidosis (ใช้อาหารเลี้ยงเชื้อ Ashdown media หากมี)
-- [ ] **Ultrasound หรือ CT Abdomen & Pelvis (บังคับทำทุกรายที่ยืนยัน!)** — ค้นหาฝีซ่อนเร้นในตับ, ม้าม, ไต และ **Prostatic abscess** เพราะเป็นตัวกำหนดระยะเวลาให้ยา IV
-- [ ] **Chest X-Ray** — ดู Multilobar หรือ Cavitary pneumonia (คล้าย TB!)
-- [ ] **CBC, BUN/Cr, Electrolytes, LFT, FPG / HbA1c** — คัดกรองเบาหวานที่ซ่อนอยู่และคำนวณ CrCl ปรับขนาดยา
+### 1. STAT / ทำทันที (Immediate Priority)
+- [ ] **Hemoculture 2 Sets + Site-Specific Culture (ก่อนให้ยา IV!)** — แจ้งห้องแล็บหากสงสัย Melioidosis (ใช้อาหารเลี้ยงเชื้อ Ashdown media หากมี)
+- [ ] **Chest X-Ray** — คัดกรอง Multilobar หรือ Cavitary pneumonia (ลักษณะคล้าย TB!)
+
+### 2. Core Diagnostic / ยืนยันการวินิจฉัย
+- [ ] **Ultrasound หรือ CT Abdomen & Pelvis (บังคับทำทุกรายที่ยืนยัน!)** — ค้นหาฝีซ่อนเร้นในตับ, ม้าม, ไต และ **Prostatic abscess (> 1–1.5 cm ต้องเจาะระบาย)** เพื่อกำหนดระยะเวลา Intensive IV
+- [ ] **Throat Swab / Urine Culture / Pus Gram Stain & C/S** — เพิ่มโอกาสจับเชื้อ *B. pseudomallei* (Gram-negative bipolar safety-pin rod)
+
+### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
+- [ ] **CBC, BUN/Cr (CrCl), Electrolytes, LFT** — คำนวณ CrCl เพื่อปรับขนาด Ceftazidime / Meropenem / TMP-SMX หลัง Loading dose 24 ชม. แรก
+- [ ] **FPG / HbA1c** — คัดกรองเบาหวานที่ซ่อนอยู่ (พบร่วม > 50% ในผู้ป่วยไทย!)
 
 ## Treatment & Practical Order Set
 
-### Phase 1: Intensive IV Therapy (Adult — Normal Renal Function)
-| ยา (Drug) | ขนาดยา (Dose) | วิธีให้ / ระยะเวลา | ข้อบ่งชี้ / หมายเหตุ |
-|---|---|---|---|
-| Ceftazidime | 2 g (50 mg/kg) | IV q8h (หรือ 6 g/d continuous) | First-line สำหรับผู้ป่วยหอผู้ป่วยทั่วไป (Non-ICU) |
-| Meropenem | 1 g (25 mg/kg) | IV q8h (CNS ใช้ 2 g q8h) | First-line สำหรับ ICU, Septic shock, CNS หรือฝีลึก |
-| TMP-SMX (เสริมใน Intensive) | 320/1600 mg (2 DS) | PO BID (เฉพาะ CNS/กระดูก/ข้อ/ต่อมลูกหมาก) | เพิ่มการแทรกซึมเนื้อเยื่อร่วมกับยา IV |
+### ลำดับความสำคัญในการรักษา (Priority Order)
+1. **Step 1 (Immediate Intensive IV — ภายใน ≤ 1 ชม.)**: เจาะ Hemoculture → เริ่ม **Meropenem** (ใน ICU / Septic shock / CNS) หรือ **Ceftazidime** (ใน Non-ICU) ทันที — **ห้ามใช้ Ceftriaxone!**
+2. **Step 2 (Source Control & Full Intensive Course)**: ทำ US/CT Abdomen ค้นหาฝีซ่อนเร้น + เจาะระบาย Prostatic abscess / Septic arthritis และให้ Intensive IV ครบ **≥ 14 วัน ถึง 8 สัปดาห์** ตามตำแหน่งรอยโรค
+3. **Step 3 (Mandatory Oral Eradication 3–6 เดือน)**: เปลี่ยนเป็น **Oral TMP-SMX Monotherapy** (+ Folic acid 5 mg OD) หรือ **Amoxicillin-Clavulanate** หากแพ้ Sulfa/ตั้งครรภ์ เพื่อป้องกัน Relapse
 
-- **ระยะเวลา Intensive IV Phase**:
-  - **≥ 14 วัน**: Bacteremia หรือ Pneumonia ทั่วไป (ไม่มีฝีลึก)
-  - **4–6 สัปดาห์**: Deep-seated abscess ที่เจาะไม่ได้, Osteomyelitis, Septic arthritis
-  - **≥ 8 สัปดาห์**: CNS / Neuromelioidosis หรือ Mycotic aneurysm
+### Phase 1: Intensive IV Therapy (Adult — Normal Renal Function; 1 แถว = 1 ยา)
+| ยา (Drug) | Line of Therapy | ขนาดยา (Dose) | วิธีให้ / ระยะเวลา | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
+|---|---|---|---|---|
+| Ceftazidime | 1st-Line (Non-ICU) | 2 g (50 mg/kg) | IV q8h (หรือ 6 g/d continuous) × ≥ 14 วัน | ผู้ป่วยหอผู้ป่วยทั่วไป (Non-ICU), ตั้งครรภ์ (ปรับขนาดเมื่อ CrCl < 50 หลัง full loading dose) |
+| Meropenem | 1st-Line (ICU / Severe) / Alternative (แพ้ Ceftazidime) | 1 g (25 mg/kg; CNS ใช้ 2 g) | IV q8h × ≥ 14 วัน (CNS ≥ 8 สัปดาห์) | ICU, Septic shock, CNS, ฝีลึก หรือ **แพ้ Ceftazidime** (Carbapenem มีโอกาสแพ้ข้ามกลุ่มกับ Cephalosporin < 1%; ปรับตาม CrCl) |
+| TMP-SMX (Add-on ใน Intensive) | Adjunctive (1st-Line Add-on) | 320/1600 mg (2 DS) | PO/IV BID ร่วมกับยา IV | **CNS / กระดูก / ข้อ / ต่อมลูกหมาก / ผิวหนังลึก** เพื่อเพิ่มการแทรกซึมเนื้อเยื่อ (ปรับเมื่อ CrCl < 30) |
+| Desensitization / ID Consult | Alternative (แพ้ทั้ง Ceftazidime และ Meropenem รุนแรง) | ปรึกษาแพทย์โรคติดเชื้อด่วน | Graded challenge / Desensitization | ผู้ป่วยที่แพ้รุนแรง (Anaphylaxis/SCAR) ทั้ง Cephalosporin และ Carbapenem (เพราะเชื้อดื้อยา IV กลุ่มอื่นเกือบทั้งหมด) |
 
-### Phase 2: Eradication Oral Therapy (ห้ามลืม! ป้องกันการกลับมาเป็นซ้ำ)
-| ยา (Drug) | ขนาดยาตามน้ำหนักตัว | วิธีให้ / ระยะเวลา | ข้อควรระวัง |
-|---|---|---|---|
-| TMP-SMX (นน. < 40 kg) | 160/800 mg (1 DS) | PO BID × 3–6 เดือน | ให้คู่ Folic acid 5 mg OD |
-| TMP-SMX (นน. 40–60 kg) | 240/1200 mg (1.5 DS) | PO BID × 3–6 เดือน | เช็ก CBC, Cr, K⁺ เป็นระยะ |
-| TMP-SMX (นน. > 60 kg) | 320/1600 mg (2 DS) | PO BID × 3–6 เดือน | ระยะ 3 เดือนทั่วไป; 6 เดือนใน CNS/กระดูก |
-| Amoxicillin-Clavulanate | 20/5 mg/kg | PO TID × 3–6 เดือน | ทางเลือกเฉพาะผู้ที่แพ้ Sulfa หรือตั้งครรภ์ |
+### Phase 2: Eradication Oral Therapy (ห้ามลืม! ป้องกันการกลับมาเป็นซ้ำ; 1 แถว = 1 ยา)
+| ยา (Drug) | Line of Therapy | ขนาดยาตามน้ำหนักตัว | วิธีให้ / ระยะเวลา | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
+|---|---|---|---|---|
+| TMP-SMX (นน. < 40 kg) | 1st-Line | 160/800 mg (1 DS) | PO BID × 3–6 เดือน (+ Folic acid 5 mg OD) | ผู้ใหญ่ตัวเล็ก นน. < 40 kg (เช็ก CBC, Cr, K⁺ เป็นระยะ; ปรับขนาดเมื่อ CrCl < 30) |
+| TMP-SMX (นน. 40–60 kg) | 1st-Line | 240/1200 mg (1.5 DS) | PO BID × 3–6 เดือน (+ Folic acid 5 mg OD) | ผู้ใหญ่ทั่วไป นน. 40–60 kg (ตาม MERTH trial ไม่ต้องเพิ่ม Doxycycline!) |
+| TMP-SMX (นน. > 60 kg) | 1st-Line | 320/1600 mg (2 DS) | PO BID × 3–6 เดือน (+ Folic acid 5 mg OD) | ผู้ใหญ่ นน. > 60 kg (3 เดือนทั่วไป; **6 เดือนใน CNS/กระดูก/Arterial**) |
+| Amoxicillin-Clavulanate | Alternative (แพ้ Sulfa / ตั้งครรภ์) | 20/5 mg/kg (เช่น 1,000/250 mg ใน 50 kg) | PO TID × 3–6 เดือน | **แพ้ Sulfa (TMP-SMX)**, **หญิงตั้งครรภ์** หรือมี Cytopenia/AKI รุนแรงจาก TMP-SMX (ระวัง Relapse สูงกว่าต้องกินครบ 3 มื้อตรงเวลา!) |
+| Doxycycline | 2nd-Line Alternative (แพ้ Sulfa + แพ้ Penicillin) | 100 mg | PO BID × 3–6 เดือน | แพ้ทั้ง Sulfa และ Penicillin/Amox-Clav (**ห้ามใช้ในหญิงตั้งครรภ์**; อัตรา Relapse สูงกว่า TMP-SMX ควรปรึกษา ID) |
 
 ## Disposition & Follow-up
 
