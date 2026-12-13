@@ -3,8 +3,8 @@ import { Link } from 'react-router-dom';
 import {
   Bookmark,
   BookOpen,
-  Calculator,
   CalendarClock,
+  ClipboardList,
   Clock,
   Filter,
   LayoutGrid,
@@ -103,11 +103,11 @@ export function HomePage({
               ค้นหาโรค / ยา / Lab
             </button>
             <Link
-              to="/calculators"
+              to="/ward-basics"
               className="inline-flex items-center gap-2 rounded-xl bg-white/15 px-4 py-2.5 text-sm font-semibold text-white backdrop-blur-xs transition hover:bg-white/25"
             >
-              <Calculator className="h-4 w-4" />
-              Calculators (11)
+              <ClipboardList className="h-4 w-4" />
+              Basic Ward Orders (8)
             </Link>
             <Link
               to="/updates"

@@ -11,7 +11,7 @@ guidelineOrg: "AHA/ACC 2025 • ESC 2024"
 guidelineYear: 2025
 thaiCpg: "Thai Hypertension Society CPG"
 thaiCpgYear: 2024
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -51,6 +51,13 @@ references: []
   - **ไม่มี Organ Damage = Severe Asymptomatic HTN** → **ห้ามให้ยา IV หรือ Nifedipine SL!** พักเงียบๆ 30 นาทีแล้วปรับยากิน (และหาสาเหตุชั่วคราวเช่น ปวด, ปัสสาวะไม่ออก, ขาดยาเดิม)
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: วัด **BP แขนทั้ง 2 ข้าง** + ตรวจคัดกรอง **Acute Target Organ Damage (5 ระบบ)** ด้วย Neuro exam/CT, ECG/Troponin, CTA Chest, BUN/Cr/UA/PBS+LDH, และ Fundoscopy
+- **ค่า Cutoff ยืนยันโรค (AHA/ACC 2025)**:
+  - **Hypertensive Emergency**: **BP ≥ 180/120 mmHg** ร่วมกับ **Acute Target Organ Damage ≥ 1 อวัยวะ** (เช่น Cr ขึ้น ≥ 0.3 หรือ ≥ 1.5×, Plt < 150,000 + Schistocytes, SBP ต่าง > 20 mmHg, Preeclampsia ≥ 160/110)
+  - **Severe Asymptomatic HTN**: BP ≥ 180/120 mmHg **โดยไม่มี** Acute Organ Damage (ห้ามให้ยา IV/Nifedipine SL!)
+  - **Chronic HTN (AHA/ACC 2025)**: Stage 1 **130–139 / 80–89**; Stage 2 **≥ 140 / ≥ 90 mmHg**
 
 ### 1. การจำแนกความดันโลหิต (AHA/ACC 2025) & เกณฑ์ Acute Target Organ Damage
 | ระดับความดัน (AHA/ACC 2025) | Systolic (mmHg) | Diastolic (mmHg) | เกณฑ์เริ่มยา |
@@ -103,22 +110,18 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Priority Order)
-1. **Step 1 — Separate Emergency vs Severe Asymptomatic**: ยืนยันว่ามี Acute Organ Damage หรือไม่ (**ห้ามลด BP ฮวบในผู้ป่วยไม่มี Organ damage!**)
-2. **Step 2 — Targeted IV Titration (Hypertensive Emergency)**: เลือกยา IV และเป้าหมายความดันตามอวัยวะที่เสียหาย (ทั่วไปลด **MAP ≤ 20–25% ใน 1 ชม. แรก** → ~160/100 ใน 2–6 ชม.; ยกเว้น Aortic Dissection, SCAPE, ICH, AIS, Eclampsia)
-3. **Step 3 — Transition to Oral Long-Term Control**: เปลี่ยนเป็นยากินเมื่อคงที่ 24–48 ชม. และตั้งเป้า **AHA/ACC 2025: < 130/80 mmHg** (มุ่ง **SBP < 120 mmHg** ในผู้เสี่ยงสูงที่ทนยาได้ดี)
+### 1. Immediate / ทำทันที
+- **แยก Emergency vs Severe Asymptomatic**: หากไม่มี Acute Organ Damage → **ห้ามลด BP ฮวบด้วยยา IV หรือ Nifedipine SL!** พักเงียบๆ 30 นาที แก้ปวด/ปัสสาวะคั่ง แล้วปรับยากิน
+- **เป้าหมายลด BP ใน Hypertensive Emergency (แยกตามอวัยวะ)**:
+  - **ทั่วไป (Encephalopathy / AKI / TMA)**: ลด **MAP ≤ 20–25%** ใน 1 ชม. แรก → ~160/100 ใน 2–6 ชม.
+  - **Acute Aortic Dissection**: ลด **HR < 60 bpm ก่อน!** → **SBP < 120 ภายใน 20 นาที** (Esmolol ก่อน → เสริม Nicardipine)
+  - **SCAPE / Pulmonary Edema**: ลด SBP ~20–25% ทันที (เป้า < 140) ด้วย **NTG IV + Furosemide + NIV**
+  - **Acute ICH**: ลด SBP อย่างนุ่มนวลสู่ **130–140 mmHg** ใน 1 ชม. (**ห้าม < 130**)
+  - **Acute Ischemic Stroke**: ได้ IVT คุม **`< 185/110`**; ไม่ได้ IVT **ห้ามลด** เว้น ≥ 220/120
+  - **Severe Preeclampsia / Eclampsia**: SBP **< 140–150** / DBP **< 90–100** (+ MgSO₄)
 
-### 1. เป้าหมายการลด BP ใน Hypertensive Emergency (แยกตามโรค)
-| ภาวะ (Condition) | เป้าหมายการลด BP | ยา IV First-Line |
-|---|---|---|
-| Hypertensive Emergency ทั่วไป (Encephalopathy / AKI / TMA) | ลด **MAP ≤ 20–25%** ใน 1 ชม. แรก → ~160/100 ใน 2–6 ชม. | Nicardipine หรือ Labetalol |
-| Acute Aortic Dissection | **HR < 60 bpm ก่อน!** → **SBP < 120 ภายใน 20 นาที** | Esmolol (หรือ Labetalol) ก่อน → เสริม Nicardipine |
-| Acute Pulmonary Edema (SCAPE / ADHF) | ลด SBP ~20–25% ทันที (เป้า < 140) | Nitroglycerin IV + Furosemide + NIV |
-| Acute Intracerebral Hemorrhage (ICH) | ลด SBP อย่างนุ่มนวลสู่ **130–140 mmHg** ใน 1 ชม. (ห้าม < 130) | Nicardipine หรือ Labetalol |
-| Acute Ischemic Stroke (AIS) | ให้ IVT: **`< 185/110`**; ไม่ได้ IVT: **ห้ามลด** เว้น ≥ 220/120 | Nicardipine หรือ Labetalol |
-| Severe Preeclampsia / Eclampsia | SBP **< 140–150** / DBP **< 90–100** (+ MgSO₄) | Labetalol IV หรือ Hydralazine IV หรือ Nifedipine PO |
-
-### 2. ยา IV Titratable ที่ใช้จริงบนวอร์ดไทย (1 แถว = 1 ยา)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
+#### 2.1 ยา IV Titratable ที่ใช้จริงบนวอร์ดไทย (1 แถว = 1 ยา)
 | ยา (Drug) | ระดับการเลือก (Line) | ขนาดเริ่มต้น → สูงสุด | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / ข้อห้าม |
 |---|---|---|---|---|
 | Nicardipine IV | 1st-Line (นิยมสุดในไทย) | 5 mg/hr → max 15 mg/hr (เพิ่มทีละ 2.5 mg/hr ทุก 5–15 นาที) | **Stroke (AIS/ICH), Encephalopathy, AKI, และผู้ป่วย Asthma/COPD** (ที่ใช้ Beta-blocker ไม่ได้) | ระวัง Reflex tachycardia & Phlebitis (เปลี่ยนเส้นทุก 12 ชม. หรือให้ Central line); **ห้ามให้เดี่ยวๆ ใน Aortic Dissection ก่อนลด HR** |
@@ -127,13 +130,25 @@ flowchart TD
 | Esmolol IV | 1st-Line (Aortic Dissection) | Load 500 mcg/kg → 50–300 mcg/kg/min IV infusion | **Acute Aortic Dissection** (ลด HR < 60 ก่อนเสริม Nicardipine) | ออกฤทธิ์สั้นมาก; ห้ามใช้ใน Asthma รุนแรง, Bradycardia, ADHF |
 | Hydralazine IV | 2nd-Line / Alternative (Pregnancy) | 5–10 mg IV ช้าๆ ซ้ำ q20–30min (max 20 mg) | **Severe Preeclampsia** เมื่อมี Asthma/Bradycardia ห้ามใช้ Labetalol | การลด BP คาดเดาได้ยากกว่า Nicardipine/Labetalol (ไม่ใช้เป็น First-line นอก Pregnancy) |
 
-### 3. ยากินควบคุมความดันระยะยาว (Chronic HTN First-Line Selection — 1 แถว = 1 กลุ่มยา)
+#### 2.2 ยากินควบคุมความดันระยะยาว (Chronic HTN First-Line Selection — 1 แถว = 1 กลุ่มยา)
 | กลุ่มยา (Oral Drug Class) | ระดับการเลือก (Line) | ตัวอย่างยาและขนาด (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / ทางเลือกกรณีแพ้ยา |
 |---|---|---|---|---|
 | Dihydropyridine CCB | 1st-Line | Amlodipine 5–10 mg PO OD | **ผู้สูงอายุ, Isolated systolic HTN, CKD, Asthma/COPD** | ระวังข้อเท้าบวม (ลดได้เมื่อใช้คู่ ACEi/ARB) |
 | ACEi / ARB | 1st-Line | Enalapril 5–20 mg/day หรือ Losartan 50–100 mg OD | **DM, CKD + Albuminuria, HFrEF, Post-MI** | เช็ก Cr + K⁺ ใน 2–4 สัปดาห์; หากไอจาก ACEi เปลี่ยนเป็น **ARB**; **ห้ามใช้ในหญิงตั้งครรภ์!** |
 | Thiazide / Thiazide-like | 1st-Line | Indapamide 1.5 mg SR OD หรือ HCTZ 12.5–25 mg OD | **ผู้สูงอายุ, บวมน้ำ, ป้องกัน Stroke ซ้ำ** | เช็ก Na⁺, K⁺, Uric acid; หาก**แพ้ Sulfa รุนแรง** ให้เลือก CCB + ACEi/ARB แทน |
 | Pregnancy-Safe Oral Agents | 1st-Line (Pregnancy) | Methyldopa 250–500 mg BID–TID หรือ Nifedipine SR 30–60 mg OD | **หญิงตั้งครรภ์** (ห้ามใช้ ACEi, ARB, ARNI, MRA เด็ดขาด!) | เป้า BP ในตั้งครรภ์ < 140/90 mmHg |
+
+### 3. Non-Pharmacologic & Procedures
+- **NIV (CPAP/BiPAP)**: เริ่มทันทีในราย Hypertensive Emergency ร่วมกับ Acute Pulmonary Edema (SCAPE)
+- **Transition to Oral Therapy**: เมื่อความดันคงที่ 24–48 ชม. ให้เริ่มยากิน (2-drug SPC ใน Stage 2) แล้วค่อยๆ ถอยยา IV
+
+### 4. Supportive Care
+- **แก้สาเหตุชั่วคราว**: รักษาความเจ็บปวด ความวิตกกังวล และภาวะปัสสาวะคั่งก่อนปรับยาในผู้ป่วยความดันสูง
+- **ป้องกัน Hypoperfusion & Phlebitis**: เปลี่ยนตำแหน่งสายน้ำเกลือที่ให้ Nicardipine ทุก 12 ชม. (หรือให้ทาง Central line) และห้ามลดความดันเร็วเกินเกณฑ์
+
+### 5. Monitoring & Lab Follow-up
+- **ICU BP & Neuro Monitoring**: วัด BP ทุก 5–15 นาทีระหว่างหยดยา IV และประเมิน Neuro sign / Urine output ต่อเนื่อง
+- **เป้าหมายระยะยาว (AHA/ACC 2025)**: คุม **`< 130/80 mmHg`** (มุ่ง **`SBP < 120 mmHg`** ในผู้เสี่ยงสูงที่ทนยาได้ดี) และตรวจ Cr + K⁺ ซ้ำ 2–4 สัปดาห์หลังปรับยา ACEi/ARB/Thiazide
 
 ## Disposition & Follow-up
 
@@ -148,7 +163,14 @@ flowchart TD
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### การจำแนกความดันโลหิตใหม่ (ESC 2024 — 3 หมวดเรียบง่าย!)
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: Office BP + ยืนยันด้วย **Out-of-Office BP (HBPM / ABPM)** + คัดกรอง Acute HMOD เมื่อ BP ≥ 180/110–120 mmHg
+- **ค่า Cutoff ยืนยันโรค (ESC 2024)**:
+  - **Non-elevated BP**: `< 120 / < 70 mmHg`
+  - **Elevated BP**: **`120–139 / 70–89 mmHg`** (เริ่มยาเมื่อ BP ≥ 130/80 + SCORE2/SCORE2-OP ≥ 10%, CVD, DM หรือ CKD)
+  - **Hypertension**: **`≥ 140 / ≥ 90 mmHg`** (HBPM ≥ 135/85)
+
+### 1. การจำแนกความดันโลหิตใหม่ (ESC 2024 — 3 หมวดเรียบง่าย!)
 | หมวด (ESC 2024) | Office BP (mmHg) | แนวทางหลัก |
 |---|---|---|
 | **Non-elevated BP** | **< 120 / < 70** | ติดตามตามอายุ |
@@ -168,17 +190,24 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (ESC 2024 Priority Order)
-1. **Step 1 — Low-Dose 2-Drug SPC**: เริ่ม **ACEi/ARB + CCB** หรือ **ACEi/ARB + Thiazide-like Diuretic** (ยกเว้นผู้สูงอายุ ≥ 85 ปี / เปราะบาง / Elevated BP ที่เริ่ม Monotherapy)
-2. **Step 2 — Low-Dose 3-Drug SPC**: หากยังไม่ถึงเป้าใน 1–3 เดือน เพิ่มเป็น **ACEi/ARB + CCB + Thiazide-like** ก่อนอัดขนาดตัวเดียวจนสุด
-3. **Step 3 — Target SBP `120–129 mmHg`**: คุม SBP ให้อยู่ช่วง 120–129 mmHg ในผู้ใหญ่ส่วนใหญ่ที่ทนยาได้ (หลัก **ALARA — As Low As Reasonably Achievable** ในผู้เปราะบาง)
+### 1. Immediate / ทำทันที
+- **แยก Hypertensive Emergency**: คัดกรอง Acute HMOD ทันทีเมื่อ BP ≥ 180/110–120 mmHg และให้ IV titratable drug เฉพาะรายที่มี Organ damage (ห้ามลดฉับพลันใน Severe Asymptomatic HTN)
 
-### สูตรยาและกลุ่มผู้ป่วย (ESC 2024 — 1 แถว = 1 สูตร)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
 | สูตรยา (Regimen) | ระดับการเลือก (Line) | องค์ประกอบยา | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง |
 |---|---|---|---|---|
-| 2-Drug Single-Pill Combination | 1st-Line (Hypertension ≥ 140/90) | ACEi/ARB + CCB หรือ ACEi/ARB + Thiazide-like | ผู้ป่วย Hypertension ส่วนใหญ่ (เพิ่มความสม่ำเสมอ) | เลี่ยง ACEi/ARB ในหญิงตั้งครรภ์ |
+| 2-Drug Single-Pill Combination | 1st-Line (Hypertension ≥ 140/90) | ACEi/ARB + CCB หรือ ACEi/ARB + Thiazide-like | ผู้ป่วย Hypertension ส่วนใหญ่ (เพิ่มความสม่ำเสมอ) | เลี่ยง ACEi/ARB ในหญิงตั้งครรภ์; ยกเว้นอายุ ≥ 85 ปี/เปราะบางเริ่ม Monotherapy |
 | 3-Drug Single-Pill Combination | 2nd-Line (Step-up) | ACEi/ARB + CCB + Thiazide-like | ผู้ที่ยังไม่ถึงเป้า 120–129 mmHg หลัง 2-drug SPC | เช็ก eGFR, Na⁺, K⁺ หลังปรับยา |
 | Spironolactone (Add-on) | 3rd-Line (Resistant HTN) | Spironolactone 25–50 mg OD | Resistant HTN ที่ยังไม่ลงหลัง 3-drug SPC | ระวัง Hyperkalemia ใน CKD (eGFR < 30 ให้พิจารณา Eplerenone / Beta-blocker / Alpha-blocker) |
+
+### 3. Non-Pharmacologic & Lifestyle
+- **Lifestyle & Adherence**: ปรับพฤติกรรมอาหารลดเค็ม ออกกำลังกาย และใช้ Single-Pill Combination เพื่อเพิ่มความสม่ำเสมอในการกินยา
+
+### 4. Supportive Care
+- **ALARA Principle**: ในผู้สูงอายุ ≥ 85 ปี หรือผู้ป่วยเปราะบาง ให้ลด BP เท่าที่ทนได้โดยไม่เกิดอาการหน้ามืด/หกล้ม
+
+### 5. Monitoring & Lab Follow-up
+- **Target SBP `120–129 mmHg`**: ประเมินซ้ำทุก 1–3 เดือนเพื่อ Step-up หากยังไม่ถึงเป้า พร้อมเช็ก **eGFR, Na⁺, K⁺** หลังปรับขนาดยา RASi/Diuretic/MRA
 
 <!-- source: comparison -->
 

@@ -11,7 +11,7 @@ guidelineOrg: "ADA (Standards of Care in Diabetes — 2026)"
 guidelineYear: 2026
 thaiCpg: "แนวทางเวชปฏิบัติสำหรับโรคเบาหวาน ประเทศไทย (สมาคมโรคเบาหวานแห่งประเทศไทย)"
 thaiCpgYear: 2023
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -56,6 +56,10 @@ sources:
 - **ห้ามใช้ Sliding Scale Insulin เดี่ยวๆ (SSI Monotherapy) บนวอร์ด!** (ADA 2026 คัดค้านชัดเจน เพราะทำให้เกิด "Rollercoaster" น้ำตาลเหวี่ยงสูง-ต่ำสลับกันและเพิ่มติดเชื้อใน รพ.!)
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: ใช้ **HbA1c**, **FPG**, หรือ **2-hr 75g OGTT** ยืนยันซ้ำ 2 ครั้ง (เว้นมีอาการคลาสสิก + Random ≥ 200) — ในคนไทยที่มี **Thalassemia / Hemolysis / ESRD** ให้ใช้ **FPG / OGTT แทน HbA1c**
+- **ค่า Cutoff ยืนยันโรค**: **DM**: `HbA1c ≥ 6.5%`, `FPG ≥ 126 mg/dL`, `2h-OGTT ≥ 200 mg/dL`, หรือ `Random ≥ 200 + อาการ` • **Hypoglycemia**: Level 1 `< 70`, Level 2 `< 54 mg/dL`, Level 3 = ซึม/ชัก
 
 ### 1. เกณฑ์วินิจฉัยเบาหวานและภาวะก่อนเบาหวาน (ADA 2026 — ยืนยัน 2 ครั้ง เว้นมีอาการชัด+Random ≥200)
 | การตรวจ (Test) | ปกติ (Normal) | Prediabetes | Diabetes Mellitus (DM) | หมายเหตุบริบทไทย |
@@ -106,12 +110,13 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Priority Order)
-1. **Step 1 (OPD — เลือกยาตามโรคร่วมก่อน HbA1c!)**: ประเมิน **ASCVD / Heart Failure / CKD** → เริ่ม **SGLT2i** และ/หรือ **GLP-1 RA** เป็นแกนหลัก (โดยไม่ขึ้นกับ HbA1c ตั้งต้น!) ร่วมกับ Lifestyle & Statin
-2. **Step 2 (OPD — ปรับตามสิทธิและกลุ่มเปราะบาง)**: หากไม่มีโรคร่วมข้างต้นเริ่ม **Metformin** (เช็ก eGFR ≥ 30) → พิจารณา **De-intensification** และเลี่ยง **Glibenclamide** ในผู้สูงอายุ/CKD
-3. **Step 3 (IPD — ห้ามใช้ Sliding Scale เดี่ยว!)**: เมื่อ Admit ป่วยหนัก/NPO หยุด Metformin/SGLT2i/SU ชั่วคราว → คุมน้ำตาล **140–180 mg/dL** ด้วยสูตร **Basal–Bolus** (กินได้) หรือ **Basal + Correction** (NPO)
+### 1. Immediate / ทำทันที
+- **Severe Hypoglycemia (Level 3 — ซึม/ชัก/กินไม่ได้)**: ฉีด **`50% Glucose 50 mL IV push`** ทันที → เจาะ DTX ซ้ำใน **15 นาที** (หากเกิดจาก **Sulfonylurea** ให้ต่อ **D5W/D10W drip + Admit 24–48 ชม.**!)
+- **Mild–Moderate Hypoglycemia (Level 1–2 — กินได้)**: ใช้ **Rule of 15** (กินคาร์โบไฮเดรตดูดซึมเร็ว 15 g → ซ้ำใน 15 นาที → กินมื้ออาหารเมื่อ `> 70`)
+- **Inpatient Admission Rules**: หยุด Metformin, SGLT2i, และ Sulfonylurea ชั่วคราวเมื่อป่วยหนัก/NPO/ผ่าตัด และ **ห้ามสั่ง Sliding Scale Insulin เดี่ยว (SSI Monotherapy)!**
 
-### 1. OPD Glycemic & Organ-Protective Therapy (ADA 2026 — 1 แถว = 1 กลุ่มยา)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
+#### ยาควบคุมน้ำตาลและปกป้องอวัยวะ OPD (ADA 2026 — เลือกตาม ASCVD/HF/CKD ก่อน HbA1c!)
 | ยา / กลุ่มยา | ระดับคำแนะนำ (Line of Therapy) | ขนาดยาตัวอย่าง (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อห้าม / ข้อควรระวังสำคัญ |
 |---|---|---|---|---|
 | **SGLT2i (Empagliflozin / Dapagliflozin)** | **1st-Line (HF & CKD & ASCVD)** | **10 mg PO OD** | **Heart Failure (ทั้ง HFrEF & HFpEF)**, **CKD (เริ่มได้ถึง eGFR ≥ 20, UACR ≥ 30)**, ASCVD | หยุด **3–4 วันก่อนผ่าตัด** และหยุดทันทีเมื่อป่วยหนัก/NPO กัน **Euglycemic DKA!** |
@@ -122,13 +127,25 @@ flowchart TD
 | **Pioglitazone (TZD)** | **2nd-Line / Alternative** | **15–30 mg PO OD** | ผู้ป่วย Insulin resistance / MASLD ที่ **ไม่มี Heart Failure** | **ห้ามใช้ใน Heart Failure!** ระวังบวม น้ำหนักขึ้น และกระดูกพรุน |
 | **Finerenone (ns-MRA — Adjunct CKD)** | **2nd-Line (เสริมปกป้องไต)** | **10–20 mg PO OD** (เมื่อ K⁺ ≤ 4.8) | T2DM + **CKD ที่มี UACR ≥ 30** แม้ได้ ACEi/ARB + SGLT2i แล้ว | ติดตาม Serum K⁺ ใกล้ชิด (ห้ามเริ่มหาก K⁺ > 5.0) |
 
-### 2. Inpatient Glycemic Control Order Set (เป้า 140–180 mg/dL — 1 แถว = 1 สูตร)
+#### สูตรสั่ง Inpatient Glycemic Control (เป้า 140–180 mg/dL)
 | รูปแบบผู้ป่วย Admit | ระดับคำแนะนำ (Line of Therapy) | สูตรคำนวณและวิธีสั่ง (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังสำคัญ |
 |---|---|---|---|---|
 | **Basal–Bolus + Correction** | **1st-Line (กินอาหารได้)** | **TDD 0.4–0.5 u/kg/day** แบ่ง **50% Basal** (Glargine OD หรือ NPH 2/3 เช้า + 1/3 เย็น) + **50% Bolus** (3 มื้อก่อนอาหาร) | ผู้ป่วยเบาหวานบนวอร์ดทั่วไปที่กินอาหารได้ปกติและ DTX ≥ 180 | ลด TDD เหลือ **0.2–0.3 u/kg/day** ใน **อายุ > 70 ปี, eGFR < 45, ตับแข็ง** |
 | **Basal + Correction (Basal-Plus)** | **1st-Line (NPO / กินน้อย)** | **Glargine 0.2–0.25 u/kg OD** + **RI correction q6h** เมื่อ DTX > 180 | ผู้ป่วย **NPO / เตรียมผ่าตัด / กินอาหารไม่แน่นอน** | **ห้ามสั่ง Meal-time bolus ตอน NPO!** |
 | **Morning NPH Insulin** | **1st-Line (Steroid-Induced)** | **NPH 0.1–0.4 u/kg SC เช้าพร้อม Prednisolone** | ผู้ป่วยที่ได้ **Prednisolone ตอนเช้า** (น้ำตาลพุ่งช่วงบ่าย–เย็น) | ออกฤทธิ์พีคตรงเวลาพอดี; ตรวจ DTX หลังอาหารกลางวัน/เย็น 2 ชม.! |
 | **IV Regular Insulin Infusion** | **1st-Line (ICU / วิกฤต)** | Titrate ตาม ICU Protocol (เป้า **140–180 mg/dL**) | ผู้ป่วย ICU, ช็อก, ผ่าตัดหัวใจ หรือน้ำตาลคุมไม่ได้ด้วย SC | เช็ก DTX q1–2h เพื่อป้องกัน Hypoglycemia |
+
+### 3. Non-Pharmacologic & Procedures
+- **Lifestyle & Nutrition**: คุมอาหารและออกกำลังกายสม่ำเสมอ พร้อมสอน **Sick-Day Rules** (หยุด SGLT2i/Metformin เมื่ออาเจียน/ท้องเสีย/กินไม่ได้) และสอนวิธีฉีดยา + เจาะ DTX ก่อนจำหน่าย
+- **De-intensification (ผู้สูงอายุ/เปราะบาง)**: ปรับลดขนาดหรือหยุด SU/Insulin เพื่อป้องกันหกล้มและสมองเสื่อมจาก Hypoglycemia (เป้า `HbA1c < 7.5–8.0%`)
+
+### 4. Supportive Care
+- **CV Risk Reduction**: ผู้ป่วยเบาหวานอายุ **40–75 ปี ทุกราย** ควรได้ **Moderate-to-High Intensity Statin** ร่วมกับคุมความดันและ **ACEi/ARB** หากมี `UACR ≥ 30 mg/g`
+- **Octreotide Rescue**: ใน Refractory Sulfonylurea Hypoglycemia ที่น้ำตาลตกซ้ำดื้อต่อ D10W drip ให้พิจารณา **Octreotide 50 mcg SC q6–8h**
+
+### 5. Monitoring & Lab Follow-up
+- **OPD Monitoring**: ตรวจ **HbA1c ทุก 3–6 เดือน** (เป้าทั่วไป `< 7.0%`; ผู้สูงอายุ `< 7.5–8.0%`), **eGFR + UACR ปีละ 1 ครั้ง**, **Vitamin B12** (หากกิน Metformin นาน), และ **ตรวจตา/เท้าปีละ 1 ครั้ง**
+- **Inpatient & Steroid Monitoring**: เจาะ DTX Pre-meal & Bedtime (ในผู้ป่วยได้ Steroid ให้เน้นตรวจ **Postprandial 2 ชม. หลังกลางวัน/เย็น** — ADA 2026!); ผู้ป่วย ICU เจาะ DTX q1–2h
 
 ## Disposition & Follow-up
 

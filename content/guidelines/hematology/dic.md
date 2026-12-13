@@ -11,7 +11,7 @@ guidelineOrg: "ISTH (International Society on Thrombosis and Haemostasis)"
 guidelineYear: 2024
 thaiCpg: "Thai Society of Hematology Coagulopathy Recommendations"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -40,6 +40,10 @@ references: []
 - **ระวัง Acute Promyelocytic Leukemia (APL / M3)**: หากพบ Blasts / Auer rods ร่วมกับ DIC รุนแรง → ปรึกษา Hematology เพื่อเริ่ม **ATRA** ทันที (ป้องกันเลือดออกในสมองถึงตาย!)
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: ใช้ **ISTH Overt DIC Score** (ต้องมีโรคต้นเหตุรองรับ!) จาก **Platelet**, **D-dimer/FDP**, **PT prolonged**, และ **Fibrinogen** ร่วมกับ PBS แยกจาก TTP และตรวจ VCT/20WBCT หากสงสัยงูพิษไทย (VICC)
+- **ค่า Cutoff ยืนยันโรค**: **ISTH Overt DIC Score `≥ 5 คะแนน`** (`< 5` = Non-overt ให้ตรวจซ้ำใน 1–2 วัน) • **Fibrinogen `< 100 mg/dL`** • **VICC งูพิษ**: `20WBCT / VCT > 20 นาที`
 
 ### 1. ISTH Overt DIC Scoring System *(ต้องมีโรคต้นเหตุรองรับ • **≥ 5 คะแนน = Overt DIC**; **< 5 = Non-overt** ตรวจซ้ำใน 1–2 วัน)*
 | พารามิเตอร์ | 0 คะแนน | +1 คะแนน | +2 คะแนน | +3 คะแนน |
@@ -74,20 +78,32 @@ references: []
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Priority Order)
-1. **Step 1 (Treat Underlying Cause STAT!)**: กำจัดต้นเหตุทันที (**Broad-spectrum IV ATB** ใน Sepsis, ระบายครรภ์ใน OB, **ATRA** ใน APL, **เซรุ่มแก้พิษงูจำเพาะ** ใน VICC)
-2. **Step 2 (Targeted Blood Components — เฉพาะเมื่อมี Active Bleeding หรือเสี่ยงสูง!)**: ห้ามรักษาตัวเลขแล็บในคนไม่เลือดออก — ให้ Platelet / Cryoprecipitate / FFP / PRC ตามเกณฑ์
-3. **Step 3 (Thromboprophylaxis ใน Non-Bleeding DIC)**: หากไม่มีเลือดออกและเกล็ดเลือดปลอดภัย ให้ **DVT prophylaxis** เพื่อลดลิ่มเลือดอุดตันอวัยวะ
+### 1. Immediate / ทำทันที
+- **Treat Underlying Cause STAT**: กำจัดโรคต้นเหตุทันที (**Broad-spectrum IV ATB** ใน Sepsis, ระบายครรภ์/คลอดในรกลอกตัว, **ATRA** ทันทีหากพบ Blasts/Auer rods ของ APL, หรือ **เซรุ่มแก้พิษงูจำเพาะ** ใน VICC)
+- **ห้ามเติมเลือดเพื่อแก้ตัวเลข Lab**: ให้ส่วนประกอบโลหิตเฉพาะเมื่อมี Active bleeding, เตรียมทำหัตถการเสี่ยงสูง, หรือ `Plt < 10,000–20,000`
+- **ห้ามใช้ Tranexamic Acid (TXA)** ใน Acute DIC ทั่วไป (เสี่ยงลิ่มเลือดอุดตันทั่วร่างกาย ยกเว้น Hyperfibrinolytic DIC เฉพาะทาง)
 
-### การรักษาและส่วนประกอบโลหิตใน DIC (ISTH Guidance — 1 แถว = 1 รายการ)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
 | รายการรักษา | ระดับคำแนะนำ (Line of Therapy) | ขนาดสั่งและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังสำคัญ |
+|---|---|---|---|---|
+| **Monovalent / Polyvalent Antivenom** | **1st-Line (เฉพาะ VICC งูพิษไทย)** | ตามแนวทางสถานเสาวภา (เช่น 3–5 vials IV ใน 30–60 นาที) | ผู้ป่วยถูกงูกะปะ / เขียวหางไหม้ / แมวเซาที่มี VCT > 20 นาที หรือเลือดออก | เตรียม **Adrenaline IM** ข้างเตียงเผื่อ Anaphylaxis จากเซรุ่ม! |
+| **Prophylactic LMWH / UFH** | **1st-Line (Non-Bleeding DIC)** | **Enoxaparin 40 mg SC OD** (หรือ UFH 5,000 u SC q8–12h ใน CrCl < 30) | DIC ชนิดไม่มีเลือดออก (เช่น Sepsis/Malignancy) และ Plt ปลอดภัย | ช่วยลด Micro/Macrovascular thrombosis; **ห้ามใช้ TXA ใน Acute DIC ทั่วไป!** |
+
+### 3. Non-Pharmacologic & Procedures
+- **Obstetric / Surgical Source Control**: รีบระบายโพรงมดลูก/คลอดใน Abruptio placentae หรือ Retained dead fetus และระบายหนอง/กำจัดแหล่งติดเชื้อใน Sepsis
+- **Anaphylaxis Standby**: เตรียม Adrenaline IM และอุปกรณ์กู้ชีพข้างเตียงทุกครั้งก่อนให้ Antivenom
+
+### 4. Supportive Care
+| ส่วนประกอบโลหิต (Blood Component) | ระดับคำแนะนำ (Line of Therapy) | ขนาดสั่งและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังสำคัญ |
 |---|---|---|---|---|
 | **Platelet (SDP / LPPC)** | **1st-Line (Bleeding / High Risk)** | **1 SDP หรือ 1 LPPC pool** (เพิ่ม Plt ~30,000–50,000) | Active bleeding + **`Plt < 50,000`** หรือไม่เลือดออกแต่ **`Plt < 10,000–20,000`** / ก่อนทำหัตถการ | ห้ามให้ routine หากไม่มีเลือดออกและ Plt ≥ 20,000 |
 | **Cryoprecipitate** | **1st-Line (Hypofibrinogenemia)** | **10 units IV** (เพิ่ม Fibrinogen ~70–100 mg/dL) | Active bleeding + **`Fibrinogen < 100–150 mg/dL`** | ให้เร็วและปริมาณน้ำน้อยกว่า FFP (ปลอดภัยกว่าใน HF/CKD) |
 | **FFP (Fresh Frozen Plasma)** | **1st-Line (Coagulopathic Bleed)** | **10–15 mL/kg** (~3–4 units) IV | Active bleeding + **`PT / aPTT > 1.5× ULN`** | ระวัง TACO; **ไม่ได้ผลใน VICC จากงูพิษหากไม่ให้เซรุ่ม!** |
 | **PRC / LPRC** | **1st-Line (Anemia / Bleed)** | สั่งทีละ **1–2 units** ตามอาการ | Active bleeding หรือ **`Hb < 7.0 g/dL`** (`< 8.0` ใน ACS) | ประเมิน Hct และอาการซ้ำหลังให้ทุกถุง |
-| **Monovalent / Polyvalent Antivenom** | **1st-Line (เฉพาะ VICC งูพิษไทย)** | ตามแนวทางสถานเสาวภา (เช่น 3–5 vials IV ใน 30–60 นาที) | ผู้ป่วยถูกงูกะปะ / เขียวหางไหม้ / แมวเซาที่มี VCT > 20 นาที หรือเลือดออก | เตรียม **Adrenaline IM** ข้างเตียงเผื่อ Anaphylaxis จากเซรุ่ม! |
-| **Prophylactic LMWH / UFH** | **1st-Line (Non-Bleeding DIC)** | **Enoxaparin 40 mg SC OD** (หรือ UFH 5,000 u SC q8–12h ใน CrCl < 30) | DIC ชนิดไม่มีเลือดออก (เช่น Sepsis/Malignancy) และ Plt ปลอดภัย | ช่วยลด Micro/Macrovascular thrombosis; **ห้ามใช้ TXA ใน Acute DIC ทั่วไป!** |
+
+### 5. Monitoring & Lab Follow-up
+- **Serial Coagulogram & CBC ทุก 6–12 ชม.**: ติดตามแนวโน้ม Platelet, PT/aPTT, Fibrinogen (`150 mg/dL` ใน Sepsis อาจเริ่มเข้าสู่ DIC แล้ว!) และ D-dimer
+- **VCT / 20WBCT Monitoring**: ตรวจซ้ำหลังให้เซรุ่มแก้พิษงูเพื่อประเมินการแข็งตัวของเลือดกลับมาปกติและดูอาการเลือดออกซ้ำ
 
 ## Disposition & Follow-up
 

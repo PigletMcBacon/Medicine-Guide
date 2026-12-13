@@ -11,7 +11,7 @@ guidelineOrg: "ADA / EASD / JBDS 2024 Consensus • Thai DM CPG"
 guidelineYear: 2024
 thaiCpg: "Diabetes Association of Thailand CPG"
 thaiCpgYear: 2023
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["anion-gap", "corrected-na", "crcl"]
@@ -49,6 +49,10 @@ references: []
 - **ค้นหา Precipitating Cause ("5 I's")**: Infection (พบบ่อยสุด), Insulin omission, Infarction (MI/Stroke), Intoxication/Drugs (**SGLT2i → Euglycemic DKA!**), Inflammation (Pancreatitis)
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: ยืนยันด้วย **Plasma Glucose**, **Blood β-OHB (Ketones)**, **Venous Blood Gas (VBG)** และ **Effective Osmolality** เพื่อแยก **DKA vs HHS vs Mixed DKA/HHS** (ADA/EASD 2024)
+- **ค่า Cutoff ยืนยันโรค**: **DKA**: `Glu ≥ 200 mg/dL` (หรือมีประวัติ DM — คลุม Euglycemic DKA) + `β-OHB ≥ 3.0 mmol/L` + `Venous pH < 7.30` หรือ `HCO₃⁻ < 18 mEq/L` (Severe: `pH < 7.00` / `HCO₃ < 10` / `β-OHB > 6`) • **HHS**: `Glu ≥ 600` + `Eff Osm > 300 mOsm/kg` + `pH ≥ 7.30`
 
 ### 1. เกณฑ์วินิจฉัย DKA vs HHS (ADA / EASD / JBDS 2024 Consensus)
 | เกณฑ์ (Parameter) | DKA (ต้องครบทั้ง D + K + A) | HHS (ต้องครบทุกข้อ) | Mixed DKA / HHS |
@@ -97,27 +101,36 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Priority Order)
-1. **Step 1 (ชั่วโมงแรก — Fluid & K⁺ Safety Check)**: โหลด **0.9% NaCl หรือ Balanced Crystalloid 500–1,000 mL/hr** และเช็กค่า **Serum K⁺** — **หาก `K⁺ < 3.5 mEq/L` ห้ามเริ่ม Insulin!** ให้เติม KCl ก่อน
-2. **Step 2 (Insulin & Electrolyte Maintenance)**: เมื่อ `K⁺ ≥ 3.5` เริ่ม **IV Regular Insulin** (`0.1 u/kg/hr` ใน DKA/Mixed; `0.05 u/kg/hr` ใน Pure HHS) + เติม KCl ประคอง `K⁺ 4.0–5.0` + รักษาสาเหตุกระตุ้น (ATB หากติดเชื้อ)
-3. **Step 3 (Dextrose Bridge & SC Overlap)**: เมื่อ `Glu < 250 mg/dL` เติม **5%D/N/2** และลด RI เหลือ `0.05 u/kg/hr` (ห้ามหยุด RI!) → เมื่อครบ Resolution Criteria ฉีด **Basal SC ล่วงหน้า 1–2 ชม.** ก่อนหยุด IV RI drip
+### 1. Immediate / ทำทันที
+- **K⁺ Safety Check ก่อนเริ่ม Insulin เสมอ**: เจาะ Serum K⁺ ทันที — หาก **`K⁺ < 3.5 mEq/L` ห้ามเริ่ม Insulin!** ให้เติม KCl 10–20 mEq/hr จน `K⁺ ≥ 3.5` ก่อน
+- **Initial Fluid Bolus**: โหลด **0.9% NaCl หรือ Balanced Crystalloid 500–1,000 mL/hr** IV ใน 2–4 ชม. แรก (ลดเหลือ 250 mL bolus แล้วประเมินซ้ำในผู้สูงอายุ, HFrEF หรือ CKD)
+- **ค้นหาและแก้ Precipitating Cause ("5 I's")**: Infection (ให้ ATB ทันทีถ้าติดเชื้อ), Insulin omission, Infarction, Intoxication (**หยุด SGLT2i!**), Inflammation
 
-### 1. สารน้ำ, อินซูลิน และเกลือแร่ (ADA/EASD 2024 — 1 แถว = 1 รายการ)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
 | รายการรักษา | ระดับคำแนะนำ (Line of Therapy) | ขนาดยาและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังสำคัญ |
+|---|---|---|---|---|
+| **Regular Insulin IV (DKA / Mixed)** | **1st-Line (Mod/Severe DKA)** | **0.1 unit/kg/hr** IV infusion (ไม่ต้อง bolus ก็ได้) | Moderate–Severe DKA และ Mixed DKA/HHS หลัง K⁺ ≥ 3.5 | ลดเหลือ 0.05 u/kg/hr เมื่อ Glu < 250 mg/dL |
+| **Regular Insulin IV (Pure HHS)** | **1st-Line (Pure HHS)** | **0.05 unit/kg/hr** IV infusion หลังให้สารน้ำนำก่อน | Pure HHS (ป้องกัน Osmolality ตกเร็วเกินไปจนสมองบวม) | น้ำตาลควรลดไม่เกิน 50–75 mg/dL/hr |
+| **SC Rapid-Acting Insulin (Aspart/Lispro)** | **Alternative (เฉพาะ Mild DKA)** | **0.1–0.2 unit/kg SC q2–4h** | **Mild uncomplicated DKA ที่ตื่นดี (Alert)** ไม่มีช็อก/ตั้งครรภ์/ESRD | ช่วยลดภาระ ICU ในหอผู้ป่วยที่มี protocol ชัดเจน |
+| **Sodium Bicarbonate** | **2nd-Line / Rescue เฉพาะราย** | **50–100 mmol** IV ใน 2 ชม. | **พิจารณาเฉพาะ Severe Acidemia `pH < 7.00` เท่านั้น** | ไม่ให้ routine เพราะเพิ่ม Hypokalemia และ Cerebral edema |
+
+### 3. Non-Pharmacologic & Procedures
+- **Airway Protection**: ใส่ท่อช่วยหายใจหาก `GCS ≤ 8` หรืออาเจียนเสี่ยงสำลัก (ระวังอย่าให้เกิด apnea นานช่วง RSI เพราะ pH จะตกฮวบ!)
+- **Basal SC Overlap ก่อนหยุด IV RI**: ฉีด **Basal Insulin (Glargine / NPH)** ล่วงหน้า **1–2 ชม. ก่อนหยุด IV RI drip** เสมอเพื่อกัน Rebound DKA
+- **Before Discharge Education**: หยุด SGLT2i หากเป็นสาเหตุ Euglycemic DKA และสอน Sick-day rules ก่อนจำหน่าย
+
+### 4. Supportive Care
+| สารน้ำ / เกลือแร่ | ระดับคำแนะนำ (Line of Therapy) | ขนาดยาและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังสำคัญ |
 |---|---|---|---|---|
 | **0.9% NaCl หรือ Balanced Crystalloid** | **1st-Line (Initial Fluid)** | **500–1,000 mL/hr** IV ใน 2–4 ชม. แรก | DKA / HHS ทุกรายในระยะกู้ชีพแรก | ลดเหลือ **250 mL bolus** แล้วประเมินซ้ำใน **ผู้สูงอายุ, HFrEF หรือ CKD** |
 | **0.45% NaCl** | **1st-Line (Maintenance Fluid)** | **250–500 mL/hr** IV หลังกู้ชีพเบื้องต้น | เมื่อ **Corrected Na⁺ ≥ 135 mEq/L** | หาก Corrected Na⁺ < 135 ให้ใช้ 0.9% NaCl ต่อ |
 | **5%D/N/2 (เติม Dextrose)** | **1st-Line (Glycemic Bridge)** | **150–250 mL/hr** IV เมื่อ Glu < 250 mg/dL | DKA (ประคอง Glu 150–200) และ HHS (ประคอง Glu 200–250) | **ห้ามหยุด RI drip** เพียงเพราะน้ำตาล < 250! ต้องให้ต่อจนคีโตนหมด |
-| **Regular Insulin IV (DKA / Mixed)** | **1st-Line (Mod/Severe DKA)** | **0.1 unit/kg/hr** IV infusion (ไม่ต้อง bolus ก็ได้) | Moderate–Severe DKA และ Mixed DKA/HHS หลัง K⁺ ≥ 3.5 | ลดเหลือ 0.05 u/kg/hr เมื่อ Glu < 250 mg/dL |
-| **Regular Insulin IV (Pure HHS)** | **1st-Line (Pure HHS)** | **0.05 unit/kg/hr** IV infusion หลังให้สารน้ำนำก่อน | Pure HHS (ป้องกัน Osmolality ตกเร็วเกินไปจนสมองบวม) | น้ำตาลควรลดไม่เกิน 50–75 mg/dL/hr |
-| **SC Rapid-Acting Insulin (Aspart/Lispro)** | **Alternative (เฉพาะ Mild DKA)** | **0.1–0.2 unit/kg SC q2–4h** | **Mild uncomplicated DKA ที่ตื่นดี (Alert)** ไม่มีช็อก/ตั้งครรภ์/ESRD | ช่วยลดภาระ ICU ในหอผู้ป่วยที่มี protocol ชัดเจน |
 | **KCl Replacement** | **1st-Line (Electrolyte)** | **10–20 mEq/L** ในสารน้ำ (เป้า K⁺ 4.0–5.0 mEq/L) | เมื่อ K⁺ 3.5–5.0 และมีปัสสาวะออกดี (UOP ≥ 0.5 mL/kg/hr) | **ถ้า K⁺ < 3.5: HOLD INSULIN** เติม KCl 10–20 mEq/hr จน K⁺ ≥ 3.5! |
-| **Sodium Bicarbonate** | **2nd-Line / Rescue เฉพาะราย** | **50–100 mmol** IV ใน 2 ชม. | **พิจารณาเฉพาะ Severe Acidemia `pH < 7.00` เท่านั้น** | ไม่ให้ routine เพราะเพิ่ม Hypokalemia และ Cerebral edema |
 
-### 2. Resolution Criteria & Subcutaneous Overlap (ห้ามลืม!)
-- **DKA Resolution (ไม่ใช้ Anion Gap closure แล้ว!)**: `β-OHB < 0.6 mmol/L` **AND** `Venous pH ≥ 7.30` (หรือ `HCO₃⁻ ≥ 18`) **AND** กินอาหารได้
-- **HHS Resolution**: `Effective Osmolality < 300`, `Glucose < 250`, สติฟื้นปกติ และ UOP ≥ 0.5 mL/kg/hr
-- **Basal Overlap**: ฉีด **Basal Insulin (Glargine / NPH)** ล่วงหน้า **1–2 ชม. ก่อนหยุด IV RI drip** เสมอ!
+### 5. Monitoring & Lab Follow-up
+- **DKA Resolution Criteria (ADA 2024 — ไม่ใช้ AG closure แล้ว!)**: **`β-OHB < 0.6 mmol/L`** **AND** **`Venous pH ≥ 7.30`** (หรือ `HCO₃⁻ ≥ 18`) **AND** กินอาหารได้
+- **HHS Resolution Criteria**: **`Effective Osmolality < 300 mOsm/kg`**, **`Glucose < 250 mg/dL`**, สติฟื้นปกติ และ **`UOP ≥ 0.5 mL/kg/hr`**
+- **Serial Labs**: เจาะ DTX q1h และติดตาม VBG + Electrolytes (K⁺, Corrected Na⁺) ทุก 2–4 ชม.
 
 ## Disposition & Follow-up
 
@@ -131,6 +144,10 @@ flowchart TD
 - **กรณี รพช./รพท. ไม่มีเครื่องตรวจ POC β-OHB**: ใช้ **Serum/Urine Ketone + Venous pH + HCO₃⁻** วินิจฉัยได้ แต่อย่าใช้ **Urine Ketone เป็นลบ** เป็นเกณฑ์หยุด IV Insulin เพราะ Urine Ketone จะยังคงบวกค้างได้นานหลายชั่วโมงหลัง DKA หายแล้ว!
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: ใน รพช./รพท. ที่ไม่มี POC β-OHB ให้ใช้ **Plasma Glucose + Serum/Urine Ketone + Venous Blood Gas (VBG)** ร่วมกับประวัติใช้ยา **SGLT2i** เพื่อคัดกรอง Euglycemic DKA
+- **ค่า Cutoff ยืนยันโรค**: **Venous `pH < 7.30`** หรือ **`HCO₃⁻ < 18 mEq/L`** ร่วมกับ **Urine/Serum Ketone `≥ 2+`** (ในผู้ป่วยได้ SGLT2i น้ำตาลอาจแค่ **`160–200 mg/dL`** ก็เกิด Severe DKA ได้!)
 
 - ระวัง **Euglycemic DKA จากยา SGLT2i** (Empagliflozin/Dapagliflozin) ในคนไข้เบาหวานไทยที่ป่วยติดเชื้อหรือ NPO ผ่าตัด: น้ำตาลอาจแค่ **160–200 mg/dL** แต่เลือดเป็นกรดรุนแรง (`pH < 7.30`, `HCO₃⁻ < 18`)!
 
@@ -148,17 +165,26 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญหน้างาน รพ.ไทย (Priority Order)
-1. **Step 1**: เปิด IV 2 เส้น โหลด NSS + เจาะ K⁺/VBG → ห้ามเริ่ม RI หาก `K⁺ < 3.5 mEq/L`
-2. **Step 2**: เตรียมสูตรผสม **RI 1:1 (1 unit/mL)** พร้อม **Flush สายทิ้ง 20–30 mL** แล้วเริ่ม drip ผ่าน Infusion/Syringe pump
-3. **Step 3**: เมื่อผ่านเกณฑ์หาย (`pH ≥ 7.30` + `HCO₃⁻ ≥ 18`) ฉีด **NPH / Glargine SC ล่วงหน้า 1–2 ชม.** ก่อนหยุด RI drip
+### 1. Immediate / ทำทันที
+- **เปิด IV 2 เส้น + เช็ก K⁺/VBG**: โหลด NSS ทันทีและตรวจ K⁺ — **ห้ามเริ่ม RI drip หาก `K⁺ < 3.5 mEq/L`!**
+- **Flush สาย IV ก่อนต่อ RI drip**: เตรียมสูตรผสม **RI 1:1 (1 unit/mL)** แล้ว **Flush สายทิ้ง 20–30 mL** ก่อนต่อเข้าผู้ป่วยเพื่อลดการเกาะของอินซูลินกับผนังสาย
 
-### สูตรผสม RI Drip ที่ใช้จริงใน รพ.ไทย (1 แถว = 1 สูตร)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
 | สูตรผสม | ระดับคำแนะนำ (Line of Therapy) | อัตราส่วนและวิธีเตรียม | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง |
 |---|---|---|---|---|
 | **RI 50 units in NSS 50 mL** | **1st-Line (Syringe Pump)** | 1 unit / 1 mL (**Flush สายทิ้ง 20–30 mL ก่อนต่อ!**) | ผู้ป่วย ICU / หอผู้ป่วยที่มี Syringe pump และต้องจำกัดสารน้ำ (HFrEF/CKD) | ลดการเกาะของอินซูลินกับผนังสาย IV |
 | **RI 100 units in NSS 100 mL** | **1st-Line (Volumetric Pump)** | 1 unit / 1 mL (ปรับ mL/hr = unit/hr ลดคำนวณผิด) | หอผู้ป่วยอายุรกรรมทั่วไปใน รพท./รพช. | เช็ก DTX ทุก 1 ชม. ตลอดช่วง drip |
 | **Basal Transition (Glargine / NPH)** | **1st-Line (Transition)** | **0.2–0.3 unit/kg** (หรือขนาดเดิม) ฉีด SC **ก่อนหยุด RI 1–2 ชม.** | ผู้ป่วยทุกรายที่ผ่านเกณฑ์หายและเริ่มกินอาหารได้ | ป้องกัน Rebound DKA ภายในไม่กี่ชั่วโมง |
+
+### 3. Non-Pharmacologic & Procedures
+- **SC Basal Overlap**: ฉีด **NPH / Glargine SC ล่วงหน้า 1–2 ชม.** ก่อนหยุด IV RI drip ทุกครั้งเมื่อผ่านเกณฑ์หาย และให้เริ่มรับประทานอาหารเมื่อตื่นดี
+
+### 4. Supportive Care
+- **เติม Dextrose Bridge (5%D/N/2) + KCl**: เมื่อน้ำตาลลดต่ำกว่า `250 mg/dL` ให้เติม 5%D/N/2 เพื่อประคองน้ำตาลและเดิน RI drip ต่อจนเลือดหายเป็นกรด
+
+### 5. Monitoring & Lab Follow-up
+- **เกณฑ์หายใน รพ.ไทย (เมื่อไม่มี POC β-OHB)**: ยึด **`Venous pH ≥ 7.30` และ `HCO₃⁻ ≥ 18 mEq/L`** (**ห้ามรอ Urine Ketone เป็นลบก่อนหยุด RI drip!** เพราะ Urine ketone ค้างบวกได้หลายชั่วโมง)
+- **DTX q1h + VBG/Electrolytes q2–4h + Strict I/O**: ติดตามการลดลงของน้ำตาล (เป้า `50–75 mg/dL/hr`) และ `UOP ≥ 0.5 mL/kg/hr`
 
 <!-- source: comparison -->
 

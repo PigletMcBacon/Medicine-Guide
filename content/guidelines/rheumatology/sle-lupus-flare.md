@@ -11,7 +11,7 @@ guidelineOrg: "EULAR (2023/2024 SLE) & KDIGO (2024 Lupus Nephritis)"
 guidelineYear: 2024
 thaiCpg: "Thai Rheumatism Association SLE & Lupus Nephritis CPG"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -50,16 +50,17 @@ sources:
 
 ## Red Flags & Immediate Stabilization
 
-- **กฎเหล็กอันดับ 1 เมื่อรับผู้ป่วย SLE ที่มีไข้หรืออาการแย่ลง: "RULE OUT INFECTION FIRST!"**
-  - **การติดเชื้อ (Sepsis, Pneumonia, TB, Melioidosis, Nocardia, Cryptococcosis, Salmonella)** คือ **สาเหตุการเสียชีวิตอันดับ 1** ของผู้ป่วย SLE ในประเทศไทย!
-  - **ห้ามรีบอัด Pulse Methylprednisolone** โดยยังไม่ได้เจาะ Hemoculture, ตรวจ CXR, ตรวจ UA และคัดกรองการติดเชื้อ (หากไม่แน่ใจและผู้ป่วยดูแย่ → **ให้ Empirical IV Antibiotics ควบคู่ไปก่อนได้!**)
-- **Organ-Threatening / Life-Threatening SLE Flares (ต้องปรึกษา Rheumatology/Nephrology ด่วน + พิจารณา IV Pulse Methylprednisolone หลัง rule out infection)**:
-  - **Diffuse Alveolar Hemorrhage (DAH)**: ไอเป็นเลือด, หอบเร็ว, Hb ตกฮวบ, CXR ขาว 2 ข้าง!
-  - **Rapidly Progressive Glomerulonephritis (RPGN / Active Lupus Nephritis)**: Cr พุ่งเร็ว + Active urine sediment (RBC casts/Proteinuria)
-  - **Severe Neuropsychiatric SLE (NPSLE)**: ชัก, จิตเภทเฉียบพลัน, Transverse myelitis, Stroke/Cerebral vasculitis
-  - **Catastrophic Antiphospholipid Syndrome (CAPS)** / **Severe AIHA or ITP** / **Macrophage Activation Syndrome (MAS)**
+- **กฎเหล็กอันดับ 1: "RULE OUT INFECTION FIRST!"**: การติดเชื้อ (Sepsis, Pneumonia, TB, Melioidosis, Nocardia, Cryptococcosis, *Salmonella*) คือสาเหตุการเสียชีวิตอันดับ 1 ของผู้ป่วย SLE ในไทย — **ห้ามอัด Pulse Steroid** ก่อนเจาะ Hemoculture, CXR, UA และคัดกรองเชื้อ (หากไม่แน่ใจให้ Empirical IV ATB ควบคู่ก่อนได้)
+- **Organ / Life-Threatening SLE Flares** (ปรึกษา Rheum/Nephro ด่วน + Pulse Methylprednisolone หลังตัด Infection):
+  - **Diffuse Alveolar Hemorrhage (DAH)**: ไอเป็นเลือด, หอบเร็ว, Hb ตกฮวบ, CXR ขาว 2 ข้าง
+  - **RPGN / Active Lupus Nephritis**: Cr พุ่งเร็ว + Active urine sediment (RBC casts / Proteinuria)
+  - **Severe NPSLE / CAPS / MAS / Severe Cytopenia**: ชัก, จิตเภท, Transverse myelitis, Stroke/Cerebral vasculitis, Catastrophic APS, Severe AIHA/ITP หรือ MAS
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: แยก **Infection vs Active SLE Flare** ก่อนเสมอด้วย **CRP, Procalcitonin (PCT), CBC/WBC, C3/C4, Anti-dsDNA** และตรวจ **Urinalysis + Spot UPCR** คัดกรอง Lupus Nephritis ทุกรายที่ Admit
+- **ค่า Cutoff ยืนยันโรค**: **สนับสนุน Infection**: **CRP > 50–100 mg/L** หรือ **PCT ≥ 0.5 ng/mL** + Leukocytosis; **สนับสนุน Flare**: **C3/C4 ต่ำ + Anti-dsDNA สูง** + Leukopenia (< 4,000); **เกณฑ์ Kidney Biopsy (KDIGO 2024)**: **UPCR ≥ 500 mg/g** (≥ 0.5 g/day) หรือ **Active urine sediment (Dysmorphic RBC/RBC casts)**
 
 ### 1. เกณฑ์แยก Active SLE Flare vs Bacterial Infection (Lab Cutoffs บนหอผู้ป่วย)
 | พารามิเตอร์ | สนับสนุน **Active SLE Flare** | สนับสนุน **Infection (ติดเชื้อ!)** |
@@ -107,12 +108,13 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Priority Order)
-1. **Step 1 (Infection Check & Anchor Drug)**: **Rule out Infection ก่อนเสมอ** (ให้ Empirical IV ATB หากไม่แน่ใจ/ช็อก) + **คง Hydroxychloroquine (HCQ ≤ 5 mg/kg/day)** ในผู้ป่วย SLE ทุกรายที่ไม่มีข้อห้าม (ห้ามหยุดตอน Admit!)
-2. **Step 2 (Tiered Immunosuppression — Steroid Minimization EULAR/KDIGO 2024)**: Mild/Mod → Prednisolone ระยะสั้น + Steroid-sparing; Severe/Active LN → **IV Pulse MP 250–500 mg/day × 3d** + **MMF** (หรือ **Euro-Lupus CYC**) + รีบ Taper Prednisolone เหลือ **`≤ 5 mg/day`**
-3. **Step 3 (Prophylaxis, Renoprotection & Special Groups)**: ให้ **Ivermectin** ก่อน Pulse Steroid (ไทย), **PCP prophylaxis (TMP-SMX)**, **Ca + Vit D**, **ACEi/ARB** ใน LN, คุมกำเนิด (ห้ามตั้งครรภ์ขณะกิน MMF/CYC/MTX!), และใช้ **Warfarin** ใน APS (ห้าม DOAC!)
+### 1. Immediate / ทำทันที
+- **Rule Out Infection First**: ส่ง Hemoculture 2 sets, CXR, UA, Sputum AFB/GeneXpert, CRP/PCT ก่อนเพิ่มยากดภูมิ (ให้ Empirical IV ATB ควบคู่ทันทีหากช็อกหรือไม่แน่ใจ)
+- **Keep Anchor Drug (HCQ)**: **ห้ามหยุด Hydroxychloroquine (HCQ)** ตอน Admit หากไม่มีข้อห้าม
+- **Pre-Pulse Safety (บริบทไทย)**: ตรวจ **HBsAg / Anti-HBc** และให้ **Empirical Ivermectin 200 mcg/kg PO × 2 วัน** ก่อนให้ **Pulse Methylprednisolone** เพื่อป้องกัน Strongyloides Hyperinfection!
 
-### การรักษา SLE Flare, Lupus Nephritis และกลุ่มพิเศษ (EULAR 2023/2024 & KDIGO 2024 — 1 แถว = 1 ยา)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
+#### การรักษา SLE Flare, Lupus Nephritis และกลุ่มพิเศษ (EULAR 2023/2024 & KDIGO 2024 — 1 แถว = 1 ยา)
 | ยา / สูตรการรักษา | ระดับคำแนะนำ (Line of Therapy) | ขนาดยาและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อห้าม / ข้อควรระวังสำคัญ |
 |---|---|---|---|---|
 | **Hydroxychloroquine (HCQ)** | **Anchor 1st-Line (ทุกราย!)** | **≤ 5 mg/kg/day** (actual BW; ทั่วไป 200 mg OD–BID) | ผู้ป่วย SLE ทุกรายที่ไม่มีข้อห้าม (รวม **หญิงตั้งครรภ์!**) | ลด Flare และเพิ่มอัตราการรอดชีวิต; นัดตรวจตา Maculopathy Baseline และทุกปีหลังครบ 5 ปี |
@@ -122,8 +124,25 @@ flowchart TD
 | **IV Cyclophosphamide (Euro-Lupus)** | **1st-Line Alternative (Active LN / NPSLE)** | **500 mg IV q2wk × 6 doses** | รายที่กินยาไม่สม่ำเสมอ, ทน MMF ไม่ได้, หรือรุนแรงมาก (NPSLE / RPGN) | **ห้ามใช้ในหญิงตั้งครรภ์**; เฝ้าระวัง Neutropenia, Infection, Hemorrhagic cystitis |
 | **Azathioprine** | **1st-Line (Pregnancy / Steroid-Sparing)** | **1–2 mg/kg/day PO** (เริ่ม 50 mg OD) | **หญิงตั้งครรภ์หรือวางแผนตั้งครรภ์** (คู่ HCQ + Low-dose Aspirin) และ Moderate flare/Maintenance | ตรวจ CBC/LFT เป็นระยะ; ปลอดภัยในตั้งครรภ์ |
 | **Belimumab / Voclosporin / Tacrolimus** | **2nd-Line / Triple Therapy Adjunct** | ตามข้อบ่งชี้เฉพาะทาง (ร่วมกับ MMF + Steroid) | Active LN ความเสี่ยงสูง/โปรตีนรั่วมาก หรือดื้อต่อ Standard therapy | ปรึกษา Rheumatology / Nephrology; ระวัง Calcineurin nephrotoxicity (Voclosporin/Tacrolimus) |
-| **Ivermectin + TMP-SMX (Prophylaxis)** | **1st-Line Prophylaxis (บริบทไทย)** | **Ivermectin 200 mcg/kg PO × 2 วัน** (ก่อน Pulse); **TMP-SMX** เมื่อได้ Pred ≥ 20 mg > 4 สัปดาห์ | ผู้ป่วย SLE ไทยที่รับ Pulse Steroid / High-dose Immunosuppression | ป้องกัน **Strongyloides Hyperinfection** และ **PCP Pneumonia** |
 | **ACEi / ARB (± SGLT2i)** | **1st-Line (Renoprotection ใน LN)** | Titrate ตาม BP (เป้า `< 120–130/80`) | Lupus Nephritis ที่มี Proteinuria / HTN (SGLT2i เสริมหลังพ้น Active flare) | **ห้ามใช้ ACEi/ARB ในหญิงตั้งครรภ์!** และหลีกเลี่ยง NSAIDs |
+
+### 3. Non-Pharmacologic & Procedures
+- **Kidney Biopsy**: ปรึกษา Nephrology ทำชิ้นเนื้อไตเมื่อ `UPCR ≥ 500 mg/g`, Active urine sediment หรือ Cr สูงขึ้น เพื่อแยก Class III/IV/V LN
+- **Contraception & Pregnancy Planning**: ผู้ป่วยที่ได้ **MMF / Cyclophosphamide / MTX** ต้องคุมกำเนิดเคร่งครัด; หากวางแผนตั้งครรภ์ให้โรคสงบ ≥ 6 เดือนแล้วเปลี่ยนเป็น **HCQ + Azathioprine + Low-dose Aspirin**
+- **Anticoagulation in APS**: ผู้ป่วย SLE ที่มี Antiphospholipid Syndrome (APS) ต้องใช้ **Warfarin (INR 2–3)** — **ห้ามใช้ DOAC!**
+
+### 4. Supportive Care
+#### การป้องกันการติดเชื้อฉวยโอกาสและพิษสเตียรอยด์ (บริบทไทย — 1 แถว = 1 รายการ)
+| ยาป้องกัน | ระดับคำแนะนำ (Line of Therapy) | ขนาดยาและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังสำคัญ |
+|---|---|---|---|---|
+| **Ivermectin + TMP-SMX (Prophylaxis)** | **1st-Line Prophylaxis (บริบทไทย)** | **Ivermectin 200 mcg/kg PO × 2 วัน** (ก่อน Pulse); **TMP-SMX** เมื่อได้ Pred ≥ 20 mg > 4 สัปดาห์ | ผู้ป่วย SLE ไทยที่รับ Pulse Steroid / High-dose Immunosuppression | ป้องกัน **Strongyloides Hyperinfection** และ **PCP Pneumonia** |
+
+- **Bone Protection & Sun Avoidance**: เสริม **Calcium + Vitamin D** เมื่อใช้ Steroid ต่อเนื่อง, ทาครีมกันแดดหลีกเลี่ยงแสง UV และฉีดวัคซีนตามเกณฑ์ (หลีกเลี่ยง Live vaccine ขณะได้ยากดภูมิสูง)
+
+### 5. Monitoring & Lab Follow-up
+- **Steroid Taper Target (EULAR 2024)**: ติดตามและลด Prednisolone ให้เหลือ **≤ 5 mg/day** (หรือหยุด) ให้เร็วที่สุดภายใน 3–6 เดือน
+- **Disease Activity & Renal Panel**: ติดตาม **Urinalysis, Spot UPCR, BUN/Cr, C3/C4, Anti-dsDNA** และ **CBC** (โดยเฉพาะผู้ได้ Azathioprine/CYC/MMF)
+- **Ophthalmology Screening**: ตรวจตาคัดกรอง HCQ Maculopathy ที่ Baseline และทุกปีหลังกินครบ **5 ปี**
 
 ## Disposition & Follow-up
 

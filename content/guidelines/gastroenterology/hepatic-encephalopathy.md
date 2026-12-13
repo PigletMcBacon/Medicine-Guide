@@ -11,7 +11,7 @@ guidelineOrg: "EASL & AASLD"
 guidelineYear: 2022
 thaiCpg: "THASL Cirrhosis & HE Management Recommendations"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["child-pugh", "crcl"]
@@ -47,6 +47,10 @@ references: []
 - **คัดกรอง Intracranial Hemorrhage (Subdural Hematoma)**: ผู้ป่วยตับแข็งมี Coagulopathy และล้มง่าย → หากซึมกะทันหันหรือมี Focal neuro deficit ให้ส่ง **STAT CT Brain**
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: อาการทางระบบประสาทในผู้ป่วยตับแข็ง/Portosystemic shunt ร่วมกับ **West Haven Criteria** (ตรวจ Asterixis/สับสน/ซึม) และค้นหา **6 Precipitants** (SBP, UGIB, Hypokalemia, ท้องผูก, ยากดประสาท, PVT/HCC) — **ไม่ใช้ Serum Ammonia วินิจฉัย!**
+- **ค่า Cutoff ยืนยันโรค**: **Overt HE = West Haven Grade 2–4** (**Grade 3–4 / GCS ≤ 8** = ต้องใส่ท่อช่วยหายใจ!); คัดกรอง Precipitant: **Ascitic PMN ≥ 250 cells/µL** (SBP), **K⁺ < 3.5 mEq/L**, **DTX < 70 mg/dL**
 
 ### West Haven Criteria (Formal Grading — EASL 2022 / AASLD)
 | Grade | กลุ่ม (ISHEN) | ลักษณะทางคลินิก | การตัดสินใจเร่งด่วน |
@@ -84,12 +88,13 @@ references: []
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Priority Order)
-1. **Step 1 (Airway & Precipitant Hunt)**: ปกป้องทางเดินหายใจ (Intubate ใน Grade 3–4 / GCS ≤ 8) + ตรวจ DTX + แก้ **6 ตัวกระตุ้น** (เจาะน้ำท้องหา SBP, แก้ Hypokalemia/AKI, หยุด Sedatives & Diuretics, คัดกรอง UGIB)
-2. **Step 2 (First-Line Ammonia Lowering)**: เริ่ม **Lactulose** (PO/NG หรือ Retention Enema ใน Grade 3–4) ปรับให้ถ่ายนิ่ม **2–3 ครั้ง/วัน** (ระวังอย่าให้ถ่ายเหลวมากจนขาดน้ำ/Hypernatremia!)
-3. **Step 3 (Add-On Prevention & Nutrition)**: เพิ่ม **Rifaximin** ในรายที่เป็นซ้ำ ≥ 2 ครั้งหรือดื้อต่อ Lactulose + **ห้ามงดโปรตีน!** ให้โปรตีน **1.2–1.5 g/kg/day** + Late-evening snack
+### 1. Immediate / ทำทันที
+- **Airway & Bedside DTX**: ใส่ท่อช่วยหายใจใน **HE Grade 3–4 (GCS ≤ 8)** ก่อนให้ Lactulose ทาง NG/Enema; ตรวจ **Bedside DTX** ตัด Hypoglycemia ทันที
+- **Precipitant Hunt & Stop Offending Drugs**: ทำ **Diagnostic Paracentesis** (ถ้ามี Ascites), **PR Exam** หา Melena, หยุด Benzodiazepines/Opioids/Diuretics, และส่ง **CT Brain** หากมี Focal deficit/ประวัติล้ม/Grade 3–4
+- **Start Ammonia-Lowering Therapy**: เริ่ม **Lactulose** ทันที (PO/NG หรือ Retention Enema)
 
-### ยารักษาและป้องกัน Hepatic Encephalopathy (Adult — 1 แถว = 1 ยา)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
+#### ยารักษาและป้องกัน Hepatic Encephalopathy (Adult — 1 แถว = 1 ยา)
 | ยา (Drug) | Line of Therapy | ขนาดยา (Dose) | วิธีให้ / เป้าหมาย | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
 |---|---|---|---|---|
 | Lactulose (PO / NG) | 1st-Line | 30 mL (20 g) q1–2h จนเริ่มถ่าย → 15–30 mL BID–QID | เป้าถ่ายนิ่ม **2–3 ครั้ง/วัน** (ลดขนาดทันทีหากถ่ายเหลว > 4 ครั้ง/วัน) | Overt HE Grade 1–3 ที่กินได้หรือใส่ NG tube (ปลอดภัยใน CKD & ตั้งครรภ์) |
@@ -98,8 +103,17 @@ references: []
 | Polyethylene Glycol (PEG 3350) | Alternative (Acute Rapid Clearing) | 4 L over 4 ชม. (PO หรือทาง NG) | ใช้แทนหรือเสริม Lactulose ใน 24 ชม. แรก (HELP trial) | Acute Overt HE ใน ER/IPD ที่ต้องการเร่งขับอุจจาระเร็ว (ระวัง Aspiration ใน Grade 3–4!) |
 | IV LOLA (L-Ornithine L-Aspartate) | 2nd-Line / Adjunctive | 20–30 g/day | IV infusion หยดช้าๆ (ใน 4–6 ชม.) | ใช้เสริมเมื่อไม่ตอบสนองต่อ Lactulose + Rifaximin (**หลีกเลี่ยงใน Severe Renal Failure Cr > 3 mg/dL**) |
 
-### โภชนาการที่ถูกต้อง (EASL 2022)
-- **ห้ามสั่งงดโปรตีน!** ให้โปรตีนปกติ **1.2–1.5 g/kg/day** (เน้นโปรตีนพืช/นม) + **Late-evening snack** (อาหารว่างก่อนนอน) เพื่อป้องกันกล้ามเนื้อสลาย (Sarcopenia) ซึ่งยิ่งทำให้แอมโมเนียสูง
+### 3. Non-Pharmacologic & Procedures
+- **โภชนาการที่ถูกต้อง (EASL 2022 — ห้ามงดโปรตีน!)**: ให้โปรตีน **1.2–1.5 g/kg/day** (เน้นโปรตีนพืช/นม) + **Late-evening snack** เพื่อป้องกัน Sarcopenia ซึ่งยิ่งทำให้แอมโมเนียสูง
+- **แก้ไข 6 ตัวกระตุ้นจำเพาะ**: รักษา SBP ด้วย IV ATB, ส่องกล้อง EGD หากมี UGIB, และงดขับรถหากยังมี Minimal HE
+
+### 4. Supportive Care
+- **Electrolyte Correction**: รีบแก้ **Hypokalemia (`K⁺ < 3.5`)** (เพราะ K⁺ ต่ำกระตุ้นไตสร้างแอมโมเนีย!) และแก้ไข Dehydration/Hyponatremia
+- **Secondary Prophylaxis**: จ่าย Lactulose ± Rifaximin ต่อเนื่องก่อนจำหน่าย พร้อมสอนญาติปรับขนาดยาให้ถ่ายนิ่มวันละ 2–3 ครั้ง
+
+### 5. Monitoring & Lab Follow-up
+- **Stool Frequency & Hydration**: ติดตามจำนวนครั้งอุจจาระทุกวัน (หยุด/ลด Lactulose ทันทีหากถ่ายเป็นน้ำ > 4 ครั้ง/วัน ป้องกัน Hypernatremia/Dehydration)
+- **Neurologic & Precipitant Reassessment**: ประเมิน West Haven Grade ทุกวัน; หากไม่ดีขึ้นใน **48 ชม.** ให้ทบทวน CT Brain, ยาที่ซ่อนอยู่, หรือ Shunt/Infection ซ้ำ (**ไม่เจาะ Serum Ammonia ตามผลรักษา!**)
 
 ## Disposition & Follow-up
 

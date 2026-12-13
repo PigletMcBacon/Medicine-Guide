@@ -11,7 +11,7 @@ guidelineOrg: "NIH / CDC / HIVMA / IDSA & Thai National HIV CPG"
 guidelineYear: 2025
 thaiCpg: "แนวทางการตรวจรักษาและป้องกันการติดเชื้อเอชไอวี ประเทศไทย (Thai National HIV/AIDS Guidelines)"
 thaiCpgYear: 2024
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -50,12 +50,15 @@ sources:
 
 ## Red Flags & Immediate Stabilization
 
-- **Severe PCP (*Pneumocystis jirovecii* Pneumonia) with Hypoxemia**:
-  - หาก `PaO₂ < 70 mmHg` (on room air) หรือ `A-a gradient ≥ 35 mmHg` (หรือ `SpO₂ < 92%` ที่ต้องใช้ O₂) → **ต้องเริ่ม Systemic Corticosteroid ทันทีภายใน ≤ 72 ชม.** (ควรให้ก่อนหรือพร้อม TMP-SMX โดสแรก 15–30 นาที เพื่อลดอัตราตายและภาวะการหายใจล้มเหลว!)
-- **Airborne Isolation ทันที!** ผู้ป่วย HIV ที่มาด้วยไข้ + ไอ + CXR ผิดปกติ **ต้องแยกห้อง Airborne precaution จนกว่าจะ Rule out Pulmonary TB** (ตรวจ Sputum AFB / GeneXpert) เพราะ TB พบร่วมกับ PCP ได้บ่อยมากในไทย!
-- **Increased ICP ใน Cryptococcal Meningitis** (CD4 < 100 มาด้วยปวดหัวเรื้อรัง ตาพร่า ซึม): ทำ **CT Brain ก่อน LP** หากมี focal deficit/ซึม → **วัด Opening Pressure เสมอ!** หาก `OP ≥ 25 cmH₂O` ต้องทำ **Therapeutic LP ระบาย CSF ซ้ำทุกวัน** จน OP < 20 cmH₂O (ลดอัตราตายชัดเจน — **ห้ามใช้ Steroid หรือ Acetazolamide ลด ICP ใน Crypto!**)
+- **Severe PCP with Hypoxemia**: หาก `PaO₂ < 70 mmHg` (on room air) หรือ `A-a gradient ≥ 35 mmHg` (หรือ `SpO₂ < 92%` ต้องใช้ O₂) → เริ่ม **Systemic Corticosteroid ทันทีภายใน ≤ 72 ชม.** (ก่อนหรือพร้อม TMP-SMX โดสแรก 15–30 นาที)
+- **Airborne Isolation ทันที**: ผู้ป่วย HIV ที่มีไข้ + ไอ + CXR ผิดปกติ ต้องแยกห้อง Airborne precaution จนกว่าจะ Rule out Pulmonary TB (Sputum AFB / GeneXpert)
+- **Increased ICP ใน Cryptococcal Meningitis**: ทำ CT Brain ก่อน LP หากมี focal deficit/ซึม → **วัด Opening Pressure เสมอ!** หาก `OP ≥ 25 cmH₂O` ให้ทำ **Daily Therapeutic LP** จน OP < 20 cmH₂O (**ห้ามใช้ Steroid หรือ Acetazolamide ลด ICP ใน Crypto!**)
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: แยกโรคตามระดับ **CD4 + CXR/HRCT + Room-Air ABG** ร่วมกับ **Sputum AFB/GeneXpert (TB)**, **Induced Sputum/BAL (PCP)**, **Serum/CSF CrAg + LP Opening Pressure (Cryptococcosis)** และ **Wright Stain ผื่น (Talaromycosis)**
+- **ค่า Cutoff ยืนยันโรค**: **Moderate–Severe PCP**: **Room-air PaO₂ < 70 mmHg** หรือ **A-a gradient ≥ 35 mmHg** (Early PCP: SpO₂ ตก **≥ 3–5%** หลังเดิน 1–2 นาที); **Crypto Increased ICP**: **CSF OP ≥ 25 cmH₂O**; **CrAg Screen**: **CD4 < 100–200 cells/µL**
 
 ### HIV Pneumonia & Core OI Diagnostic Flowchart
 ```mermaid
@@ -110,12 +113,13 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Priority Order)
-1. **Step 1 (Isolate & Stabilize Oxygen)**: แยกห้อง Airborne Isolation ทันที → ประเมิน Room-Air ABG → หากสงสัย Moderate–Severe PCP (`PaO₂ < 70` หรือ `A-a ≥ 35`) ฉีด **Steroid ก่อน/พร้อม TMP-SMX โดสแรกภายใน ≤ 72 ชม.**
-2. **Step 2 (Definitive OI Regimen)**: รักษา PCP ครบ **21 วัน** (เลือก Alternative ทันทีหากแพ้ Sulfa รุนแรง) หรือให้ Amphotericin B + 5-FC ใน Cryptococcal Meningitis พร้อม Serial LP หาก `OP ≥ 25 cmH₂O`
-3. **Step 3 (Safe ART Timing & Prophylaxis)**: เริ่ม ART ภายใน **2 สัปดาห์** ใน PCP / Pulmonary TB แต่ **ต้องชะลอ 4–6 สัปดาห์** ใน Cryptococcal Meningitis และ **4–8 สัปดาห์** ใน TB Meningitis เพื่อป้องกัน Fatal CNS-IRIS!
+### 1. Immediate / ทำทันที
+- **Airborne Isolation**: แยกห้องทันทีทุกรายที่มีไข้ + ไอ + CXR ผิดปกติ จนกว่าจะ Rule out Pulmonary TB
+- **Severe PCP Steroid Window**: ประเมิน Room-Air ABG → หาก `PaO₂ < 70 mmHg` หรือ `A-a gradient ≥ 35 mmHg` ฉีด **Methylprednisolone / Prednisolone** ก่อนหรือพร้อม **TMP-SMX** โดสแรกภายใน **≤ 72 ชม.**
+- **Cryptococcal Increased ICP**: หาก `CSF OP ≥ 25 cmH₂O` ให้ระบาย CSF ทันที (ห้ามใช้ Steroid หรือ Acetazolamide!)
 
-### 1. Pneumocystis Pneumonia (PCP) — ระยะเวลารักษา **21 วัน** (1 แถว = 1 ยา)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
+#### Pneumocystis Pneumonia (PCP) — ระยะเวลารักษา 21 วัน (1 แถว = 1 ยา)
 | ยา (Drug) | Line of Therapy | ขนาดยา (Adult) | วิธีให้ / ระยะเวลา | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
 |---|---|---|---|---|
 | TMP-SMX (IV — Moderate–Severe) | 1st-Line | 15–20 mg/kg/day (ส่วน TMP) *(เช่น 60 kg ≈ 300 mg q8h)* | IV แบ่ง q6–8h × 21 วัน (สลับ PO เมื่อดีขึ้น) | Moderate–Severe PCP (`PaO₂ < 70` / `A-a ≥ 35`) — **ลดขนาด 50% เมื่อ CrCl 15–30**; ระวัง Hyperkalemia, ผื่นแพ้ยา, Cytopenia |
@@ -126,7 +130,7 @@ flowchart TD
 | Atovaquone (Suspension) | Alternative (แพ้ Sulfa — Mild) | 750 mg | PO BID พร้อมอาหารไขมัน × 21 วัน | แพ้ Sulfa ใน Mild–Moderate PCP หรือมีภาวะพร่อง G6PD |
 | IV Pentamidine | 2nd-Line / Alternative (แพ้ Sulfa — Severe) | 4 mg/kg | IV หยดช้าๆ 1–2 ชม. OD × 21 วัน | Severe PCP ที่แพ้ Sulfa รุนแรงและให้ Primaquine ไม่ได้ (เช่น G6PD deficiency / ตั้งครรภ์) — ระวัง Hypoglycemia, QTc ยาว, AKI, Pancreatitis |
 
-### 2. Core HIV OIs ที่ Intern พบบ่อยคู่กันบนวอร์ด (1 แถว = 1 โรค/สูตร)
+#### Core HIV OIs ที่ Intern พบบ่อยคู่กันบนวอร์ด (1 แถว = 1 โรค/สูตร)
 | โรคติดเชื้อฉวยโอกาส | Line of Therapy | สูตรยามาตรฐาน (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน & ข้อควรระวัง |
 |---|---|---|---|
 | Bacterial Pneumonia ใน HIV | 1st-Line | Ceftriaxone 2 g IV OD + Azithromycin 500 mg OD | HIV ทุกระดับ CD4 (**ห้ามใช้ Fluoroquinolone เดี่ยวก่อน Rule out TB!**; หากแพ้ Beta-lactam รุนแรง ปรึกษา ID และตรวจ TB ก่อน) |
@@ -134,13 +138,22 @@ flowchart TD
 | Cryptococcal Meningitis (Conventional) | 1st-Line (รพ.ไทยไม่มี Liposomal) | Amphotericin B Deoxycholate 0.7–1 mg/kg/d IV + 5-FC 100 mg/kg/d (หรือ Fluconazole 800–1,200 mg/d) × 14 วัน | **Pre-hydrate NSS 1 L + KCl/MgSO₄** ป้องกัน AKI และ K⁺/Mg²⁺ ตก → ต่อ Fluconazole 400–800 mg/d × 8 wks → 200 mg/d |
 | *Talaromyces marneffei* (ภาคเหนือ/อีสาน) | 1st-Line | Amphotericin B 0.7 mg/kg/d IV × 14 วัน → Itraconazole 200 mg PO BID × 10 สัปดาห์ | HIV CD4 < 100 ที่มีตุ่มบุ๋มกลาง/ตับม้ามโต (ขูดผื่นย้อม Wright stain เห็น binary fission) |
 
-### 3. Timing การเริ่มยาต้านไวรัส (ART — เช่น TLD: TDF/3TC/DTG) เพื่อป้องกัน **IRIS**!
-| โรคติดเชื้อฉวยโอกาส (OI) | จังหวะเวลาที่ควรเริ่มยาต้าน ART (NIH / Thai HIV CPG) |
-|---|---|
-| **PCP & OI ทั่วไป (ไม่มี CNS)** | เริ่มภายใน **2 สัปดาห์** หลังเริ่มรักษา OI |
-| **Pulmonary TB (ไม่มี TB Meningitis)** | เริ่มภายใน **2 สัปดาห์** หลังเริ่มยา TB (โดยเฉพาะเมื่อ **CD4 < 50** ยิ่งลดตายชัดเจน!) — *อย่าลืมเพิ่ม **Dolutegravir (DTG) เป็น 50 mg BID** เมื่อใช้คู่ Rifampicin!* |
-| **Cryptococcal Meningitis** | **ต้องชะลอ 4–6 สัปดาห์** หลังเริ่มยาต้านเชื้อรา (เริ่มเร็วไปเพิ่มอัตราตายจาก CNS-IRIS!) |
-| **TB Meningitis (TBM)** | **ต้องชะลอ 4–8 สัปดาห์** (เริ่มเร็วไปเพิ่ม Severe CNS-IRIS!) |
+### 3. Non-Pharmacologic & Procedures
+- **Serial Therapeutic LP (Cryptococcal Meningitis)**: เจาะระบาย CSF ซ้ำทุกวันหาก `OP ≥ 25 cmH₂O` จนกว่า OP < 20 cmH₂O (อย่าลืมทำ CT Brain ก่อน LP หากมี focal deficit/ซึม)
+- **Safe ART Timing เพื่อป้องกัน Fatal CNS-IRIS**:
+  - **PCP / OI ทั่วไป (ไม่มี CNS)** และ **Pulmonary TB**: เริ่ม ART ภายใน **2 สัปดาห์** (เพิ่ม **DTG เป็น 50 mg BID** เมื่อใช้คู่ Rifampicin!)
+  - **Cryptococcal Meningitis**: **ชะลอ ART 4–6 สัปดาห์** หลังเริ่มยาต้านเชื้อรา
+  - **TB Meningitis (TBM)**: **ชะลอ ART 4–8 สัปดาห์**
+
+### 4. Supportive Care
+- **Amphotericin B Renal Protection**: ให้ **Pre-hydrate NSS 1 L + KCl/MgSO₄** ก่อนหยด Amphotericin B Deoxycholate เพื่อป้องกัน AKI, Hypokalemia และ Hypomagnesemia
+- **Primary & Secondary OI Prophylaxis**: ให้ **TMP-SMX 1 DS PO OD** เมื่อ **CD4 < 200** (และต่อเนื่องหลังหาย PCP จน **CD4 > 200 นาน ≥ 3 เดือน** หลังได้ ART; ในไทยหาก CD4 < 100 ป้องกัน Cryptococcosis เมื่อ CrAg+)
+- **Oxygen Therapy**: ให้ O₂ ประคองและเตรียมเครื่องช่วยหายใจใน Severe PCP
+
+### 5. Monitoring & Lab Follow-up
+- **PCP Treatment Response**: ติดตาม SpO₂, CXR และอาการใน 5–7 วัน (หากได้ Steroid แล้วยังไข้ไม่ลงหรือ CXR แย่ลง ต้องทบทวนหา **Pulmonary TB** ที่ซ่อนอยู่!)
+- **Drug Toxicity Monitoring**: ตรวจ BUN/Cr, K⁺, Mg²⁺, CBC (TMP-SMX กดไขกระดูก/K⁺ สูง/Cr ขึ้นปลอม; AmB พิษไต/K⁺-Mg²⁺ ตก; Pentamidine ตรวจ DTX/QTc)
+- **CD4 Monitoring**: ติดตาม CD4 เพื่อพิจารณาหยุด Secondary Prophylaxis เมื่อ **CD4 > 200 cells/µL นาน ≥ 3 เดือน**
 
 ## Disposition & Follow-up
 

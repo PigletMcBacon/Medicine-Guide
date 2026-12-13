@@ -11,7 +11,7 @@ guidelineOrg: "AHA/ASA 2026 • Thai Stroke Society"
 guidelineYear: 2026
 thaiCpg: "Thai Stroke Society Acute Ischemic Stroke CPG"
 thaiCpgYear: 2023
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["cha2ds2-va", "crcl"]
@@ -51,6 +51,13 @@ references: []
 - **NPO จนกว่าจะผ่าน Dysphagia Screen** เพื่อป้องกัน Aspiration pneumonia
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: อาการทางระบบประสาทเฉียบพลัน (**BE-FAST**) + **Last Known Well (LKW)** + **Bedside DTX STAT** + **Non-Contrast CT Brain (≤ 20 นาที)** เพื่อแยก ICH + **CTA Head & Neck** หา LVO
+- **ค่า Cutoff ยืนยันโรค (AHA/ASA 2026)**:
+  - **Rule Out Hypoglycemia**: **DTX < 60 mg/dL**
+  - **IVT Eligibility**: **LKW ≤ 4.5 ชม.** + **Disabling deficit** (ไม่ยึดเลข NIHSS ต่ำ!) + **BP < 185/110 mmHg** + Plt ≥ 100,000, INR ≤ 1.7
+  - **EVT Eligibility**: LVO (ICA, M1, Basilar) ที่ 0–24 ชม. รวมถึง **Large Core (ASPECTS 3–5)**
 
 ### 1. เกณฑ์ประเมินทางคลินิกและภาพถ่ายสมอง: BE-FAST, NIHSS & ASPECTS (AHA/ASA 2026)
 - **หลักการใหม่ของ AHA/ASA 2026 ("Treat the Patient, Not the Number")**: ตัดสินใจให้ IVT จาก **Disabling vs Nondisabling Deficit** ไม่ใช่ตัวเลข NIHSS อย่างเดียว!
@@ -108,22 +115,34 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (AHA/ASA 2026 Priority Order)
-1. **Step 1 — Rule Out Hypoglycemia & ICH + Manage BP**: ตรวจ DTX + CT Brain ≤ 20 นาที; ลด BP **< 185/110** เฉพาะรายที่ได้ IVT (หากไม่ได้ IVT ปล่อย Permissive HTN ถึง 220/120)
-2. **Step 2 — Reperfusion (IVT ≤ 4.5 ชม. & EVT 0–24 ชม.)**: ให้ **Tenecteplase** หรือ **Alteplase** (Class I เท่ากัน) และส่งต่อทำ **EVT ทันที** หากพบ LVO โดยไม่รอดูผล IVT
-3. **Step 3 — Antiplatelet, Statin & Dysphagia/DVT Protection**: NPO จนผ่าน Dysphagia screen, ใส่ **IPC**, เริ่ม **DAPT 21 วัน** (ใน Minor nondisabling/High-risk TIA) หรือ **ASA** + **High-intensity Statin** (หลัง Repeat CT 24 ชม. หากได้ IVT)
+### 1. Immediate / ทำทันที
+- **Stroke Fast Track (Door-to-CT ≤ 20 นาที / Door-to-Needle ≤ 45–60 นาที)**: เจาะ **Bedside DTX** + ทำ **Non-Contrast CT Brain** แยก ICH ทันที
+- **Blood Pressure Before IVT**: ลด BP ให้ **`< 185/110 mmHg`** (ด้วย IV Nicardipine/Labetalol) ก่อนให้ยา และคง **`< 180/105`** ใน 24 ชม. แรก
+- **Permissive Hypertension (กรณีไม่ได้ IVT)**: **ห้ามลด BP!** ยอมให้สูงได้ถึง **220/120 mmHg** ใน 24–48 ชม. แรก
+- **Reperfusion**: ให้ **Tenecteplase** หรือ **Alteplase** (Class I เท่ากัน) ภายใน **≤ 4.5 ชม.** ใน Disabling AIS และส่งทำ **EVT** ทันทีหากพบ LVO โดยไม่รอดูผล IVT
 
-### ยาละลายลิ่มเลือด, คุม BP และ Antiplatelet (AHA/ASA 2026 — 1 แถว = 1 ยา)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
 | ยา / หัตถการ | ระดับการเลือก (Line) | ขนาดยาและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / ทางเลือกกรณีแพ้ยา |
 |---|---|---|---|---|
 | IV Tenecteplase (TNK) | 1st-Line (Class I) | **0.25 mg/kg (max 25 mg)** IV single bolus ใน 5–10 วินาที (≤ 4.5 ชม.) | Disabling AIS ≤ 4.5 ชม. โดยเฉพาะรายที่ต้องส่งต่อทำ EVT (Drip-and-Ship สะดวกมาก) | **ห้ามจำสลับกับขนาด STEMI (50 mg)!** Stroke ใช้สูงสุด **25 mg** เท่านั้น |
 | IV Alteplase (rt-PA) | 1st-Line (Class I) | **0.9 mg/kg (max 90 mg)**: 10% bolus 1 นาที + 90% drip 60 นาที (≤ 4.5 ชม.) | Disabling AIS ≤ 4.5 ชม. ที่ไม่มีข้อห้ามเลือดออก | ห้ามให้ ASA/Anticoagulant ใน 24 ชม. แรกจนกว่า Repeat CT ปกติ |
-| Mechanical Thrombectomy (EVT) | 1st-Line (LVO — Class I) | สายสวนลากลิ่มเลือด (ICA, M1, Basilar) 0–6 ชม. (รวม Large core) และ 6–24 ชม. (มี Mismatch) | ผู้ป่วย LVO บน CTA (รวม **ASPECTS 3–5 Large Core** ตาม AHA/ASA 2026!) | **ห้ามรอดูผล IVT ก่อนส่งทำ EVT!** |
 | Nicardipine IV | 1st-Line (คุม BP ก่อน/หลัง IVT) | 5 mg/hr → max 15 mg/hr (เพิ่มทีละ 2.5 mg/hr ทุก 5–15 นาที) | ผู้ป่วยที่ต้องลด BP `< 185/110` ก่อน IVT และ `< 180/105` หลัง IVT โดยเฉพาะรายมี **Asthma/Bradycardia** | ระวัง BP ตกเร็วเกินไป |
 | Labetalol IV | 1st-Line Alternative (คุม BP) | 10–20 mg IV bolus over 1–2 min ซ้ำได้ 1 ครั้ง หรือ drip 0.5–2 mg/min | ผู้ป่วยที่ต้องลด BP ก่อน/หลัง IVT และไม่มี Asthma/Bradycardia/ADHF | ห้ามใช้ใน Severe Asthma, HR < 50, AV block |
 | DAPT (Aspirin + Clopidogrel) | 1st-Line (Minor Nondisabling / High-Risk TIA) | ASA 300→81 mg + Clopidogrel 300→75 mg PO OD × **21 วัน** → Single antiplatelet | **Non-cardioembolic Minor Nondisabling AIS (NIHSS ≤ 3–5)** หรือ High-risk TIA (ABCD² ≥ 4) ที่ไม่ได้ IVT | หยุดเหลือตัวเดียวหลัง 21 วันเพื่อลดเสี่ยงเลือดออก |
 | Aspirin (ASA) | 1st-Line (AIS ทั่วไปไม่ได้ IVT) | 160–325 mg → 81 mg PO OD (เริ่มภายใน 24–48 ชม.) | AIS ทั่วไปที่ไม่ได้ IVT (หรือหลัง Repeat CT 24 ชม. ปกติในรายที่ได้ IVT) | **หากแพ้ Aspirin รุนแรง**: เปลี่ยนเป็น **Clopidogrel 75 mg PO OD** (loading 300 mg) แทน! |
 | Atorvastatin | 1st-Line (Secondary Prevention) | 40–80 mg PO OD | Atherosclerotic AIS ทุกราย | เป้า LDL-C < 70 mg/dL (หรือ < 55 mg/dL ในเสี่ยงสูงมาก) |
+
+### 3. Non-Pharmacologic & Procedures
+- **Mechanical Thrombectomy (EVT — Class I)**: ทำสายสวนลากลิ่มเลือด (ICA, M1, Basilar) ภายใน **0–6 ชม.** (รวม Large core **ASPECTS 3–5**) และ **6–24 ชม.** (เมื่อมี Mismatch) — **ห้ามรอดูผล IVT ก่อนส่งทำ EVT!**
+- **DVT Prophylaxis**: สวม **IPC (Intermittent Pneumatic Compression)** ในผู้ป่วยที่ขยับขาไม่ได้ (ห้ามให้ Heparin ใน 24 ชม. แรกหลัง IVT)
+
+### 4. Supportive Care
+- **Dysphagia & Aspiration Prevention**: **NPO** จนกว่าจะผ่าน Dysphagia screen เสมอ
+- **Metabolic & Airway**: คุมน้ำตาล (140–180 mg/dL), ลดไข้, และให้ O₂ เฉพาะเมื่อ SpO₂ < 94%
+
+### 5. Monitoring & Lab Follow-up
+- **Post-IVT / EVT Monitoring**: ตรวจ Neuro sign + BP ถี่ตามโปรโตคอล (**`q15min × 2h → q30min × 6h → q1h × 16h`**)
+- **Repeat CT Brain at 24 Hours**: ทำเพื่อยืนยันไม่มี Hemorrhagic transformation ก่อนเริ่ม Antiplatelet (หรือ STAT ทันทีหากอาการทรุด — หากพบ Symptomatic ICH หลัง IVT ให้หยุดยา + เตรียม Cryoprecipitate 10 U + Tranexamic Acid)
 
 ## Disposition & Follow-up
 
@@ -138,6 +157,12 @@ flowchart TD
 
 ## Diagnostic Criteria & Differential Diagnosis
 
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: เกณฑ์ **BE-FAST + NIHSS + LKW** ร่วมกับส่งภาพ **Non-Contrast CT Brain ผ่านเครือข่าย Tele-Stroke** ภายใน 20–25 นาที
+- **ค่า Cutoff ยืนยันโรค**:
+  - **Window & BP**: LKW **≤ 4.5 ชม.**, BP **< 185/110 mmHg**, DTX **≥ 60 mg/dL**, Plt **≥ 100,000**, **INR ≤ 1.7**
+
+### 1. เกณฑ์ประเมินและซักประวัติในบริบทไทย
 - ใช้เกณฑ์ **BE-FAST** และ **NIHSS** เหมือนสากล พร้อมตรวจสอบประวัติการใช้ยา Anticoagulant (Warfarin/DOAC) และยาสมุนไพร/ยาลูกกลอนอย่างละเอียด
 
 ## Lab & Imaging Workup
@@ -153,17 +178,25 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Thai Stroke Fast Track Priority)
-1. **Step 1 — Tele-Stroke & DTX/CT**: ประเมิน LKW, DTX, NIHSS และส่ง CT Brain ผ่านเครือข่าย Tele-Stroke ภายใน 20–25 นาที
-2. **Step 2 — Drip-and-Ship (IVT ที่ รพช./รพท.)**: ฉีด **Alteplase** หรือ **Tenecteplase** ทันทีหากเข้าเกณฑ์ แล้วรีบส่งต่อ รพ.ศูนย์เพื่อทำ EVT โดยไม่รอให้ยาหมด
-3. **Step 3 — Stroke Unit Care & DVT Prevention**: ใส่ **IPC**, คัดกรองการกลืน และคุม BP อย่างเข้มงวด
+### 1. Immediate / ทำทันที
+- **Tele-Stroke & DTX/CT (≤ 20–25 นาที)**: ประเมิน LKW, DTX, NIHSS และส่งภาพ CT Brain ปรึกษา Neurologist เครือข่าย
+- **Drip-and-Ship**: ฉีด **Alteplase** หรือ **Tenecteplase** ที่ รพช./รพท. ทันทีหากเข้าเกณฑ์ แล้วรีบส่งต่อ รพ.ศูนย์เพื่อทำ EVT โดยไม่รอให้ยาหมด
 
-### ข้อพิจารณาจำเพาะในบริบท รพ.ไทย (1 แถว = 1 แนวทาง)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
 | ยา / มาตรการ | ระดับการเลือก (Line) | ขนาดยาและวิธีใช้ (Thai Stroke Society) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | หมายเหตุบริบทไทย |
 |---|---|---|---|---|
 | IV Alteplase (rt-PA) | 1st-Line (มาตรฐานหลักไทย) | **0.9 mg/kg (max 90 mg)** (10% bolus + 90% drip 60 นาที) | Disabling AIS ≤ 4.5 ชม. ทั่วไป (พิจารณา **0.6 mg/kg** เฉพาะผู้สูงอายุมาก/เสี่ยงเลือดออกสูงมากภายใต้ดุลยพินิจ Neurologist) | มีพร้อมในเครือข่าย Stroke Fast Track ทั่วประเทศ |
 | IV Tenecteplase (TNK) | 1st-Line (ศูนย์ที่พร้อม / Drip-and-Ship) | **0.25 mg/kg (max 25 mg)** IV single bolus | ผู้ป่วยที่ต้องส่งต่อจาก รพช./รพท. ไปทำ EVT ที่ รพ.ศูนย์ | ไม่ต้องห้อย infusion pump ระหว่างรถ Ambulance |
-| IPC (Intermittent Pneumatic Compression) | 1st-Line (DVT Prophylaxis) | สวมที่ขาทั้ง 2 ข้างทันทีในผู้ป่วยที่เดินไม่ได้ | ผู้ป่วย AIS ทุกรายที่ขยับขาไม่ได้ (โดยเฉพาะ 24 ชม. แรกหลัง IVT ที่ห้ามให้ Heparin) | ลดเสี่ยง DVT โดยไม่เพิ่มเสี่ยงเลือดออกในสมอง |
+
+### 3. Non-Pharmacologic & Procedures
+- **IPC (Intermittent Pneumatic Compression)**: สวมที่ขาทั้ง 2 ข้างทันทีในผู้ป่วย AIS ที่เดินไม่ได้ (โดยเฉพาะ 24 ชม. แรกหลัง IVT ที่ห้ามให้ Heparin)
+- **Dysphagia Screening**: คัดกรองการกลืนก่อนให้อาหารและยาทางปากทุกราย
+
+### 4. Supportive Care
+- **BP & Airway Control ระหว่างส่งต่อ**: คุม BP `< 180/105 mmHg` ระหว่างรถส่งต่อหากได้รับ IVT และเฝ้าระวังอาการซึม/สำลัก
+
+### 5. Monitoring & Lab Follow-up
+- **Stroke Unit Monitoring**: ติดตาม Neuro sign + BP ใกล้ชิด, ตรวจ ECG คัดกรอง AFib และ Repeat CT ที่ 24 ชม. ก่อนเริ่ม Antiplatelet
 
 <!-- source: comparison -->
 

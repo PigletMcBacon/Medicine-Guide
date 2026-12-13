@@ -11,7 +11,7 @@ guidelineOrg: "ESCMID & IDSA"
 guidelineYear: 2024
 thaiCpg: "IDAT / Neurological Society of Thailand Bacterial Meningitis CPG"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -42,12 +42,16 @@ references: []
 
 ## Red Flags & Immediate Stabilization
 
-- **Door-to-Antibiotic ≤ 1 ชั่วโมง (ห้ามชะลอยาเพื่อรอทำ CT Brain หรือ LP!)**:
-  - หากต้องทำ CT ก่อน LP → **เจาะ Hemoculture 2 sets → ฉีด `Dexamethasone 10 mg IV` → สตาร์ท `Ceftriaxone + Vancomycin` (± Ampicillin) ทันที** แล้วค่อยไป CT และเจาะ LP!
-- **ให้ Dexamethasone ก่อน (15–20 นาที) หรือพร้อมกับยาปฏิชีวนะโดสแรกเสมอ** เพื่อลดอัตราตายและภาวะหูหนวกถาวร
-- **Droplet Isolation** ทันทีใน 24 ชม. แรก หากสงสัย *N. meningitidis* (เช่น มีผื่นจุดเลือดออก Petechiae/Purpura)
+- **Door-to-Antibiotic ≤ 1 ชั่วโมง**: ห้ามชะลอยาปฏิชีวนะเพื่อรอทำ CT Brain หรือ Lumbar Puncture เด็ดขาด
+- **ลำดับเมื่อต้องทำ CT ก่อน LP**: เจาะ Hemoculture 2 sets → ฉีด `Dexamethasone 10 mg IV` → สตาร์ท `Ceftriaxone + Vancomycin` (± Ampicillin) ทันที แล้วค่อยไป CT และเจาะ LP
+- **จังหวะให้ Dexamethasone**: ฉีดก่อน (15–20 นาที) หรือพร้อมกับยาปฏิชีวนะโดสแรกเสมอ เพื่อลดอัตราตายและภาวะหูหนวกถาวร
+- **Droplet Isolation**: แยกห้องทันทีใน 24 ชม. แรก หากสงสัย *N. meningitidis* (เช่น มีผื่นจุดเลือดออก Petechiae/Purpura)
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: อาการไข้ + ปวดศีรษะรุนแรง + คอแข็ง/ซึมสับสน ยืนยันด้วย **Lumbar Puncture (CSF Analysis, Gram Stain, Culture, Multiplex PCR)** และ **Hemoculture 2 sets** (บวก 50–80%)
+- **ค่า Cutoff ยืนยันโรค**: **CSF WBC > 500–1,000 cells/µL (PMN > 80%)**, **CSF Glucose < 40 mg/dL** (**CSF/Blood Glucose Ratio < 0.4**), **CSF Protein > 100–500 mg/dL**, Opening Pressure **> 20–30 cmH₂O**
 
 ### Diagnostic & Triage Flowchart (IDSA / ESCMID)
 ```mermaid
@@ -103,12 +107,13 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Priority Order)
-1. **Step 1 (นาทีที่ 0–15)**: เจาะ Hemoculture 2 sets + ให้ **Droplet Isolation** หากสงสัย *N. meningitidis* + ประเมิน IDSA CT Criteria
-2. **Step 2 (ภายใน ≤ 60 นาที)**: ฉีด **Dexamethasone 10 mg IV** ก่อน (15–20 นาที) หรือพร้อมกับ **Empirical Meningeal-Dose IV Antibiotics** โดสแรกทันที (ห้ามรอผล CT/LP!)
-3. **Step 3 (หลังได้ผล CSF/C/S/PCR)**: ปรับยาให้จำเพาะตามเชื้อ (De-escalate), หยุด Dexamethasone หากไม่ใช่ *S. pneumoniae / S. suis / H. influenzae* และให้ Chemoprophylaxis แก่ผู้สัมผัสใกล้ชิดหากเป็น *N. meningitidis*
+### 1. Immediate / ทำทันที
+- **นาทีที่ 0–15**: เจาะ **Hemoculture 2 sets** + ประเมิน **IDSA CT Criteria 6 ข้อ**
+- **ภายใน ≤ 60 นาที**: ฉีด **Dexamethasone 10 mg IV** ก่อน (15–20 นาที) หรือพร้อมกับ **Empirical Meningeal-Dose IV Antibiotics** โดสแรกทันที (ห้ามรอผล CT หรือ LP!)
+- **Droplet Isolation**: แยกผู้ป่วยใน 24 ชม. แรกหากสงสัย *N. meningitidis* (มี Petechiae/Purpura)
 
-### Empirical CNS Penetration Order Set (Adult — ต้องใช้ Meningeal Dose! 1 แถว = 1 ยา)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
+#### Empirical CNS Penetration Order Set (Adult — ต้องใช้ Meningeal Dose! 1 แถว = 1 ยา)
 | ยา (Drug) | Line of Therapy | ขนาดยา (Meningeal Dose) | วิธีให้ / ระยะเวลา | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
 |---|---|---|---|---|
 | Dexamethasone | Adjunctive (1st-Line) | 10 mg | IV q6h × 4 วัน | ผู้ใหญ่ทุกราย (ให้ก่อน/พร้อม ATB โดสแรก; หยุดถ้าไม่ใช่ *S. pneumoniae / S. suis / H. influenzae*) |
@@ -121,7 +126,21 @@ flowchart TD
 | Aztreonam | Alternative (หากแพ้ยา Beta-lactam รุนแรง) | 2 g | IV q6–8h (คู่ Vancomycin) | แพ้ Penicillin รุนแรง (ยกเว้นแพ้ Ceftazidime) — คลุม Gram-negative / *N. meningitidis* (ปรับเมื่อ CrCl < 30) |
 | TMP-SMX (Co-trimoxazole) | Alternative (หากแพ้ Penicillin + เสี่ยง *Listeria*) | 5 mg/kg (ส่วน TMP) | IV q6–8h × 21 วัน | แทน Ampicillin ในผู้ป่วยอายุ ≥ 50 ปี/ภูมิคุ้มกันต่ำที่แพ้ Penicillin รุนแรง (ปรับเมื่อ CrCl < 30; หลีกเลี่ยงไตรมาส 1/3 ของการตั้งครรภ์) |
 
+### 3. Non-Pharmacologic & Procedures
+- **Lumbar Puncture (LP)**: เจาะทันทีหากไม่เข้าเกณฑ์ IDSA CT Criteria; หากเข้าเกณฑ์ให้ทำ **Non-Contrast CT Brain** หลังฉีดยาแล้วเพื่อคัดกรอง Mass effect ก่อนเจาะ LP
+- **Neurosurgery Consult**: ปรึกษาด่วนหาก CT พบ Mass effect/Herniation, Brain abscess หรือต้องถอด/เปลี่ยน Shunt ที่ติดเชื้อ
+- **Infection Control**: Droplet isolation 24 ชม. แรกหลังได้ยาสำหรับ *N. meningitidis*
+
+### 4. Supportive Care
 - **Chemoprophylaxis (*N. meningitidis*)**: ให้ **Ciprofloxacin 500 mg PO single dose** (หรือ **Ceftriaxone 250 mg IM single dose** ในหญิงตั้งครรภ์) แก่ผู้สัมผัสใกล้ชิด/บุคลากรที่สัมผัสเสมหะโดยไม่สวมหน้ากาก
+- **Increased ICP & Airway Care**: ยกหัวเตียง 30 องศา, คุมไข้, ใส่ท่อช่วยหายใจหาก GCS ≤ 8–12 หรือมีชัก/ทางเดินหายใจไม่ปลอดภัย
+- **Electrolytes & Fluid**: เฝ้าระวังและแก้ SIADH (Hyponatremia) อย่างระมัดระวัง
+
+### 5. Monitoring & Lab Follow-up
+- **Targeted De-escalation**: ปรับยาให้จำเพาะตามผล CSF Gram Stain, Culture และ Multiplex PCR ทันทีที่ผลออก
+- **หยุด Dexamethasone**: หยุดทันทีหากเชื้อไม่ใช่ *S. pneumoniae / S. suis / H. influenzae*
+- **Vancomycin TDM & Renal Panel**: เจาะ Vancomycin Trough ก่อนโดสที่ 4 (เป้า **15–20 mcg/mL**) และติดตาม BUN/Cr/Electrolytes
+- **Hearing Screen (Audiometry)**: ตรวจการได้ยินในผู้ป่วย *S. pneumoniae* และ ***S. suis* (ไข้หูดับ)** ทุกรายก่อน/หลังจำหน่าย
 
 ## Disposition & Follow-up
 

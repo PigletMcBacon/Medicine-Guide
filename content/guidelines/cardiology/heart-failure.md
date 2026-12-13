@@ -11,7 +11,7 @@ guidelineOrg: "ESC 2026 • AHA/ACC/HFSA"
 guidelineYear: 2026
 thaiCpg: "Heart Failure Council of Thailand (HFCT) CPG"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl", "cha2ds2-va"]
@@ -49,6 +49,13 @@ references: []
 - **ค้นหาตัวกระตุ้นเฉียบพลัน ("CHAMPIT")**: **C**oronary (ACS), **H**TN emergency, **A**rrhythmia (AFib RVR), **M**echanical, **P**E, **I**nfection, **T**amponade
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: อาการ/อาการแสดงของ HF (PND, Orthopnea, JVP โป่ง, Rales, S3 gallop, บวม) + ความผิดปกติของโครงสร้าง/การทำงานหัวใจบน **Echocardiogram (TTE)** + **NT-proBNP / BNP** หรือหลักฐาน Congestion (CXR/Lung US)
+- **ค่า Cutoff ยืนยันโรค (ESC 2026)**:
+  - **Acute Rule-In (ER/IPD)**: NT-proBNP อายุ <50 ปี **> 450**, 50–75 ปี **> 900**, >75 ปี **> 1,800 pg/mL** (หรือ BNP **> 400 pg/mL**) • Rule-Out: NT-proBNP **< 300** / BNP **< 100 pg/mL**
+  - **Chronic / OPD**: NT-proBNP **≥ 125 pg/mL** หรือ BNP **≥ 35 pg/mL**
+  - **กลุ่ม LVEF (ESC 2026)**: **LVEF < 50%** (รวม HFrEF + HFmrEF) vs **HFpEF (LVEF ≥ 50%)**
 
 ### 1. Universal Definition of Heart Failure & Exact Biomarker / LVEF Cutoffs (ESC 2026)
 - **Universal Criteria**: อาการ/อาการแสดงของ HF (Framingham Major: PND, Orthopnea, JVP โป่ง, Rales, S3 gallop, Acute pulmonary edema, Cardiomegaly) **ร่วมกับ** ความผิดปกติทางโครงสร้าง/การทำงานของหัวใจ **และ** ≥ 1 ข้อต่อไปนี้: (1) Natriuretic peptide สูงเกินเกณฑ์ หรือ (2) หลักฐาน Congestion เชิงประจักษ์ (CXR/Lung US/Echo)
@@ -102,12 +109,13 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Priority Order)
-1. **Step 1 — Stabilize & Unload (0–60 นาที)**: จัดการ **CHAMPIT** + พยุงการหายใจ (**NIV** หากหอบหนัก/SCAPE) + **IV Nitroglycerin** (เมื่อ SBP ≥ 110) หรือ **Vasopressor/Inotrope** (เมื่อ Cold & Wet)
-2. **Step 2 — Aggressive Decongestion & Check 2h Response**: ให้ **IV Furosemide** แล้วประเมินที่ 2 ชม. (ถ้า Urine Na < 50–70 หรือ UOP < 100 mL/hr → เพิ่มขนาดเป็น 2 เท่า หรือเสริม **Acetazolamide / Thiazide**)
-3. **Step 3 — Start & Uptitrate Foundational Therapy (STRONG-HF)**: เริ่ม **SGLT2i + ARNI/ACEi + Beta-blocker (เมื่อแห้งแล้ว) + MRA/Finerenone** ตั้งแต่ก่อนจำหน่ายและนัดปรับยาเร็วภายใน 6 สัปดาห์
+### 1. Immediate / ทำทันที
+- **Acute Pulmonary Edema (SCAPE)**: จัดท่านั่งห้อยขา + เริ่ม **NIV (CPAP/BiPAP)** ทันที + **IV Nitroglycerin** (เมื่อ SBP ≥ 110 mmHg) + **IV Furosemide**
+- **Cardiogenic Shock ("Cold & Wet")**: **ห้ามให้ Beta-blocker หรือ Vasodilator!** เริ่ม **Norepinephrine** (คุม MAP ≥ 65 mmHg) ± **Dobutamine** ก่อนขับปัสสาวะ
+- **ค้นหาตัวกระตุ้น ("CHAMPIT")**: **C**oronary (ACS), **H**TN emergency, **A**rrhythmia (AFib RVR), **M**echanical, **P**E, **I**nfection, **T**amponade
 
-### 1. Acute Decongestion & Vasoactive Agents (ADHF — 1 แถว = 1 ยา)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
+#### 2.1 Acute Decongestion & Vasoactive Agents (ADHF — 1 แถว = 1 ยา)
 | ยา (Drug) | ระดับการเลือก (Line) | ขนาดยาและวิธีให้ | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / ทางเลือกกรณีแพ้ยา |
 |---|---|---|---|---|
 | IV Furosemide (Diuretic-naive) | 1st-Line | 20–40 mg IV bolus q12h | ผู้ป่วย ADHF ที่ไม่เคยกินยาขับปัสสาวะมาก่อน | ประเมินที่ 2 ชม.: หาก UOP < 100 mL/hr ให้เพิ่มเป็น 2 เท่า; แพ้ Sulfa รุนแรงให้ปรึกษาใช้ **Ethacrynic acid** (cross-reactivity ของ Furosemide กับยาปฏิชีวนะ Sulfa ต่ำมาก) |
@@ -117,7 +125,7 @@ flowchart TD
 | IV Nitroglycerin (NTG) | 1st-Line (Vasodilator ใน SCAPE) | 10–20 mcg/min IV drip (titrate ถึง 100–200 mcg/min) | **Hypertensive Acute Pulmonary Edema (SCAPE)** เมื่อ **SBP ≥ 110 mmHg** | ห้ามใช้เมื่อ SBP < 90, RV infarction, หรือใช้ PDE-5i ใน 24–48 ชม. |
 | Norepinephrine IV | 1st-Line (Vasopressor) | 0.05–0.5 mcg/kg/min IV drip (เป้า MAP ≥ 65 mmHg) | **Cardiogenic Shock ("Cold & Wet")** ที่ SBP < 90 mmHg | เสริม **Dobutamine 2.5–10 mcg/kg/min** หาก Cardiac output ยังต่ำ |
 
-### 2. Foundational Medical Therapy (ESC 2026 — ปรับสู่เป้าหมายใน 6 สัปดาห์ตาม STRONG-HF!)
+#### 2.2 Foundational Medical Therapy (ESC 2026 — ปรับสู่เป้าหมายใน 6 สัปดาห์ตาม STRONG-HF!)
 | ยา (Drug) | ระดับการเลือก (Line) | ขนาดเริ่มต้น → เป้าหมาย | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / ปรับไต / ทางเลือกกรณีแพ้ยา |
 |---|---|---|---|---|
 | Sacubitril/Valsartan (ARNI) | 1st-Line (Preferred) | 24/26 หรือ 49/51 mg → 97/103 mg PO BID | **LVEF < 50% (Class I)** ที่มี SBP ≥ 100 mmHg | **ต้องหยุด ACEi อย่างน้อย 36 ชม. ก่อนเริ่ม ARNI!** ห้ามใช้หากเคย Angioedema หรือตั้งครรภ์ |
@@ -127,6 +135,19 @@ flowchart TD
 | Spironolactone (Steroidal MRA) | 1st-Line (LVEF < 50%) | 12.5–25 mg → 50 mg PO OD | **LVEF < 50% (Class I)** ที่ **eGFR > 30** และ **K⁺ < 5.0 mEq/L** | ระวัง Hyperkalemia / Gynecomastia (เปลี่ยนเป็น Eplerenone หากมี Gynecomastia) |
 | Finerenone (Non-Steroidal MRA) | 1st-Line (LVEF > 40% / HFpEF) | 10–20 mg → 40 mg PO OD | **LVEF > 40% / HFpEF (Class I Level A — ESC 2026!)** ที่ **eGFR ≥ 25** และ **K⁺ ≤ 5.0** | ลด HF hospitalization (FINEARTS-HF); ไม่เกิด Gynecomastia |
 | Dapagliflozin / Empagliflozin | 1st-Line (ทุก LVEF!) | 10 mg PO OD | **ทุก LVEF ทั้ง < 50% และ ≥ 50% (Class I!)** แม้ไม่เป็นเบาหวาน (เริ่มได้ตั้งแต่ eGFR ≥ 20–25) | ระวัง Genital mycotic infection และ Euglycemic DKA (หยุดชั่วคราวช่วงป่วยหนัก/งดน้ำอาหาร) |
+
+### 3. Non-Pharmacologic & Procedures
+- **Non-Invasive Ventilation (CPAP / BiPAP)**: เริ่มทันทีในภาวะ SCAPE หรือ Respiratory distress ช่วยลดอัตราการใส่ท่อช่วยหายใจและลดตาย
+- **Device & Lifestyle**: ประเมิน **ICD / CRT** ตามข้อบ่งชี้; จำกัดเกลือและติดตามน้ำหนักตัวทุกวัน (Fluid/Salt restriction ในรายน้ำเกิน)
+
+### 4. Supportive Care
+- **Oxygen Therapy**: ให้ O₂ เมื่อ `SpO₂ < 90%` หรือ PaO₂ < 60 mmHg (เลี่ยง Hyperoxia)
+- **IV Iron Supplementation**: พิจารณาให้ IV Iron ใน HFrEF เมื่อขาดธาตุเหล็ก (**Ferritin < 100 ng/mL** หรือ **100–299 + TSAT < 20%**)
+- **VTE Prophylaxis**: ให้ LMWH/UFH (หรือ IPC) ในผู้ป่วย ADHF ที่นอนติดเตียง
+
+### 5. Monitoring & Lab Follow-up
+- **ประเมินการตอบสนอง Diuretic ที่ 2 ชม.**: เป้าหมาย **Spot Urine Na > 50–70 mEq/L** หรือ **UOP > 100–150 mL/hr** (หากต่ำกว่าให้เพิ่มขนาด Furosemide 2 เท่าหรือเสริม Acetazolamide/Thiazide)
+- **STRONG-HF Uptitration & Lab Check**: ชั่งน้ำหนัก/I/O ทุกวัน; เจาะ **BUN/Cr + Electrolytes (K⁺, Na⁺)** ซ้ำภายใน **1–2 สัปดาห์** หลังเริ่ม/ปรับ Foundational Therapy สู่เป้าหมายใน **6 สัปดาห์**
 
 ## Disposition & Follow-up
 
@@ -141,7 +162,15 @@ flowchart TD
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### AHA/ACC/HFSA Stages & 4 LVEF Categories
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: อาการ/อาการแสดง HF + **BNP / NT-proBNP** + **Echocardiogram (TTE)** เพื่อจำแนก **4 LVEF Categories** และ Stage A–D
+- **ค่า Cutoff ยืนยันโรค**:
+  - **HFrEF**: **LVEF ≤ 40%** + อาการ HF
+  - **HFmrEF**: **LVEF 41–49%**
+  - **HFpEF**: **LVEF ≥ 50%**
+  - **HFimpEF**: เคย **LVEF ≤ 40%** แล้วดีขึ้นเป็น **> 40%** (*ห้ามหยุด GDMT!*)
+
+### 1. AHA/ACC/HFSA Stages & 4 LVEF Categories
 | การแบ่งกลุ่ม (AHA/ACC/HFSA) | นิยาม / เกณฑ์ LVEF | แนวทางหลัก |
 |---|---|---|
 | **Stage A (At-Risk)** / **Stage B (Pre-HF)** | มีปัจจัยเสี่ยง (HTN/DM/CAD) หรือ Structural disease / BNP สูงแต่ยังไม่มีอาการ | คุมปัจจัยเสี่ยง + ACEi/SGLT2i ใน DM/Pre-HF |
@@ -163,18 +192,26 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (AHA/ACC GDMT Priority)
-1. **Step 1 — Decongestion**: ขับน้ำส่วนเกินด้วย IV Loop Diuretic จนใกล้ Euvolemic
-2. **Step 2 — Initiate 4 Pillars Simultaneously (Low-Dose)**: เริ่ม ARNI (หรือ ACEi/ARB) + Evidence-based BB + MRA + SGLT2i เร็วที่สุด
-3. **Step 3 — Uptitrate & Device Evaluation**: ปรับยาทุก 1–2 สัปดาห์ และประเมิน **ICD / CRT** หลังได้ GDMT เต็มที่ ≥ 3 เดือนหาก LVEF ยัง ≤ 35%
+### 1. Immediate / ทำทันที
+- **Decongestion & Trigger Control**: ขับน้ำส่วนเกินด้วย IV Loop Diuretic จนใกล้ Euvolemic พร้อมแก้ไข ACS/AFib/HTN emergency
 
-### 4 Pillars of GDMT (AHA/ACC/HFSA — 1 แถว = 1 กลุ่มยา)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
 | กลุ่มยา (GDMT Pillar) | ระดับการเลือก (Line) | ข้อแนะนำใน HFrEF (≤ 40%) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง |
 |---|---|---|---|---|
 | ARNI (Sacubitril/Valsartan) | 1st-Line (เหนือ ACEi/ARB) | Class I (แนะนำ ARNI ก่อน ACEi ใน NYHA II–III) | HFrEF (≤ 40%) และพิจารณาใน HFmrEF (Class IIb); ใช้ ARB หากไอจาก ACEi | หยุด ACEi ≥ 36 ชม. ก่อน ARNI; ห้ามใช้ใน Angioedema/ตั้งครรภ์ |
 | Evidence-Based Beta-Blocker | 1st-Line | Class I (Bisoprolol, Carvedilol, Metoprolol succinate) | HFrEF ทุกรายที่พ้นภาวะช็อก/น้ำท่วมปอดรุนแรง | **ห้ามใช้ Atenolol หรือ Metoprolol tartrate แทน!** |
 | MRA (Spironolactone / Finerenone) | 1st-Line | Class I (Spironolactone/Eplerenone ใน HFrEF) | HFrEF (eGFR > 30, K⁺ < 5.0) และ **Finerenone** ใน LVEF > 40% (FINEARTS-HF) | ติดตาม K⁺ และ Cr ที่ 1 และ 4 สัปดาห์ |
 | SGLT2 Inhibitor | 1st-Line (ทุก LVEF) | Class I (Dapagliflozin / Empagliflozin 10 mg OD) | **ทั้ง HFrEF, HFmrEF และ HFpEF** (eGFR ≥ 20–25) แม้ไม่เป็นเบาหวาน | ลด HF hospitalization และ CV death เด่นชัด |
+
+### 3. Non-Pharmacologic & Procedures
+- **Device Evaluation (ICD / CRT)**: ประเมินหลังได้ GDMT เต็มขนาด **≥ 3 เดือน** แล้ว LVEF ยัง **≤ 35%**
+- **HFimpEF Rule**: **ห้ามหยุด GDMT เด็ดขาด** ในผู้ป่วยที่ LVEF ดีขึ้นเกิน 40% (TRED-HF)
+
+### 4. Supportive Care
+- **Comorbidity & Risk Control**: คุม HTN, DM, AFib, ขาดธาตุเหล็ก (Ferritin/TSAT) และลดเกลือ/จำกัดน้ำเมื่อจำเป็น
+
+### 5. Monitoring & Lab Follow-up
+- **Uptitration & Renal/K⁺ Check**: ปรับเพิ่มยา 4 Pillars ทุก **1–2 สัปดาห์** และติดตาม **Cr + K⁺ ที่ 1 และ 4 สัปดาห์** หลังเริ่ม/ปรับ MRA หรือ ARNI/ACEi
 
 <!-- source: comparison -->
 

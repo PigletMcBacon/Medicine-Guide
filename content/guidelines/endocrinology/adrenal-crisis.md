@@ -11,7 +11,7 @@ guidelineOrg: "Endocrine Society & European Society of Endocrinology (ESE)"
 guidelineYear: 2024
 thaiCpg: "Endocrine Society of Thailand — Glucocorticoid-Induced AI Consensus"
 thaiCpgYear: 2024
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -60,6 +60,10 @@ sources:
 
 ## Diagnostic Criteria & Differential Diagnosis
 
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: วินิจฉัยทางคลินิกทันทีเมื่อพบ **Refractory Shock + ปวดท้องอาเจียน + Hyponatremia/Hypoglycemia** (ห้ามรอผล Cortisol ก่อนรักษา!) แล้วค่อยยืนยันด้วย **Random / 8:00 AM Cortisol**, **Plasma ACTH** และ **250 mcg Cosyntropin Test**
+- **ค่า Cutoff ยืนยันโรค**: **Random Cortisol ช่วง Crisis `< 10–18 mcg/dL`** • **8:00 AM Cortisol `< 3–5 mcg/dL`** (`> 15–18` Rule out; `5–15` ส่ง Stim test) • **Cosyntropin Peak `< 18 mcg/dL`** • **ACTH `> 100 pg/mL`** = Primary AI vs **`< 10–20 pg/mL`** = Secondary/Tertiary AI
+
 ### 1. เกณฑ์ห้องปฏิบัติการยืนยันภาวะ Adrenal Insufficiency (Endocrine Society & ESE 2024)
 | การทดสอบ (Test) | ค่าที่ยืนยัน AI (Confirm AI) | ค่ากลาง (Indeterminate) | ค่าที่ตัด AI ออก (Rule Out AI) | หมายเหตุทางคลินิก |
 |---|---|---|---|---|
@@ -95,27 +99,36 @@ sources:
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Priority Order)
-1. **Step 1 (STAT ภายในไม่กี่นาที)**: เจาะ Random Cortisol/ACTH + เช็ก DTX → ฉีด **Hydrocortisone 100 mg IV bolus ทันที** (ห้ามรอผลแล็บ!) + แก้ Hypoglycemia ด้วย 50% Glucose หาก `< 70 mg/dL`
-2. **Step 2 (ชั่วโมงแรก — Resuscitation & Precipitant)**: โหลดสารน้ำ **0.9% NaCl 1,000 mL IV** (หรือ **5%D/NSS** หากน้ำตาลต่ำ) + ให้ยาปฏิชีวนะ/รักษาตัวกระตุ้น (Sepsis) + ต่อ **Hydrocortisone 50 mg IV q6h**
-3. **Step 3 (24–72 ชม. — Step-Down & Prevention)**: เมื่อพ้นช็อกและคุมต้นเหตุได้ ค่อยๆ ลดเป็น Oral Glucocorticoid + เพิ่ม **Fludrocortisone เฉพาะ Primary AI** + สอน **Sick-Day Rules** และออก Steroid Alert Card ก่อนกลับบ้าน
+### 1. Immediate / ทำทันที
+- **เจาะ Random Cortisol + ACTH 1 หลอด แล้วฉีด `Hydrocortisone 100 mg IV bolus` ทันที!** (ห้ามรอผลแล็บ!)
+- **เช็ก DTX STAT**: หาก `< 70 mg/dL` ฉีด **50% Glucose 50 mL IV push** ทันที แล้วต่อด้วย **5%D/NSS**
+- **Fluid Resuscitation**: โหลด **0.9% NaCl 1,000 mL IV** ใน 1 ชม. แรก (หรือ 5%D/NSS ถ้าน้ำตาลต่ำ) + ค้นหาและรักษาตัวกระตุ้น (Sepsis/Infection)
 
-### 1. Acute Adrenal Crisis & Maintenance Order Set (Adult — 1 แถว = 1 รายการ)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
 | ยา / สารน้ำ | ระดับคำแนะนำ (Line of Therapy) | ขนาดยาและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังสำคัญ |
 |---|---|---|---|---|
 | **Hydrocortisone IV** | **1st-Line (STAT Crisis)** | **100 mg IV bolus** ทันที → **50 mg IV q6h** (หรือ 200 mg/24h infusion) × 24–48 ชม. | ผู้ป่วย Adrenal Crisis ทุกราย (Shock, ซึม, อาเจียน, ตั้งครรภ์, หลังผ่าตัด) | ขนาด >50 mg/day มีฤทธิ์ Mineralocorticoid พอ **ไม่ต้องให้ Fludrocortisone ช่วง Crisis!** |
 | **Dexamethasone IV** | **Alternative (เฉพาะกรณีจำเป็น)** | **4 mg IV bolus** q24h (หรือ q12h) | กรณีไม่มี Hydrocortisone หรือ **ผู้ป่วยไม่ช็อกที่ยังไม่รู้วินิจฉัยและจำเป็นต้องทำ Cosyntropin test ทันที** | ไม่มีฤทธิ์ Mineralocorticoid — ในช็อกวิกฤตให้ใช้ **Hydrocortisone** เป็นหลักเสมอ |
-| **0.9% NaCl (NSS)** | **1st-Line (Resuscitation)** | **1,000 mL IV** ใน 1 ชม. แรก → 2–4 ลิตรใน 24 ชม. | Adrenal Crisis ที่มีความดันตก/ขาดน้ำ และ DTX ปกติ | ลดอัตราเร็วใน **HFrEF / CKD / ผู้สูงอายุ**; ระวัง **Na⁺ ขึ้นเกิน 8 mEq/L/24h** ใน Severe Hyponatremia! |
-| **5%D/NSS (ร่วมกับ 50% Glucose)** | **1st-Line (เมื่อ Hypoglycemia)** | **50% Glucose 50 mL IV** หาก DTX < 70 → ตามด้วย **5%D/NSS** | ผู้ป่วย Adrenal Crisis ที่มีภาวะน้ำตาลต่ำร่วมด้วย | ติดตาม DTX q1–2h จนคงที่ |
 | **Oral Hydrocortisone** | **1st-Line (Maintenance Step-Down)** | **15–25 mg/day** (แบ่ง 10–15 mg เช้า + 5–10 mg บ่าย) | ผู้ป่วย AI ทั่วไปหลังพ้น Crisis, **หญิงตั้งครรภ์** (ปลอดภัยไม่ผ่านรกมาก) และกลุ่มกำลัง Taper | ออกฤทธิ์ใกล้เคียงธรรมชาติ (Physiologic) แต่ต้องกินวันละ 2–3 มื้อ |
 | **Oral Prednisolone** | **Alternative / 2nd-Line (Maintenance)** | **3–5 mg PO OD** ตอนเช้า | ผู้ป่วยที่ลืมกินยาหลายมื้อ, บริบท รพ.ไทยที่สะดวกกว่า หรือกลุ่ม Glucocorticoid-Induced AI ที่กำลังค่อยๆ Taper | ห้ามเกิน 5 mg/day ในระยะยาวเพื่อลดพิษ Cushingoid |
 | **Fludrocortisone** | **1st-Line (เฉพาะ Primary AI)** | **0.05–0.1 mg PO OD** | **เฉพาะ Primary AI (Addison's)** เมื่อลด Hydrocortisone ลง `< 50 mg/day` | **ห้าม/ไม่ต้องให้ใน Secondary หรือ Steroid-Induced AI!** ติดตาม BP, K⁺ และ Plasma Renin |
 
-### 2. Sick-Day Rules (กฎชีวิตที่ต้องสอนผู้ป่วยทุกรายก่อนจำหน่าย!)
-- **ป่วยเล็กน้อย / มีไข้ > 38°C / เป็นหวัด**: **เพิ่มขนาด Oral Steroid เป็น 2–3 เท่า** ("Double/Triple dose") นาน 2–3 วันจนหายป่วย
-- **อาเจียน กินยาไม่ได้ หรือท้องเสียรุนแรง**: **ห้ามรอดูอาการที่บ้าน!** ต้องรีบมา ER เพื่อฉีด **IV/IM Hydrocortisone 100 mg** ทันที!
-- **ผ่าตัดใหญ่ / อุบัติเหตุรุนแรง**: แจ้งแพทย์/วิสัญญีให้ **Stress-dose Hydrocortisone 100 mg IV** ก่อนผ่าตัด!
-- แนะนำให้พก **บัตรประจำตัวผู้ป่วย Adrenal Insufficiency (Steroid Alert Card)** ตลอดเวลา
+### 3. Non-Pharmacologic & Procedures
+- **Sick-Day Rules (สอนผู้ป่วยทุกรายก่อนกลับบ้าน)**:
+  - **ป่วยเล็กน้อย / ไข้ `> 38°C`**: เพิ่ม Oral Steroid เป็น **2–3 เท่า** ("Double/Triple dose") นาน 2–3 วันจนหาย
+  - **อาเจียน กินยาไม่ได้ หรือท้องเสียรุนแรง**: ห้ามรอดูอาการที่บ้าน — ต้องรีบมา ER เพื่อฉีด **IV/IM Hydrocortisone 100 mg** ทันที
+  - **ผ่าตัดใหญ่ / อุบัติเหตุรุนแรง**: แจ้งแพทย์/วิสัญญีให้ **Stress-dose Hydrocortisone 100 mg IV** ก่อนผ่าตัด
+- **Steroid Alert Card**: ออกบัตรประจำตัวผู้ป่วย Adrenal Insufficiency ให้พกติดตัวตลอดเวลา
+
+### 4. Supportive Care
+- **0.9% NaCl / 5%D/NSS Resuscitation**: ให้ **1,000 mL IV** ใน 1 ชม. แรก → **2–4 ลิตรใน 24 ชม.** (ลดอัตราเร็วใน HFrEF / CKD / ผู้สูงอายุ)
+- **Hypoglycemia Bridge**: ใช้ **50% Glucose 50 mL IV** เมื่อ DTX `< 70` แล้วต่อ **5%D/NSS** จนระดับน้ำตาลคงที่
+- **Treat Precipitant**: ให้ Empirical Antibiotics ทันทีหากสงสัย Sepsis ซึ่งเป็นตัวกระตุ้นอันดับ 1
+
+### 5. Monitoring & Lab Follow-up
+- **Serial DTX & Serum Na⁺/K⁺**: เช็ก DTX q1–2h ในระยะ Hypoglycemia และติดตาม Serum Na⁺ ใน Severe Hyponatremia (**ระวัง Na⁺ พุ่งเกิน 8 mEq/L/24h** จาก Water diuresis หลังได้ Hydrocortisone!)
+- **HPA Axis Recovery (Glucocorticoid-Induced AI — ESE 2024)**: ค่อยๆ Taper ช้าๆ เมื่อลดถึงระดับ physiological (`Prednisolone 5 mg/day`) และตรวจ **8:00 AM Cortisol** (หาก `> 10–15 mcg/dL` จึงพิจารณาหยุดยา)
+- **Fludrocortisone Monitoring (Primary AI)**: ติดตาม BP, อาการบวม, Serum K⁺, และ Plasma Renin ที่ OPD
 
 ## Disposition & Follow-up
 

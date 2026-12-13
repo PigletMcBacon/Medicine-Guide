@@ -1,22 +1,22 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { ArrowRight, Pill, Search, Sparkles, X } from 'lucide-react';
-import { ParsedGuideline, SPECIALTY_MAP } from '../types/guideline';
+import { ArrowRight, BookOpen, ClipboardList, Pill, Search, Sparkles, X } from 'lucide-react';
+import { ParsedGuideline } from '../types/guideline';
 import { createGuidelineSearch } from '../lib/search';
 
 const QUICK_CHIPS = [
-  'HIV',
-  'TB',
-  'Heart Failure',
-  'GOLD',
-  'GINA',
-  'Dengue',
+  'KCl',
+  'PRC',
+  'Blenderized',
+  'IV Fluid',
+  'HTN',
+  'DLP',
   'DM',
-  'CKD',
-  'ICH',
-  'ACLS',
-  'Anemia',
-  'SLE',
+  'Sepsis',
+  'Dengue',
+  'Brugada',
+  'IE',
+  'Acid-Base',
 ];
 
 export function SearchModal({
@@ -61,7 +61,7 @@ export function SearchModal({
         setActiveIdx((i) => Math.max(i - 1, 0));
       } else if (e.key === 'Enter' && results[activeIdx]) {
         e.preventDefault();
-        navigate(`/guideline/${results[activeIdx].meta.slug}`);
+        navigate(results[activeIdx].route);
         onClose();
       }
     };
@@ -73,11 +73,11 @@ export function SearchModal({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-start justify-center bg-slate-950/60 p-3 pt-[10vh] backdrop-blur-xs"
+      className="fixed inset-0 z-50 flex items-start justify-center bg-slate-950/60 p-3 pt-[8vh] backdrop-blur-xs"
       onClick={onClose}
       role="dialog"
       aria-modal="true"
-      aria-label="ค้นหา Guideline"
+      aria-label="ค้นหา Guideline และ Basic Ward Orders"
     >
       <div
         className="w-full max-w-2xl overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xl dark:border-slate-800 dark:bg-slate-900"
@@ -89,7 +89,7 @@ export function SearchModal({
             ref={inputRef}
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="ค้นหาโรค, ตัวย่อ, ชื่อยา, Lab หรืออาการ (ไทย/English)..."
+            placeholder="ค้นหาโรค, รายละเอียดในไกด์ไลน์, ยา, Lab, หรือ Ward Orders..."
             className="w-full bg-transparent text-base text-slate-900 placeholder:text-slate-400 focus:outline-none dark:text-slate-100"
           />
           {query && (
@@ -111,7 +111,7 @@ export function SearchModal({
           <div className="border-b border-slate-100 bg-slate-50/70 px-4 py-2.5 dark:border-slate-800/80 dark:bg-slate-900/60">
             <div className="mb-1.5 flex items-center gap-1.5 text-xs font-medium text-slate-500 dark:text-slate-400">
               <Sparkles className="h-3.5 w-3.5 text-teal-600 dark:text-teal-400" />
-              ค้นหายอดนิยมบนวอร์ด
+              ค้นหายอดนิยม (Ward Orders & Guidelines)
             </div>
             <div className="flex flex-wrap gap-1.5">
               {QUICK_CHIPS.map((chip) => (
@@ -128,23 +128,22 @@ export function SearchModal({
           </div>
         )}
 
-        <div className="max-h-[60vh] overflow-y-auto p-2">
+        <div className="max-h-[62vh] overflow-y-auto p-2">
           {results.length === 0 ? (
             <div className="py-12 text-center text-sm text-slate-500 dark:text-slate-400">
-              ไม่พบ Guideline ที่ตรงกับ &ldquo;{query}&rdquo;
+              ไม่พบ Guideline หรือ Ward Order ที่ตรงกับ &ldquo;{query}&rdquo;
             </div>
           ) : (
             <ul className="space-y-1">
-              {results.map((g, idx) => {
-                const spec = SPECIALTY_MAP[g.meta.specialty];
+              {results.map((hit, idx) => {
                 const isSelected = idx === activeIdx;
                 return (
-                  <li key={g.meta.id}>
+                  <li key={hit.uid}>
                     <button
                       type="button"
                       onMouseEnter={() => setActiveIdx(idx)}
                       onClick={() => {
-                        navigate(`/guideline/${g.meta.slug}`);
+                        navigate(hit.route);
                         onClose();
                       }}
                       className={`flex w-full items-start justify-between gap-3 rounded-xl px-3.5 py-3 text-left transition ${
@@ -154,26 +153,60 @@ export function SearchModal({
                       }`}
                     >
                       <div className="min-w-0 flex-1">
-                        <div className="flex flex-wrap items-center gap-2">
+                        <div className="flex flex-wrap items-center gap-1.5">
+                          {hit.kind === 'ward-basic' && (
+                            <ClipboardList className="h-3.5 w-3.5 shrink-0 text-teal-600 dark:text-teal-400" />
+                          )}
                           <span className="font-semibold text-slate-900 dark:text-slate-100">
-                            {g.meta.title}
+                            {hit.title}
                           </span>
                           <span
-                            className={`rounded-full px-2 py-0.5 text-[11px] font-medium ${spec.badgeBg} ${spec.badgeText}`}
+                            className={`rounded-full px-2 py-0.5 text-[11px] font-medium ${hit.badgeBg} ${hit.badgeText}`}
                           >
-                            {spec.shortName}
+                            {hit.badge}
                           </span>
-                          <span className="rounded-full bg-slate-100 px-2 py-0.5 font-mono text-[11px] font-medium text-slate-600 dark:bg-slate-800 dark:text-slate-300">
-                            {g.meta.guidelineYear}
-                          </span>
+                          {hit.year && (
+                            <span className="rounded-full bg-slate-100 px-2 py-0.5 font-mono text-[11px] font-medium text-slate-600 dark:bg-slate-800 dark:text-slate-300">
+                              {hit.year}
+                            </span>
+                          )}
                         </div>
+
                         <p className="mt-0.5 text-xs text-slate-600 dark:text-slate-300">
-                          {g.meta.titleTh} — {g.meta.summary}
+                          {hit.titleTh} — {hit.summary}
                         </p>
-                        {g.meta.drugs.length > 0 && (
+
+                        {/* Deep Match Snippet + Section Badge */}
+                        {hit.snippet && hit.matchedSectionLabel && (
+                          <div className="mt-2 rounded-lg border border-teal-200/80 bg-white/90 px-2.5 py-1.5 text-xs dark:border-teal-900/70 dark:bg-slate-950/70">
+                            <div className="mb-0.5 flex flex-wrap items-center gap-1.5 text-[10px] font-bold text-teal-700 dark:text-teal-400">
+                              <BookOpen className="h-3 w-3 shrink-0" />
+                              <span>เจอใน: {hit.matchedSectionLabel}</span>
+                              {hit.matchedSourceLabel && (
+                                <span className="rounded bg-teal-100/80 px-1.5 py-0.2 text-[10px] dark:bg-teal-950">
+                                  {hit.matchedSourceLabel}
+                                </span>
+                              )}
+                              {hit.matchCount > 1 && (
+                                <span className="text-slate-500 dark:text-slate-400">
+                                  (+อีก {hit.matchCount - 1} หัวข้อ)
+                                </span>
+                              )}
+                            </div>
+                            <div className="line-clamp-2 leading-relaxed text-slate-700 dark:text-slate-200">
+                              {hit.snippet.before}
+                              <mark className="rounded bg-amber-200 px-0.5 font-semibold text-slate-950 dark:bg-amber-500/40 dark:text-amber-100">
+                                {hit.snippet.match}
+                              </mark>
+                              {hit.snippet.after}
+                            </div>
+                          </div>
+                        )}
+
+                        {!hit.snippet && hit.drugs.length > 0 && (
                           <div className="mt-1.5 flex items-center gap-1 text-[11px] text-slate-500 dark:text-slate-400">
                             <Pill className="h-3 w-3 shrink-0" />
-                            <span className="truncate">{g.meta.drugs.slice(0, 5).join(', ')}</span>
+                            <span className="truncate">{hit.drugs.slice(0, 5).join(', ')}</span>
                           </div>
                         )}
                       </div>
@@ -187,8 +220,8 @@ export function SearchModal({
         </div>
 
         <div className="flex items-center justify-between border-t border-slate-100 bg-slate-50 px-4 py-2 text-[11px] text-slate-500 dark:border-slate-800 dark:bg-slate-950/60 dark:text-slate-400">
-          <span>พบ {results.length} รายการ (รองรับชื่อโรค ยา Lab ไทย/อังกฤษ)</span>
-          <span className="hidden sm:inline">↑↓ เลือก • Enter เปิดอ่าน</span>
+          <span>พบ {results.length} รายการ (ค้นหาลึกถึงเนื้อหาใน Guideline & Basic Ward Orders)</span>
+          <span className="hidden sm:inline">↑↓ เลือก • Enter กระโดดไปหัวข้อ</span>
         </div>
       </div>
     </div>

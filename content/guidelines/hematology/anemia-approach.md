@@ -11,7 +11,7 @@ guidelineOrg: "AGA / BSH / AABB & Thai Society of Hematology (TSH)"
 guidelineYear: 2024
 thaiCpg: "Thai Society of Hematology Thalassemia & Anemia CPG"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -50,13 +50,15 @@ sources:
 
 ## Red Flags & Immediate Stabilization
 
-- **Symptomatic Severe Anemia / Hemodynamic Instability**:
-  - หากมี **Active Bleeding, Hypotension, Angina / Acute Ischemia, Acute Heart Failure หรือซึม** → เตรียม **PRC (Packed Red Cells)** ทันที (ให้ช้าๆ 3–4 ชม./ถุงในผู้สูงอายุ/โรคหัวใจ + พิจารณา Furosemide 20 mg IV เพื่อป้องกัน **TACO!**)
-- **ห้ามรีบเติมเลือดในผู้ป่วย Chronic Severe Anemia ที่อาการคงที่ (เช่น IDA Hb 5–6 g/dL แต่เดินมา OPD เองได้!)**:
-  - ให้เลือดเร็วเกินไปใน Chronic anemia ทำให้เกิด **High-output Heart Failure / Pulmonary Edema (TACO)** ได้ง่ายมาก! ให้เฉพาะเมื่อ `Hb < 7 g/dL` ร่วมกับมีอาการ หรือให้ทีละ **1 unit ช้าๆ** แล้วประเมินซ้ำ!
-- **Acute Hemolytic Crisis / MAHA (TTP/DIC)**: หากซีดลงฮวบ + ตัวเหลือง + ปัสสาวะสีโค้ก + **Schistocytes + เกล็ดเลือดต่ำ** → รีบประเมิน **TTP (PLASMIC Score)** และปรึกษา Hematology ด่วน!
+- **Symptomatic Severe Anemia / Hemodynamic Instability**: มี Active bleeding, Hypotension, Angina/ACS หรือ Acute HF → ให้ **PRC** ทันที (หยดช้าๆ 3–4 ชม./ถุงในผู้สูงอายุ/โรคหัวใจ ± Furosemide 20 mg IV กัน **TACO!**)
+- **Chronic Severe Anemia ที่อาการคงที่ (เช่น IDA Hb 5–6 g/dL เดินมา OPD)**: ห้ามรีบอัดเลือดเร็วเพราะเสี่ยง **TACO / High-output HF**! ให้เฉพาะเมื่อ `Hb < 7 g/dL` มีอาการ หรือให้ทีละ **1 unit ช้าๆ** แล้วประเมินซ้ำ
+- **Acute Hemolytic Crisis / MAHA (TTP / DIC)**: ซีดลงฮวบ + ตัวเหลือง + ฉี่สีโค้ก + **Schistocytes > 1% + เกล็ดเลือดต่ำ** → ประเมิน **TTP (PLASMIC Score)** และปรึกษา Hematology ด่วน
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: ใช้ **CBC (Hb, MCV, RDW) + Peripheral Blood Smear (PBS) + Reticulocyte Count (RPI)** จำแนกเป็น Microcytic / Normocytic / Macrocytic แล้วตรวจยืนยันด้วย **Ferritin/TSAT, OF/DCIP + Hb Typing (ไทย), Hemolysis Panel, หรือ B12/Folate**
+- **ค่า Cutoff ยืนยันโรค**: **Anemia (WHO)**: ชาย **Hb < 13.0**, หญิง **< 12.0**, ตั้งครรภ์ **< 11.0 g/dL**; **IDA**: **Ferritin < 30 ng/mL** (**< 100 หรือ TSAT < 20%** ใน CKD/HF/อักเสบ); **Thalassemia**: **Mentzer < 13, RBC > 5 ล้าน**; **B12**: **< 200 pg/mL**; **Folate**: **< 2–4 ng/mL**
 
 ### 1. เกณฑ์วินิจฉัยและค่า Cutoff แล็บหลัก (WHO / AGA / BSH)
 *(เกณฑ์ภาวะโลหิตจาง WHO: ชาย **`Hb < 13.0 g/dL`** | หญิงไม่ตั้งครรภ์ **`Hb < 12.0 g/dL`** | หญิงตั้งครรภ์ **`Hb < 11.0 g/dL`**)*
@@ -104,12 +106,13 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Priority Order)
-1. **Step 1 (Stabilization & Transfusion Check)**: ประเมิน Hemodynamics และอาการขาดเลือด — ให้ **PRC เฉพาะเมื่อ `Hb < 7.0 g/dL`** (`< 8.0` ใน ACS/ผ่าตัดหัวใจ-กระดูก) ทีละ **1 unit ช้าๆ** ป้องกัน TACO
-2. **Step 2 (Definitive Replacement ตามสาเหตุที่ยืนยันแล้ว)**: แก้ไขจำเพาะ (IDA = Oral Iron วันเว้นวัน; B12 = IM/High-dose PO; Thalassemia = Folic Acid **ห้ามจ่ายเหล็ก!**)
-3. **Step 3 (Treat Underlying Cause & Follow-up)**: ส่ง **EGD + Colonoscopy** ในผู้ป่วย IDA กลุ่มเสี่ยงสูง และนัดตรวจ **CBC ซ้ำใน 2–4 สัปดาห์** (Hb ต้องขึ้น `≥ 1–2 g/dL`)
+### 1. Immediate / ทำทันที
+- **Stabilize & Transfusion Check**: ประเมิน Hemodynamics และตรวจ **PBS** ทันทีเพื่อจับ MAHA/Schistocytes (> 1%) หรือ Blasts
+- **Restrictive Transfusion**: ให้ **PRC / LPRC** เฉพาะเมื่อ **Hb < 7.0 g/dL** (`< 8.0 g/dL` ใน ACS/ผ่าตัดหัวใจ-กระดูก) ครั้งละ **1 unit ช้าๆ** (2–4 ชม.) พร้อมเฝ้าระวัง TACO
+- **Rule Out B12 Before Folate**: ห้ามจ่าย Folic acid เดี่ยวๆ ใน Macrocytic anemia ก่อนตรวจตัด B12 deficiency (ป้องกันทำลายไขสันหลังถาวร!)
 
-### 1. ยารักษาภาวะโลหิตจางตามสาเหตุ (AGA / BSH / AABB 2023 — 1 แถว = 1 รายการ)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
+#### ยารักษาภาวะโลหิตจางตามสาเหตุ (AGA / BSH / AABB 2023 — 1 แถว = 1 รายการ)
 | การรักษา / ยา | ระดับคำแนะนำ (Line of Therapy) | ขนาดยาและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังสำคัญ |
 |---|---|---|---|---|
 | **Oral Iron (Ferrous Fumarate 200 mg / Sulfate 300 mg)** | **1st-Line (IDA ทั่วไป)** | **1 เม็ด PO วันละ 1 ครั้ง หรือ วันเว้นวัน (Alternate-day)** ตอนท้องว่าง ± Vitamin C | ผู้ป่วย IDA ที่อาการคงที่ กินได้ และทางเดินอาหารดูดซึมปกติ | กินวันเว้นวันลด Hepcidin และลดท้องผูก/คลื่นไส้; **กินต่อ 3–6 เดือนหลัง Hb ปกติ** (เป้า Ferritin > 50–100) |
@@ -117,8 +120,24 @@ flowchart TD
 | **Vitamin B12 (Cyanocobalamin IM)** | **1st-Line (B12 + Neuro / Malabsorption)** | **1,000 mcg IM** ทุกวัน × 1 สัปดาห์ → สัปดาห์ละครั้ง × 4 สัปดาห์ → **เดือนละครั้งตลอดชีวิต** | ขาด B12 ที่มี **อาการทางระบบประสาท (ชา/เดินเซ)**, Pernicious anemia หรือตัดกระเพาะ/ลำไส้ | **ห้ามให้ Folic Acid เดี่ยวๆ ก่อน Rule out B12 Deficiency!** (ทำลายไขสันหลังถาวร!) |
 | **Oral High-Dose Vitamin B12** | **Alternative (B12 ไม่มีอาการประสาท)** | **Cyanocobalamin 1,000–2,000 mcg PO OD** | ขาด B12 จากอาหาร/Metformin ที่ **ไม่มีอาการทางประสาท** และกินยาสม่ำเสมอ | ต้องติดตาม CBC และระดับ B12 ซ้ำ |
 | **Folic Acid** | **1st-Line (Folate Def / Hemolysis)** | **1–5 mg PO OD** × 1–4 เดือน (หรือตลอดชีวิตใน Thalassemia/Hemolysis) | ขาด Folate (หลังตัด B12 deficiency แล้ว!), Thalassemia disease, AIHA | ห้ามใช้เดี่ยวใน Macrocytic anemia ก่อนตรวจ B12 |
-| **PRC / LPRC (Restrictive Strategy)** | **1st-Line (Severe / Symptomatic)** | สั่งทีละ **1 unit** หยดช้าๆ 2–4 ชม. (1 unit เพิ่ม Hb ~1 g/dL) | ผู้ป่วยทั่วไป **`Hb < 7.0 g/dL`**; **ACS / ผ่าตัดหัวใจ-กระดูก `Hb < 8.0 g/dL`** | เลือก **LPRC** ใน Thalassemia; **ให้ช้าๆ + พิจารณา Furosemide** ในผู้สูงอายุ/HF/Chronic severe anemia กัน **TACO!** |
 | **Iron Chelation (Deferiprone / Deferasirox)** | **1st-Line (Thalassemia เหล็กเกิน)** | ปรับขนาดตามน้ำหนักและ Ferritin โดยแพทย์โลหิตวิทยา | **Thalassemia Disease** ที่มีภาวะเหล็กเกิน (**Ferritin > 800–1,000 ng/mL**) | **ห้ามจ่าย Ferrous ใน Thalassemia ที่ไม่ได้ขาดเหล็กจริง!** |
+
+### 3. Non-Pharmacologic & Procedures
+- **Bidirectional GI Endoscopy (EGD + Colonoscopy)**: **ต้องส่งส่องกล้องทั้งบนและล่าง** ในผู้ชายทุกวัยและหญิงวัยหมดประจำเดือนที่วินิจฉัย **IDA ใหม่** (แม้ Stool occult blood ลบ) เพื่อหา CA Colon / GI bleeding
+- **Dietary & Drug Counseling**: แนะนำกิน Oral iron ตอนท้องว่าง (หลีกเลี่ยงชา/กาแฟ/นม/ยาลดกรดช่วงกินยา); งดถั่วปากอ้าและยาเสี่ยงในผู้ขาด G6PD
+
+### 4. Supportive Care
+#### เกณฑ์การให้เลือดอย่างปลอดภัย (Restrictive Transfusion — AABB 2023)
+| ส่วนประกอบโลหิต | ระดับคำแนะนำ (Line of Therapy) | ขนาดยาและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังสำคัญ |
+|---|---|---|---|---|
+| **PRC / LPRC (Restrictive Strategy)** | **1st-Line (Severe / Symptomatic)** | สั่งทีละ **1 unit** หยดช้าๆ 2–4 ชม. (1 unit เพิ่ม Hb ~1 g/dL) | ผู้ป่วยทั่วไป **`Hb < 7.0 g/dL`**; **ACS / ผ่าตัดหัวใจ-กระดูก `Hb < 8.0 g/dL`** | เลือก **LPRC** ใน Thalassemia; **ให้ช้าๆ + พิจารณา Furosemide** ในผู้สูงอายุ/HF/Chronic severe anemia กัน **TACO!** |
+
+- **Genetic Counseling**: ให้คำปรึกษาคู่สมรสในพาหะ Thalassemia / Hb E (ความชุกในไทย 30–40%)
+
+### 5. Monitoring & Lab Follow-up
+- **IDA Treatment Response (2–4 สัปดาห์)**: นัดตรวจ CBC ซ้ำใน **2–4 สัปดาห์** — Hb ต้องเพิ่มขึ้น **≥ 1–2 g/dL** (หากไม่ขึ้น เช็ก Adherence, Ongoing GI bleed, *H. pylori*/Celiac หรือ Thalassemia) และกินยาต่อ **3–6 เดือนหลัง Hb ปกติ** (เป้า Ferritin > 50–100)
+- **Delayed G6PD Check**: หากสงสัย G6PD ที่มี Acute hemolysis ให้นัดตรวจ **G6PD enzyme ซ้ำหลังหาย ≥ 4–8 สัปดาห์** (กัน False normal)
+- **B12 / Thalassemia Monitoring**: ติดตาม CBC และ Ferritin เป็นระยะ (พิจารณา Iron chelation ใน Thalassemia เมื่อ Ferritin > 800–1,000 ng/mL)
 
 ## Disposition & Follow-up
 

@@ -11,7 +11,7 @@ guidelineOrg: "ATS 2025 / IDSA • Thai Thoracic Society"
 guidelineYear: 2025
 thaiCpg: "Thoracic Society of Thailand CAP CPG"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["curb65", "crcl"]
@@ -50,6 +50,12 @@ references: []
   - **Minor**: RR ≥ 30, PaO₂/FiO₂ ≤ 250, Multilobar infiltrates, Confusion, BUN ≥ 20 mg/dL, WBC < 4,000, Plt < 100,000, Temp < 36°C, Hypotension ที่ต้องให้สารน้ำกู้ชีพ
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: อาการติดเชื้อทางเดินหายใจส่วนล่างเฉียบพลัน (ไข้, ไอมีเสมหะ, หอบ, เสียง crepitations) + **CXR พบ New pulmonary infiltrate** (หรือ **Lung Ultrasound** โดยผู้ชำนาญ — ATS 2025) + ประเมินความรุนแรงด้วย **CURB-65** และ **IDSA/ATS Severe CAP**
+- **ค่า Cutoff ยืนยันโรค**:
+  - **CURB-65**: Confusion, BUN > 19–20 mg/dL, RR ≥ 30, BP < 90/60, อายุ ≥ 65 → **0–1** OPD, **2** IPD, **≥ 3** ประเมิน ICU
+  - **IDSA/ATS Severe CAP**: **≥ 1 Major** (Septic shock ต้องใช้ Vasopressor / Respiratory failure ใส่ท่อ) หรือ **≥ 3 Minor** (RR ≥ 30, PaO₂/FiO₂ ≤ 250, Multilobar, Confusion, BUN ≥ 20, WBC < 4,000, Plt < 100,000, T < 36°C, Hypotension ต้องโหลดน้ำ)
 
 ### 1. เกณฑ์วินิจฉัย CAP & การประเมินความรุนแรง (CURB-65 และ IDSA/ATS Severe CAP)
 - **เกณฑ์วินิจฉัย**: อาการติดเชื้อทางเดินหายใจส่วนล่างเฉียบพลัน (ไข้, ไอมีเสมหะ, หอบ, เสียง crepitations) **ร่วมกับ** **CXR พบ New pulmonary infiltrate** *(ATS 2025: รองรับ **Lung Ultrasound** โดยแพทย์ผู้ชำนาญเป็นทางเลือก/เสริม CXR)*
@@ -94,12 +100,12 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (ATS 2025 Priority Order)
-1. **Step 1 — Stabilize Oxygen & Sepsis**: คง SpO₂ 92–96% (88–92% ใน COPD), เก็บ Hemoculture/Sputum (ใน Severe CAP) และเริ่ม IV Antibiotics ภายใน 1 ชม. หากมี Septic shock
-2. **Step 2 — Empirical Antibiotics by Setting & Allergy**: เลือกสูตรยาตาม OPD/IPD/ICU + **ประเมินประวัติแพ้ Penicillin/Beta-lactam** และคัดกรองความเสี่ยง MRSA/*P. aeruginosa*
-3. **Step 3 — Short-Course Duration & Adjunctive Steroid**: หยุดยาเมื่ออาการคงที่ ≥ 48 ชม. (**3–4 วัน** ใน Non-severe CAP ตาม ATS 2025; ≥ 5 วันใน Severe CAP) และเสริม **Hydrocortisone** เฉพาะ Severe CAP ที่ไม่มี Influenza
+### 1. Immediate / ทำทันที
+- **Oxygen & Sepsis Bundle**: คง **SpO₂ 92–96%** (**88–92%** ใน COPD), เตรียม HFNC/Intubation หาก RR ≥ 30 หรือ Hypoxemia ดื้อต่อ O₂
+- **Cultures & 1-Hour IV ATB**: เก็บ Hemoculture 2 sets + Sputum C/S ใน **Severe CAP** แล้วเริ่ม IV Antibiotics **ภายใน ≤ 1 ชม.** หากมี Septic shock
+- **Viral-Positive Outpatient (ATS 2025)**: ผู้ป่วยนอกแข็งแรง ไม่มีโรคร่วม และตรวจพบเชื้อไวรัสทางเดินหายใจชัด → พิจารณา **ชะลอ/งดยาปฏิชีวนะ** (แต่ยังต้องให้หากมีโรคร่วม/Admit/CXR เข้าได้กับ bacterial)
 
-### Empirical Antibiotics ตาม ATS 2025 / IDSA (1 แถว = 1 สูตร)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
 | ยา / สูตรยา (Regimen) | ระดับการเลือก (Line) | ขนาดยาและระยะเวลา (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / ปรับไต |
 |---|---|---|---|---|
 | Amoxicillin | 1st-Line (OPD แข็งแรง) | **1 g PO TID** × 3–4 วัน (ขั้นต่ำ 3 วันเมื่อคงที่) | OPD แข็งแรง ไม่มีโรคร่วม ไม่แพ้ Penicillin | ปลอดภัยในหญิงตั้งครรภ์ |
@@ -108,6 +114,17 @@ flowchart TD
 | Levofloxacin (Respiratory FQ) | Alternative (แพ้ Beta-lactam รุนแรง) | **750 mg PO/IV OD** × 3–5 วัน (IPD/OPD มีโรคร่วม) | ผู้ป่วย **แพ้ Penicillin/Cephalosporin รุนแรง (Anaphylaxis)** ทั้ง OPD และ IPD | **ปรับไตหาก CrCl < 50** (750 mg q48h); **ห้ามใช้ในตั้งครรภ์** และระวังบดบัง TB ในไทย! |
 | Ceftriaxone + Azithromycin | 1st-Line (IPD Non-Severe & Severe CAP) | Ceftriaxone **1–2 g IV OD** + Azithromycin **500 mg PO/IV OD** (Non-severe: 3–4d; Severe: ≥ 5d) | IPD Non-severe และ Severe CAP (ICU) ที่ไม่มีความเสี่ยง MRSA/*Pseudomonas*; ปลอดภัยใน CKD (ไม่ต้องปรับไต) และตั้งครรภ์ | เช็ก QTc; หากแพ้ Macrolide เปลี่ยน Azithromycin เป็น Doxycycline 100 mg BID (ใน Non-severe) |
 | Hydrocortisone IV (Adjunctive — CAPE COD) | 1st-Line Adjunctive (Severe CAP เท่านั้น) | **200 mg/day IV continuous infusion** × 4–7 วัน | **เฉพาะ Severe CAP (ICU)** ที่ไม่มี Influenza หรือ Fungal infection | **ห้ามให้ใน Non-severe CAP หรือ Influenza Pneumonia!** ติดตามระดับน้ำตาล |
+
+### 3. Non-Pharmacologic & Procedures
+- **Respiratory Support**: ใช้ **HFNC** หรือ **Intubation + Lung-protective ventilation** ใน Severe CAP ที่มี ARDS / Respiratory failure
+- **De-escalation & Short-Course Rule**: หยุดยาปฏิชีวนะเมื่ออาการคงที่ **≥ 48 ชม.** (**3–4 วัน** ใน Non-severe CAP ตาม ATS 2025; **≥ 5 วัน** ใน Severe CAP)
+
+### 4. Supportive Care
+- **Antiviral & VTE Prophylaxis**: ให้ **Oseltamivir** หากตรวจพบ Influenza และให้ VTE prophylaxis (LMWH/UFH) ในผู้ป่วย Admit ที่นอนติดเตียง
+
+### 5. Monitoring & Lab Follow-up
+- **Clinical Stability Check (48–72 ชม.)**: ประเมินไข้ HR RR SpO₂ และความดัน เพื่อลดระดับจาก IV เป็น PO หรือหยุดยาใน **3–4 วัน**
+- **OPD & Follow-up CXR**: นัดประเมินใน **48–72 ชม.** สำหรับ OPD; ส่ง **Follow-up CXR ที่ 6–8 สัปดาห์** เฉพาะผู้สูบบุหรี่หรืออายุ > 50 ปีเพื่อคัดกรองมะเร็งปอด
 
 ## Disposition & Follow-up
 
@@ -124,7 +141,15 @@ flowchart TD
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-- ซักประวัติพื้นที่อาศัย อาชีพเกษตรกร (เสี่ยง **Melioidosis** โดยเฉพาะเบาหวาน/CKD/ฤดูฝน), อาการไอเรื้อรัง > 2 สัปดาห์/น้ำหนักลด/ประวัติสัมผัส **วัณโรค (TB)** และตรวจ CXR ร่วมเสมอ
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: อาการทางคลินิก + CXR + คัดกรองความเสี่ยงเฉพาะถิ่นในไทย (**Melioidosis** และ **Pulmonary TB**) ตั้งแต่แรกรับ
+- **ค่า Cutoff / เกณฑ์คัดกรองสำคัญ**:
+  - **Melioidosis Risk**: เบาหวาน / CKD / เกษตรกร / ภาคอีสาน + Severe CAP/Shock → **ห้ามใช้ Ceftriaxone เดี่ยว** (ต้องใช้ **Ceftazidime** หรือ **Meropenem**!)
+  - **TB Precaution**: ไอเรื้อรัง **> 2 สัปดาห์**, น้ำหนักลด, CXR Upper lobe/Cavitation → ส่ง **Sputum AFB / GeneXpert** ก่อนให้ Fluoroquinolone!
+
+### 1. การคัดกรองปัจจัยเสี่ยงเฉพาะถิ่น (Thai CAP Context)
+- **ประวัติและถิ่นอาศัย**: ซักประวัติพื้นที่อาศัย อาชีพเกษตรกร (เสี่ยง **Melioidosis** โดยเฉพาะเบาหวาน/CKD/ฤดูฝน)
+- **คัดกรองวัณโรค (TB)**: ซักประวัติไอเรื้อรัง > 2 สัปดาห์, น้ำหนักลด, ประวัติสัมผัส TB และตรวจ CXR ร่วมเสมอ
 
 ## Lab & Imaging Workup
 
@@ -141,12 +166,11 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Thai CAP CPG Priority)
-1. **Step 1 — Screen Local Risks (Melioidosis & TB)**: ถามประวัติเบาหวาน/ไตวาย/ภาคอีสาน และไอเรื้อรัง > 2 สัปดาห์ก่อนเลือกยา
-2. **Step 2 — Targeted Empirical Antibiotics**: เลือก Ceftriaxone+Azithromycin สำหรับ IPD ทั่วไป, **Ceftazidime/Meropenem** หากเสี่ยง Melioidosis, และ **เลี่ยง FQ** หากยังไม่ได้ Rule out TB
-3. **Step 3 — De-escalate & Eradication Phase**: หากขึ้น Melioidosis ต้องให้ IV Intensive phase ≥ 10–14 วัน ตามด้วย Oral TMP-SMX นาน 3–6 เดือน
+### 1. Immediate / ทำทันที
+- **Screen Local Risks (Melioidosis & TB)**: ถามประวัติเบาหวาน/ไตวาย/ภาคอีสาน และไอเรื้อรัง > 2 สัปดาห์ก่อนเลือกยา
+- **Melioidosis Shock Cover**: หากเป็น Severe CAP + Septic shock ในผู้ป่วยเบาหวาน/CKD/ภาคอีสาน → สตาร์ท **Ceftazidime 2 g IV q8h** หรือ **Meropenem 1 g IV q8h** ทันที (**ห้ามใช้ Ceftriaxone เดี่ยว!**)
 
-### สูตรยาที่ปรับใช้จริงใน รพ.ไทย (1 แถว = 1 สูตร)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
 | ยา (Drug) | ระดับการเลือก (Line) | ขนาดยา (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังเฉพาะไทย / ปรับไต |
 |---|---|---|---|---|
 | Ceftriaxone + Azithromycin | 1st-Line (IPD CAP ทั่วไป) | Ceftriaxone 2 g IV OD + Azithromycin 500 mg PO OD × 3–5 วัน | IPD CAP ทั่วไปที่ไม่มีความเสี่ยง Melioidosis / *Pseudomonas* | เช็ก QTc ก่อนให้ Azithromycin; หากแพ้ Beta-lactam รุนแรงใช้ Levofloxacin หลัง Rule out TB |
@@ -154,6 +178,15 @@ flowchart TD
 | Ceftazidime (+ Azithromycin) | 1st-Line (เสี่ยง Melioidosis) | **2 g IV q8h** (+ Azithromycin 500 mg OD) | **Severe CAP ในผู้ป่วยเบาหวาน / CKD / ภาคอีสาน** (เสี่ยง *B. pseudomallei*) | **ปรับขนาดตาม CrCl!** (CrCl 31–50: 2 g q12h; 16–30: 2 g q24h) |
 | Meropenem (+ Azithromycin) | 1st-Line (Melioidosis + Septic Shock / ICU) | **1 g IV q8h** (Extended infusion 3 ชม.) | Severe CAP เสี่ยง **Melioidosis ร่วมกับ Septic Shock / ICU** หรือแพ้ Ceftazidime | ปรับขนาดตาม CrCl (CrCl 26–50: 1 g q12h; 10–25: 500 mg q12h) |
 | Piperacillin-Tazobactam หรือ Cefepime | 1st-Line (เสี่ยง *Pseudomonas*) | Pip-Tazo 4.5 g IV q6h หรือ Cefepime 2 g IV q8h | ผู้ป่วย Bronchiectasis, Severe COPD, หรือเคยติดเชื้อ *P. aeruginosa* | ให้แบบ Extended infusion 3–4 ชม.; หากแพ้ Beta-lactam รุนแรงใช้ Aztreonam + Levofloxacin (หลังคัดกรอง TB) |
+
+### 3. Non-Pharmacologic & Procedures
+- **Abscess Screening & Aspiration Care**: ส่ง **Ultrasound Abdomen** ทุกรายเมื่อเพาะเชื้อขึ้น *B. pseudomallei* เพื่อตรวจหาฝีในตับ/ม้าม และประเมินการกลืนใน Aspiration CAP
+
+### 4. Supportive Care
+- **Eradication Phase (Melioidosis)**: หากเพาะเชื้อขึ้น *B. pseudomallei* ต้องให้ IV Intensive phase **≥ 10–14 วัน** ตามด้วย Oral **TMP-SMX** Eradication นาน **3–6 เดือน**
+
+### 5. Monitoring & Lab Follow-up
+- **Culture Review & Renal Adjustment**: ติดตาม Hemoculture / Sputum C/S / GeneXpert TB ภายใน 48–72 ชม. เพื่อ De-escalate และปรับขนาด Ceftazidime/Meropenem ตาม CrCl ต่อเนื่อง
 
 <!-- source: comparison -->
 

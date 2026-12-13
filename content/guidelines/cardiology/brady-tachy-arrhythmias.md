@@ -11,7 +11,7 @@ guidelineOrg: "AHA (2025 ACLS Guidelines)"
 guidelineYear: 2025
 thaiCpg: "Thai Resuscitation Council (TRC) ACLS CPG"
 thaiCpgYear: 2023
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: []
@@ -59,6 +59,12 @@ sources:
 - **Wide-Complex Tachycardia (`QRS ≥ 0.12 sec` / 3 ช่องเล็ก)** = **Ventricular Tachycardia (VT) Until Proven Otherwise!** (**ห้ามให้ Verapamil / Diltiazem ใน Wide-complex tachycardia เด็ดขาด!** เสี่ยง VF Arrest!)
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: **12-Lead ECG** + ประเมิน **5 สัญญาณ Unstable** (SBP < 90, ซึม, เจ็บหน้าอกขาดเลือด, น้ำท่วมปอด, Syncope) + แยก Primary vs Secondary Arrhythmia (เช่น Sepsis, Hyperkalemia)
+- **ค่า Cutoff ยืนยันโรค**:
+  - **Symptomatic Bradycardia**: **HR < 50 bpm** ร่วมกับอาการ Unstable (เช็ก PR > 0.20s, Mobitz II dropped QRS, 3rd-degree AV dissociation)
+  - **Tachyarrhythmia**: **HR ≥ 150 bpm** แยก **Narrow (`QRS < 0.12s`)** vs **Wide (`QRS ≥ 0.12s`)** และ Regular vs Irregular + เช็ก **QTc ≥ 500 ms** (Torsades)
 
 ### 1. เกณฑ์วินิจฉัย ECG: Bradycardia & AV Block (HR < 50 bpm)
 | ชนิดของ Bradycardia / AV Block | เกณฑ์ ECG ชัดเจน | การตอบสนองต่อ Atropine / แนวทาง |
@@ -122,31 +128,41 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (ACLS 2025 Priority Order)
-1. **Step 1 — Check Stability & Secondary Causes**: ประเมิน 5 สัญญาณ Unstable + Rule out Hyperkalemia/Sepsis/Hypoxia
-2. **Step 2 — Immediate Intervention**:
-   - **Unstable Tachycardia** → **Synchronized Cardioversion** ทันที (**≥ 200 J** ใน AFib/AFlutter; 100 J ใน Monomorphic VT; Unsynchronized 200 J ใน Polymorphic VT)
-   - **Unstable Bradycardia** → **Atropine 1.0 mg IV** → หากไม่ขึ้นหรือเป็น Mobitz II/3rd-degree AV block ให้เริ่ม **TCP หรือ Epinephrine/Dopamine drip** ทันที
-3. **Step 3 — Definitive Drug Therapy & Specialist Consult**: ใช้ยารักษาจำเพาะตามชนิด ECG (Modified Valsalva → Adenosine สำหรับ Stable SVT; Amiodarone/Procainamide สำหรับ Stable VT; MgSO₄ สำหรับ Torsades) + ปรึกษา Cardiology
+### 1. Immediate / ทำทันที
+- **แยก Primary vs Secondary Arrhythmia**: หากเป็น Sinus tachycardia จาก Sepsis/Hypovolemia/Pain หรือ Wide-complex จาก **Hyperkalemia (`K⁺ > 6.5`)** → แก้ต้นเหตุ/ฉีด **10% Calcium Gluconate** ก่อน!
+- **Unstable Tachycardia (5 สัญญาณ Unstable)**: ทำ **Synchronized Cardioversion ทันที!** (AHA 2025: AFib/AFlutter **≥ 200 J** Biphasic; SVT 50–100 J; Monomorphic VT 100 J; Unstable Polymorphic VT → **Unsynchronized Defibrillation 200 J**)
+- **Unstable Bradycardia (`HR < 50 bpm`)**: ฉีด **Atropine 1.0 mg IV push** ทันที — หากเป็น **Mobitz Type II / 3rd-degree AV Block** หรือไม่ขึ้นใน 3–5 นาที **อย่ารอ Atropine ครบ 3 เข็ม!** เริ่ม **TCP** หรือ **Epinephrine/Dopamine drip** ทันที
 
-### 1. Symptomatic Bradycardia Order Set (AHA ACLS 2025 — 1 แถว = 1 ยา/หัตถการ)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
+#### 2.1 Symptomatic Bradycardia Order Set (AHA ACLS 2025 — 1 แถว = 1 รายการ)
 | การรักษา (Therapy) | ระดับการเลือก (Line) | ขนาดยา / วิธีทำ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / ข้อห้าม |
 |---|---|---|---|---|
 | Atropine IV | 1st-Line | **1.0 mg IV bolus** ซ้ำทุก 3–5 นาที (**max 3.0 mg**) | **Sinus bradycardia / Mobitz Type I** (AV nodal level) | มักไม่ได้ผลใน Mobitz II / 3rd-degree AV block; **ห้ามใช้ในผู้ป่วยปลูกถ่ายหัวใจ!** |
-| Transcutaneous Pacing (TCP) | 2nd-Line (หรือ 1st-Line ใน High-grade AVB) | ติด Pads → ตั้ง Rate **70–80 bpm** → เพิ่ม mA จนได้ Electrical + **Mechanical Capture (คลำชีพจร!)** | **Mobitz Type II / Complete AV Block** หรือไม่ตอบสนองต่อ Atropine | ให้ Analgesia/Sedation ขนาดน้อย (Fentanyl/Midazolam) และเตรียมใส่ TVP |
 | Epinephrine IV Drip | 2nd-Line / Alternative | **2–10 mcg/min** IV titrate | ระหว่างเตรียม TCP/TVP หรือผู้ป่วยช็อก/ความดันต่ำมาก | ระวัง Tachyarrhythmia และ Myocardial ischemia ในผู้ป่วย CAD |
 | Dopamine IV Drip | 2nd-Line / Alternative | **5–20 mcg/kg/min** IV titrate | ทางเลือกเมื่อต้องการทั้งเพิ่ม HR และความดันโลหิต | เสี่ยง Ventricular arrhythmia สูงกว่า Epinephrine ในผู้สูงอายุ/ACS |
 
-### 2. Stable Tachycardia Order Set (AHA ACLS 2025 — 1 แถว = 1 ยา/หัตถการ)
-| ยา / หัตถการ | ระดับการเลือก (Line) | ขนาดยาและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / ทางเลือกกรณีแพ้หรือมีข้อห้าม |
+#### 2.2 Stable Tachycardia Order Set (AHA ACLS 2025 — 1 แถว = 1 ยา)
+| ยา (Drug) | ระดับการเลือก (Line) | ขนาดยาและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / ทางเลือกกรณีแพ้หรือมีข้อห้าม |
 |---|---|---|---|---|
-| Modified Valsalva Maneuver | 1st-Line (Stable SVT) | เป่า Syringe 10 mL นาน 15 วิ (ท่านั่ง) → เอนนอนราบทันที + ยกขา 45° นาน 15 วิ | **Stable Regular Narrow SVT** ทุกรายที่ร่วมมือได้ (หยุดได้ ~43% ตาม REVERT Trial) | ทำได้ฟรี ปลอดภัย ก่อนเปิดยา |
 | Adenosine IV | 1st-Line Drug (Stable SVT) | **6 mg Rapid IV push** → หากไม่หายใน 1–2 นาที ให้ **12 mg** (ซ้ำ 12 mg ได้ 1 ครั้ง) + Flush NSS 20 mL ทันที | **Stable Regular Narrow SVT** ที่ไม่หายหลัง Valsalva | ลดเริ่ม **3 mg** หากฉีด Central line หรือกิน Dipyridamole/Carbamazepine; **ระวัง/เลี่ยงใน Severe Asthma** (เปลี่ยนไปใช้ IV Diltiazem/Verapamil) |
 | Diltiazem / Verapamil IV | 2nd-Line (Alternative หากแพ้/ห้ามใช้ Adenosine) | Diltiazem 0.25 mg/kg IV หรือ Verapamil 2.5–5 mg IV over 2 min | Stable Narrow SVT ที่ดื้อ Adenosine หรือมี **Severe Asthma** (เฉพาะ LVEF ≥ 40%) | **ห้ามใช้เด็ดขาดใน Wide-complex tachycardia, WPW, หรือ HFrEF (< 40%)!** |
 | Metoprolol IV | 2nd-Line (Alternative SVT) | 2.5–5 mg IV over 2 min ซ้ำ q5min (max 15 mg) | Stable Narrow SVT/AFib ที่ไม่มี ADHF หรือ Asthma | ระวัง Hypotension และ Bradycardia |
 | Amiodarone IV | 1st-Line (Stable Monomorphic VT) | **150 mg IV over 10 min** → 1 mg/min × 6 ชม. → 0.5 mg/min × 18 ชม. | **Stable Monomorphic VT** โดยเฉพาะผู้ป่วย **HFrEF / Structural heart disease** | ซ้ำ 150 mg ได้หาก VT กลับมา; **ห้ามใช้ใน Torsades de Pointes (Long QTc)!** |
 | Procainamide IV | 1st-Line Alternative (Stable VT / WPW) | **20–50 mg/min** (max 17 mg/kg) → Maintenance 1–4 mg/min | Stable Monomorphic VT (LVEF ปกติ) และ **Stable Pre-excited AFib (WPW)** | **หลีกเลี่ยงใน QTc ยาว หรือ HFrEF**; หยุดหาก QRS กว้างขึ้น > 50% หรือ BP ตก |
 | 50% Magnesium Sulfate (MgSO₄) | 1st-Line (Torsades de Pointes) | **2 g IV over 5–15 min** (+ ดัน K⁺ > 4.0 + หยุดยาที่ยืด QTc) | **Polymorphic VT with Long QTc (Torsades de Pointes)** แม้ค่า Mg²⁺ ในเลือดปกติ | ระวังความดันตก/กดการหายใจใน **CKD รุนแรง** (ตรวจ DTR) |
+
+### 3. Non-Pharmacologic & Procedures
+- **Modified Valsalva Maneuver (1st-Line Stable SVT)**: เป่า Syringe 10 mL นาน 15 วินาที (ท่านั่ง) → เอนนอนราบทันที + ยกขา 45° นาน 15 วินาที (หยุด SVT ได้ ~43% ตาม REVERT Trial)
+- **Transcutaneous Pacing (TCP)**: ติด Pads → ตั้ง Rate **70–80 bpm** → เพิ่ม mA จนได้ Electrical + **Mechanical Capture (คลำชีพจร Femoral/Carotid เสมอ!)** พร้อมให้ Analgesia/Sedation ขนาดน้อย (Fentanyl/Midazolam) และเตรียมใส่ TVP
+- **Specialist Consultation**: ปรึกษา Cardiology เพื่อพิจารณา **Permanent Pacemaker** (Mobitz II / Complete AVB), **ICD** (Brugada / VT), หรือ **Catheter Ablation** (Recurrent SVT)
+
+### 4. Supportive Care
+- **Electrolyte Optimization**: รักษา **K⁺ > 4.0 mEq/L** และ **Mg²⁺ > 2.0 mg/dL** เสมอ และหยุดยาที่ยืด QTc
+- **Oxygen & Sedation**: ให้ O₂ เมื่อ Hypoxemia และให้ Procedural sedation สั้นๆ ก่อน Synchronized Cardioversion หากผู้ป่วยยังรู้สึกตัวดี (ห้ามชะลอหากใกล้ Arrest)
+
+### 5. Monitoring & Lab Follow-up
+- **Continuous ECG & Rhythm Strip**: บันทึก 12-Lead ECG ก่อน-ระหว่าง-หลังทำ Valsalva / ฉีด Adenosine / Cardioversion (และเช็ก Brugada pattern หลังพ้นวิกฤต)
+- **Troponin & Drug Levels**: ติดตาม hs-cTn (Rule out Inferior STEMI ใน Complete AVB), ระดับ **Digoxin (0.5–0.9 ng/mL; > 2.0 เป็นพิษ)** และ **QTc** ต่อเนื่อง
 
 ## Disposition & Follow-up
 

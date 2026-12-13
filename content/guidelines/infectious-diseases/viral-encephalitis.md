@@ -11,7 +11,7 @@ guidelineOrg: "IDSA & International Encephalitis Consortium"
 guidelineYear: 2024
 thaiCpg: "Neurological Society of Thailand Encephalitis Recommendations"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -48,6 +48,10 @@ references: []
 
 ## Diagnostic Criteria & Differential Diagnosis
 
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: อาการซึม/พฤติกรรมเปลี่ยนนาน **≥ 24 ชม.** + ไข้/ชัก/Focal deficit ร่วมกับ **Lumbar Puncture (CSF Analysis, HSV-1/2 PCR, JE IgM)**, **MRI Brain** (Medial temporal / Thalamus) และ **EEG**
+- **ค่า Cutoff ยืนยันโรค**: **Major**: ซึม/พฤติกรรมเปลี่ยน **≥ 24 ชม.**; **Minor**: ไข้ **≥ 38.0°C**, ชัก/Focal deficit ใหม่, **CSF WBC ≥ 5 cells/µL** (HSV: Lymphocyte + RBC สูง), MRI/EEG เข้าได้ (**≥ 2 Minor = Possible**, **≥ 3 Minor = Probable/Confirmed**)
+
 ### เกณฑ์วินิจฉัย Encephalitis (International Encephalitis Consortium — Formal Criteria)
 | ระดับเกณฑ์ | รายละเอียดและตัวเลข Cutoff จำเพาะ | การแปลผล |
 |---|---|---|
@@ -79,12 +83,13 @@ references: []
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Priority Order)
-1. **Step 1 (Immediate Empiric Acyclovir + Bacterial Coverage)**: สตาร์ท **IV Acyclovir 10 mg/kg (IBW) q8h** พร้อม **NSS hydration** และให้ **Empiric Meningeal ATB** ควบคู่จนกว่าผล CSF จะตัด Bacterial meningitis ออก
-2. **Step 2 (Airway, Seizure & ICP Control)**: ปกป้องทางเดินหายใจ (GCS ≤ 8), คุมชักด้วย **Levetiracetam** (เฉพาะเมื่อมีชัก) และลดสมองบวมหากมี Increased ICP
-3. **Step 3 (Confirm Diagnosis & Avoid Premature Stop)**: ให้ Acyclovir ครบ **14–21 วัน** ใน HSV Encephalitis (หากเจาะ LP เร็ว < 72 ชม. แล้ว PCR ลบแต่ยังสงสัยสูง → **Repeat LP ใน 3–7 วัน** ก่อนหยุดยา!); หากตัดติดเชื้อแล้วสงสัย Autoimmune → ปรึกษา Neuro ให้ IV Methylprednisolone / IVIG
+### 1. Immediate / ทำทันที
+- **Door-to-Acyclovir ≤ 6 ชั่วโมง**: สตาร์ท **IV Acyclovir 10 mg/kg (IBW) q8h** ทันทีเมื่อมีไข้ + ซึม/พฤติกรรมเปลี่ยน/ชัก/Focal deficit (ห้ามรอผล CSF PCR หรือ MRI!)
+- **Empiric Bacterial Co-coverage**: ให้ **Ceftriaxone + Vancomycin** (± Ampicillin อายุ ≥ 50) ควบคู่ไปก่อนจนกว่าผล CSF จะตัด Bacterial meningitis ออกได้
+- **Airway & Seizure Control**: ใส่ท่อช่วยหายใจหาก GCS ≤ 8 และคุมชักด้วย IV Antiseizure medication
 
-### ยารักษา Acute Viral Encephalitis (Adult — 1 แถว = 1 ยา)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
+#### ยารักษา Acute Viral Encephalitis (Adult — 1 แถว = 1 ยา)
 | ยา (Drug) | Line of Therapy | ขนาดยา (Dose) | วิธีให้ / ระยะเวลา | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
 |---|---|---|---|---|
 | IV Acyclovir | 1st-Line (HSV / VZV) | 10 mg/kg (**ใช้ IBW ในคนอ้วน!**) | IV หยดช้าๆ 1 ชม. q8h × 14–21 วัน | ผู้ป่วยสงสัย Viral encephalitis ทุกราย (**ต้องเปิด NSS hydration** กัน Crystal nephropathy; **ปรับขนาดเมื่อ CrCl < 50**: CrCl 25–50 q12h, 10–25 q24h, < 10/HD ลดเหลือ 5 mg/kg q24h หลัง HD) |
@@ -92,7 +97,18 @@ references: []
 | Levetiracetam | 1st-Line (Seizure Control) | Load 1,000–1,500 mg → 500–1,000 mg | IV/PO q12h (ปรับลดเมื่อ CrCl < 50) | เฉพาะผู้ป่วยที่มีอาการชักหรือตรวจ EEG พบชัก (ไม่ให้ Prophylaxis หากไม่เคยชัก; ปลอดภัยในโรคตับ) |
 | IV Foscarnet | 2nd-Line / Alternative (Acyclovir-Resistant HSV) | 60 mg/kg IV q8h (หรือ 40 mg/kg q8h) | IV หยดช้าๆ × 14–21 วัน (ปรึกษา ID) | เฉพาะ Acyclovir-resistant HSV ในผู้ป่วยภูมิคุ้มกันบกพร่องรุนแรง (ระวังพิษไต & Hypocalcemia/Hypomagnesemia) |
 
-- **ข้อควรระวังเมื่อ HSV PCR รอบแรกเป็นลบ**: หากเจาะ LP เร็วมาก (< 72 ชม. หลังเริ่มอาการ) แต่ MRI หรืออาการยังสงสัย HSV สูงมาก → **ห้ามเพิ่งหยุด Acyclovir!** ให้เจาะ **Repeat LP ส่ง HSV PCR ซ้ำในอีก 3–7 วัน**!
+### 3. Non-Pharmacologic & Procedures
+- **CT Brain ก่อน LP & MRI Brain**: ทำ Non-contrast CT Brain ก่อนเจาะ LP ในรายที่ซึม/ชัก/มี Focal deficit แล้วส่ง **MRI Brain with Contrast** (ไวต่อ Medial temporal lesion ใน HSV และ Thalamic lesion ใน JE)
+- **EEG & Autoimmune Workup**: ส่ง EEG หา Non-convulsive status epilepticus/LPDs; หากตัดติดเชื้อแล้วสงสัย Autoimmune (Anti-NMDAR) ให้ส่งตรวจหา **Ovarian teratoma** และปรึกษา Neuro พิจารณา IV Methylprednisolone / IVIG
+
+### 4. Supportive Care
+- **NSS Hydration (Mandatory!)**: เปิดสารน้ำ **0.9% NaCl** ให้เพียงพอควบคู่กับ IV Acyclovir เพื่อป้องกัน **Crystal Nephropathy (AKI)** และ Neurotoxicity
+- **ICP & Fever Control**: ยกหัวเตียง 30 องศา, ลดไข้, และป้องกันแผลกดทับ/DVT
+
+### 5. Monitoring & Lab Follow-up
+- **Repeat LP (3–7 วัน) หาก PCR รอบแรกเป็นลบ**: หากเจาะ LP เร็ว (< 72 ชม.) แล้ว HSV PCR ลบแต่ MRI/อาการยังสงสัยสูง **ห้ามเพิ่งหยุด Acyclovir** — ให้เจาะซ้ำใน 3–7 วันก่อนตัดสินใจหยุดยา!
+- **Daily Renal Function (BUN/Cr)**: ติดตาม Cr ทุกวันขณะให้ IV Acyclovir และปรับขนาดตาม CrCl (ครบ **14–21 วัน** ใน HSV Encephalitis)
+- **Autoimmune Panel (Anti-NMDAR)**: ส่งเพิ่มเติมเมื่อ CSF HSV PCR ลบหรือมีอาการจิตเวช/Movement disorder เด่น
 
 ## Disposition & Follow-up
 

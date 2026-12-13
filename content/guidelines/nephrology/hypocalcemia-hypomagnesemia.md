@@ -11,7 +11,7 @@ guidelineOrg: "Endocrine Society / ESE & AHA ACLS"
 guidelineYear: 2024
 thaiCpg: "Nephrology / Endocrine Society of Thailand Electrolyte Handbook"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["corrected-ca", "crcl"]
@@ -43,6 +43,10 @@ references: []
 
 ## Diagnostic Criteria & Differential Diagnosis
 
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: ยืนยัน **True Hypocalcemia** ด้วย **Albumin-Corrected Ca** หรือ **Ionized Ca** ควบคู่กับตรวจ **Serum Mg²⁺**, **12-Lead ECG (QTc)**, และ **Intact PTH + Phosphate** เพื่อแยกสาเหตุ
+- **ค่า Cutoff ยืนยันโรค**: **Hypocalcemia**: `Corrected Ca < 8.5 mg/dL` (Severe **`< 7.5`**) หรือ `Ionized Ca < 1.12 mmol/L` (Severe **`< 0.8`**) • **Hypomagnesemia**: `Mg²⁺ < 1.7 mg/dL` (Severe **`< 1.0`**)
+
 ### 1. เกณฑ์วินิจฉัยและระดับความรุนแรง (Formal Cutoffs)
 | ภาวะ | เกณฑ์ปกติ / Mild | เกณฑ์ Severe / Emergency | สูตร / หมายเหตุสำคัญ |
 |---|---|---|---|
@@ -73,12 +77,12 @@ references: []
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Priority Order)
-1. **Step 1 (Acute Stabilization & ECG)**: ตรวจ 12-Lead ECG → หากมี Tetany / ชัก / Laryngospasm / QTc ยาว / `Corrected Ca < 7.5` ให้ **10% Calcium Gluconate 1–2 g IV ช้าๆ ใน 10–20 นาที** (แยกสายจาก Ceftriaxone/NaHCO₃!); หากมี **Torsades de Pointes** ฉีด **50% MgSO₄ 2 g IV ใน 5–15 นาที**
-2. **Step 2 (Replete Magnesium & Continuous Ca if Needed)**: แก้ **Hypomagnesemia ควบคู่เสมอ** (หยดช้าๆ 1–2 ชม. เพื่อให้เซลล์ดูดซึมทัน ไม่ถูกขับทิ้งทางไต) และเปิด Calcium continuous drip หากอาการไม่หายหรือเป็น Hungry Bone
-3. **Step 3 (Oral Maintenance & Active Vitamin D)**: เปลี่ยนเป็น **Calcium Carbonate PO** + **Calcitriol** (ใน Hypoparathyroidism / CKD) หรือ **Magnesium Oxide PO** พร้อมหยุดยาที่ทำให้เสีย Mg (เช่น PPI ที่ไม่จำเป็น)
+### 1. Immediate / ทำทันที
+- **Symptomatic / Severe Hypocalcemia** (Tetany, ชัก, Laryngospasm, QTc ยาว, `Corrected Ca < 7.5` หรือ `iCa < 0.8`): ฉีด **`10% Calcium Gluconate 10–20 mL (1–2 g)`** ผสม D5W/NSS 50 mL หยด IV ช้าๆ **10–20 นาที** พร้อมติด ECG monitor
+- **Torsades de Pointes (Polymorphic VT + Prolonged QTc)**: ฉีด **`50% MgSO₄ 2 g (4 mL)`** เจือจางใน D5W 10–50 mL หยด IV ใน **5–15 นาที** ทันที
+- **Line Compatibility Safety**: **ห้ามให้ Calcium Gluconate ร่วมสาย IV เดียวกับ Ceftriaxone, Sodium Bicarbonate หรือ Phosphate** (ตกตะกอนทันที!)
 
-### ยารักษา Hypocalcemia & Hypomagnesemia (Adult — 1 แถว = 1 ยา)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
 | ยา (Drug) | Line of Therapy | ขนาดยา (Dose) | วิธีให้ / อัตราเร็ว | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
 |---|---|---|---|---|
 | 10% Calcium Gluconate (IV Bolus) | 1st-Line (Acute / Severe HypoCa) | 10–20 mL (1–2 g = 90–180 mg elem. Ca) | ผสม D5W/NSS 50 mL หยด IV 10–20 นาที | Symptomatic / `Corrected Ca < 7.5` / `iCa < 0.8` / QTc ยาว (ติด ECG monitor; ห้ามผสม NaHCO₃/Ceftriaxone; ระวังใน **TLS ที่มี PO₄ > 7–8** ให้เฉพาะเมื่อมีอาการรุนแรง!) |
@@ -87,6 +91,19 @@ references: []
 | Calcitriol (Active Vitamin D) | 1st-Line Add-on (HypoPTH / CKD) | 0.25–0.5 mcg | PO OD–BID | **Hypoparathyroidism หรือ CKD** ที่ขาดเอนไซม์ 1α-hydroxylase (จำเป็นเพื่อให้ลำไส้ดูดซึม Ca ได้จริง) |
 | 50% MgSO₄ (IV) | 1st-Line (Severe HypoMg / Torsades) | 2 g (4 mL) ใน NSS/D5W 100 mL | หยด IV ช้าๆ 1–2 ชม. (**5–15 นาทีใน Torsades**) | `Mg < 1.0`, Symptomatic, Refractory HypoCa/HypoK หรือ Torsades (**ลดขนาด 50% ใน CrCl < 30** และเช็ก DTR/RR ทุกครั้ง!) |
 | Magnesium Oxide (Oral) | 1st-Line (Mild / Asymptomatic HypoMg) | 400 mg | PO BID–TID | Mild HypoMg (`1.0–1.6 mg/dL`) ที่กินได้ (ระวังท้องเสีย; เลี่ยง/ลดขนาดใน CKD Stage G4–G5) |
+
+### 3. Non-Pharmacologic & Procedures
+- **Airway Readiness**: เตรียมอุปกรณ์ใส่ท่อช่วยหายใจในรายที่มี **Laryngospasm** จาก Hypocalcemia รุนแรง
+- **Drug Reconciliation**: หยุดหรือลดยาที่ทำให้เสีย Mg²⁺/Ca²⁺ โดยไม่จำเป็น (เช่น PPI ระยะยาว, Loop diuretics, Aminoglycosides)
+
+### 4. Supportive Care
+- **แก้ Hypomagnesemia ควบคู่เสมอ**: เติม MgSO₄ หยดช้า 1–2 ชม. เพื่อให้เซลล์ดูดซึมทัน (ลดขนาด 50% เมื่อ `CrCl < 30`) ไม่เช่นนั้นการหลั่ง PTH จะถูกกดและแก้ Ca²⁺/K⁺ ไม่ขึ้น
+- **ระวังใน Tumor Lysis Syndrome (TLS)**: ห้ามเติม Calcium หากไม่มีอาการและ Phosphate สูงมาก (`> 7–8 mg/dL`) เพราะจะเกิดการตกตะกอน Calcium Phosphate ในไต
+
+### 5. Monitoring & Lab Follow-up
+- **Continuous ECG / QTc Monitoring**: เฝ้าระวัง `QTc > 500 ms` และ Torsades de Pointes ระหว่างให้ IV Calcium/MgSO₄
+- **Serial Ca²⁺ / Mg²⁺ ทุก 4–6 ชม.** ระหว่าง Continuous Calcium drip หรือหลังเติม MgSO₄
+- **ตรวจ Deep Tendon Reflex (DTR) และ RR**: เฝ้าระวัง Mg Toxicity ในผู้ป่วยไตเสื่อม (DTR หายเป็นสัญญาณเตือนแรก!)
 
 ## Disposition & Follow-up
 

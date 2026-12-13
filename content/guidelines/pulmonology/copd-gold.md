@@ -11,7 +11,7 @@ guidelineOrg: "GOLD"
 guidelineYear: 2026
 thaiCpg: "Thoracic Society of Thailand COPD CPG"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -59,6 +59,13 @@ sources:
 - **เกณฑ์ Intubation (Invasive Mechanical Ventilation)**: ซึมมาก/ไม่ปกป้องทางเดินหายใจ, หยุดหายใจ, Hemodynamic instability, ไม่ทนต่อ NIV หรือ pH แย่ลงหลังลอง NIV 1–2 ชม.
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: ประวัติสูบบุหรี่/สัมผัสควัน + **Post-bronchodilator Spirometry** + ประเมินกลุ่ม **GOLD ABE** (mMRC / CAT / Exacerbation history) และ **Rome Proposal** ใน AECOPD
+- **ค่า Cutoff ยืนยันโรค (GOLD 2026)**:
+  - **COPD**: **Post-BD `FEV₁/FVC < 0.70`** (GOLD 1 ≥ 80%, GOLD 2 50–79%, GOLD 3 30–49%, GOLD 4 < 30%)
+  - **GOLD Group E (High Disease Activity)**: กำเริบปานกลาง **≥ 2 ครั้ง** หรือ **Admit ≥ 1 ครั้ง** (*GOLD 2026: เพียง **1 moderate exacerbation** ก็เป็นเกณฑ์ Escalate!*)
+  - **Severe AECOPD**: **ABG `pH ≤ 7.35` + `PaCO₂ ≥ 45 mmHg`** (Acute Respiratory Acidosis)
 
 ### 1. เกณฑ์วินิจฉัย COPD (Spirometry), GOLD 1–4 & GOLD ABE (GOLD 2026)
 - **เกณฑ์ยืนยัน COPD**: **Post-bronchodilator Spirometry: `FEV₁/FVC < 0.70`** *(GOLD 2025/2026: หาก Pre-BD FEV₁/FVC > 0.70 มักช่วย rule out COPD ได้ ยกเว้นสงสัย volume responder)*
@@ -123,13 +130,14 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (GOLD 2026 Priority Order)
-1. **Step 1 — Controlled O₂ & Ventilatory Support**: คุม **SpO₂ 88–92%** และเริ่ม **BiPAP** ทันทีหาก pH ≤ 7.35 + PaCO₂ ≥ 45 mmHg
-2. **Step 2 — Bronchodilators, 5-Day Steroid & Targeted Antibiotics**: พ่น **SABA + SAMA**, ให้ **Prednisolone 40 mg PO × 5 วัน**, และเริ่ม **Antibiotic 5 วัน** เฉพาะเมื่อมีเสมหะขุ่น/เขียว (Anthonisen) หรือใช้ NIV/ETT
-3. **Step 3 — GOLD 2026 Maintenance Escalation**: ตรวจ **Blood Eosinophils**, ปรับเป็น **LABA+LAMA** หรือ **Triple Therapy (ICS+LABA+LAMA)**, ตรวจท่าพ่นยา และฉีดวัคซีนก่อนจำหน่าย
+### 1. Immediate / ทำทันที
+- **Controlled Oxygen Therapy**: คุมเป้า **`SpO₂ 88–92%`** เท่านั้น (ใช้ Nasal cannula 1–2 L/min หรือ Venturi 24–28% — ห้ามเปิด O₂ แรงจน SpO₂ 95–100%!)
+- **Early BiPAP (NIV)**: เริ่มทันทีหาก **`pH ≤ 7.35` + `PaCO₂ ≥ 45 mmHg`**, หอบใช้กล้ามเนื้อช่วยหายใจ/Paradoxical breathing หรือ Hypoxemia ดื้อต่อ O₂ (ตั้ง IPAP 10–12 / EPAP 4–5 cmH₂O)
+- **Bronchodilator & Steroid**: พ่น **SABA + SAMA** ทันที และเริ่ม **Prednisolone 40 mg PO × 5 วัน**
 
-### 1. Acute Exacerbation (AECOPD) Order Set (Adult — 1 แถว = 1 ยา)
-| ยา / หัตถการ | ระดับการเลือก (Line) | ขนาดยาและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / ทางเลือกกรณีแพ้ยา |
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
+#### 2.1 Acute Exacerbation (AECOPD) Order Set (Adult — 1 แถว = 1 ยา)
+| ยา (Drug) | ระดับการเลือก (Line) | ขนาดยาและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / ทางเลือกกรณีแพ้ยา |
 |---|---|---|---|---|
 | Salbutamol + Ipratropium (Berodual NB / MDI) | 1st-Line | Salbutamol 2.5 mg + Ipratropium 0.5 mg NB q20min × 3 → q4–6h (หรือ MDI+Spacer) | AECOPD ทุกราย (ขับด้วยอากาศหรือ O₂ 6–8 L/min ช่วงสั้นๆ) | ระวัง Tachycardia, Hypokalemia, และ CO₂ retention หากเปิด O₂ แรงนาน |
 | Prednisolone PO | 1st-Line (กินได้) | **40 mg PO OD × 5 วัน** (ไม่ต้อง taper) | AECOPD ที่กินยาได้ (REDUCE trial: 5 วันได้ผลเท่า 14 วันและผลข้างเคียงน้อยกว่า) | ติดตามน้ำตาลในเบาหวาน |
@@ -138,10 +146,9 @@ flowchart TD
 | Doxycycline หรือ Azithromycin PO | 1st-Line Alternative (แพ้ Penicillin) | Doxycycline 100 mg BID × 5 วัน หรือ Azithromycin 500 mg OD × 3–5 วัน | ผู้ป่วย **แพ้ Penicillin/Beta-lactam** ที่ไม่เสี่ยง *Pseudomonas* | เช็ก QTc ก่อนให้ Azithromycin |
 | Ceftriaxone IV | 1st-Line ATB (IPD ไม่เสี่ยง *Pseudomonas*) | 1–2 g IV OD × 5 วัน | IPD AECOPD ที่กินยาไม่ได้และไม่เสี่ยง *Pseudomonas* | ไม่ต้องปรับไต; หากแพ้ Beta-lactam รุนแรงพิจารณา Levofloxacin หลัง Rule out TB |
 | Piperacillin-Tazobactam หรือ Cefepime IV | 1st-Line ATB (เสี่ยง *Pseudomonas*) | Pip-Tazo 4.5 g IV q6h หรือ Cefepime 2 g IV q8h × 5 วัน | **FEV₁ < 30%, Bronchiectasis, ได้ ATB บ่อย, หรือ ICU/ETT** | ปรับขนาดตาม CrCl; หากแพ้ Beta-lactam รุนแรงใช้ **Levofloxacin 750 mg OD** (หลังคัดกรอง TB) |
-| BiPAP (NIV) | 1st-Line Ventilatory Support | เริ่ม **IPAP 10–12 / EPAP 4–5 cmH₂O** ปรับตาม Vt/CO₂ | **pH ≤ 7.35 + PaCO₂ ≥ 45 mmHg** หรือหอบใช้กล้ามเนื้อช่วยหายใจ | ติดตาม ABG ที่ 1–2 ชม. |
 | Enoxaparin SC | 1st-Line (VTE Prophylaxis) | 40 mg SC OD (CrCl < 30: ลดเหลือ 30 mg SC OD หรือใช้ UFH) | ผู้ป่วย AECOPD ที่ Admit ทุกราย (ความเสี่ยง VTE สูง) | ใช้ IPC หากมีข้อห้ามเลือดออก |
 
-### 2. Maintenance Therapy Escalation (GOLD 2026 — 1 แถว = 1 สูตร)
+#### 2.2 Maintenance Therapy Escalation (GOLD 2026 — 1 แถว = 1 สูตร)
 | สูตรยา (Maintenance Regimen) | ระดับการเลือก (Line) | เกณฑ์เลือกตามผู้ป่วย (Patient Selection — GOLD 2026) | ข้อควรระวัง |
 |---|---|---|---|
 | LABA + LAMA | 1st-Line (Group B & Group E พื้นฐาน) | ผู้ป่วยที่เพิ่ง Admit จาก AECOPD หรือมีอาการมาก (mMRC ≥ 2 / CAT ≥ 10) และ **EOS < 300** | ระวังปัสสาวะคั่ง/ต้อหินมุมปิด (LAMA) และใจสั่น (LABA) |
@@ -149,7 +156,17 @@ flowchart TD
 | Dupilumab / Mepolizumab (Biologics) | 2nd-Line Add-on (Refractory Eosinophilic) | ยังกำเริบซ้ำแม้ได้ Triple Therapy + **EOS ≥ 300 cells/µL** (+ Chronic bronchitis ใน Dupilumab) | ส่งต่อ Pulmonologist ประเมินความเหมาะสมและสิทธิการรักษา |
 | Roflumilast / Ensifentrine / Azithromycin | 2nd-Line Add-on (Non-Biologic) | FEV₁ < 50% + Chronic bronchitis (Roflumilast/Ensifentrine); อดีตผู้สูบบุหรี่ที่กำเริบบ่อย (Azithromycin 250 mg OD) | Azithromycin: คัดกรอง NTM/TB และเช็ก QTc + การได้ยินก่อนเริ่ม |
 
-- **ห้ามลืมก่อนจำหน่าย**: **ตรวจเช็กท่าพ่นยา (Inhaler technique)**, แนะนำ **เลิกบุหรี่**, นัด **Pulmonary Rehab**, และฉีดวัคซีน (Influenza, Pneumococcal PCV20/21, COVID-19, RSV, Tdap)
+### 3. Non-Pharmacologic & Procedures
+- **BiPAP (NIV) & Intubation**: เริ่ม **BiPAP (IPAP 10–12 / EPAP 4–5 cmH₂O)** เมื่อมี Acidosis/Respiratory distress; ใส่ท่อช่วยหายใจหากซึม ไม่ปกป้องทางเดินหายใจ ช็อก หรือ pH แย่ลงหลังลอง NIV 1–2 ชม.
+- **Pre-Discharge Bundle**: ตรวจเช็ก **ท่าพ่นยา (Inhaler technique)**, แนะนำ **เลิกบุหรี่**, ส่ง **Pulmonary Rehab** และฉีดวัคซีน (Influenza, Pneumococcal PCV20/21, COVID-19, RSV, Tdap)
+
+### 4. Supportive Care
+- **VTE Prophylaxis**: ให้ Enoxaparin SC (หรือ IPC หากเสี่ยงเลือดออก) ในผู้ป่วย AECOPD ที่ Admit ทุกราย
+- **Electrolytes & TB Vigilance**: แก้ Hypokalemia จาก SABA และคัดกรอง TB เสมอหากผู้ป่วยได้ ICS มีอาการไอเรื้อรัง/CXR ผิดปกติ
+
+### 5. Monitoring & Lab Follow-up
+- **ABG Recheck (30–120 นาที)**: ตรวจซ้ำหลังปรับ O₂ หรือเริ่ม BiPAP เพื่อยืนยันว่า pH ดีขึ้นและ PaCO₂ ไม่คั่งเพิ่ม
+- **Blood Eosinophils & OPD Review**: ตรวจ **EOS** ก่อนปรับสูตรยา GOLD 2026 และนัดติดตามใน **1–4 สัปดาห์** หลังจำหน่ายเพื่อประเมิน Disease Activity และท่าพ่นยา
 
 ## Disposition & Follow-up
 

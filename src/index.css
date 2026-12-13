@@ -15,11 +15,12 @@
   }
 }
 
-/* Clinical Markdown Typography */
+/* Clinical Markdown Typography (Airy & Scannable — No Wall-of-Text) */
 .clinical-prose {
-  font-size: 0.94rem;
-  line-height: 1.72;
+  font-size: 0.95rem;
+  line-height: 1.82;
   color: rgb(30 41 59);
+  word-break: break-word;
 }
 
 .dark .clinical-prose {
@@ -30,7 +31,7 @@
   font-size: 1.02rem;
   font-weight: 700;
   margin-top: 1.35rem;
-  margin-bottom: 0.6rem;
+  margin-bottom: 0.65rem;
   color: rgb(15 23 42);
 }
 
@@ -45,8 +46,8 @@
 .clinical-prose h4 {
   font-size: 0.94rem;
   font-weight: 600;
-  margin-top: 1rem;
-  margin-bottom: 0.4rem;
+  margin-top: 1.1rem;
+  margin-bottom: 0.45rem;
   color: rgb(15 118 110);
 }
 
@@ -55,13 +56,24 @@
 }
 
 .clinical-prose p {
-  margin-bottom: 0.75rem;
+  margin-bottom: 0.9rem;
+  max-width: 72ch;
+}
+
+.clinical-prose p:last-child {
+  margin-bottom: 0;
 }
 
 .clinical-prose ul,
 .clinical-prose ol {
-  margin-bottom: 0.9rem;
+  margin-bottom: 1rem;
   padding-left: 1.35rem;
+  max-width: 72ch;
+}
+
+.clinical-prose ul:last-child,
+.clinical-prose ol:last-child {
+  margin-bottom: 0;
 }
 
 .clinical-prose ul {
@@ -73,16 +85,22 @@
 }
 
 .clinical-prose li {
+  margin-bottom: 0.6rem;
+}
+
+.clinical-prose li::marker {
+  color: rgb(13 148 136);
+  font-weight: 700;
+}
+
+.clinical-prose li > ul,
+.clinical-prose li > ol {
+  margin-top: 0.4rem;
   margin-bottom: 0.4rem;
 }
 
-.clinical-prose li > ul {
-  margin-top: 0.25rem;
-  margin-bottom: 0.25rem;
-}
-
 .clinical-prose strong {
-  font-weight: 600;
+  font-weight: 700;
   color: rgb(15 23 42);
 }
 
@@ -300,4 +318,21 @@
 .dark .clinical-prose-danger blockquote {
   border-left-color: rgb(248 113 113);
   background-color: rgb(127 29 29 / 0.3);
+}
+
+/* Search Jump Highlight */
+@keyframes jumpPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgb(20 184 166 / 0.45);
+  }
+  70% {
+    box-shadow: 0 0 0 8px rgb(20 184 166 / 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgb(20 184 166 / 0);
+  }
+}
+
+.section-jump-highlight {
+  animation: jumpPulse 1.6s ease-out 1;
 }

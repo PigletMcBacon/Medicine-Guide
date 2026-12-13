@@ -1,9 +1,11 @@
 import { describe, expect, it } from 'vitest';
+import { marked } from 'marked';
 import {
   lintMarkdownTables,
   lintMermaidBlocks,
   parseGuidelineMarkdown,
 } from '../markdownParser';
+import { normalizeClinicalBold } from '../markdownUtils';
 
 const MULTI_SOURCE_SAMPLE = `---
 id: sample-acs
@@ -112,5 +114,19 @@ describe('Multi-Source Markdown Parser & Table Linter', () => {
     const broken = `\`\`\`mermaid\nflowchart TD\n  A[BP (mmHg)] --> B[Next]\n\`\`\``;
     const issues = lintMermaidBlocks(broken);
     expect(issues.length).toBeGreaterThan(0);
+  });
+
+  it('normalizes CommonMark bold spans starting with comparison punctuation so no literal ** remains', () => {
+    const samples = [
+      'Early Invasive **< 24 ชม.** เมื่อ GRACE > 140',
+      'ลดลง **≥ 50%** จาก baseline',
+      'Na⁺ ขึ้น **> 6–8 mEq/L ใน < 24 ชม.**',
+    ];
+    for (const s of samples) {
+      const normalized = normalizeClinicalBold(s);
+      const html = marked.parseInline(normalized, { async: false }) as string;
+      expect(html).not.toContain('**');
+      expect(html).toContain('<strong>');
+    }
   });
 });

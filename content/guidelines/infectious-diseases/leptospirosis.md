@@ -11,7 +11,7 @@ guidelineOrg: "WHO & Thailand DDC"
 guidelineYear: 2024
 thaiCpg: "แนวทางการวินิจฉัยและดูแลรักษาโรคเลปโตสไปโรสิส (กรมควบคุมโรค ประเทศไทย)"
 thaiCpgYear: 2023
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -35,12 +35,15 @@ references: []
 
 ## Red Flags & Immediate Stabilization
 
-- **Leptospirosis Pulmonary Hemorrhage Syndrome (LPHS — สาเหตุการตายอันดับ 1!)**:
-  - หากผู้ป่วยเริ่มมี **ไอเป็นเลือด (Hemoptysis), หอบเร็ว, SpO₂ ตก, CXR พบ Bilateral alveolar infiltrates** → เตรียม **Early Intubation + Lung-protective ventilation** + **IV Ceftriaxone** ทันที!
-- **เริ่มยาปฏิชีวนะทันทีเมื่อสงสัยทางคลินิก — ห้ามรอผล Leptospira IgM / MAT!**
+- **LPHS (Pulmonary Hemorrhage — สาเหตุการตายอันดับ 1)**: หากเริ่มมีไอเป็นเลือด (Hemoptysis), หอบเร็ว, SpO₂ ตก, CXR พบ Bilateral alveolar infiltrates → เตรียม **Early Intubation + Lung-protective ventilation** + **IV Ceftriaxone** ทันที
+- **เริ่มยาปฏิชีวนะทันทีเมื่อสงสัยทางคลินิก**: ห้ามรอผล Leptospira IgM / MAT หรือ Blood PCR
 - **เฝ้าระวัง Jarisch-Herxheimer Reaction**: ไข้พุ่ง หนาวสั่น ความดันตกภายใน 2–6 ชม. หลังได้ยาปฏิชีวนะโดสแรก → เตรียมสารน้ำประคอง
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: ประวัติลุยน้ำ/ทำนาใน **5–14 วัน** + ไข้สูง ปวดน่อง ตาแดงไม่มีขี้ตา ร่วมกับ **AKI + Direct Bilirubin สูง + Hypokalemia** และยืนยันย้อนหลังด้วย **Blood PCR (วัน 1–7) / IgM (วัน ≥ 5) / MAT**
+- **ค่า Cutoff ยืนยันโรค**: **MAT ≥ 1:400** (หรือเพิ่ม ≥ 4 เท่า); **Weil's Disease**: **Direct Bilirubin สูงเด่น** (AST/ALT มัก < 200) + **Non-oliguric AKI + K⁺ < 3.5 mEq/L** + **Plt < 100,000**; **LPHS**: **PaO₂/FiO₂ < 300 / SpO₂ < 92%**
 
 ### เกณฑ์จำแนกระดับความรุนแรงและเกณฑ์ยืนยันทางห้องปฏิบัติการ (WHO / Thailand DDC)
 | กลุ่มอาการ / เกณฑ์ยืนยัน | ลักษณะทางคลินิก & ค่า Lab Cutoff สำคัญ | การดำเนินการ |
@@ -76,12 +79,13 @@ references: []
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Priority Order)
-1. **Step 1 (Immediate Antibiotics — ห้ามรอผลแล็บ)**: สตาร์ท **IV Ceftriaxone** (หรือ PGS; หรือ **Doxycycline IV/Azithromycin** หากแพ้ Penicillin/Beta-lactam รุนแรง) ทันทีเมื่อสงสัย Severe Leptospirosis
-2. **Step 2 (Airway & Hemodynamics)**: เฝ้าระวัง **LPHS** ใกล้ชิด (Early intubation หาก SpO₂ ตก/ไอเป็นเลือด), หลีกเลี่ยง Fluid overload และเตรียมรับมือ Jarisch-Herxheimer reaction
-3. **Step 3 (Renal & Electrolyte Care)**: เติม **KCl** แก้ Hypokalemia และเริ่ม RRT เร็วหากมี AKI รุนแรง/น้ำท่วมปอด
+### 1. Immediate / ทำทันที
+- **Immediate IV Antibiotics**: เจาะ Hemoculture 2 sets แล้วสตาร์ท **IV Ceftriaxone** (หรือ PGS; หรือ **Doxycycline IV / Azithromycin** หากแพ้ Beta-lactam รุนแรง) ทันทีเมื่อสงสัย Severe Leptospirosis โดยไม่ต้องรอผลแล็บ
+- **Airway Protection (LPHS)**: เตรียม Early intubation + Lung-protective ventilation ทันทีหากไอเป็นเลือด, SpO₂ < 92% หรือ CXR พบ alveolar infiltrates
+- **Shock & Jarisch-Herxheimer Preparedness**: เตรียมสารน้ำอย่างระมัดระวัง (หลีกเลี่ยง Fluid overload!)
 
-### ยาปฏิชีวนะสำหรับ Leptospirosis (Adult — 1 แถว = 1 ยา)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
+#### ยาปฏิชีวนะสำหรับ Leptospirosis (Adult — 1 แถว = 1 ยา)
 | ยา (Drug) | Line of Therapy | ขนาดยา (Dose) | วิธีให้ / ระยะเวลา | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
 |---|---|---|---|---|
 | Ceftriaxone | 1st-Line (Severe / IPD) | 1–2 g | IV OD × 7 วัน | ผู้ป่วยใน, Weil's disease, LPHS, ตั้งครรภ์ หรือ CKD (ไม่ต้องปรับขนาดตามไตและคลุม Bacterial sepsis อื่นร่วม) |
@@ -90,7 +94,18 @@ references: []
 | Doxycycline (IV) | Alternative (หากแพ้ Penicillin/Beta-lactam รุนแรง — Severe) | 200 mg load → 100 mg | IV q12h × 7 วัน | Severe Leptospirosis ที่แพ้ Penicillin/Cephalosporin รุนแรง (ไม่ต้องปรับใน CKD; ห้ามใช้ในหญิงตั้งครรภ์) |
 | Azithromycin | Alternative (ตั้งครรภ์ / แพ้ Beta-lactam & Doxycycline) | 500 mg (Day 1: 1 g หรือ 500 mg IV/PO) | PO/IV OD × 3–5 วัน | **หญิงตั้งครรภ์** หรือผู้ที่แพ้ทั้ง Beta-lactam และ Doxycycline (คลุม Scrub typhus ร่วมได้ด้วย) |
 
-- **Supportive Care**: เติม **KCl** แก้ Hypokalemia, ระวัง Fluid overload ในผู้ป่วยที่มีแนวโน้ม Pulmonary hemorrhage, และเริ่ม RRT เร็วหากมี AKI รุนแรง/น้ำท่วมปอด
+### 3. Non-Pharmacologic & Procedures
+- **Lung-Protective Ventilation**: ในผู้ป่วย LPHS ที่ต้องใส่ท่อช่วยหายใจ (จำกัด Tidal volume 6 mL/kg IBW)
+- **Early Renal Replacement Therapy (RRT)**: พิจารณาฟอกไตเร็วหากมี Severe AKI ร่วมกับน้ำท่วมปอด, Severe acidosis หรือ Hyperkalemia ที่คุมด้วยยาไม่ได้
+
+### 4. Supportive Care
+- **Electrolyte Replacement**: เติม **KCl** แก้ Hypokalemia (`K⁺ < 3.5 mEq/L`) ซึ่งพบบ่อยแม้ในภาวะ AKI
+- **Conservative Fluid Strategy**: ให้สารน้ำพอดีต่อการกู้ชีพ **หลีกเลี่ยง Fluid Overload** ในผู้ป่วยที่มีแนวโน้ม Pulmonary hemorrhage
+
+### 5. Monitoring & Lab Follow-up
+- **Respiratory & CXR Watch (48–72 ชม. แรก)**: ติดตาม SpO₂, RR, Hemoptysis และทำ CXR ซ้ำหากมีอาการเหนื่อย
+- **Renal & Electrolyte Panel**: ติดตาม Urine output, BUN/Cr, K⁺ และ Platelet ทุกวันจนฟื้นตัว
+- **Confirmatory Serology**: ติดตามผล Leptospira PCR / IgM / Paired MAT และการตรวจแยกโรค AUFI (Scrub typhus, Dengue, Melioidosis)
 
 ## Disposition & Follow-up
 

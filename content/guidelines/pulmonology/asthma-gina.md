@@ -11,7 +11,7 @@ guidelineOrg: "GINA"
 guidelineYear: 2026
 thaiCpg: "Thai Asthma Council (TAC) CPG"
 thaiCpgYear: 2023
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: []
@@ -59,6 +59,13 @@ sources:
 - **ระวัง SABA-Induced Lactic Acidosis (GINA 2026 Highlight!)**: การพ่น Salbutamol ขนาดสูงถี่เกินไปกระตุ้น β₂-receptor ทำให้เกิด **Type B Lactic Acidosis** → ร่างกายหอบเร็วขึ้นเพื่อชดเชยกรด → แพทย์มักเข้าใจผิดว่าหอบหืดแย่ลงเลยสั่งพ่น SABA เพิ่มจนยิ่งแย่! (หากปอดฟังดีขึ้นแล้วแต่ยังหายใจเร็วมาก ให้เจาะ **VBG + Lactate**!)
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: ประวัติอาการทางเดินหายใจแปรปรวน (หวีด, หอบ, แน่นอก, ไอกลางคืน) + ยืนยัน **Variable Expiratory Airflow Limitation** ด้วย Spirometry/PEF (หรือประเมินความรุนแรงฉุกเฉินจาก Speech, RR, HR, SpO₂, PEF)
+- **ค่า Cutoff ยืนยันโรค (GINA 2026)**:
+  - **BD Reversibility**: หลัง SABA 200–400 mcg ค่า **FEV₁ เพิ่ม > 12% และ > 200 mL** (หรือ Diurnal PEF Variability **> 10%**, หรือ FEV₁ เพิ่ม > 12% และ > 200 mL หลัง ICS 4 สัปดาห์)
+  - **Severe Acute Asthma**: พูดเป็นคำ, **RR > 30/min**, **HR > 120 bpm**, **SpO₂ < 90–92%**, **PEF ≤ 50%**
+  - **Life-Threatening**: ซึม/สับสน, **Silent chest**, Bradycardia/Hypotension, **PaCO₂ ≥ 42–45 mmHg**
 
 ### 1. เกณฑ์วินิจฉัย Asthma (Chronic / OPD — GINA 2026)
 - ต้องมีครบ 2 องค์ประกอบ: **(1) ประวัติอาการทางเดินหายใจแปรปรวน** (หายใจมีเสียงหวีด, หอบเหนื่อย, แน่นอก, ไอมากกลางคืน/เช้ามืด) **ร่วมกับ (2) ยืนยัน Variable Expiratory Airflow Limitation**:
@@ -117,12 +124,13 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (GINA 2026 Priority Order)
-1. **Step 1 — Airway, Controlled O₂ & Immediate Bronchodilator (0–20 นาที)**: ให้ O₂ เมื่อ **SpO₂ < 92%** (เป้า 93–95%) + พ่น **SABA** (+ เพิ่ม **Ipratropium** ใน Moderate–Severe) โดยระวังไม่พ่น SABA เกินจำเป็น
-2. **Step 2 — Early Systemic Corticosteroid (ภายใน ≤ 1 ชม.)**: ให้ **Oral Prednisolone 40–50 mg** (เท่า IV ในคนกินได้!) หรือ IV Steroid ในรายวิกฤต + **IV MgSO₄ 2 g** หากยังไม่ดีขึ้นหลังชั่วโมงแรก
-3. **Step 3 — Discharge with ICS-Containing Controller (Track 1)**: **ห้ามจ่าย SABA เดี่ยว!** เริ่ม **ICS-Formoterol (AIR/MART)** + Prednisolone 5–7 วัน + นัด F/U 2–7 วัน
+### 1. Immediate / ทำทันที
+- **Controlled Oxygen (GINA 2026)**: เริ่มให้ O₂ เมื่อ **`SpO₂ < 92%`** โดยคุมเป้า **`SpO₂ 93–95%`** (เลี่ยง Hyperoxia)
+- **Immediate Bronchodilator (0–20 นาที)**: พ่น **SABA** (+ เพิ่ม **Ipratropium** ใน Moderate–Severe) โดยระวังไม่พ่น SABA ถี่เกินจำเป็นจนเกิด Lactic acidosis
+- **Early Systemic Steroid (≤ 1 ชม.)**: ให้ **Oral Prednisolone 40–50 mg** ทันที (เท่า IV ในคนกินได้!) หรือ IV Steroid ในรายวิกฤต/อาเจียน
 
-### 1. Acute Asthma Exacerbation Order Set (GINA 2026 — 1 แถว = 1 ยา)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
+#### 2.1 Acute Asthma Exacerbation Order Set (GINA 2026 — 1 แถว = 1 ยา)
 | ยา (Drug) | ระดับการเลือก (Line) | ขนาดยาและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / ข้อห้าม |
 |---|---|---|---|---|
 | Salbutamol MDI + Spacer | 1st-Line (Mild–Mod) | **4–10 puffs** ทุก 20 นาทีในชั่วโมงแรก → ห่างเป็น q2–4h | Mild–Moderate Asthma ที่ร่วมมือพ่นยาได้ (ลด aerosol และได้ผลเท่า NB) | ลดขนาดพ่นเกินจำเป็นเพื่อเลี่ยง **SABA-induced Lactic Acidosis** (GINA 2026) |
@@ -133,7 +141,7 @@ flowchart TD
 | Magnesium Sulfate (MgSO₄) IV | 2nd-Line (Refractory / Severe) | **2 g IV infusion ใน 20 นาที** (ให้ครั้งเดียว) | ไม่ดีขึ้นหลังพ่นยา 1 ชม. หรือ **PEF < 25–30%** | ระวังความดันตก/ร้อนวูบวาบ และระวังสะสมใน **CKD รุนแรง** |
 | Epinephrine IM | Alternative (สงสัย Anaphylaxis / Near-fatal) | 0.3–0.5 mg (1:1,000) IM ต้นขาด้านนอก | เฉพาะกรณี **สงสัย Anaphylaxis ร่วม** หรือหอบวิกฤตที่ไม่ตอบสนองต่อ SABA เลย | ไม่ใช้เป็น Routine ใน Asthma ทั่วไป (ระวัง Arrhythmia ในผู้สูงอายุ/CAD) |
 
-### 2. Controller & Reliever Therapy หลังพ้นระยะเฉียบพลัน (GINA 2026 — 1 แถว = 1 สูตร)
+#### 2.2 Controller & Reliever Therapy หลังพ้นระยะเฉียบพลัน (GINA 2026 — 1 แถว = 1 สูตร)
 > **กฎเหล็ก GINA**: **ห้ามจ่าย SABA (Salbutamol) เดี่ยวๆ โดยไม่มี ICS!** และระวังการแพ้ **NSAIDs / Aspirin (AERD)** ในผู้ป่วย Asthma ที่มีริดสีดวงจมูกร่วมด้วย (เลือก Paracetamol หรือ COX-2 inhibitor อย่างระมัดระวังแทน!)
 
 | แนวทาง (Regimen) | ระดับการเลือก (Line) | ขนาดยาและการใช้ (Step 1–5) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง |
@@ -141,6 +149,18 @@ flowchart TD
 | Budesonide-Formoterol (ICS-Formoterol — Track 1) | 1st-Line (Preferred ทุก Step!) | Step 1–2: 160/4.5 mcg **PRN (AIR)**; Step 3: 1 puff BID + PRN (**MART**); Step 4: 2 puffs BID + PRN | **ผู้ใหญ่และวัยรุ่นทุกราย** (ปลอดภัยในหญิงตั้งครรภ์ — Budesonide เป็น Preferred ICS!) | สูงสุดไม่เกิน 12 puffs/วัน (Formoterol 72 mcg/วัน); บ้วนปากหลังพ่น |
 | ICS Daily + SABA PRN (Track 2) | 2nd-Line / Alternative (รพช. ไม่มี Symbicort) | Budesonide 200 mcg 1–2 puffs BID + Salbutamol PRN | รพช. ที่ไม่มี ICS-Formoterol หรือผู้ป่วยที่คุมอาการดีมากและสม่ำเสมอ | ต้องย้ำพ่น ICS ทุกวัน ห้ามหยุดเหลือแค่ SABA |
 | LAMA Add-on / Biologics (Step 5) | 3rd-Line (Severe Asthma) | เพิ่ม Tiotropium และส่ง Pulmonologist ประเมิน Biologics (Omalizumab/Mepolizumab/Dupilumab/Tezepelumab) | Severe Asthma ที่คุมไม่ได้แม้ได้ Medium–High dose ICS-LABA + ตรวจ Type 2 biomarkers | **หลีกเลี่ยง Oral Steroid ระยะยาว!** |
+
+### 3. Non-Pharmacologic & Procedures
+- **Intubation & Ventilator Strategy (Life-Threatening)**: ใช้ **Ketamine** นำสลบ, ตั้ง **Low RR 10–12/min, Long expiratory time (I:E 1:4–1:5)** และยอมรับ Permissive hypercapnia เพื่อป้องกัน Auto-PEEP / Barotrauma
+- **Inhaler Education & Trigger Avoidance**: สอนเทคนิคพ่นยา, บ้วนปากหลังพ่น ICS, ให้ **Written Asthma Action Plan**, เลี่ยง PM 2.5/ควันธูป และซักประวัติ **AERD** (แพ้ ASA/NSAIDs)
+
+### 4. Supportive Care
+- **Electrolytes & Acid-Base**: ระวัง Hypokalemia และ **SABA-induced Type B Lactic Acidosis** (หากปอดฟังดีขึ้นแล้วแต่ยังหอบเร็ว ให้เจาะ VBG + Lactate และลดการพ่น SABA ถี่!)
+- **OCS Stewardship**: หลีกเลี่ยงการใช้ Oral steroid ซ้ำบ่อยๆ โดยเร่งปรับ ICS-Formoterol controller
+
+### 5. Monitoring & Lab Follow-up
+- **ER Reassessment at 1 Hour**: ประเมินอาการ, SpO₂ และ PEF หลังพ่นยา 1 ชม. (**PEF < 60%** หรือไม่ดีขึ้น → พิจารณา IV MgSO₄ + Admit; **PEF ≥ 60–80%** คงที่ → พิจารณาจำหน่าย)
+- **OPD Follow-up**: นัดตรวจติดตามใน **2–7 วัน** หลังออกจาก ER และตรวจ Spirometry / Type 2 biomarkers (**Blood EOS ≥ 150–300, FeNO ≥ 20–25 ppb**) ใน Severe Asthma
 
 ## Disposition & Follow-up
 

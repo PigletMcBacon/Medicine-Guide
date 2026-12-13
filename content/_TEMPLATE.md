@@ -11,8 +11,8 @@ guidelineOrg: "Organization Name"
 guidelineYear: 2025
 thaiCpg: "Thai Society CPG (if available)"
 thaiCpgYear: 2024
-lastReviewed: "2026-12-10"
-nextReviewDue: "2027-12-10"
+lastReviewed: "2026-12-13"
+nextReviewDue: "2027-12-13"
 status: current
 calculators: []
 drugs: ["First-Line Drug", "Second-Line Drug"]
@@ -39,9 +39,13 @@ references:
 
 ## Red Flags & Immediate Stabilization
 
-- ภาวะวิกฤตที่ต้องจัดการก่อนเป็นอันดับแรก (ABC / Life-threatening signs)
+- **ภาวะวิกฤตอันดับแรก**: ระบุสัญญาณอันตรายและการกู้ชีพทันที (กระชับ อ่านง่าย ไม่ติดเป็นปื้น)
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: ระบุอาการหลัก + การตรวจยืนยันหลัก (เช่น `12-Lead ECG` / `Lab Cutoff` / `Imaging`)
+- **ค่า Cutoff ยืนยันโรค**: ระบุตัวเลขเกณฑ์ตัดสินให้ชัดใน 1–2 บรรทัดก่อนลงรายละเอียด
 
 ### 1. เกณฑ์การวินิจฉัยอย่างเป็นทางการ (Formal Criteria & Numeric Cutoffs)
 | เกณฑ์ / ตัวชี้วัด | ค่า Cutoff ที่ใช้วินิจฉัย | ความหมายทางคลินิก |
@@ -70,16 +74,24 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับขั้นการรักษา (Priority Order: Step 1 → Step 2 → Step 3)
-1. **Step 1 (ทำทันที / สำคัญที่สุด)**: ระบุหัตถการหรือยาเร่งด่วน
-2. **Step 2 (การรักษาหลัก — Definitive Therapy)**: เลือกตาม Line of Therapy และกลุ่มผู้ป่วยด้านล่าง
-3. **Step 3 (Supportive & Secondary Prevention)**: การป้องกันภาวะแทรกซ้อนและติดตามผล
+### 1. Immediate / ทำทันที *(เฉพาะโรคเฉียบพลันหรือมีภาวะวิกฤต)*
+- **Step 1 (เร่งด่วน)**: ระบุสิ่งที่ต้องทำทันที (ABC / Stat IV / Stabilize)
 
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
 | ลำดับ / Line | ยา / การรักษา | ขนาดยาและวิธีให้ | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / กรณีแพ้ยา |
 |---|---|---|---|---|
 | **1st-Line** | **Drug A** | Dose + Route + Freq | ผู้ป่วยทั่วไปที่ไม่มีข้อห้าม | ระบุข้อห้ามและผลข้างเคียงหลัก |
 | **2nd-Line / Add-on** | **Drug B** | Dose + Route + Freq | ใช้เสริมเมื่อไม่ถึงเป้า หรือมีโรคร่วมเฉพาะ | ปรับขนาดใน CKD / ตับ |
 | **Alternative (หากแพ้ยา)** | **Drug C** | Dose + Route + Freq | ใช้แทนเมื่อแพ้ 1st-Line หรือมีข้อห้าม | ข้อควรระวังเฉพาะ |
+
+### 3. Non-Pharmacologic & Procedures
+- หัตถการ, อาหาร, และการปรับพฤติกรรมตามหลักฐาน
+
+### 4. Supportive Care
+- สารน้ำ, ออกซิเจน, การคุมอาการปวด/ไข้ และ Prophylaxis
+
+### 5. Monitoring & Lab Follow-up
+- เจาะแล็บตัวไหนซ้ำ เมื่อไหร่ และเป้าหมายที่ต้องการ
 
 ## Disposition & Follow-up
 

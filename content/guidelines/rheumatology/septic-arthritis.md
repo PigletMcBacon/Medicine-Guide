@@ -11,7 +11,7 @@ guidelineOrg: "BSR / IDSA-Aligned Clinical Consensus & Thai IDAT"
 guidelineYear: 2024
 thaiCpg: "IDAT / Thai Rheumatism Association Septic Arthritis Recommendations"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -42,6 +42,10 @@ references: []
 
 ## Diagnostic Criteria & Differential Diagnosis
 
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: อาการข้อบวมแดงร้อนเฉียบพลัน ขยับข้อไม่ได้ (Acute monoarthritis) ยืนยันด้วย **Arthrocentesis ก่อนให้ยาปฏิชีวนะ** ส่งครบ 4 C's (Cell count/Diff, Culture/Gram stain ฉีดลงขวด Hemoculture, Crystals, Clarity) + **Hemoculture 2 sets**
+- **ค่า Cutoff ยืนยันโรค**: **Synovial WBC > 50,000 cells/µL** และ **PMN > 85–90%** (ในภูมิคุ้มกันต่ำ/Gonococcal อาจ < 50,000; การพบผลึก MSU/CPPD **ไม่ได้ Rule out Septic Arthritis ร่วม!**)
+
 ### ตารางแปลผลน้ำไขข้อและเกณฑ์คัดกรอง (Synovial Fluid Analysis — Formal Cutoffs)
 | ชนิดของน้ำไขข้อ | ลักษณะ (Clarity) | Synovial WBC (cells/µL) | % PMN | ข้อสังเกตสำคัญ |
 |---|---|---|---|---|
@@ -65,12 +69,15 @@ references: []
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Priority Order)
-1. **Step 1 (STAT — เจาะก่อนให้ยา!)**: ทำ **Arthrocentesis + Hemoculture 2 sets** ก่อนให้ยาปฏิชีวนะ (ยกเว้น Septic shock) — **ห้ามเจาะ Prosthetic joint เองที่ ER!**
-2. **Step 2 (Empirical IV ATB + Urgent Joint Drainage)**: สตาร์ท IV ATB ทันทีหลังเจาะ (คลุม **MSSA/MRSA + GNB** หรือ **Melioidosis** ในกลุ่มเสี่ยงไทย; หากแพ้ Beta-lactam รุนแรงใช้ **Vancomycin + Aztreonam/Ciprofloxacin**) พร้อมปรึกษา **Orthopedics** ล้างข้อด่วน
-3. **Step 3 (Targeted De-escalation & Duration)**: ปรับยาแคบลงตามผลเพาะเชื้อ ให้ยาปฏิชีวนะรวม **3–4 สัปดาห์** (IV ~2 สัปดาห์แล้วพิจารณา step-down ยากินตาม OVIVA; Gonococcal ให้ 7–14 วัน)
+### 1. Immediate / ทำทันที
+- **Tap Before Antibiotics**: ทำ **Arthrocentesis + Hemoculture 2 sets** ทันทีก่อนให้ยาปฏิชีวนะ (ยกเว้น Septic shock) — **ห้ามเจาะ Prosthetic joint เองที่ ER!** ให้ปรึกษา Orthopedics เจาะในห้องผ่าตัด
+- **Immediate Empirical IV ATB**: สตาร์ทหลังเจาะเสร็จทันที (คลุม MSSA/MRSA + GNB หรือ **Melioidosis** ในกลุ่มเสี่ยงไทย)
+- **Urgent Ortho Consult**: ประสานศัลยศาสตร์กระดูกเพื่อล้างข้อฉุกเฉิน (บังคับทำในข้อสะโพก ข้อไหล่ และข้อเทียม!)
 
-### Empirical IV Antibiotics (เริ่มทันทีหลังเจาะน้ำไขข้อ + Hemoculture — 1 แถว = 1 ยา/สูตร)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
+#### Empirical IV Antibiotics (เริ่มทันทีหลังเจาะน้ำไขข้อ + Hemoculture — 1 แถว = 1 ยา/สูตร)
+> **สรุปสูตร Empiric เมื่อ Gram stain ไม่เห็นเชื้อ**: ให้ **Vancomycin (หรือ Cloxacillin) + Ceftriaxone 2 g IV OD** (หรือ **Vancomycin + Aztreonam/Ciprofloxacin** หากแพ้ Beta-lactam รุนแรง) แล้วปรับยาแคบลงทันทีเมื่อผลเพาะเชื้อออก
+
 | ยา / สูตรยา | ระดับคำแนะนำ (Line of Therapy) | ขนาดยาและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังสำคัญ |
 |---|---|---|---|---|
 | **Cloxacillin** | **1st-Line (MSSA)** | **2 g IV q4h** | Gram (+) cocci หรือสงสัย MSSA โดยไม่มีความเสี่ยง MRSA | ระวัง Phlebitis และต้องปรับให้ถี่ทุก 4 ชม. |
@@ -82,7 +89,17 @@ references: []
 | **Vancomycin + Aztreonam** | **Alternative (แพ้ Beta-Lactam รุนแรง — Empiric)** | **Vancomycin 15–20 mg/kg q8–12h** + **Aztreonam 2 g IV q8h** | **ผู้ป่วยที่แพ้ Penicillin / Cephalosporin รุนแรง (Anaphylaxis / SJS)** ต้องการคลุมทั้ง Gram (+) และ Gram (-) | เลี่ยง Aztreonam เฉพาะกรณีแพ้ **Ceftazidime** |
 | **Vancomycin + Ciprofloxacin** | **Alternative (แพ้ Beta-Lactam — เมื่อไม่มี Aztreonam)** | **Vancomycin 15–20 mg/kg q8–12h** + **Ciprofloxacin 400 mg IV q12h** | **แพ้ Beta-lactam รุนแรง** เมื่อไม่มี Aztreonam (และใช้ Ciprofloxacin PO ต่อช่วง step-down ได้ดี) | เช็ก QTc, CrCl และระวัง Tendinopathy ในผู้สูงอายุ |
 
-- **สรุปสูตร Empiric เมื่อ Gram stain ไม่เห็นเชื้อ**: ให้ **Vancomycin (หรือ Cloxacillin) + Ceftriaxone 2 g IV OD** (หรือ **Vancomycin + Aztreonam/Ciprofloxacin** หากแพ้ Beta-lactam รุนแรง) แล้วปรับยาแคบลงทันทีเมื่อผลเพาะเชื้อออก
+### 3. Non-Pharmacologic & Procedures
+- **Joint Drainage / Washout**: **Arthroscopic washout / Arthrotomy** (บังคับในข้อสะโพก ข้อไหล่ ข้อเทียม หรือข้อที่เจาะดูดไม่ออก) หรือ **Serial Closed-Needle Aspiration** ทุกวันจนน้ำไขข้อแห้ง/ใส
+- **Joint Immobilization & Early Rehab**: พักข้อในท่างอเล็กน้อยช่วงปวดเฉียบพลัน จากนั้นทำกายภาพฟื้นฟูพิสัยข้อเมื่อการอักเสบทุเลา
+
+### 4. Supportive Care
+- **Analgesia & Fever Control**: ให้ Paracetamol หรือ Opioid ระยะสั้นคุมปวด (**ห้ามฉีด Intra-articular Steroid เข้าข้อที่สงสัยติดเชื้อเด็ดขาด!**)
+- **Targeted De-escalation & Duration**: ให้ยาปฏิชีวนะรวม **3–4 สัปดาห์** (IV ~2 สัปดาห์ แล้วพิจารณา step-down ยากินตาม OVIVA; Gonococcal ให้ **7–14 วัน**; Melioidosis ให้ยา Eradication 3–6 เดือน)
+
+### 5. Monitoring & Lab Follow-up
+- **Daily Clinical & Inflammatory Trend**: ประเมินอาการปวด บวม ร้อน และเจาะ **CRP / ESR** ติดตามการตอบสนองทุกวัน-ทุก 2–3 วัน
+- **Culture & Drug Safety**: ติดตามผล Synovial C/S + Hemoculture เพื่อ De-escalate และเช็ก CrCl / Vancomycin Trough เป็นระยะ
 
 ## Disposition & Follow-up
 

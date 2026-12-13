@@ -11,7 +11,7 @@ guidelineOrg: "NEJM Clinical Practice Review & Endocrine Society (AVP-D / DI)"
 guidelineYear: 2024
 thaiCpg: "Nephrology Society of Thailand Electrolyte Handbook"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-10"
 status: current
 calculators: ["crcl"]
@@ -59,6 +59,10 @@ references:
 
 ## Diagnostic Criteria & Differential Diagnosis
 
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: ยืนยันด้วย **Serum Na⁺** (ใช้ Corrected Na หากมี Hyperglycemia) แล้วแยกสาเหตุด้วย **Urine Osmolality (UOsm)**, **Urine Volume (I/O)** และทดสอบด้วย **DDAVP** เมื่อสงสัย AVP-D / AVP-R
+- **ค่า Cutoff ยืนยันโรค**: **Hypernatremia `Na⁺ > 145 mEq/L`** (Severe **`≥ 160 mEq/L`**) • **`UOsm > 600–800`** = Extrarenal water loss • **`UOsm < 300`** + Polyuria `> 3 L/day` = AVP-D / AVP-R (DI) • **`UOsm 300–600`** = Osmotic diuresis
+
 ### 1. เกณฑ์วินิจฉัยและแยกสาเหตุด้วย Urine Osmolality & Urine Output
 | ค่า Lab / ตัวชี้วัด | ค่า Cutoff ที่ใช้วินิจฉัย | การแปลผลและสาเหตุหลัก |
 |---|---|---|
@@ -99,22 +103,30 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับขั้นการรักษา (Priority Order: Step 1 → Step 2 → Step 3)
-1. **Step 1 (กู้ชีพความดันหากช็อก)**: ให้ **0.9% NaCl** จน SBP/MAP คงที่ก่อนเสมอ
-2. **Step 2 (คำนวณ Free Water Deficit + เติม Ongoing Losses)**:
-   - สูตร **Free Water Deficit (Liters)** = `TBW × ((Serum Na / 140) − 1)`
-   - ค่า **TBW**: ชายวัยหนุ่ม = `0.6 × นน.(kg)`; หญิง/ชายสูงอายุ = `0.5 × นน.(kg)`; หญิงสูงอายุ = `0.45 × นน.(kg)`
-   - **ให้ทดแทนช้าๆ ใน 48–72 ชั่วโมง** โดยคุมให้ Na⁺ ลดลง **`≤ 8–10 mEq/L ต่อ 24 ชม.`** (และอย่าลืมบวก **Insensible loss ~500–800 mL/day + Ongoing urine/stool free water loss**!)
-3. **Step 3 (รักษาต้นเหตุจำเพาะ)**: หยุดยาที่กระตุ้น (Lithium, Mannitol, Loop diuretic), แก้ Hypercalcemia/Hypokalemia, หรือให้ **DDAVP** ใน Central DI (AVP-D)
+### 1. Immediate / ทำทันที
+- **Hemodynamic Stability First**: หากมี **Hypovolemic Shock / Hypotension (`SBP < 90`)** ให้โหลด **`0.9% NaCl` 500–1,000 mL IV** กู้ชีพความดันให้คงที่ก่อนเสมอ แล้วจึงสลับไปแก้ Free Water
+- **หยุดต้นเหตุที่กระตุ้น**: หยุด Lithium, Mannitol, Loop diuretic ที่ไม่จำเป็น และแก้ Hypercalcemia / Hypokalemia ที่ทำให้เกิด Nephrogenic DI
 
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
 | ลำดับ / Line | สารน้ำ / ยา | ขนาดและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังสำคัญ |
 |---|---|---|---|---|
 | **Step 1 (เฉพาะเมื่อมี Shock)** | **0.9% NaCl (NSS)** | 500–1,000 mL IV bolus จน BP คงที่ | **Hypovolemic Hypernatremia ที่มี Hypotension / Shock** | เมื่อ BP ดีขึ้นแล้วให้สลับเป็น Hypotonic fluid เพื่อลด Na⁺ |
-| **1st-Line (กินได้ / มี NG Tube)** | **น้ำเปล่า (Oral / NG Free Water Flush)** | แบ่ง flush ทาง NG **100–200 mL ทุก 2–4 ชม.** ตาม Water Deficit + Ongoing loss | **ผู้ป่วยมี NG tube หรือดื่มน้ำได้ (ปลอดภัยที่สุด! ไม่ทำให้น้ำตาลพุ่งเหมือน D5W!)** | คำนวณรวมปริมาณน้ำในสูตรอาหารทางสายยางด้วย |
 | **1st-Line (IV — กินไม่ได้ / NPO)** | **5% Dextrose in Water (D5W)** | หยด IV ช้าๆ ตามอัตราที่คำนวณ (เช่น 100–150 mL/hr แล้วปรับตาม Serial Na⁺ q4h) | **Euvolemic Hypernatremia / Central DI / NPO** ที่ความดันปกติ | **เจาะ DTX ติดตาม!** หากน้ำตาลพุ่ง > 200–250 mg/dL จะเกิด Osmotic diuresis ยิ่งเสียน้ำเพิ่ม! |
 | **Alternative (IV — ขาดทั้งน้ำและเกลือเล็กน้อย)** | **0.45% NaCl (Half-NSS)** หรือ **0.225% NaCl** | หยด IV ตามคำนวณ (Adrogué-Madias formula) | **Hypovolemic Hypernatremia** ที่พ้นช็อกแล้วแต่ยังขาดปริมาตรเลือดปานกลาง | 0.45% NaCl มี Free water เพียง 50% จึงต้องให้ปริมาตรเป็น 2 เท่าของ D5W |
 | **Targeted (Central DI / AVP-D)** | **Desmopressin (DDAVP)** | **1–2 mcg IV/SC q12–24h** หรือ **10–20 mcg Intranasal** หรือ **0.1–0.2 mg PO BID** | **Central DI (AVP-D)** หลังผ่าตัดสมอง / Trauma / Pituitary lesion | ระวัง **Iatrogenic Hyponatremia!** ควรปล่อยให้มีช่วงปัสสาวะออกบ้างก่อนให้โดสถัดไป |
-| **Targeted (Nephrogenic DI / AVP-R)** | **หยุด Lithium / แก้ Ca-K** + **Low-solute diet + HCTZ / Amiloride** | HCTZ 25 mg OD + Amiloride 5–10 mg OD (ใน Lithium-induced AVP-R) | **Nephrogenic DI** เรื้อรังที่ไม่หายหลังแก้ต้นเหตุ | Amiloride ช่วยบล็อกการเข้าของ Lithium สู่ท่อไต (ENaC) |
+| **Targeted (Nephrogenic DI / AVP-R)** | **HCTZ + Amiloride** (+ หยุด Lithium / แก้ Ca-K) | **HCTZ 25 mg OD + Amiloride 5–10 mg OD** (ใน Lithium-induced AVP-R) | **Nephrogenic DI** เรื้อรังที่ไม่หายหลังแก้ต้นเหตุ | Amiloride ช่วยบล็อกการเข้าของ Lithium สู่ท่อไต (ENaC) |
+
+### 3. Non-Pharmacologic & Procedures
+- **Oral / NG Free Water Flush (ปลอดภัยที่สุดเมื่อกินได้/มี NG)**: แบ่ง flush น้ำเปล่าทาง NG **100–200 mL ทุก 2–4 ชม.** ตาม Water Deficit + Ongoing loss (ไม่ทำให้น้ำตาลพุ่งเหมือน D5W และให้นับรวมน้ำในอาหารสายยาง)
+- **Low-Solute Diet**: จำกัดเกลือและโปรตีนส่วนเกินใน **Nephrogenic DI (AVP-R)** เรื้อรังเพื่อลดปริมาณปัสสาวะ
+
+### 4. Supportive Care
+- **คำนวณ Free Water Deficit + Ongoing Losses**: `Free Water Deficit (L) = TBW × ((Serum Na / 140) − 1)` โดยใช้ **TBW**: ชายหนุ่ม `0.6 × นน.(kg)`, หญิง/ชายสูงอายุ `0.5 × นน.(kg)`, หญิงสูงอายุ `0.45 × นน.(kg)`
+- **เผื่อ Ongoing Losses**: เติมชดเชยช้าๆ ใน **48–72 ชม.** โดยบวก Insensible loss (~500–800 mL/day) และ Ongoing urine/stool free water loss เข้าไปด้วยเสมอ
+
+### 5. Monitoring & Lab Follow-up
+- **กฎทองคุมเพดานอัตราการลด Na⁺**: ใน Chronic Hypernatremia (> 48 ชม.) ลดได้ **ไม่เกิน `8–10 mEq/L ใน 24 ชม.`** (`≤ 0.5 mEq/L/hr`) เพื่อป้องกัน Cerebral Edema; ใน Acute (< 24–48 ชม.) ลดได้ `1–2 mEq/L/hr`
+- **Serial Serum Na⁺ ทุก 2–6 ชม. + DTX + Strict I/O**: ปรับอัตรา D5W/น้ำเปล่าตามผล Na⁺ จริง และตรวจ DTX สม่ำเสมอหากใช้ D5W (กันน้ำตาล > 200–250 mg/dL จนเกิด Osmotic diuresis)
 
 ## Disposition & Follow-up
 

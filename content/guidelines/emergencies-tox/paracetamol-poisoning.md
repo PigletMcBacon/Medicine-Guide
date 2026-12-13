@@ -11,7 +11,7 @@ guidelineOrg: "US/Canada Consensus (AACT/ACMT) & Ramathibodi Poison Center"
 guidelineYear: 2024
 thaiCpg: "แนวทางการดูแลรักษาผู้ป่วยได้รับพิษพาราเซตามอล (ศูนย์พิษวิทยารามาธิบดี — สายด่วน 1367)"
 thaiCpgYear: 2024
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["anion-gap", "crcl"]
@@ -48,6 +48,14 @@ references: []
 
 ## Diagnostic Criteria & Differential Diagnosis
 
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: ประวัติปริมาณและเวลาที่กินยา + เจาะ **Serum Paracetamol Level ที่ `≥ 4 ชม.` หลังกิน** พลอตลง **Rumack-Matthew Nomogram** + ตรวจ **AST/ALT, INR, VBG/Lactate**
+- **ค่า Cutoff ยืนยันโรคและเริ่มให้ NAC**:
+  - **Acute Single Ingestion (4 ชม.)**: **`≥ 150 mcg/mL`** (`≥ 75` ที่ 8 ชม. / `≥ 37.5` ที่ 12 ชม. / `≥ 18.75` ที่ 16 ชม.)
+  - **Massive Ingestion**: กิน **`> 30 g`** หรือ 4h level **`> 300 mcg/mL`** (ต้องเพิ่ม NAC ถุง 2 เป็น 200 mg/kg!)
+  - **ใช้ Nomogram ไม่ได้ (เริ่ม NAC ทันที)**: ไม่ทราบเวลากิน, มาช้า `> 24 ชม.`, กินหลายมื้อ (RSTI > 4–6 g/day) ร่วมกับพบระดับยาหรือ AST/ALT สูง
+  - **King's College Criteria (ALF → ปลูกถ่ายตับ)**: **Arterial `pH < 7.30`** หรือครบ 3 ข้อ (`INR > 6.5` + `SCr > 3.4` + `HE Grade 3–4`)
+
 ### 1. เกณฑ์ Rumack-Matthew Nomogram และเกณฑ์เริ่มให้ NAC (US/CA Consensus 2023 & ศูนย์พิษวิทยารามาฯ)
 | สถานการณ์ / เกณฑ์ | ค่า Cutoff ที่ต้องเริ่มให้ NAC | รายละเอียดสำคัญ |
 |---|---|---|
@@ -78,12 +86,12 @@ references: []
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Priority Order)
-1. **Step 1 (Decontamination ภายใน ≤ 4 ชม.)**: ให้ **Activated Charcoal 50 g (1 g/kg) PO** หากผู้ป่วยตื่นดีปกป้องทางเดินหายใจได้ + โทรศูนย์พิษฯ **`1367`** หาก Massive/Staggered
-2. **Step 2 (Antidote — สูตร 2-Bag IV NAC)**: สตาร์ททันทีหากระดับยา ≥ เส้น Nomogram (`≥ 150` ที่ 4 ชม.), ใช้ Nomogram ไม่ได้, หรือใกล้เกิน 8 ชม. แล้วผลยังไม่มา (**คิดขนาดสูงสุดที่น้ำหนัก 100 kg!**)
-3. **Step 3 (Pre-Completion Lab Check & Massive Overdose Escalation)**: เจาะ **APAP, AST/ALT, INR** ก่อนจบถุง 2 ล่วงหน้า 1–2 ชม. — หากยังไม่ผ่านเกณฑ์หยุด ให้ต่อ NAC drip ต่อไปจนครบเกณฑ์
+### 1. Immediate / ทำทันที
+- **Decontamination (≤ 4 ชม.)**: ให้ **Activated Charcoal 50 g (1 g/kg) PO** ทันทีหากผู้ป่วยตื่นดีและปกป้องทางเดินหายใจได้ (**ไม่ต้องล้างท้อง Gastric Lavage!**)
+- **ห้ามรอผลเกิน 8 ชม.**: หากกินขนาดเป็นพิษ (`≥ 150–200 mg/kg` หรือ `≥ 10 g`) และผลระดับยาจะได้หลัง 8 ชม. → **สตาร์ท IV NAC ทันที** ระหว่างรอผล!
+- **ปรึกษาศูนย์พิษวิทยารามาธิบดี `1367`**: โทรปรึกษาทันทีหากเป็น Massive overdose (`> 30 g`), Staggered/RSTI, Extended-release หรือกินยาอื่นร่วม
 
-### การรักษาภาวะเป็นพิษพาราเซตามอล — สูตร 2-Bag IV NAC (US/CA 2023 & รามาฯ — 1 แถว = 1 รายการ)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
 | รายการยา | ระดับคำแนะนำ (Line of Therapy) | ขนาดยาและวิธีให้ (Adult — max น้ำหนัก 100 kg) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังสำคัญ |
 |---|---|---|---|---|
 | **Activated Charcoal** | **1st-Line (Decontamination ≤ 4 ชม.)** | **50 g (1 g/kg) PO ครั้งเดียว** | กินยามาภายใน **≤ 4 ชม.** (หรือนานกว่านั้นใน Extended-release/Massive) ที่ตื่นดีและปกป้องทางเดินหายใจได้ | **ห้ามให้หากซึมหรือเสี่ยงสำลัก!** ไม่ต้องทำ Gastric lavage |
@@ -92,6 +100,17 @@ references: []
 | **IV NAC High-Dose Bag 2 (Massive Overdose)** | **1st-Line (High-Risk Massive > 30 g / > 300 mcg/mL)** | เพิ่มถุงที่ 2 เป็น **200 mg/kg** ใน 16 ชม. (12.5 mg/kg/hr) ± ปรึกษา HD/Fomepizole | **Massive overdose (`> 30 g` หรือ 4h level `> 300 mcg/mL`)** | โทรปรึกษาศูนย์พิษวิทยารามาธิบดี **`1367`** เพื่อปรับขนาดและพิจารณา Hemodialysis |
 | **IV NAC Extended Bag (ยังไม่ผ่านเกณฑ์หยุด)** | **1st-Line (Continuation)** | **100 mg/kg (6.25 mg/kg/hr)** ใน D5W 1,000 mL หยดใน 16 ชม. ซ้ำได้ | เมื่อจบถุง 2 แต่ยังพบ **`APAP ≥ 10`**, **`INR ≥ 2.0`** หรือ AST/ALT ยังขึ้น | หยดต่อเนื่องจนกว่าจะผ่านเกณฑ์หยุดครบทุกข้อ (หรือจนได้รับการปลูกถ่ายตับ) |
 | **Oral NAC Regimen** | **Alternative (เมื่อไม่มี IV NAC)** | Load **140 mg/kg PO** → **70 mg/kg PO q4h × 17 doses** | กรณี รพ.ขาดแคลน IV NAC และผู้ป่วยไม่ซึม/ไม่อาเจียนรุนแรง | คลื่นไส้อาเจียนบ่อย (ให้ Ondansetron ช่วย); ถ้าอาเจียนภายใน 1 ชม. ให้ซ้ำขนาด |
+
+### 3. Non-Pharmacologic & Procedures
+- **Hemodialysis / Transplant Coordination**: พิจารณา Hemodialysis ใน Massive overdose ร่วมกับศูนย์พิษฯ และประสานศูนย์ปลูกถ่ายตับทันทีหากเข้าเกณฑ์ King's College Criteria
+- **Psychiatry Evaluation**: ประเมินความเสี่ยงทำร้ายตนเองซ้ำทุกรายก่อนจำหน่าย
+
+### 4. Supportive Care
+- **แก้ Anaphylactoid Reaction จาก NAC**: หากมีผื่นคัน/หน้าแดงขณะหยดถุงแรก พัก 30 นาที + ให้ Antihistamine แล้วหยดต่อช้าลง (**ห้ามหยุดให้ NAC!**)
+- **Co-ingestion & Metabolic Care**: แก้ Hypoglycemia, Lactic acidosis และตรวจ ECG คัดกรองการกินยาอื่นร่วม (TCA/Antipsychotic)
+
+### 5. Monitoring & Lab Follow-up
+- **Pre-Completion Lab Check (1–2 ชม. ก่อนจบถุง 2)**: เจาะ **APAP, AST/ALT, INR** เพื่อเช็กเกณฑ์หยุด NAC อย่างปลอดภัยครบทั้ง 3 ข้อ (**APAP < 10 mcg/mL**, **AST/ALT ปกติ/ลดลงชัดเจน**, **INR < 2.0 และไม่มี HE**) — หากยังไม่ผ่านให้ต่อ Extended bag ทันที
 
 ## Disposition & Follow-up
 

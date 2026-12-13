@@ -11,7 +11,7 @@ guidelineOrg: "Ramathibodi Poison Center (1367) & WHO / Eddleston Protocol"
 guidelineYear: 2024
 thaiCpg: "แนวทางการดูแลรักษาผู้ป่วยได้รับพิษสารกำจัดแมลงกลุ่ม OP/Carbamate (ศูนย์พิษวิทยารามาธิบดี)"
 thaiCpgYear: 2024
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["anion-gap"]
@@ -48,6 +48,13 @@ references: []
 
 ## Diagnostic Criteria & Differential Diagnosis
 
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: **Clinical Toxidrome ทันที!** (Cholinergic symptoms: Muscarinic "Killer B's & DUMBELS" + Nicotinic + CNS) จากประวัติสัมผัสยาฆ่าแมลง — **ห้ามรอผล Cholinesterase ก่อนให้ Atropine!**
+- **ค่า Cutoff ยืนยันโรคและเป้าหมายการรักษา**:
+  - **Target Atropinization**: **Clear Lungs (ปอดแห้ง)** + **`HR > 80/min`** + **`SBP > 80 mmHg`** + รักแร้แห้ง
+  - **Atropine Toxicity**: ปอดแห้งสนิท **แต่** เพ้อคลั่ง/ไข้/ไม่มี bowel sound + **`HR > 130/min`**
+  - **Plasma/RBC Cholinesterase (ยืนยันย้อนหลัง)**: กิจกรรมลดลง **`< 50%`**
+
 ### 1. Cholinergic Toxidrome (3 กลุ่มอาการ — วินิจฉัยทางคลินิกทันที ไม่รอ Cholinesterase!)
 | Receptor | อาการแสดงสำคัญ | ยาแก้พิษที่ออกฤทธิ์ |
 |---|---|---|
@@ -78,12 +85,12 @@ references: []
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Priority Order)
-1. **Step 1 (STAT — PPE, Decontamination & Airway)**: ใส่ถุงมือ/ผ้ากันเปื้อน + ถอดเสื้อผ้าล้างน้ำสบู่ + ให้ออกซิเจนสูง/ดูดเสมหะ (**หากต้องใส่ท่อช่วยหายใจ ใช้ Rocuronium — ห้าม Succinylcholine!**)
-2. **Step 2 (Rapid Atropinization — Doubling-Dose Protocol)**: ฉีด **Atropine 1.8–3 mg IV bolus** และ **เพิ่มขนาด 2 เท่าทุก 5 นาที** จนถึงเป้า **Clear Lungs** → ต่อ **Atropine Maintenance Drip (10–20% ของขนาดรวม/ชม.)**
-3. **Step 3 (Oxime, Seizure Control & Intermediate Syndrome Watch)**: ให้ **Pralidoxime (2-PAM)** ใน OP (หรือเมื่อไม่ทราบชนิด) + **Diazepam** หากชัก/เพ้อ + โทรศูนย์พิษวิทยารามาธิบดี **`1367`** และเฝ้าระวัง Intermediate Syndrome 48–72 ชม.
+### 1. Immediate / ทำทันที
+- **PPE & Decontamination**: บุคลากรสวมถุงมือ/ผ้ากันเปื้อน ถอดเสื้อผ้าผู้ป่วยออกทั้งหมด และล้างผิวหนังด้วยสบู่และน้ำสะอาดทันที
+- **Airway & Oxygen**: ให้ออกซิเจนสูง + ดูดเสมหะ (**หากต้อง RSI ใส่ท่อ ใช้ Rocuronium 1.0–1.2 mg/kg IV — ห้าม Succinylcholine เด็ดขาด!**)
+- **Rapid Atropinization (Doubling-Dose Protocol)**: ฉีด **Atropine 1.8–3 mg IV bolus** และ **เพิ่มขนาด 2 เท่าทุก 5 นาที** จนปอดแห้ง (**Clear Lungs**) → ต่อ Maintenance drip (10–20% ของขนาดรวม/ชม.) + โทรศูนย์พิษฯ **`1367`**
 
-### ยาแก้พิษและยาช่วยชีวิต Organophosphate / Carbamate (Adult — 1 แถว = 1 ยา)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
 | ยา (Drug) | ระดับคำแนะนำ (Line of Therapy) | ขนาดยาและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อห้าม / ข้อควรระวังสำคัญ |
 |---|---|---|---|---|
 | **Atropine (Loading — Doubling Dose)** | **1st-Line (STAT ชีวิต!)** | เริ่ม **1.8–3 mg (3–5 amp) IV bolus** → **เพิ่ม 2 เท่าทุก 5 นาที** (3 → 6 → 12 → 24 mg) | ผู้ป่วย OP และ Carbamate ทุกรายที่มี Muscarinic symptoms (เสมหะ/ช้า/ช็อก) | เป้าคือ **Clear Lungs (ปอดแห้ง)**, `HR > 80`, `SBP > 80` (**อย่ายึดรูม่านตาขยาย!**) |
@@ -92,6 +99,19 @@ references: []
 | **Pralidoxime (2-PAM) — Maintenance** | **1st-Line (OP Maintenance)** | **8–10 mg/kg/hr** (หรือ 500 mg/hr) IV infusion ต่อเนื่อง ≥ 24–48 ชม. | ผู้ป่วย OP ปานกลาง–รุนแรงหลัง Loading 2-PAM | ปรับลดขนาดใน Renal failure |
 | **Diazepam (หรือ Midazolam)** | **1st-Line (Seizure / Agitation)** | **Diazepam 5–10 mg IV** ซ้ำได้ตามอาการ | ชัก (Cholinergic seizure), กระสับกระส่าย, หรือ **Delirium จาก Atropine toxicity** | เฝ้าระวังการกดการหายใจ |
 | **Rocuronium (สำหรับ RSI)** | **1st-Line Alternative (RSI Paralytic)** | **1.0–1.2 mg/kg IV** | ผู้ป่วย OP ที่ต้องใส่ท่อช่วยหายใจ (Rapid Sequence Intubation) | **ห้ามใช้ Succinylcholine เด็ดขาด!** (OP ยับยั้ง Butyrylcholinesterase ทำให้หยุดหายใจค้างหลาย ชม.) |
+
+### 3. Non-Pharmacologic & Procedures
+- **Suctioning & Ventilator Support**: ดูดเสมหะต่อเนื่องและเตรียม Mechanical ventilation ทันทีหากพบสัญญาณกล้ามเนื้อหายใจอ่อนแรง
+- **Psychiatry Consult**: ประเมินทุกรายที่ตั้งใจทำร้ายตนเองก่อนจำหน่าย
+
+### 4. Supportive Care
+- **Hydrocarbon Solvent Precaution**: เฝ้าระวัง Chemical pneumonitis / Aspiration จากตัวทำละลายในยาฆ่าแมลง
+- **Electrolytes & Acid-Base**: แก้ภาวะ Hypoxemia และ Respiratory acidosis พร้อมติดตามการทำงานของไต
+
+### 5. Monitoring & Lab Follow-up
+- **Bedside Check ทุก 5 นาทีช่วง Loading**: ฟังปอด, HR, BP, รักแร้แห้ง เพื่อปรับ Atropine จนถึงเป้าและป้องกัน Atropine toxicity (`HR > 130` + Delirium)
+- **เฝ้าระวัง Intermediate Syndrome (24–96 ชม.)**: ตรวจแรงยกศีรษะ (Neck flexion), Proximal limb power และ Cranial nerves ต่อเนื่องอย่างน้อย **48–72 ชม.** แม้ Cholinergic หายแล้ว!
+- **ECG & QTc**: ติดตาม QTc prolongation และ Bradyarrhythmia
 
 ## Disposition & Follow-up
 

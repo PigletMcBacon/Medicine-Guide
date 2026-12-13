@@ -11,7 +11,7 @@ guidelineOrg: "ISTH (2020 TTP) & ASH (2018 HIT)"
 guidelineYear: 2024
 thaiCpg: "Thai Society of Hematology — TMA & HIT Recommendations"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -50,6 +50,10 @@ references: []
 
 ## Diagnostic Criteria & Differential Diagnosis
 
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: ใช้ **MAHA (Schistocytes `> 1%` + LDH สูง + DAT ลบ) + Thrombocytopenia** ร่วมกับ **PLASMIC Score** เพื่อตัดสินใจเริ่ม TPE ทันที (**ห้ามรอผล ADAMTS13!**) โดยต้องเจาะเลือดเก็บ ADAMTS13 ไว้ก่อนเริ่ม TPE/FFP
+- **ค่า Cutoff ยืนยันโรค**: **PLASMIC `6–7 คะแนน`** = High Risk (`5` = Intermediate → เริ่ม TPE ทันที!) • **ยืนยัน Definitive TTP**: **`ADAMTS13 Activity < 10%`** ร่วมกับ `INR < 1.5` (แยกจาก DIC)
+
 ### PLASMIC Score ทำนายภาวะขาด ADAMTS13 (< 10%) ในผู้ป่วย MAHA + Thrombocytopenia (ISTH 2020)
 *(ให้ **1 คะแนน** ต่อข้อ • **0–4 คะแนน = Low Risk** | **5 คะแนน = Intermediate Risk** | **6–7 คะแนน = High Risk TTP** → เริ่ม TPE ทันที!)*
 
@@ -80,19 +84,29 @@ references: []
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา TTP (Priority Order)
-1. **Step 1 (STAT — เจาะเก็บ ADAMTS13 แล้วเริ่ม Plasma ทันที)**: เมื่อ `PLASMIC ≥ 5–6` → เปิดสาย Central line ทำ **TPE ทันที** (หรือ **FFP Infusion 30 mL/kg/day** เป็น Bridge ระหว่างส่งต่อ รพ.ศูนย์) — **ห้ามเติมเกล็ดเลือดเด็ดขาด!**
-2. **Step 2 (Immunosuppression พร้อมกันวันแรก)**: เริ่ม **Corticosteroid** (Methylprednisolone หรือ Prednisolone) + พิจารณา **Rituximab** ใน iTTP เพื่อลดการกลับเป็นซ้ำ
-3. **Step 3 (ติดตามการตอบสนองทุกวัน)**: ทำ TPE ต่อเนื่องทุกวันจน **`Plt > 150,000/µL` นาน ≥ 2 วันติดต่อกัน** และ LDH กลับสู่ปกติ
+### 1. Immediate / ทำทันที
+- **เจาะเก็บ ADAMTS13 ก่อน แล้วเริ่ม Plasma ทันทีเมื่อ `PLASMIC ≥ 5–6`**: ห้ามรอผล ADAMTS13! เปิด Central line ทำ **TPE ทันที** (หรือให้ **FFP Infusion 30 mL/kg/day** เป็น Bridge ระหว่างส่งต่อ รพ.ศูนย์ที่มีเครื่อง TPE)
+- **ห้ามเติมเกล็ดเลือด (Platelet Transfusion) เด็ดขาด!** (เพิ่มการอุดตันลิ่มเลือดในสมองและหัวใจจนเสียชีวิต — ยกเว้นเลือดออกในสมองวิกฤต!)
+- **เริ่ม Steroid ตั้งแต่วันแรก**: ให้ Methylprednisolone หรือ Prednisolone คู่กับ TPE
 
-### การรักษา TTP ฉุกเฉิน (ISTH 2020 Guideline — 1 แถว = 1 รายการ)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
 | การรักษา / ยา | ระดับคำแนะนำ (Line of Therapy) | ขนาดยา / ปริมาณ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังสำคัญ |
 |---|---|---|---|---|
-| **Therapeutic Plasma Exchange (TPE)** | **1st-Line (STAT ชีวิต!)** | **1.0–1.5 Plasma Volume** วันละ 1 ครั้ง (ใช้ FFP แทน) | ผู้ป่วยสงสัย/ยืนยัน TTP (`PLASMIC ≥ 5–6`) ทุกราย | ทำต่อเนื่องจน `Plt > 150,000` นาน ≥ 2 วันและ LDH ปกติ |
-| **FFP Infusion (Bridge)** | **Alternative / Bridge (เฉพาะรอ TPE)** | **30 mL/kg/day** IV drip ต่อเนื่อง | ผู้ป่วยใน รพช./รพท. ที่ **ยังไม่สามารถทำ TPE ได้ทันที** ระหว่างส่งต่อ | เฝ้าระวัง Fluid overload (TACO) — ไม่ใช่การรักษาหลักแทน TPE |
 | **Methylprednisolone / Prednisolone** | **1st-Line (Adjunct ร่วม TPE)** | **Methylprednisolone 1 g IV OD × 3 วัน** (หรือ Prednisolone 1 mg/kg/day) → PO taper | Immune TTP ทุกราย (ลดการสร้างแอนติบอดีต่อ ADAMTS13) | ให้หลังจบ session TPE เพื่อไม่ให้ยาถูกกรองออก |
 | **Rituximab** | **1st-Line Adjunct / 2nd-Line** | **375 mg/m² IV สัปดาห์ละครั้ง × 4 สัปดาห์** | Immune TTP (ยืนยัน ADAMTS13 < 10%) เพื่อลด Relapse หรือรายดื้อต่อ TPE | **เช็ก HBsAg/Anti-HBc ก่อนเสมอ** และให้หลังจบ TPE ของวันนั้น |
 | **Caplacizumab** *(หากมีเข้าถึง)* | **1st-Line Adjunct (ISTH)** | 10 mg IV load ก่อน TPE แรก → 10 mg SC OD หลัง TPE | Acute iTTP ที่มีอาการรุนแรง (Neuro/Cardiac ischemia) เพื่อเร่ง Plt ฟื้นตัว | เพิ่มความเสี่ยง Mucocutaneous bleeding |
+
+### 3. Non-Pharmacologic & Procedures
+- **Therapeutic Plasma Exchange (TPE — 1st-Line STAT ชีวิต!)**: แลกเปลี่ยน **1.0–1.5 Plasma Volume วันละ 1 ครั้ง** (ใช้ FFP แทน) ต่อเนื่องทุกวันจน **`Plt > 150,000/µL` นาน ≥ 2 วันติดต่อกัน** และ LDH กลับสู่ปกติ
+- **Double-Lumen Central Venous Catheter**: เปิดสายหลอดเลือดดำใหญ่เพื่อทำ TPE (หลีกเลี่ยงการเติมเกล็ดเลือดก่อนใส่สาย เว้นจำเป็นจริงตามดุลยพินิจผู้เชี่ยวชาญ)
+
+### 4. Supportive Care
+- **FFP Infusion Bridge (รพช./รพท. รอส่งต่อ)**: ให้ **30 mL/kg/day IV drip ต่อเนื่อง** ระหว่างรอส่งต่อ รพ.ศูนย์ที่มี TPE (เฝ้าระวัง Fluid overload / TACO — ไม่ใช่การรักษาหลักแทน TPE)
+- **Cardiac & HBV Protection**: ตรวจ **Troponin + 12-Lead ECG** เฝ้าระวัง Cardiac microvascular ischemia และเช็ก **HBsAg / Anti-HBc** ก่อนให้ Rituximab/Steroid
+
+### 5. Monitoring & Lab Follow-up
+- **Daily CBC + LDH**: ติดตามการตอบสนองของ Platelet และ LDH ทุกวันเพื่อกำหนดจุดหยุด TPE (`Plt > 150,000/µL` นาน `≥ 2 วัน` + LDH ปกติ)
+- **ADAMTS13 Activity Follow-up**: ติดตามผล ADAMTS13 ที่เจาะเก็บไว้ก่อน TPE เพื่อยืนยัน Immune TTP (`< 10%`) และวางแผน Rituximab ลด Relapse
 
 <!-- source: ash-hit-2018 -->
 
@@ -103,6 +117,10 @@ references: []
 - **ต้องเริ่ม Non-Heparin Anticoagulant ทันทีแม้ยังไม่มีลิ่มเลือด** เพราะผู้ป่วย HIT มีโอกาสเกิด DVT/PE/Arterial thrombosis สูงถึง **50%**!
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: ประเมินความน่าจะเป็นด้วย **4Ts Scoring System** (Thrombocytopenia, Timing, Thrombosis, oTher causes) แล้วส่งยืนยันด้วย **Anti-PF4/Heparin Antibody** เมื่อ `4Ts ≥ 4` (ร่วมกับเช็ก CrCl และ LFT เพื่อเลือก Non-Heparin AC)
+- **ค่า Cutoff ยืนยันโรค**: **4Ts `0–3 คะแนน`** = Low Risk (`< 1%` ไม่ต้องส่ง Anti-PF4 / ไม่ต้องหยุด Heparin) • **4Ts `4–5`** = Intermediate / **`6–8`** = High Risk (`≥ 4` = หยุด Heparin + เริ่ม Non-Heparin AC ทันที!) • เกล็ดเลือดตก **`> 50%`** และ Nadir `≥ 20,000/µL` ในวันที่ `5–10`
 
 ### 4Ts Scoring System สำหรับประเมินโอกาสเกิด HIT (ASH 2018)
 *(การแปลผลรวม: **0–3 คะแนน = Low Risk (< 1%)** ไม่ต้องตรวจ Anti-PF4 และไม่ต้องหยุด Heparin | **4–5 = Intermediate** | **6–8 = High Risk** → หยุด Heparin + เริ่ม Non-Heparin AC + ส่ง Anti-PF4 ทันที!)*
@@ -129,12 +147,12 @@ references: []
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา HIT (Priority Order)
-1. **Step 1 (STAT — เมื่อ `4Ts ≥ 4`)**: **หยุด Heparin ทุกชนิดทันที** (รวม Heparin flush/Lock!) + ห้ามเติมเกล็ดเลือด + **ห้ามเริ่ม Warfarin จนกว่า `Plt > 150,000`**
-2. **Step 2 (เลือก Non-Heparin Anticoagulant ตาม Renal vs Liver Function & ความคงที่)**: ICU/ไตวาย (`CrCl < 30`) เลือก **Argatroban**; ตับวาย/ทั้งตับและไตวาย เลือก **Bivalirudin**; อาการคงที่ไตดี (`CrCl ≥ 30`) เลือก **Fondaparinux** หรือ **DOAC (Apixaban/Rivaroxaban)**
-3. **Step 3 (ระยะเวลาการรักษา & Transition)**: Isolated HIT (ไม่มีลิ่มเลือด) ให้ยาจน Plt ฟื้นปกติ (**≥ 4 สัปดาห์**); HITT (มีลิ่มเลือด) ให้ต่อเนื่อง **≥ 3 เดือน** (หากเปลี่ยนเป็น Warfarin ต้องรอ `Plt > 150,000` และ Overlap กับ Non-heparin AC ≥ 5 วัน!)
+### 1. Immediate / ทำทันที
+- **เมื่อ `4Ts ≥ 4 คะแนน` — หยุด Heparin ทุกชนิดทันที!**: หยุด UFH, Enoxaparin/LMWH, **Heparin flush ในสาย IV/ฟอกไต** และสายเคลือบ Heparin ทั้งหมด พร้อมติดป้ายเตือนแพ้ Heparin ที่เตียงและในระบบ รพ.
+- **ห้ามเติมเกล็ดเลือด และห้ามเพิ่งเริ่ม Warfarin**: การเติมเกล็ดเลือดกระตุ้นลิ่มเลือดอุดตัน และการให้ Warfarin ก่อน **`Plt > 150,000/µL`** เสี่ยง Venous limb gangrene!
+- **เริ่ม Non-Heparin Anticoagulant ทันทีแม้ยังไม่มีลิ่มเลือด**: เพราะเสี่ยงเกิด DVT/PE/Arterial thrombosis สูงถึง `50%`
 
-### Non-Heparin Anticoagulants สำหรับ HIT (ASH 2018 — เลือกตาม Renal vs Liver Function, 1 แถว = 1 ยา)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
 | ยา (Drug) | ระดับคำแนะนำ (Line of Therapy) | ขนาดยาและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection — ไต vs ตับ!) | ข้อห้าม / ข้อควรระวังสำคัญ |
 |---|---|---|---|---|
 | **Argatroban (IV DTI)** | **1st-Line (ICU / ไตวาย!)** | เริ่ม **2 mcg/kg/min** IV drip (ลดเหลือ 0.5–1 ใน ICU/ตับเสื่อม) ปรับตาม aPTT 1.5–3× | **ผู้ป่วยวิกฤต (ICU), เตรียมผ่าตัดด่วน, และ Severe Renal Failure / ฟอกไต (`CrCl < 30`)** (ขับทางตับเป็นหลัก) | **หลีกเลี่ยงใน Severe Liver Failure (Child-Pugh C)!** ทำให้ INR สูงขึ้นปลอมเวลา overlap Warfarin |
@@ -142,6 +160,19 @@ references: []
 | **Fondaparinux (SC Xa)** | **1st-Line (Stable — นิยมในไทย)** | **5 mg** (<50kg) / **7.5 mg** (50–100kg) / **10 mg** (>100kg) SC OD | ผู้ป่วย HIT อาการคงที่ ไตดี (**`CrCl ≥ 30 mL/min`**) และมีใช้แพร่หลายใน รพ.ไทย | **ห้ามใช้เมื่อ `CrCl < 30 mL/min`!** (ขับออกทางไต 100% เกิดเลือดออกสะสม) |
 | **Apixaban (DOAC)** | **1st-Line Alternative (Stable PO)** | **10 mg PO BID × 7 วัน** → **5 mg BID** (HITT); หรือ 5 mg BID (Isolated HIT) | ผู้ป่วย HIT **อาการคงที่ ไม่ช็อก กินได้** (ASH 2018 รองรับ DOAC!) | หลีกเลี่ยงใน Severe Liver Disease (Child-Pugh C) หรือ ESRD ที่ไม่คงที่ |
 | **Rivaroxaban (DOAC)** | **1st-Line Alternative (Stable PO)** | **15 mg PO BID × 21 วัน** → **20 mg OD** พร้อมอาหาร (HITT) | ผู้ป่วย HIT **อาการคงที่ ไม่ช็อก** และ `CrCl ≥ 15–30 mL/min` | **ห้ามใช้เมื่อ `CrCl < 15`** หรือตับแข็ง Child-Pugh B–C |
+
+### 3. Non-Pharmacologic & Procedures
+- **Line & Flush Audit**: ตรวจสอบและเปลี่ยนสายสวนที่เคลือบ Heparin รวมถึงสั่งห้ามใช้ Heparin lock/flush ในสาย Dialysis หรือ PICC/CVC (ใช้ NSS flush แทน)
+- **Bilateral Lower Extremity Compression Ultrasound**: คัดกรอง Silent DVT ทุกรายที่สงสัยหรือยืนยัน HIT (ASH 2018 recommendation)
+
+### 4. Supportive Care
+- **เลือกยาตาม Renal vs Liver Function**: ประเมิน CrCl และ Child-Pugh ก่อนเริ่ม Non-Heparin AC (`CrCl < 30` เลี่ยง Fondaparinux ไปใช้ Argatroban/Bivalirudin; ตับวายเลือก Bivalirudin)
+- **Warfarin Transition Rule**: หากเปลี่ยนเป็น Warfarin ต้องรอ **`Plt > 150,000/µL`** และ Overlap กับ Non-Heparin AC อย่างน้อย **≥ 5 วัน** (ระวัง Argatroban ทำให้ INR สูงปลอม!)
+
+### 5. Monitoring & Lab Follow-up
+- **aPTT & Daily CBC**: ติดตาม **aPTT (1.5–3× สำหรับ Argatroban; 1.5–2.5× สำหรับ Bivalirudin)** และติดตาม Platelet recovery ทุกวัน
+- **ระยะเวลาให้ยา (Treatment Duration)**: **Isolated HIT** (ไม่มีลิ่มเลือด) ให้ยาจน Plt ฟื้นปกติ (**`≥ 4 สัปดาห์`**); **HITT** (มีลิ่มเลือดอุดตัน) ให้ต่อเนื่อง **`≥ 3 เดือน`**
+- **Confirm Anti-PF4**: ติดตามผล Anti-PF4/Heparin Ab (และ Functional assay SRA/HIPA หากมี) เพื่อยืนยันการแพ้ Heparin ในเวชระเบียนถาวร
 
 <!-- source: comparison -->
 

@@ -11,7 +11,7 @@ guidelineOrg: "KDIGO (2024 CKD Guideline)"
 guidelineYear: 2024
 thaiCpg: "Nephrology Society of Thailand CKD CPG"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl", "corrected-ca"]
@@ -53,6 +53,10 @@ sources:
 - **Sick-Day Rules สำหรับผู้ป่วย CKD**: เมื่อมีภาวะ **อาเจียน ท้องเสีย กินไม่ได้ หรือไข้สูงติดเชื้อรุนแรง** ให้ **พักยากลุ่ม "SADMANS" ชั่วคราว** (**S**ulfonylurea, **A**CEi, **D**iuretics, **M**etformin, **A**RBs, **N**SAIDs, **S**GLT2i) แล้วค่อยกลับมาเริ่มใหม่เมื่อหายขาดน้ำ!
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: ใช้ค่า **CKD-EPI 2021 eGFR** ร่วมกับ **Spot Morning UACR** (และ Urine microscopy / Renal Ultrasound) แล้วจัดระยะแบบ **CGA** (Cause + GFR G1–G5 + Albuminuria A1–A3)
+- **ค่า Cutoff ยืนยันโรค**: **eGFR `< 60 mL/min/1.73m²`** หรือมี **Kidney damage (เช่น UACR `≥ 30 mg/g`, RBC casts, หรือไตเล็ก `< 9 cm`)** ต่อเนื่องนาน **≥ 3 เดือน**
 
 ### CKD Staging & 4-Pillar Management Flowchart (KDIGO 2024)
 ```mermaid
@@ -97,12 +101,8 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Priority Order)
-1. **Step 1 (Avoid Toxins & Lifestyle)**: หยุด NSAIDs/ยาชุด, สอน **Sick-Day Rules (SADMANS)**, จำกัดโซเดียม **< 2 g/day**, โปรตีน **0.8 g/kg/day** (G3–G5 ไม่ฟอกไต) และคุม **Standardized Office SBP < 120 mmHg** (หากทนได้ดี)
-2. **Step 2 (4 Pillars of Nephroprotection — KDIGO 2024)**: เริ่มและปรับยา **RASi** + **SGLT2i** (eGFR ≥ 20) + **Finerenone** (T2DM, eGFR ≥ 25, UACR ≥ 30) + **Statin** (อายุ ≥ 50 ปี)
-3. **Step 3 (Manage G3b–G5 Complications & Timely Referral)**: แก้ Metabolic Acidosis (`HCO₃ < 18`), Anemia (`Hb < 10` หลังแก้เหล็ก), CKD-MBD และส่งต่อ Nephrologist เมื่อ **eGFR < 30**, **UACR ≥ 300** หรือ **5-yr KFRE ≥ 3–5%**
-
-### 1. 4 เสาหลักชะลอไตเสื่อมและลดอัตราตายหัวใจ (KDIGO 2024 — 1 แถว = 1 ยา)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
+#### เสาหลักชะลอไตเสื่อมและลดอัตราตายหัวใจ (4 Pillars — KDIGO 2024)
 | ยา (Drug) | Line of Therapy | ขนาดยา (Adult) | การติดตาม / ข้อควรระวัง | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
 |---|---|---|---|---|
 | Enalapril / Lisinopril / Losartan (RASi) | 1st-Line (Pillar 1 — ห้ามใช้ ACEi คู่ ARB!) | ปรับถึงขนาดสูงสุดที่ทนได้ | เจาะ Cr + K⁺ ใน 2–4 สัปดาห์; ยอมรับ **SCr ขึ้น ≤ 30%**; หาก K⁺ สูงใช้ K⁺ binder แทนการรีบหยุด | CKD ที่มี **UACR ≥ 30 (DM)** หรือ **UACR ≥ 300 (Non-DM)** หรือ HTN (**ห้ามใช้ในหญิงตั้งครรภ์!**) |
@@ -111,13 +111,28 @@ flowchart TD
 | Semaglutide (GLP-1 RA) | 2nd-Line Add-on (FLOW Trial) | 0.25 → 1.0 mg SC สัปดาห์ละครั้ง | ลดการลุกลามไตวายและอัตราตายหัวใจ | **T2DM + CKD** ที่ยังคุมน้ำตาลไม่ได้หรือมี UACR สูง / อ้วน (ไม่ต้องปรับใน CKD) |
 | Atorvastatin (± Ezetimibe) | 1st-Line (Pillar 4 — CV Protection) | Atorvastatin 20–40 mg PO OD | ไม่ต้องปรับขนาดใน CKD (ไม่เริ่มใหม่หลังเข้าฟอกไต แต่กินต่อได้ถ้ากินอยู่แล้ว) | ผู้ป่วย CKD **อายุ ≥ 50 ปีทุกราย** ที่ยังไม่ฟอกไต (หรืออายุ 18–49 ปีที่มี DM/CAD/10-yr CV risk > 10%) |
 
-### 2. การจัดการภาวะแทรกซ้อนของ CKD (G3b–G5 — 1 แถว = 1 รายการ)
+#### ยารักษาภาวะแทรกซ้อนของ CKD (Stage G3b–G5)
 | รายการยา / การดูแล | Line of Therapy | ขนาดยา / เป้าหมาย (KDIGO 2024) | ข้อควรระวังสำคัญ | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
 |---|---|---|---|---|
 | Sodium Bicarbonate (Sodamint 300 mg) | 1st-Line (Acidosis) | 2–3 เม็ด PO TID | ระวังโซเดียมเกินในผู้ป่วยบวม/HF/HTN คุมยาก | CKD ที่มี **Serum HCO₃ < 18 mEq/L** (KDIGO 2024) |
 | Oral / IV Iron + Erythropoietin (ESA) | 1st-Line (Anemia of CKD) | แก้เหล็กก่อน (เป้า Ferritin > 100–200, TSAT > 20%) → ESA เป้า **Hb 10–11.5 g/dL** | **ห้ามดัน Hb > 13 g/dL** (เสี่ยง Stroke / Thrombosis!) | CKD G3b–G5 ที่มี **Hb < 10 g/dL** หลังเติมธาตุเหล็กเพียงพอแล้ว |
 | Calcium Carbonate (Phosphate Binder) | 1st-Line (Hyperphosphatemia) | 1,000–1,500 mg เคี้ยว**พร้อมอาหาร** TID | จำกัดอาหารฟอสฟอรัสสูง; เปลี่ยนเป็น **Sevelamer** หาก Ca สูงหรือมี Vascular calcification | CKD G3b–G5 ที่มี Serum Phosphate สูงและ Serum Ca ไม่สูง |
-| Standardized Office BP Control | 1st-Line (BP Target) | เป้า **SBP < 120 mmHg** | ปรับเป้าสูงขึ้น (เช่น < 130–140) ในผู้สูงอายุเปราะบางหรือมี Orthostatic hypotension | ผู้ป่วย CKD ที่มี HTN และทนความดันต่ำได้ดี |
+
+### 3. Non-Pharmacologic & Procedures
+- **หลีกเลี่ยง Nephrotoxins เด็ดขาด**: หยุด NSAIDs/COX-2, ยาชุด/สมุนไพร, Aminoglycosides และให้ NSS Pre-hydration ก่อนฉีดสีหากจำเป็นใน eGFR `< 30`
+- **Diet & Lifestyle (KDIGO 2024)**: จำกัดโซเดียม **`< 2 g/day`** และคุมโปรตีน **`0.8 g/kg/day`** ใน G3–G5 ที่ยังไม่ฟอกไต
+- **Sick-Day Rules (SADMANS)**: สอนผู้ป่วยพักยา **S**ulfonylurea, **A**CEi, **D**iuretics, **M**etformin, **A**RBs, **N**SAIDs, **S**GLT2i ชั่วคราวเมื่ออาเจียน ท้องเสีย กินไม่ได้ หรือไข้สูง
+- **RRT Access Planning (G4–G5)**: เตรียมทำ **AV Fistula / PD Catheter** หรือประเมิน Kidney Transplant ล่วงหน้าเมื่อ `eGFR < 15–30`
+
+### 4. Supportive Care
+- **Standardized Office BP Control**: ตั้งเป้า **SBP `< 120 mmHg`** หากทนความดันต่ำได้ดี (ปรับเป้าเป็น `< 130–140` ในผู้สูงอายุเปราะบางหรือมี Orthostatic hypotension)
+- **Vaccination**: ฉีด **Hepatitis B vaccine** ตั้งแต่ Stage G4 (ก่อนฟอกไต), Influenza ทุกปี, และ Pneumococcal vaccine
+- **Medication Safety**: หยุด **Metformin ทันทีเมื่อ `eGFR < 30 mL/min`** และปรับขนาดยาที่ขับทางไตทุกครั้ง
+
+### 5. Monitoring & Lab Follow-up
+- **หลังเริ่ม/ปรับยา RASi, SGLT2i, Finerenone**: เจาะ **SCr + K⁺ ใน 2–4 สัปดาห์** (ยอมรับ SCr ขึ้น `≤ 30%`; หาก K⁺ สูงให้พิจารณา K⁺ binder แทนการรีบหยุด RASi)
+- **เฝ้าระวัง G3b–G5 Complications**: ติดตาม CBC, Ferritin/TSAT, Ca, PO₄, iPTH, 25-OH Vit D และ HCO₃⁻ เป็นระยะ
+- **Nephrology Referral Triggers**: ส่งต่ออายุรแพทย์โรคไตเมื่อ `eGFR < 30`, `UACR ≥ 300`, eGFR ลดลงเร็ว (`> 5 mL/min/ปี` หรือ `> 20–30%`), หรือ **5-yr KFRE ≥ 3–5%**
 
 ## Disposition & Follow-up
 

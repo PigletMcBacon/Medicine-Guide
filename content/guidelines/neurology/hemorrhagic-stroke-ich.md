@@ -11,7 +11,7 @@ guidelineOrg: "AHA / ASA (2022) + INTERACT3 & ENRICH Trials"
 guidelineYear: 2024
 thaiCpg: "Thai Stroke Society Hemorrhagic Stroke CPG"
 thaiCpgYear: 2023
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -72,6 +72,13 @@ sources:
 
 ## Diagnostic Criteria & Differential Diagnosis
 
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: อาการทางระบบประสาทเฉียบพลัน + **Non-Contrast CT Brain (STAT)** (ยืนยันก้อนเลือด, ตำแหน่ง Deep vs Lobar, IVH/Hydrocephalus, และวัดปริมาตร **ABC/2**) + **CTA Brain** (Spot sign / หา AVM/Aneurysm ในคนอายุน้อยหรือ Lobar ICH)
+- **ค่า Cutoff ยืนยันโรคและสำคัญทางคลินิก**:
+  - **ABC/2 Volume**: `V (mL) = (A × B × C) / 2` — **≥ 30 mL** = เสี่ยงเสียชีวิตสูง (+1 ใน ICH Score)
+  - **Surgical Cutoffs**: **Cerebellar ICH > 3 cm** = ผ่าตัดฉุกเฉิน; **Lobar ICH 30–80 mL** = พิจารณา MIPS (ENRICH Trial 2024)
+  - **Coagulopathy Reversal**: **INR ≥ 1.4** (หรือทราบว่ากิน Warfarin/DOAC) = Reverse ทันทีไม่ต้องรอผล
+
 ### 1. การคำนวณปริมาตรก้อนเลือด (ABC/2 Formula) & ICH Score (AHA/ASA 2022)
 - **สูตรคำนวณปริมาตร (ABC/2)**: `V (mL) = (A × B × C) / 2`
   - `A` = เส้นผ่านศูนย์กลางยาวสุดของก้อนเลือด (cm), `B` = เส้นตั้งฉากกว้างสุด (cm), `C` = จำนวน slice ที่มีเลือด × ความหนา slice (cm, ปกติ 0.5 cm)
@@ -112,12 +119,14 @@ sources:
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (INTERACT3 Priority Order)
-1. **Step 1 — Airway & Immediate Care Bundle (< 1 ชม.)**: ใส่ท่อหาก GCS ≤ 8 + ลด **SBP สู่ 130–140 mmHg อย่างนุ่มนวล** (ห้ามตก < 130) + **Reverse Anticoagulant ทันที** + คุมไข้ (< 37.5°C) และน้ำตาล (140–180 mg/dL)
-2. **Step 2 — ICP Control & Urgent Neurosurgery Consult**: ยกหัวเตียง 30°, ให้ **3% NaCl** หรือ **20% Mannitol** หากมี High ICP/Herniation, และปรึกษาผ่าตัดทันทีใน **Cerebellar ICH > 3 cm**, **Hydrocephalus (EVD)** หรือ **Lobar ICH 30–80 mL (ENRICH MIPS)**
-3. **Step 3 — Supportive ICU Care & Complication Prevention**: ใส่ **IPC** ตั้งแต่วันแรก (เริ่ม Low-dose LMWH/UFH หลัง 24–48 ชม. เมื่อ CT ยืนยันเลือดหยุดขยาย), **ไม่ให้ Prophylactic AED** (ให้ Levetiracetam เฉพาะเมื่อชักจริง) และ **ไม่ให้ Dexamethasone**
+### 1. Immediate / ทำทันที
+- **Airway (GCS ≤ 8)**: ใส่ท่อช่วยหายใจ (RSI) หาก GCS ≤ 8 หรือเสีย airway reflexes โดยคุมไม่ให้ BP พุ่งตอนใส่ท่อ
+- **Rapid Smooth BP Lowering (INTERACT3)**: หากแรกรับ SBP 150–220 mmHg → ลด SBP สู่ **`130–140 mmHg`** ภายใน **1 ชั่วโมง** (ด้วย IV Nicardipine/Labetalol) และ**ห้ามตก `< 130 mmHg`!**
+- **Immediate Anticoagulant Reversal**: ซักประวัติ Warfarin/DOAC/Heparin และให้ Reversal agent ทันที (**4F-PCC + Vit K** / Idarucizumab / Protamine) โดยไม่ต้องรอผล INR หากมั่นใจว่ากินมา
+- **Herniation / High ICP**: ยกหัวเตียง **30°**, ให้ **3% NaCl** หรือ **20% Mannitol**, และปรึกษา Neurosurgery ฉุกเฉิน
 
-### 1. Acute Blood Pressure & ICP Management (1 แถว = 1 ยา)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
+#### 2.1 Acute Blood Pressure & ICP Management (1 แถว = 1 ยา)
 | ยา (Drug) | ระดับการเลือก (Line) | ขนาดยาและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / ข้อห้าม |
 |---|---|---|---|---|
 | Nicardipine IV | 1st-Line (BP Control — นิยมสุดในไทย) | เริ่ม **5 mg/hr** ปรับเพิ่มทีละ 2.5 mg/hr ทุก 5–15 นาที (max 15 mg/hr) | Acute ICH ที่ SBP 150–220 mmHg โดยเฉพาะผู้ป่วย **Asthma/COPD หรือ Bradycardia** | เป้า **SBP 130–140 mmHg** ใน 1 ชม. (**ห้ามตก < 130 mmHg!**) |
@@ -126,7 +135,7 @@ sources:
 | 20% Mannitol | 1st-Line Alternative (High ICP / Herniation) | **0.5–1 g/kg IV over 20 min** (ซ้ำ q6h) | High ICP / Herniation ที่ BP สูงพอและไตปกติ | ระวัง Hypotension, AKI และเช็ก **Serum Osm < 320 mOsm/kg**; **ห้ามให้ Dexamethasone!** |
 | Levetiracetam IV | 1st-Line (เฉพาะเมื่อมีอาการชักจริง!) | Load 20–40 mg/kg (1,000–2,000 mg) IV → 500–1,000 mg q12h | **เฉพาะผู้ป่วย ICH ที่มี Clinical/Electrographic Seizure เท่านั้น!** | **ห้ามให้ Prophylactic AED!** และเลี่ยง Phenytoin (สัมพันธ์กับผลลัพธ์แย่ลง); ปรับ Maintenance ตาม CrCl |
 
-### 2. Anticoagulant & Antiplatelet Reversal (ทำทันที — อย่ารอ! — 1 แถว = 1 ยา)
+#### 2.2 Anticoagulant & Antiplatelet Reversal (ทำทันที — อย่ารอ! — 1 แถว = 1 ยา)
 | ยาที่ผู้ป่วยกินอยู่ | ระดับการเลือก (Line) | แนวทาง Reversal ทันที (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | หมายเหตุบริบท รพ.ไทย |
 |---|---|---|---|---|
 | Warfarin (INR ≥ 1.4) | 1st-Line (Preferred) | **4-Factor PCC** (`25–50 U/kg IV` ตาม INR) **+ Vitamin K 10 mg IV ช้าๆ** (30 นาที) | Warfarin-associated ICH ทุกราย (เร็วและไม่ทำให้น้ำเกินในผู้สูงอายุ/HF) | หาก รพ.ไม่มี 4F-PCC ให้ **Alternative: FFP 15–20 mL/kg IV + Vitamin K 10 mg IV** (ระวัง Fluid overload!) |
@@ -135,10 +144,18 @@ sources:
 | UFH / Enoxaparin | 1st-Line | **Protamine Sulfate**: 1 mg ต่อ UFH 100 U (max 50 mg IV ช้าๆ) | Heparin/LMWH-associated ICH | แก้ Enoxaparin ได้บางส่วน (~60%); ระวังแพ้ในผู้ป่วยแพ้ปลา/เคยฉีด NPH insulin |
 | Aspirin / Clopidogrel | **Avoid Routine Platelet!** | **ห้ามให้ Platelet Transfusion Routine!** (PATCH trial เพิ่มตาย/พิการ) | พิจารณาให้เกล็ดเลือดเฉพาะเมื่อ **กำลังจะเข้าผ่าตัดสมองฉุกเฉิน** หรือ **Plt < 50,000/µL** | หยุด Antiplatelet ชั่วคราวและเน้นคุม BP 130–140 mmHg |
 
-### 3. ข้อบ่งชี้ปรึกษา Neurosurgery (ผ่าตัดฉุกเฉิน vs ดูแลประคับประคอง)
-- **ต้องผ่าตัดฉุกเฉิน (Life-saving!)**: **Cerebellar Hemorrhage** ที่มีขนาด **> 3 cm**, กดก้านสมอง (Brainstem compression), หรือมี **Obstructive Hydrocephalus** (ทำ Suboccipital craniectomy + EVD)
-- **Hydrocephalus / IVH ที่ทำให้ซึม**: ใส่ **EVD (External Ventricular Drain)** ระบายน้ำไขสันหลัง
-- **Supratentorial ICH**: พิจารณา **Minimally Invasive Surgery (MIPS/Endoscopic evacuation — ENRICH Trial 2024)** โดยเฉพาะใน **Lobar ICH ปริมาตร 30–80 mL** ภายใน 24 ชม. หรือ Decompressive craniectomy ในรายก้อนใหญ่มากที่กำลัง herniate
+### 3. Non-Pharmacologic & Procedures
+- **ผ่าตัดฉุกเฉิน (Life-saving!)**: **Cerebellar Hemorrhage > 3 cm**, กดก้านสมอง, หรือมี **Obstructive Hydrocephalus** (ทำ Suboccipital craniectomy + EVD)
+- **External Ventricular Drain (EVD)**: ใส่ระบายน้ำไขสันหลังใน Hydrocephalus / IVH ที่ทำให้ซึม
+- **Minimally Invasive Surgery (ENRICH MIPS 2024)**: พิจารณาใน **Supratentorial Lobar ICH ปริมาตร 30–80 mL** ภายใน 24 ชม. หรือ Decompressive craniectomy ในรายก้อนใหญ่มากที่กำลัง herniate
+
+### 4. Supportive Care
+- **INTERACT3 Fever & Glucose Bundle**: คุมอุณหภูมิ **< 37.5°C** (รีบลดไข้) และคุมน้ำตาล **140–180 mg/dL** (เลี่ยง Hypoglycemia)
+- **DVT Prophylaxis & Steroid Rule**: ใส่ **IPC** ตั้งแต่วันแรก (เริ่ม Low-dose LMWH/UFH หลัง 24–48 ชม. เมื่อ CT ยืนยันเลือดหยุดขยาย); **ห้ามให้ Dexamethasone** และ **ห้ามให้ Prophylactic AED**
+
+### 5. Monitoring & Lab Follow-up
+- **Repeat CT Brain (6–24 ชม. หรือ STAT หาก GCS ตก)**: ตรวจหา Hematoma Expansion
+- **Hourly Neuro/BP & Osmolarity Check**: ตรวจ GCS + Pupil + BP ทุก 1 ชม. ใน 24 ชม. แรก; เช็ก **Na⁺ q4–6h** (เป้า 145–155) และ **Serum Osm < 320 mOsm/kg** เมื่อให้ 3% NaCl / Mannitol
 
 ## Disposition & Follow-up
 

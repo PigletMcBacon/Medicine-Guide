@@ -11,7 +11,7 @@ guidelineOrg: "WHO & Thai Department of Medical Services (DMS)"
 guidelineYear: 2024
 thaiCpg: "แนวทางการวินิจฉัยและดูแลรักษาผู้ป่วยโรคไข้เลือดออก (กรมการแพทย์ / กทม. / สธ.)"
 thaiCpgYear: 2023
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -50,22 +50,16 @@ sources:
 
 ## Red Flags & Immediate Stabilization
 
-- **7 Warning Signs (สัญญาณอันตรายเข้าสู่ระยะวิกฤต — ต้อง Admit ทันที!)**:
-  1. **ปวดท้องรุนแรง / กดเจ็บชายโครงขวา** (Liver tenderness)
-  2. **อาเจียนต่อเนื่อง** (Persistent vomiting — กินน้ำ/ORS ไม่ได้)
-  3. **Clinical fluid accumulation** (Pleural effusion, Ascites)
-  4. **เลือดออกตามเยื่อบุ** (เหงือก, เลือดกำเดา, อาเจียน/ถ่ายดำ, ประจำเดือนมามากผิดปกติ)
-  5. **ซึม กระสับกระส่าย อ่อนเพลียมาก** (Lethargy / Restlessness)
-  6. **ตับโต > 2 cm**
-  7. **Hct เพิ่มขึ้นรวดเร็ว (≥ 10–20% จาก baseline) ร่วมกับ Platelet ตกฮวบ**
-- **Dengue Shock Syndrome (DSS) — สังเกต `Narrow Pulse Pressure (≤ 20 mmHg)` ตั้งแต่ก่อน SBP ตก!**
-  - **Compensated Shock** (Pulse pressure ≤ 20 mmHg เช่น `BP 100/85`, Tachycardia, ปลายมือเท้าเย็น, CRT > 2 วิ): โหลด **Isotonic Crystalloid (NSS / LRS / Acetar) `5–10 mL/kg/hr` ใน 1 ชม.** (คำนวณจาก **IBW** ในคนอ้วน!) แล้วตรวจ Hct + สัญญาณชีพซ้ำทันที!
-  - **Hypotensive (Profound) Shock** (`BP วัดไม่ได้ / SBP < 90`): โหลด **Isotonic Crystalloid `10–20 mL/kg` ใน 15–30 นาที** → หากยังไม่ดีขึ้นและ Hct ยังสูง เปลี่ยนเป็น **Colloid (Dextran-40 / 5% Albumin) `10–20 mL/kg` ใน 30–60 นาที**; **แต่ถ้า Hct ตกลงกะทันหัน = Occult Bleeding → ให้ PRC / Fresh Whole Blood ทันที!**
-- **ห้ามเด็ดขาด (Strict Avoid!)**:
-  - **ห้ามให้ NSAIDs (Ibuprofen, Naproxen, Diclofenac, Celecoxib), Aspirin หรือ Steroid** → เสี่ยง Reye syndrome และ Massive GI bleeding!
-  - **ห้ามฉีดยาเข้ากล้ามเนื้อ (IM)** → เสี่ยง Intramuscular hematoma!
+- **7 Warning Signs (เข้าสู่ระยะวิกฤต — Admit ทันที)**: ปวดท้องรุนแรง/กดเจ็บชายโครงขวา, อาเจียนต่อเนื่อง, Clinical fluid accumulation (Pleural effusion/Ascites), เลือดออกตามเยื่อบุ, ซึม/กระสับกระส่าย, ตับโต > 2 cm, และ Hct พุ่งเร็วร่วมกับ Platelet ตกฮวบ
+- **Compensated Shock (PP ≤ 20 mmHg, CRT > 2 วิ)**: โหลด **Isotonic Crystalloid (NSS / LRS / Acetar) `5–10 mL/kg/hr` (IBW)** ใน 1 ชม. แล้วตรวจ Hct + สัญญาณชีพซ้ำทันที
+- **Hypotensive / Profound Shock (SBP < 90 mmHg หรือ BP วัดไม่ได้)**: โหลด **Isotonic Crystalloid `10–20 mL/kg` (IBW)** ใน 15–30 นาที → หากไม่ดีขึ้นและ Hct ยังสูง เปลี่ยนเป็น **Colloid `10–20 mL/kg`** ใน 30–60 นาที; **ถ้า Hct ตกกะทันหัน = Occult Bleeding → ให้ PRC / Fresh Whole Blood ทันที!**
+- **Strict Avoid (ห้ามเด็ดขาด!)**: ห้ามให้ **NSAIDs, Aspirin, Steroid** (เสี่ยง Reye syndrome / Massive GI bleed) และห้ามฉีดยาเข้ากล้ามเนื้อ (IM)
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: ไข้สูงเฉียบพลัน 2–7 วัน + ปวดเมื่อย/หน้าแดง/Tourniquet test (+) ร่วมกับ **Dengue NS1 Ag (วันไข้ 1–5)** หรือ **Dengue IgM/IgG (วันไข้ ≥ 5)** และติดตาม **Serial CBC + Bedside US** หา Plasma leakage
+- **ค่า Cutoff ยืนยันโรค**: **WBC < 5,000/µL**, **Plt < 100,000/µL**, **Hct เพิ่ม ≥ 10–20%** จาก baseline, และ **Severe Dengue (Group C)**: **Pulse Pressure ≤ 20 mmHg / SBP < 90 mmHg**, Major bleeding หรือ **AST/ALT ≥ 1,000 U/L**
 
 ### Dengue Triage & Management Flowchart (WHO / Thai DMS)
 ```mermaid
@@ -116,27 +110,41 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Priority Order)
-1. **Step 1 (Triage & Fluid Start)**: จำแนก Group A/B/C → คำนวณสารน้ำด้วย **Ideal Body Weight (IBW)** ในผู้ใหญ่อ้วน → เริ่ม **Isotonic Crystalloid (NSS / LRS / Acetar)** ตามระดับความรุนแรง (Group B: 5–7 mL/kg/hr; DSS: 10–20 mL/kg bolus)
-2. **Step 2 (Titrate & ABCS)**: ประเมิน V/S, Pulse Pressure, UOP (เป้า **0.5 mL/kg/hr**) และ **Serial Hct** ทุก 1–6 ชม. → ค่อยๆ Step down เมื่อคงที่; หากช็อกดื้อให้ **Colloid** (ถ้า Hct สูง) หรือ **PRC** (ถ้า Hct ตก) พร้อมเช็ก **ABCS**
-3. **Step 3 (Stop IV in Recovery)**: หยุด IV Fluid ทันทีเมื่อพ้น Critical phase 48 ชม. และเข้าสู่ Recovery phase เพื่อป้องกัน Pulmonary Edema; **ห้ามให้ NSAIDs / Aspirin / IM injection / Prophylactic Platelet!**
+### 1. Immediate / ทำทันที
+- **Triage Group A / B / C & IBW Calculation**: คำนวณสารน้ำด้วย **Ideal Body Weight (IBW)** ในผู้ใหญ่อ้วนเพื่อป้องกันน้ำท่วมปอด
+- **Group B (Warning Signs)**: เริ่ม **Isotonic Crystalloid (NSS / LRS / Acetar) 5–7 mL/kg/hr** (ลดอัตราในผู้สูงอายุ/HF/CKD)
+- **Group C (DSS)**: Compensated shock ให้ Crystalloid **5–10 mL/kg/hr**; Hypotensive shock ให้ bolus **10–20 mL/kg** ใน 15–30 นาที
+- **Refractory Shock (ABCS Check)**: หากช็อกไม่ฟื้นและ **Hct ยังสูง** → เปลี่ยนเป็น **Colloid (Dextran-40 / 5% Albumin) 10–20 mL/kg**; หาก **Hct ลดลง** → ให้ **PRC / Fresh Whole Blood 5–10 mL/kg** ทันที พร้อมเช็ก **ABCS** (Acidosis, Bleeding, Calcium, Sugar)
 
-### 1. การปรับสารน้ำในผู้ป่วยผู้ใหญ่ (ใช้ **IBW** ในคนอ้วน — 1 แถว = 1 ขั้นตอน)
-| รายการสารน้ำ / ขั้นตอน | Line of Therapy | อัตราการให้สารน้ำ (IBW) | เกณฑ์การปรับ / ระยะเวลา | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
+#### ยาลดไข้และการคุมอาการ (1 แถว = 1 รายการ)
+| รายการ | Line of Therapy | ขนาดยา / แนวทางที่ถูกต้อง | ข้อห้าม / ข้อควรระวัง | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
+|---|---|---|---|---|
+| Paracetamol | 1st-Line (ลดไข้) | 500 mg PO q6h (max 3–4 g/day) + เช็ดตัว | **ห้ามใช้ NSAIDs / Aspirin / Metamizole!** | ผู้ป่วยทุกรายที่มีไข้สูง (**ลดขนาด ≤ 2 g/day หรือเลี่ยง** หาก AST/ALT สูงมาก / ตับแข็ง!) |
+| Norethisterone (Primolut-N) | Adjunctive (Severe Menorrhagia) | ปรึกษา OB-GYN พิจารณาระงับประจำเดือนชั่วคราว | ใช้เฉพาะผู้หญิงที่ประจำเดือนมามากเสี่ยงช็อก | ผู้ป่วยหญิงไทยที่มี Severe Menorrhagia ช่วง Critical phase |
+
+### 3. Non-Pharmacologic & Procedures
+- **เช็ดตัวลดไข้ & Oral Rehydration (ORS)**: ใช้ใน Group A และระยะ Febrile phase (อย่าเพิ่งโหลด IV เกินจำเป็นหากกินได้)
+- **Bedside Ultrasound**: ตรวจประเมิน Pleural effusion, Ascites, GB wall thickening (> 3 mm) และ IVC เพื่อช่วยปรับสารน้ำ
+- **ห้ามฉีดยาเข้ากล้ามเนื้อ (No IM Injection)** และหลีกเลี่ยง Invasive procedures ที่ไม่จำเป็นในช่วงเกล็ดเลือดต่ำ
+
+### 4. Supportive Care
+#### สูตรปรับสารน้ำและการให้ส่วนประกอบโลหิต (ใช้ **IBW** ในคนอ้วน — 1 แถว = 1 รายการ)
+| รายการสารน้ำ / ส่วนประกอบเลือด | Line of Therapy | อัตราการให้ / เกณฑ์สั่ง | เกณฑ์การปรับ / ข้อห้าม | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
 |---|---|---|---|---|
 | Isotonic Crystalloid (NSS / LRS / Acetar) — Warning Signs | 1st-Line (Group B) | 5–7 mL/kg/hr (~300–400 mL/hr) | 1–2 ชม. → ลดเป็น 3–5 → 2–3 mL/kg/hr | DHF with Warning Signs ที่กินไม่ได้/Hct เริ่มขึ้น (ใช้ IBW ในคนอ้วน; ลด rate ในผู้สูงอายุ/HF/CKD) |
 | Isotonic Crystalloid — Compensated Shock | 1st-Line (Group C) | 5–10 mL/kg/hr | หยดใน 1 ชม. แล้วประเมิน V/S + Hct ซ้ำ | DSS ที่ PP ≤ 20 mmHg แต่ SBP ยัง ≥ 90 mmHg |
 | Isotonic Crystalloid — Hypotensive Shock | 1st-Line (Group C) | 10–20 mL/kg bolus | หยดเร็วใน 15–30 นาที | Profound DSS (SBP < 90 mmHg หรือ BP วัดไม่ได้) |
 | Colloid (Dextran-40 หรือ 5% Albumin) | 2nd-Line (Refractory DSS) | 10–20 mL/kg | หยดใน 30–60 นาที | DSS ที่ไม่ตอบสนองต่อ Crystalloid และ **Hct ยังสูง** (เลือก 5% Albumin ใน CKD/เลือดออกเสี่ยงสูง) |
-| Off IV Fluid (Recovery Phase) | Step-Down (Mandatory) | หยุดสารน้ำทางหลอดเลือดดำ | เมื่อกินได้ + UOP > 1 mL/kg/hr + ครบ 48 ชม. leakage | ผู้ป่วยทุกรายที่เข้าสู่ระยะ Recovery ป้องกันน้ำท่วมปอด |
-
-### 2. ยาประคับประคอง & กฎการให้เลือด/เกล็ดเลือด (1 แถว = 1 รายการ)
-| รายการ | Line of Therapy | ขนาดยา / แนวทางที่ถูกต้อง | ข้อห้าม / ข้อควรระวัง | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
-|---|---|---|---|---|
-| Paracetamol | 1st-Line (ลดไข้) | 500 mg PO q6h (max 3–4 g/day) + เช็ดตัว | **ห้ามใช้ NSAIDs / Aspirin / Metamizole!** | ผู้ป่วยทุกรายที่มีไข้สูง (**ลดขนาด ≤ 2 g/day หรือเลี่ยง** หาก AST/ALT สูงมาก / ตับแข็ง!) |
 | PRC / Fresh Whole Blood | 1st-Line (Major/Occult Bleed) | 5–10 mL/kg IV | อย่ารอจน Hb ตกมากเมื่อช็อก + Hct ลดลง | **DSS ที่ช็อกไม่ฟื้นร่วมกับ Hct ลดลง** หรือมี Active Major GI/Menorrhagia bleeding |
 | Platelet Transfusion | Conditional Only (ห้ามให้ Routine!) | ให้เฉพาะเมื่อมี Active Major Bleeding / หัตถการด่วน | **ห้ามให้ Prophylactic Platelet** แม้ Plt < 10,000! | เฉพาะ Active Major Bleeding (GI bleed, ICH) — ไม่ลดเลือดออกแต่เพิ่ม Fluid overload |
 | ABCS Resuscitation Bundle | Adjunctive (Refractory Shock) | แก้ Acidosis, Bleeding, Calcium, Sugar | ตรวจซ้ำทุกครั้งเมื่อช็อกไม่ฟื้น | Refractory DSS / Severe Dengue with Liver Failure |
+| Off IV Fluid (Recovery Phase) | Step-Down (Mandatory) | หยุดสารน้ำทางหลอดเลือดดำ | เมื่อกินได้ + UOP > 1 mL/kg/hr + ครบ 48 ชม. leakage | ผู้ป่วยทุกรายที่เข้าสู่ระยะ Recovery ป้องกันน้ำท่วมปอด |
+
+### 5. Monitoring & Lab Follow-up
+- **Vital Signs & Pulse Pressure**: วัดทุก 15–30 นาทีใน DSS และทุก 1–4 ชม. ใน IPD Group B พร้อมบันทึก Strict I/O (เป้า UOP **0.5 mL/kg/hr**; ใน Recovery มัก > 1 mL/kg/hr)
+- **Serial Hct & CBC**: เจาะทุก **1–2 ชม.** ใน DSS และทุก **4–6 ชม.** ใน Critical Phase; ผู้ป่วย OPD นัดตรวจ **CBC ทุกวัน** จนไข้ลงครบ **48 ชม.**
+- **หยุด IV Fluid ทันทีใน Recovery Phase**: เมื่อพ้น Critical phase 48 ชม. และเข้าสู่ Reabsorption เพื่อป้องกัน Pulmonary Edema (Sinus bradycardia ช่วง Recovery เป็นปกติ ไม่ต้องให้ Atropine!)
 
 ## Disposition & Follow-up
 

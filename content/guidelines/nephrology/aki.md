@@ -11,7 +11,7 @@ guidelineOrg: "KDIGO"
 guidelineYear: 2026
 thaiCpg: "Nephrology Society of Thailand AKI Recommendations"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl", "anion-gap"]
@@ -45,6 +45,10 @@ references: []
 - **หยุด Nephrotoxins ทันทีทุกราย**: NSAIDs, Aminoglycosides, ยาชุด/สมุนไพร, Contrast media ที่ไม่จำเป็น และพัก ACEi/ARB/SGLT2i/Metformin ชั่วคราวช่วง AKI
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: ใช้เกณฑ์ **KDIGO 2026 ระบบ "C + U + B"** จาก **Serum Creatinine (เทียบ Baseline)**, **Urine Output (UOP)**, และ **Damage Biomarkers** (ถ้ามี) ร่วมกับ UA microscopy / FENa / Renal US แยกสาเหตุ
+- **ค่า Cutoff ยืนยันโรค**: **SCr เพิ่ม ≥ `0.3 mg/dL` ใน 48 ชม.** หรือ **≥ `1.5×` baseline ใน 7 วัน** หรือ **UOP `< 0.5 mL/kg/hr` นาน ≥ 6 ชม.** *(AKD = คงอยู่ `7–90 วัน`; Stage 3 = SCr `≥ 3×` หรือ `≥ 4.0 mg/dL` หรือ `UOP < 0.3 × ≥ 24 ชม.`)*
 
 ### AKI Diagnostic & Management Flowchart (KDIGO 2026)
 ```mermaid
@@ -100,23 +104,30 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Priority Order)
-1. **Step 1 (Life-Threatening AEIOU & Stop Toxins)**: ตรวจ ECG/K⁺/VBG เพื่อคัดกรอง Emergent RRT → **หยุด Nephrotoxins และพักยา SADMANS** (NSAIDs, ACEi/ARB, SGLT2i, Metformin) + เช็ก Bladder scan/US ตัด Postrenal ทันที
-2. **Step 2 (Optimize Perfusion & Volume)**: แก้ Prerenal ด้วย **Balanced Crystalloid** อย่างระมัดระวัง + ใช้ **Norepinephrine** คง **MAP ≥ 65 mmHg** ใน Vasodilatory/Septic shock; ให้ **Furosemide เฉพาะเมื่อมี Volume overload** เท่านั้น!
-3. **Step 3 (Renal Dose Adjustment & RRT Timing)**: ปรับขนาดยาที่ขับทางไต (Vancomycin, Cefepime, Meropenem, Enoxaparin) และไม่เริ่ม RRT เร็วเกินจำเป็นหากยังไม่มี Emergent indication (STARRT-AKI)
+### 1. Immediate / ทำทันที
+- **คัดกรอง Emergent RRT ("AEIOU")**: ตรวจ **12-Lead ECG + Serum K⁺ + VBG** ทันที หากมี Refractory **Acidosis** (`pH < 7.1–7.2`), **Electrolytes** (HyperK), **Intoxications**, **Overload** (Pulmonary edema), หรือ **Uremia** → เตรียมฟอกไตฉุกเฉิน
+- **หยุด Nephrotoxins และพักยา SADMANS**: หยุด NSAIDs, Aminoglycosides, ยาชุด/สมุนไพร, Contrast ที่ไม่จำเป็น และพัก ACEi/ARB/SGLT2i/Metformin/Diuretics ชั่วคราว
+- **ตัด Postrenal Obstruction**: ทำ **Bladder scan / Renal US** ทันที และใส่สาย Foley หรือปรึกษา Urology หากมีปัสสาวะคั่ง/Hydronephrosis
 
-### แนวทางการรักษาและ Order Set (Adult — 1 แถว = 1 รายการ)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
 | รายการยา / การรักษา | Line of Therapy | ขนาดยา (Dose) | วิธีให้ / เป้าหมาย | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
 |---|---|---|---|---|
 | Balanced Crystalloid (LRS / Acetar) | 1st-Line (Prerenal Fluid) | 250–500 mL bolus | IV ประเมินซ้ำตาม Volume status / Dynamic responsiveness | Prerenal AKI / ขาดน้ำ (ลด Hyperchloremic acidosis เหนือ NSS; ใช้ NSS เฉพาะ Hyperkalemia รุนแรงหรือ Metabolic alkalosis) |
 | Norepinephrine | 1st-Line (Vasopressor) | 0.05–0.5 mcg/kg/min | IV drip คง **MAP ≥ 65 mmHg** | Septic / Vasodilatory AKI ที่ให้สารน้ำเพียงพอแล้ว |
 | Furosemide | Conditional (เฉพาะ Volume Overload) | 40–80 mg IV (หรือ 1–1.5 mg/kg ใน FST) | IV bolus / infusion เพื่อลดน้ำท่วมปอด | **เฉพาะผู้ป่วยที่มี Volume overload / Pulmonary edema** (**ห้ามให้ใน Prerenal ที่ขาดน้ำ!** ไม่ช่วยรักษา ATN) |
-| Foley Catheter / Urgent Decompression | 1st-Line (Postrenal AKI) | ใส่สายสวนปัสสาวะหรือปรึกษา Urology (DJ stent / PCN) | ระบายปัสสาวะทันที | Postrenal obstruction (BPH, นิ่ว, มะเร็ง) — **เฝ้าระวัง Post-obstructive diuresis (> 200 mL/hr)**! |
-| Intermittent Hemodialysis (IHD) | 1st-Line RRT (Hemodynamic Stable) | Emergent / Standard HD | ตามข้อบ่งชี้ AEIOU | ผู้ป่วย AKI ที่มี AEIOU และสัญญาณชีพคงที่ (ไม่เริ่มเร็วเกินจำเป็นตาม STARRT-AKI) |
-| CRRT (Regional Citrate Anticoagulation) | 1st-Line RRT (ICU Unstable — KDIGO 2026) | Continuous RRT | ใช้ Regional Citrate เป็น Anticoagulant ตัวเลือกแรก | **ผู้ป่วยวิกฤต Hemodynamic unstable / Septic shock / สมองบวม** (หลีกเลี่ยง Citrate ในตับวายรุนแรง/Lactic acidosis สูงมาก) |
 
-### ข้อกำหนดด้าน Renal Dose Adjustment
-- **ปรับขนาดยาตาม CrCl**: ตรวจสอบขนาดยาปฏิชีวนะ (Vancomycin, Cefepime, Meropenem), Enoxaparin และ **หยุด Metformin ทันทีเมื่อ eGFR < 30 mL/min**
+### 3. Non-Pharmacologic & Procedures
+- **Foley Catheter / Urgent Decompression**: ใส่สายสวนปัสสาวะหรือปรึกษา Urology ทำ **DJ stent / PCN** ทันทีใน Postrenal AKI (**เฝ้าระวัง Post-obstructive diuresis `> 200 mL/hr`**)
+- **Intermittent Hemodialysis (IHD)**: เป็น **1st-Line RRT** เมื่อสัญญาณชีพคงที่และมีข้อบ่งชี้ **AEIOU** (ไม่เริ่มเร็วเกินจำเป็นหากยังไม่มี Emergent indication ตาม STARRT-AKI)
+- **CRRT (Regional Citrate Anticoagulation — KDIGO 2026)**: เลือกเป็น **1st-Line RRT** ในผู้ป่วยวิกฤตที่ **Hemodynamic unstable / Septic shock / สมองบวม** (หลีกเลี่ยง Citrate ในตับวายรุนแรง/Lactic acidosis สูงมาก)
+
+### 4. Supportive Care
+- **Renal Dose Adjustment**: ปรับขนาดยาที่ขับทางไตทันที (Vancomycin, Cefepime, Meropenem, Enoxaparin) และ **หยุด Metformin ทันทีเมื่อ `eGFR < 30 mL/min`**
+- **Fluid & Electrolyte Balance**: คุม Intake/Output ไม่ให้เกิด Volume overload ใน Oliguric ATN และแก้ Hyperkalemia/Metabolic acidosis ตามแนวทางเฉพาะ
+
+### 5. Monitoring & Lab Follow-up
+- **Strict Hourly Urine Output + Daily SCr/Electrolytes**: ติดตาม UOP ทุกชั่วโมงเพื่อประเมิน Volume responsiveness และ Post-obstructive diuresis
+- **Post-AKI Follow-up (KDIGO 2026)**: นัดตรวจ **SCr/eGFR และ Spot UACR ภายใน 3 เดือน** เพื่อคัดกรอง AKD/CKD และประเมินการกลับมาเริ่ม ACEi/ARB/SGLT2i คืนเมื่อไตฟื้นตัว
 
 ## Disposition & Follow-up
 

@@ -11,7 +11,7 @@ guidelineOrg: "ESGE / ACG (Non-Variceal) • Baveno VII (Variceal)"
 guidelineYear: 2024
 thaiCpg: "GAT (Gastroenterological Association of Thailand) UGIB CPG"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["gbs", "child-pugh", "crcl"]
@@ -50,6 +50,10 @@ references: []
 - **ห้ามให้ Tranexamic Acid (TXA)** ใน Acute UGIB (HALT-IT trial: ไม่ลดตายแต่เพิ่ม VTE และชัก!)
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: อาการอาเจียนเป็นเลือด (Hematemesis / Coffee-ground) หรือถ่ายดำ (Melena) ประเมินความเสี่ยงด้วย **Glasgow-Blatchford Score (GBS)** ร่วมกับ **EGD ภายใน ≤ 24 ชม.** (จำแนกรอยโรคด้วย **Forrest Classification**)
+- **ค่า Cutoff ยืนยันโรค**: **GBS 0–1** = Very Low Risk (OPD EGD ได้), **GBS ≥ 2** = Admit + Early EGD ≤ 24 ชม.; **Restrictive PRC**: **Hb < 7.0 g/dL** (เป้า 7–9) หรือ **Hb < 8.0 g/dL** ใน ACS/CVD; **BUN/Cr Ratio > 30** สนับสนุน UGIB
 
 ### Acute UGIB Triage & Management Flowchart (ESGE / ACG & Baveno VII)
 ```mermaid
@@ -93,12 +97,13 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Priority Order)
-1. **Step 1 (Resuscitate & Restrictive Blood)**: กู้ชีพด้วย Crystalloid + เปิด IV 2 เส้น + ให้ PRC ตามเกณฑ์ **Hb < 7.0** (< 8.0 ใน ACS) + แก้ Warfarin เฉพาะเมื่อมี Active severe bleed — **ห้ามให้ TXA!**
-2. **Step 2 (Pre-EGD Acid Suppression & Prokinetic)**: เริ่ม **High-Dose IV PPI** และพิจารณา **IV Erythromycin** ก่อน EGD 30–120 นาทีในรายเลือดออกมาก → ส่องกล้อง **EGD ภายใน ≤ 24 ชม.**
-3. **Step 3 (Post-EGD & Secondary Prevention)**: ให้ High-dose IV PPI ครบ 72 ชม. ใน Forrest Ia–IIb → **กลับมาเริ่ม Aspirin ทันทีที่เลือดหยุด** ใน Secondary CV prevention + กำจัด *H. pylori* และหยุด NSAIDs
+### 1. Immediate / ทำทันที
+- **Airway & 2 Large-Bore IV (16–18G)**: ใส่ท่อช่วยหายใจหากอาเจียนเป็นเลือดสดต่อเนื่อง/GCS ≤ 8/เสี่ยงสำลัก + เปิด IV 2 เส้นกู้ชีพด้วย Crystalloid
+- **Pre-EGD Acid Suppression & Prokinetic**: สตาร์ท **High-Dose IV PPI** ทันที และให้ **IV Erythromycin 250 mg** ก่อน EGD 30–120 นาทีในรายเลือดออกมาก
+- **Anticoagulant Reversal & Strict Avoid**: แก้ **Warfarin** ด้วย 4F-PCC + Vit K เฉพาะ Active severe bleed (อย่ารอ INR ปกติก่อนส่องกล้องหาก INR < 2.5!); **ห้ามให้ Tranexamic Acid (TXA)!**
 
-### ยารักษา Non-Variceal UGIB (ESGE / ACG — 1 แถว = 1 ยา)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
+#### ยารักษา Non-Variceal UGIB (ESGE / ACG — 1 แถว = 1 ยา)
 | ยา (Drug) | Line of Therapy | ขนาดยา (Dose) | วิธีให้ / ระยะเวลา | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
 |---|---|---|---|---|
 | Pantoprazole / Omeprazole (Intermittent) | 1st-Line (Preferred — สะดวกเท่า Continuous) | 80 mg IV bolus → 40 mg | IV q12h × 72 ชม. → เปลี่ยนเป็น PO BID | Forrest Ia, Ib, IIa, IIb หลัง EGD (ประสิทธิภาพเทียบเท่า continuous drip; ไม่ต้องปรับใน CKD) |
@@ -107,9 +112,19 @@ flowchart TD
 | 4-Factor PCC + Vitamin K | 1st-Line (Warfarin Reversal) | PCC 25–50 U/kg + Vit K 10 mg | IV ช้าๆ (หากไม่มี PCC ใช้ FFP 15–20 mL/kg) | เฉพาะผู้ป่วยกิน **Warfarin + Active severe bleeding / ช็อก** (อย่ารอ INR ปกติก่อนส่องกล้องหาก INR < 2.5!) |
 | Aspirin (Resume Secondary Prevention) | Mandatory Resume | 81 mg | PO OD **เริ่มกลับทันทีที่เลือดหยุด (ภายใน 1–3 วัน)** | ผู้ป่วยโรคหัวใจขาดเลือด / Coronary Stent — ห้ามหยุด ASA นาน! (ให้คู่ PPI ตลอดไป) |
 
-### Endoscopic Therapy (Forrest Classification)
-- **Forrest Ia / Ib / IIa**: ทำ **Dual Endoscopic Therapy** (Epinephrine + Clip หรือ Thermal — ห้ามฉีด Epinephrine เดี่ยว!)
-- **Forrest IIc / III**: ไม่ต้องทำหัตถการส่องกล้อง ให้ Oral PPI และจำหน่ายเร็วได้
+### 3. Non-Pharmacologic & Procedures
+- **Early EGD ภายใน ≤ 24 ชม. (Forrest Classification)**:
+  - **Forrest Ia / Ib / IIa / IIb**: ทำ **Dual Endoscopic Therapy** (ฉีด Epinephrine ร่วมกับ Clip หรือ Thermal — **ห้ามฉีด Epinephrine เดี่ยว!**) แล้วให้ High-dose IV PPI ครบ 72 ชม.
+  - **Forrest IIc / III**: ไม่ต้องทำหัตถการส่องกล้อง — เปลี่ยนเป็น Oral PPI และจำหน่ายเร็วได้
+- **ไม่ใส่ NG Lavage เป็นประจำ**: เจ็บและไม่แม่นยำในการ rule out UGIB
+
+### 4. Supportive Care
+- **Restrictive RBC Transfusion**: ให้ PRC เมื่อ **Hb < 7.0 g/dL** (เป้า 7–9 g/dL) หรือ **Hb < 8.0 g/dL** ในผู้ป่วย ACS/CVD (ใน Active massive shock ให้เลือดตามอาการทันที)
+- **Secondary Prevention**: หยุด NSAIDs/ยาชุด และเริ่ม **Aspirin 81 mg** กลับทันทีที่เลือดหยุด (1–3 วัน) ในผู้ป่วย Secondary CV prevention คู่กับ PPI ตลอดไป
+
+### 5. Monitoring & Lab Follow-up
+- **Serial Hct & Rebleeding Watch**: ติดตาม V/S, อาเจียน/ถ่ายดำ และ **Serial Hct q4–6h**
+- **H. pylori Test & Repeat Check**: ตรวจและกำจัด *H. pylori* ทุกรายที่เป็น Peptic ulcer (หากผลตอนเลือดออกเป็นลบ ให้ตรวจซ้ำหลังหยุด PPI **≥ 2 สัปดาห์** เพื่อเลี่ยง False negative!)
 
 ## Disposition & Follow-up
 
@@ -124,6 +139,10 @@ flowchart TD
 - **Early EGD ภายใน ≤ 12 ชั่วโมง** (เร็วกว่า Non-variceal!)
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: สงสัย Variceal UGIB เมื่อมีประวัติตับแข็ง/สุรา/HBV-HCV หรือตรวจพบท้องมาน ตัวเหลือง Spider nevi, Splenomegaly ร่วมกับ **Platelet ต่ำ** และยืนยันด้วย **Early EGD ภายใน ≤ 12 ชม.**
+- **ค่า Cutoff ยืนยันโรค**: **Platelet < 150,000/µL**; **Restrictive Target Hb**: ให้ PRC เมื่อ **Hb < 7.0 g/dL** คงเป้า **7.0–8.0 g/dL** เท่านั้น; **Pre-emptive TIPS**: **Child-Pugh C (10–13)** หรือ **Child-Pugh B > 7 + Active bleeding**
 
 ### เกณฑ์สงสัย Acute Variceal Bleeding & Risk Stratification (Baveno VII)
 | พารามิเตอร์ | เกณฑ์ / Cutoff สำคัญ | ความหมายทางคลินิก |
@@ -147,12 +166,13 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Priority Order)
-1. **Step 1 (Immediate Vasoactive + Antibiotic — ก่อน EGD!)**: เริ่ม **Octreotide** (หรือ Somatostatin / Terlipressin) + **IV Ceftriaxone 1 g OD** ทันทีที่สงสัยตับแข็ง (ห้ามให้ FFP แก้ INR จากตับแข็ง!)
-2. **Step 2 (Early EGD ≤ 12 ชม. + Restrictive Hb 7–8)**: ทำ **Endoscopic Variceal Ligation (EVL)** ภายใน ≤ 12 ชม. (หากคุมเลือดไม่อยู่ใช้ Sengstaken-Blakemore / Danis stent + Rescue TIPS)
-3. **Step 3 (Pre-emptive TIPS & Secondary Prophylaxis)**: ประเมิน Pre-emptive TIPS ใน Child-Pugh C (10–13) / B > 7 active bleed และเมื่อพ้นช็อกเริ่ม **Carvedilol** (หรือ Propranolol) + นัด Serial EVL ทุก 2–4 สัปดาห์
+### 1. Immediate / ทำทันที
+- **Immediate Vasoactive + IV Antibiotic (ก่อน EGD!)**: สตาร์ท **Octreotide** (หรือ Somatostatin / Terlipressin) + **IV Ceftriaxone 1 g OD** ทันทีที่สงสัยตับแข็งที่มีเลือดออก (ห้ามให้ FFP แก้ INR จากตับแข็ง!)
+- **Early EGD ภายใน ≤ 12 ชั่วโมง**: ประสานทีมส่องกล้องทำ Endoscopic Variceal Ligation (EVL) ทันทีเมื่อ Resuscitation คงที่
+- **ห้าม Over-Resuscitate**: คงเป้า **Hb 7.0–8.0 g/dL** อย่างเคร่งครัด เพื่อไม่ให้ Portal pressure พุ่งจน Varices แตกซ้ำ
 
-### ยารักษา Acute Variceal Bleeding (Baveno VII — 1 แถว = 1 ยา)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
+#### ยารักษา Acute Variceal Bleeding (Baveno VII — 1 แถว = 1 ยา)
 | ยา (Drug) | Line of Therapy | ขนาดยา (Dose) | วิธีให้ / ระยะเวลา | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
 |---|---|---|---|---|
 | Octreotide | 1st-Line (นิยมสุดในไทย) | 50 mcg bolus → 50 mcg/hr | IV drip ทันทีก่อน EGD นาน 2–5 วัน | ผู้ป่วยตับแข็งทุกราย โดยเฉพาะ **ผู้สูงอายุ / โรคหัวใจ CAD** (ปลอดภัยต่อหัวใจที่สุดในกลุ่ม Vasoactive) |
@@ -160,10 +180,20 @@ flowchart TD
 | Terlipressin | 1st-Line (Alternative) | 2 mg q4h → ลดเป็น 1 mg q4h เมื่อหยุด | IV bolus นาน 2–5 วัน | ผู้ป่วยที่ **ไม่มี CAD/PVD/Hyponatremia** (ช่วยลด HRS ร่วมได้แต่ระวังหัวใจขาดเลือดและ Na⁺ ตก!) |
 | Ceftriaxone (Antibiotic Prophylaxis) | 1st-Line (บังคับทุกราย!) | 1 g | IV OD × 5–7 วัน | ผู้ป่วยตับแข็งที่มี UGIB ทุกรายแม้ไม่มีไข้ (ลดอัตราตาย & Rebleeding ชัดเจน!) |
 | Ciprofloxacin / Norfloxacin | Alternative (หากแพ้ Beta-lactam รุนแรง) | Ciprofloxacin 400 mg IV q12h (หรือ Norfloxacin 400 mg PO BID) | 5–7 วัน (ใน Child-Pugh A/B หรือแพ้ Ceftriaxone) | **แพ้ Penicillin/Cephalosporin รุนแรง** (ระวังเชื้อดื้อ FQ ในไทย — ปรับตามผล C/S หากมีติดเชื้อ) |
-| Endoscopic Variceal Ligation (EVL) | 1st-Line (Procedure) | ทำภายใน ≤ 12 ชม. | รัดเส้นเลือดขอดหลอดอาหาร | ทุกรายที่ยืนยัน Esophageal varices (หากเป็น Gastric varices ใช้ Glue injection) |
 | Carvedilol (Secondary Prophylaxis) | 1st-Line (หลังพ้นช็อก) | 3.125–6.25 mg PO OD → เพิ่มเป็น 6.25 mg BID | เริ่มหลังหยุด Vasoactive และ BP คงที่ + Serial EVL | ลด Portal pressure เหนือ Propranolol (ระวังหยุดชั่วคราวหาก SBP < 90, MAP < 65, AKI หรือ Na⁺ < 130) |
 
-- **Pre-emptive TIPS (ภายใน 72 ชม.)**: พิจารณาใน Child-Pugh C (10–13) หรือ Child-Pugh B > 7 ที่มี active bleeding ขณะส่องกล้อง
+### 3. Non-Pharmacologic & Procedures
+- **Endoscopic Variceal Ligation (EVL)**: ทำภายใน **≤ 12 ชม.** ใน Esophageal varices (หากเป็น Gastric varices ใช้ Glue injection); หากคุมเลือดไม่อยู่ให้ใช้ Sengstaken-Blakemore / Danis stent + Rescue TIPS
+- **Pre-emptive TIPS (ภายใน ≤ 72 ชม.)**: พิจารณาในผู้ป่วย **Child-Pugh C (10–13)** หรือ **Child-Pugh B > 7 ที่มี Active bleeding** ขณะส่องกล้อง
+- **Diagnostic Paracentesis**: เจาะน้ำท้องทุกรายที่มี Ascites เพื่อตัด **SBP** (`PMN ≥ 250`) ซึ่งพบร่วมได้ถึง 20%
+
+### 4. Supportive Care
+- **Strict Restrictive Transfusion**: ให้ PRC เมื่อ **Hb < 7.0 g/dL** โดยคงเป้า **7.0–8.0 g/dL** เท่านั้น (**ห้ามให้ FFP** แก้ INR จากตับแข็ง!)
+- **Secondary Prevention**: นัด **Serial EVL ทุก 2–4 สัปดาห์** คู่กับ **Carvedilol** (หรือ Propranolol) หลังหยุด Vasoactive และ BP คงที่
+
+### 5. Monitoring & Lab Follow-up
+- **Hemodynamics & Electrolytes**: ติดตาม V/S, Serial Hct และ Na⁺/K⁺/Cr (เฝ้าระวัง Hyponatremia จาก Terlipressin และ HRS-AKI)
+- **Infection & HE Watch**: เฝ้าระวังไข้/SBP และเริ่ม Lactulose ป้องกัน Hepatic Encephalopathy ที่ถูกกระตุ้นจากเลือดในลำไส้
 
 <!-- source: comparison -->
 

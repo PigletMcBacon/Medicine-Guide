@@ -11,7 +11,7 @@ guidelineOrg: "NCCN / IDSA / ASCO / ESMO"
 guidelineYear: 2025
 thaiCpg: "Thai Society of Hematology / IDAT FN Recommendations"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["anc-mascc", "crcl"]
@@ -56,6 +56,10 @@ sources:
 - **Septic Shock / Hypotension**: จัดการตาม Sepsis Hour-1 Bundle + พิจารณาเพิ่ม **Vancomycin** และ **Aminoglycoside (Amikacin)** หรือใช้ **Meropenem** เป็นแกนหลัก
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: ใช้ **อุณหภูมิกาย** คู่กับ **ANC จาก CBC + Manual Diff** (`WBC × (%Neutrophils + %Bands) / 100`) แล้วประเมินความเสี่ยงด้วย **MASCC Score** แยก High-Risk vs Low-Risk
+- **ค่า Cutoff ยืนยันโรค**: **Fever**: Oral Temp **`≥ 38.3°C`** ครั้งเดียว หรือ **`≥ 38.0°C` นาน ≥ 1 ชม.** + **Neutropenia**: **`ANC < 500 cells/µL`** (หรือ `< 1,000` ที่คาดลด `< 500` ใน 48 ชม.; Profound `< 100`) • **High-Risk**: **`MASCC < 21`** หรือ **`ANC ≤ 100 > 7 วัน`**
 
 ### 1. เกณฑ์วินิจฉัย Febrile Neutropenia (IDSA / NCCN 2025)
 | องค์ประกอบ | เกณฑ์ตัวเลข (Formal Cutoff) | รายละเอียดและสูตรคำนวณ |
@@ -102,12 +106,13 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Priority Order)
-1. **Step 1 (STAT ≤ 1 ชม. — Door-to-Antibiotic)**: เจาะ Hemoculture 2 sets + CBC → สตาร์ท **IV Anti-pseudomonal Beta-lactam** ทันที (หรือ **Aztreonam + Vancomycin** หากแพ้ Beta-lactam รุนแรง!)
-2. **Step 2 (Targeted Gram-Positive Add-on — ไม่ใช่ Routine)**: เพิ่ม **Vancomycin** เฉพาะเมื่อมี Septic shock, สงสัยติดเชื้อที่สายสวน (CRBSI), Severe mucositis/SSTI, Severe pneumonia หรือประวัติ MRSA — และ **หยุดภายใน 48 ชม.** หากเพาะเชื้อไม่พบ MRSA/GPC!
-3. **Step 3 (Reassessment Day 2–7)**: ไข้ไม่ลงที่ 48–72 ชม. แต่อาการคงที่ **ไม่ต้องรีบเปลี่ยนยา**; หากไข้ไม่ลง **≥ 4–7 วัน** ใน High-risk ส่ง **HRCT + Galactomannan** และเพิ่ม **Empirical Antifungal**
+### 1. Immediate / ทำทันที
+- **Door-to-Antibiotic ≤ 1 ชั่วโมง**: เจาะ Hemoculture 2 sets + CBC แล้วสตาร์ท **IV Anti-pseudomonal Beta-lactam** ทันที (*อย่ารอผล CBC นานเกิน 30–60 นาทีในรายมีประวัติได้คีโม 7–14 วันหรืออาการหนัก!*)
+- **ห้ามทำ DRE / เหน็บยา / วัดไข้ทางทวารหนัก**: ใช้การดูด้วยตาเปล่า (Visual inspection) บริเวณ perianal แทน เพื่อป้องกัน Gram-negative bacteremia รุนแรง
+- **แพ้ Beta-Lactam รุนแรง (Anaphylaxis / SJS)**: เปลี่ยนเป็น **Aztreonam + Vancomycin** (หรือ Ciprofloxacin + Clindamycin/Vancomycin หากไม่มี Aztreonam) ทันที
 
-### 1. Initial Empirical Antibiotics — High-Risk IV & Low-Risk Oral (NCCN 2025 / IDSA — 1 แถว = 1 สูตร)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
+#### Initial Empirical Antibiotics — High-Risk IV & Low-Risk Oral (NCCN 2025 / IDSA)
 | ยา / สูตรยา | ระดับคำแนะนำ (Line of Therapy) | ขนาดยา (Adult — Normal Renal Function) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังสำคัญ |
 |---|---|---|---|---|
 | **Cefepime** | **1st-Line (High-Risk IV)** | **2 g IV q8h** (Extended infusion 3 ชม. ในรายวิกฤต) | High-Risk FN ทั่วไป คลุม *Pseudomonas* ดีมาก | **ปรับขนาดเมื่อ CrCl < 60** เพื่อป้องกัน Cefepime neurotoxicity (ซึม/ชัก)! |
@@ -120,11 +125,24 @@ flowchart TD
 | **Ciprofloxacin + Amoxicillin-Clavulanate** | **1st-Line (Low-Risk Oral)** | **Cipro 500–750 mg PO q12h** + **Amox-Clav 875/125 mg PO q12h** | **Low-Risk (`MASCC ≥ 21`)** Solid tumor, V/S ปกติ, กินยาได้, ไม่ได้กิน FQ prophylaxis | สังเกตอาการใน ER อย่างน้อย **4 ชั่วโมง** หลังกินยาเม็ดแรก! |
 | **Ciprofloxacin + Clindamycin (PO)** | **Alternative (Low-Risk Oral แพ้ Penicillin)** | **Cipro 500–750 mg PO q12h** + **Clindamycin 300–450 mg PO q8h** | **Low-Risk (`MASCC ≥ 21`) ที่แพ้ Penicillin** | เฝ้าระวังท้องเสีย/*C. difficile* และห้ามใช้หากกิน FQ prophylaxis อยู่เดิม |
 
-### 2. Persistent Fever ≥ 4–7 วัน & Therapeutic G-CSF (1 แถว = 1 รายการ)
+#### Persistent Fever ≥ 4–7 วัน (Empirical Antifungal)
 | รายการ | ระดับคำแนะนำ (Line of Therapy) | ขนาดยา / แนวทาง (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังสำคัญ |
 |---|---|---|---|---|
 | **Empirical Antifungal (Voriconazole / L-AmB / Caspofungin)** | **1st-Line (ไข้ไม่ลง ≥ 4–7 วัน)** | เริ่มตามผล HRCT/Galactomannan (ปรึกษา ID/Heme) | **High-Risk Prolonged Neutropenia** ที่ไข้ไม่ลง ≥ 4–7 วันหลังได้ IV ATB | ไข้ไม่ลงที่ 48–72 ชม. แต่อาการคงที่ **ไม่ต้องรีบเปลี่ยน ATB** (ค่าเฉลี่ยไข้ลง 2–5 วัน) |
-| **Filgrastim (G-CSF)** | **Conditional / 2nd-Line** | **5 mcg/kg SC OD** จน ANC ฟื้นตัว | **ไม่ให้ Routine!** พิจารณาเฉพาะ ANC < 100 คาดนาน > 10 วัน, อายุ > 65 ปี, Pneumonia, Shock, IFI | ระวังปวดกระดูก; อาจกระตุ้นไข้ต่ำๆ ได้ |
+
+### 3. Non-Pharmacologic & Procedures
+- **Reverse Isolation & Hygiene**: ล้างมือเคร่งครัด หลีกเลี่ยงอาหารดิบ/ผักผลไม้สดไม่ปอกเปลือก และแยกห้องหากมีผู้ป่วยติดเชื้อทางเดินหายใจใกล้เคียง
+- **Catheter / Source Removal**: พิจารณาถอดสายสวน (Port/PICC) หากติดเชื้อรุนแรงหรือเกิด Septic shock / เชื้อรา / *S. aureus*
+- **Low-Risk ER Observation**: ผู้ป่วย Low-Risk ที่ได้รับยา PO ต้องสังเกตอาการใน ER **อย่างน้อย 4 ชั่วโมง** หลังกินยาเม็ดแรก
+
+### 4. Supportive Care
+- **Therapeutic Filgrastim (G-CSF — ไม่ให้ Routine!)**: ขนาด **5 mcg/kg SC OD** จน ANC ฟื้นตัว พิจารณาเฉพาะกลุ่มเสี่ยงสูง (`ANC < 100` คาดนาน `> 10 วัน`, อายุ `> 65 ปี`, Pneumonia, Septic shock, หรือ Invasive fungal infection)
+- **Sepsis Resuscitation & Renal Dosing**: ให้สารน้ำ/Vasopressor ตาม Sepsis Bundle และปรับขนาด **Cefepime (`CrCl < 60`) / Meropenem (`CrCl < 50`) / Vancomycin** ตามค่าไตเสมอ
+
+### 5. Monitoring & Lab Follow-up
+- **48-Hour Stewardship Review**: หยุด Vancomycin ภายใน **48 ชม.** หากเพาะเชื้อไม่พบ MRSA/GPC; หากไข้ไม่ลงที่ 48–72 ชม. แต่อาการคงที่ **ไม่ต้องรีบเปลี่ยน ATB**
+- **4–7 Day Persistent Fever Workup**: ส่ง **HRCT Chest + Serum Galactomannan** หากไข้ยังสูงต่อเนื่อง ≥ 4–7 วันใน High-Risk
+- **Antibiotic Cessation Criteria**: หยุดยาเมื่อ `ANC ≥ 500` และไม่มีไข้ `≥ 48 ชม.` (หรือตามแนวทาง ECIL/NCCN: พิจารณาหยุดใน Unexplained fever ที่อาการคงที่ เพาะเชื้อไม่ขึ้น และไข้ลงสนิท `≥ 72 ชม.` ภายใต้การดูแลใกล้ชิดของ Hematology)
 
 ## Disposition & Follow-up
 

@@ -11,7 +11,7 @@ guidelineOrg: "ACG (2024 H. pylori & 2022 GERD Guidelines)"
 guidelineYear: 2024
 thaiCpg: "GAT (Gastroenterological Association of Thailand) H. pylori & Dyspepsia Consensus"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-10"
 status: current
 calculators: []
@@ -52,15 +52,15 @@ references:
 
 ## Red Flags & Immediate Stabilization
 
-- **แยก Cardiac Chest Pain (ACS) ออกก่อนเสมอ!** ในผู้ป่วยอายุ > 40 ปีหรือมีปัจจัยเสี่ยงโรคหัวใจที่มาด้วยอาการ "แสบยอดอก/จุกลิ้นปี่" → ทำ **12-Lead ECG** ก่อนสรุปว่าเป็น GERD/โรคกระเพาะ!
-- **Alarm Symptoms ที่ต้องส่งส่องกล้อง EGD ทันที (ห้ามจ่าย PPI ลองดูก่อน!)**:
-  1. **กลืนลำบาก / กลืนเจ็บ** (Dysphagia / Odynophagia)
-  2. **เลือดออกทางเดินอาหาร** (อาเจียนเป็นเลือด, ถ่ายดำ Melena) หรือ **Iron Deficiency Anemia (IDA)** ที่หาสาเหตุไม่ได้
-  3. **น้ำหนักลดผิดปกติ** (> 5% ใน 6–12 เดือน) หรือ **อาเจียนต่อเนื่อง**
-  4. **อายุเริ่มมีอาการ Dyspepsia ใหม่ ≥ 50–60 ปี** *(ในไทย/เอเชียที่ความชุกมะเร็งกระเพาะอาหารสูงขึ้นตามวัย นิยมใช้เกณฑ์ `≥ 50–55 ปี`)* หรือมีประวัติครอบครัวมะเร็งกระเพาะอาหาร/หลอดอาหาร
-- **Perforated Peptic Ulcer (PPU)**: ปวดท้องรุนแรงฉับพลัน + ท้องแข็งเป็นกระดาน (Board-like rigidity) → NPO, IV Fluid, IV PPI, IV ATB, Upright CXR (Free air under diaphragm) และปรึกษาศัลยกรรมฉุกเฉิน!
+- **แยก Cardiac Chest Pain (ACS) ออกก่อนเสมอ**: ผู้ป่วยอายุ > 40 ปีหรือมีปัจจัยเสี่ยงโรคหัวใจที่มาด้วยอาการ "แสบยอดอก/จุกลิ้นปี่" → ทำ **12-Lead ECG** ก่อนสรุปว่าเป็น GERD/โรคกระเพาะ
+- **Alarm Symptoms ที่ต้องส่ง EGD ทันที (ห้ามจ่าย PPI ลองดูก่อน!)**: กลืนลำบาก/กลืนเจ็บ, อาเจียนเป็นเลือด/ถ่ายดำ, **Iron Deficiency Anemia (IDA)**, น้ำหนักลด > 5% ใน 6–12 เดือน, อาเจียนต่อเนื่อง, หรืออายุเริ่มมี Dyspepsia ใหม่ **≥ 50–60 ปี** (ในไทย/เอเชียมักใช้ **≥ 50–55 ปี**) หรือมีประวัติครอบครัวมะเร็งกระเพาะอาหาร
+- **Perforated Peptic Ulcer (PPU)**: ปวดท้องรุนแรงฉับพลัน + ท้องแข็งเป็นกระดาน → NPO, IV Fluid, IV PPI, IV ATB, Upright CXR (Free air) และปรึกษาศัลยกรรมฉุกเฉิน
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: ประเมิน Alarm symptoms ก่อนเสมอ — Classic GERD (Heartburn + Regurgitation) ใช้ **8-week PPI Trial** (หรือยืนยันด้วย EGD/Ambulatory pH); **H. pylori** ตรวจด้วย **UBT / Stool Ag** หรือ **CLO test / Biopsy** ระหว่าง EGD
+- **ค่า Cutoff ยืนยันโรค**: **GERD**: LA Grade **B/C/D Esophagitis** (Grade A ไม่ยืนยัน!) หรือ Off-PPI **AET > 6%**; ***H. pylori* Test Prep**: หยุด PPI **≥ 2 สัปดาห์** และหยุด Bismuth/ATB **≥ 4 สัปดาห์**; **Test-of-Cure**: ตรวจซ้ำหลังจบยา **≥ 4 สัปดาห์**
 
 ### 1. เกณฑ์การวินิจฉัยและคัดกรอง (ACG 2022 GERD & ACG 2024 *H. pylori*)
 | โรค / ภาวะ | เกณฑ์การวินิจฉัยและค่า Cutoff สำคัญ | ข้อควรระวังในการตรวจ |
@@ -100,13 +100,8 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับขั้นการรักษา (Priority Order: Step 1 → Step 2 → Step 3)
-1. **Step 1 (หยุดตัวกระตุ้น & Lifestyle — ทำทุกราย)**: หยุด NSAIDs/ยาชุด/บุหรี่/แอลกอฮอล์; สำหรับ GERD ให้ **ลดน้ำหนัก**, **งดกินอาหารก่อนนอน ≥ 2–3 ชม.**, ยกหัวเตียงสูง 15–20 cm, นอนตะแคงซ้าย
-2. **Step 2 (การรักษาจำเพาะตามโรค)**:
-   - **GERD**: **PPI OD ก่อนอาหารเช้า 30–60 นาที × 8 สัปดาห์** → หายแล้วค่อยๆ ลด/หยุดยา (ยกเว้น LA Grade C/D Esophagitis หรือ Barrett's ต้องกิน PPI ระยะยาว!)
-   - ***H. pylori* Eradication (ACG 2024 — รักษาทุกรายที่ตรวจพบ!)**: ใช้ **Optimized 14-day Bismuth Quadruple Therapy** เป็น 1st-Line Empirical (ใช้ได้แม้แพ้ Penicillin!)
-3. **Step 3 (ติดตามผล)**: ทำ **Test-of-Cure ≥ 4 สัปดาห์หลังจบยา *H. pylori*** ทุกราย และประเมินความจำเป็นของการใช้ PPI ระยะยาว
-
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
+#### ยารักษา GERD, PUD และสูตรกำจัดเชื้อ *H. pylori* (ACG 2022 & ACG 2024 — 1 แถว = 1 สูตร)
 | ลำดับ / Line | ยา / สูตรการรักษา | ขนาดยาและวิธีให้ (Adult — **14 วัน** สำหรับ *H. pylori*) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / กรณีแพ้ยา |
 |---|---|---|---|---|
 | **1st-Line (*H. pylori* Empirical — ACG 2024)** | **Optimized Bismuth Quadruple Therapy (BQT)** | **PPI BID + Bismuth QID + Tetracycline 500 mg QID + Metronidazole 500 mg TID–QID** × **14 วัน** | **Treatment-naive ที่ไม่ทราบความไวเชื้อทุกราย และเป็น 1st-Line สำหรับผู้แพ้ Penicillin!** | **ห้ามแทน Tetracycline ด้วย Doxycycline!** (อัตราหายตกมาก); เตือนคนไข้ว่า Bismuth ทำให้อุจจาระสีดำ; งดแอลกอฮอล์ (Metronidazole) |
@@ -116,6 +111,19 @@ flowchart TD
 | **1st-Line (GERD / Peptic Ulcer)** | **PPI (Omeprazole / Esomeprazole / Rabeprazole)** | **Omeprazole 20 mg PO OD ก่อนอาหารเช้า 30–60 นาที** × 4–8 สัปดาห์ *(PUD 4–8 สัปดาห์; LA C/D 8 สัปดาห์→Maintenance)* | **GERD, NSAID-induced PUD, Duodenal/Gastric Ulcer** | **ต้องกินก่อนอาหารเช้า 30–60 นาที!** (หากกินหลังอาหารประสิทธิภาพลดลงมาก); การใช้ระยะยาวอาจเพิ่มเสี่ยงขาด Mg²⁺/B12, *C. difficile* |
 | **Alternative (Severe Erosive GERD / Refractory PPI)** | **Vonoprazan (PCAB)** | **20 mg PO OD** (กินเวลาใดก็ได้ไม่ขึ้นกับมื้ออาหาร) | **Severe Erosive Esophagitis (LA Grade C/D)** หรือ GERD ที่ไม่ตอบสนองต่อ PPI | ออกฤทธิ์เร็วและคุมกรดกลางคืนได้นานกว่า PPI |
 | **Add-on (Breakthrough Symptoms)** | **Alginate (Gaviscon)** หรือ **H2RA ก่อนนอน** | Alginate หลังอาหาร/ก่อนนอน; Famotidine 20 mg ก่อนนอน | อาการแสบอกเป็นครั้งคราว หรือ Nocturnal reflux เสริมจาก PPI | H2RA อาจเกิด Tachyphylaxis เมื่อกินต่อเนื่อง |
+
+### 3. Non-Pharmacologic & Procedures
+- **Lifestyle Modification (GERD)**: ลดน้ำหนัก, งดกินอาหารก่อนนอน **≥ 2–3 ชม.**, ยกหัวเตียงสูง **15–20 cm**, นอนตะแคงซ้าย และงดบุหรี่/แอลกอฮอล์
+- **หยุดตัวกระตุ้น (PUD)**: หยุด NSAIDs, Aspirin ที่ไม่จำเป็น, ยาชุดแก้ปวด และยาลูกกลอน
+- **EGD Indication**: ส่งส่องกล้องทันทีในผู้มี Alarm symptoms, อายุ ≥ 50–55 ปี หรือ GERD ที่ไม่ตอบสนองต่อ PPI 8 สัปดาห์
+
+### 4. Supportive Care
+- **NSAID Gastroprotection**: จ่าย **PPI** ป้องกันควบคู่เสมอในผู้ที่จำเป็นต้องกิน NSAIDs/Aspirin ระยะยาวร่วมกับมีประวัติแผลในกระเพาะ, อายุ > 65 ปี หรือได้ Steroid/Anticoagulant
+- **Step-Down PPI**: ใน GERD ที่ไม่มี LA Grade C/D หรือ Barrett's หลังครบ 8 สัปดาห์และอาการหาย ให้ค่อยๆ ลดขนาดหรือหยุด PPI
+
+### 5. Monitoring & Lab Follow-up
+- **Test-of-Cure (*H. pylori* — บังคับทุกราย!)**: ตรวจ **UBT** หรือ **Stool H. pylori Antigen** หลังจบยาปฏิชีวนะ **≥ 4 สัปดาห์** (และหยุด PPI **≥ 2 สัปดาห์** ก่อนตรวจ!)
+- **Repeat EGD in Gastric Ulcer (GU)**: นัดส่องกล้องซ้ำใน **8–12 สัปดาห์** เพื่อยืนยันแผลหายและ Rule out มะเร็งกระเพาะอาหาร (Duodenal ulcer ไม่ต้องส่องซ้ำหากอาการหายดี)
 
 ## Disposition & Follow-up
 

@@ -11,7 +11,7 @@ guidelineOrg: "ASH (American Society of Hematology)"
 guidelineYear: 2019
 thaiCpg: "Thai Society of Hematology ITP Recommendations"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: []
@@ -44,6 +44,10 @@ references: []
 
 ## Diagnostic Criteria & Differential Diagnosis
 
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: เป็น **Diagnosis of Exclusion** — ต้องดู **CBC + Peripheral Blood Smear (PBS)** (ตัด Pseudothrombocytopenia / Schistocytes / Blasts), **PT/aPTT ปกติ**, และตรวจ **HIV / HBsAg / Anti-HCV** ในผู้ใหญ่ทุกราย
+- **ค่า Cutoff ยืนยันโรค**: **Isolated `Plt < 100,000/µL`** • **เกณฑ์เริ่มรักษา**: **`Plt < 30,000/µL`** หรือมี **Active mucosal bleeding (Wet purpura)** • **เกณฑ์ Admit**: วินิจฉัยใหม่ **`Plt < 20,000/µL`** หรือมีเลือดออกตามเยื่อบุ/ICH
+
 ### 1. เกณฑ์การวินิจฉัยและระยะโรค ITP (ASH 2019 — Diagnosis of Exclusion)
 | เกณฑ์ / หมวดหมู่ | ค่า Cutoff และลักษณะจำเพาะ | หมายเหตุสำคัญ |
 |---|---|---|
@@ -73,12 +77,12 @@ references: []
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Priority Order)
-1. **Step 1 (Triage Bleeding Risk)**: หากมี **ICH / Massive GI Bleed / Wet Purpura รุนแรง** → ให้ **IV Pulse Steroid + IVIG (+ Platelet เฉพาะ ICH/Life-threatening)** พร้อมกันทันที!
-2. **Step 2 (First-Line สำหรับ `Plt < 30,000` หรือ Mucosal Bleeding)**: เลือก **Dexamethasone 40 mg × 4 วัน** (ขึ้นเร็วใน 2–4 วัน) หรือ **Prednisolone 1 mg/kg/day** — **ห้ามให้ Steroid นานเกิน 6 สัปดาห์!**
-3. **Step 3 (Second-Line เมื่อดื้อหรือกลับเป็นซ้ำ)**: ส่งปรึกษา Hematology พิจารณา **TPO-RA (Eltrombopag / Romiplostim)**, **Rituximab** หรือ **Splenectomy (หลังเป็นโรค ≥ 12 เดือน)**
+### 1. Immediate / ทำทันที
+- **Life-Threatening / ICH / Massive GI Bleed / Wet Purpura รุนแรง**: ให้พร้อมกัน **3 อย่างทันที**: **IV Methylprednisolone 1 g/day** (หรือ IV Dexamethasone 40 mg) + **IVIG 1 g/kg/day × 1–2 วัน** + **Platelet Transfusion**
+- **ห้ามเติมเกล็ดเลือดในรายไม่มีเลือดออกรุนแรง**: เกล็ดเลือดจะถูกแอนติบอดีทำลายทันทีในไม่กี่นาที
+- **ตัด Pseudothrombocytopenia ก่อนเสมอ**: ดู PBS หากสงสัย EDTA clumping ให้เจาะซ้ำหลอดฝาฟ้า (Citrate tube)
 
-### ยารักษา ITP (ASH 2019 Guideline — 1 แถว = 1 ยา)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
 | ยา (Drug) | ระดับคำแนะนำ (Line of Therapy) | ขนาดยาและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังสำคัญ |
 |---|---|---|---|---|
 | **Dexamethasone** | **1st-Line (Preferred ขึ้นเร็ว)** | **40 mg PO หรือ IV OD × 4 วัน** (ซ้ำได้อีก 1–2 รอบห่าง 2–4 สัปดาห์) | ต้องการให้เกล็ดเลือดขึ้นเร็ว (**2–4 วัน**), ลดระยะเวลาสัมผัสสเตียรอยด์ | ระวังน้ำตาลพุ่งใน DM, นอนไม่หลับ, ความดันสูง; เช็ก HBsAg ก่อนเสมอ |
@@ -87,6 +91,19 @@ references: []
 | **IV Methylprednisolone** | **1st-Line (Emergency Life-Threatening)** | **1 g IV OD × 3 วัน** (คู่กับ IVIG + Platelet) | **Intracranial Hemorrhage (ICH) หรือ Massive GI Bleed** | ให้ร่วมกับ **Platelet transfusion** เฉพาะในเลือดออกวิกฤตถึงชีวิตเท่านั้น! |
 | **Eltrombopag / Romiplostim (TPO-RA)** | **2nd-Line (Steroid-Refractory/Dependent)** | Eltrombopag 25–75 mg PO OD (ท้องว่าง ห่างแคลเซียม/นม) | ITP ที่ดื้อหรือกลับเป็นซ้ำหลัง Steroid (เป็นโรค ≥ 3 เดือน) ต้องการเลี่ยงยากดภูมิ | ตรวจ LFT เป็นระยะ (Eltrombopag) และเฝ้าระวังลิ่มเลือดอุดตัน |
 | **Rituximab** | **2nd-Line (Alternative)** | **375 mg/m² IV สัปดาห์ละครั้ง × 4 สัปดาห์** | ผู้ป่วยที่ไม่ต้องการกินยาต่อเนื่อง (TPO-RA) และยังไม่ต้องการตัดม้าม | **บังคับเช็ก HBsAg + Anti-HBc ก่อนให้!** (เสี่ยง HBV Reactivation ถึงตาย!) |
+
+### 3. Non-Pharmacologic & Procedures
+- **Watchful Waiting (Observation)**: หาก **`Plt ≥ 30,000/µL`** และไม่มีเลือดออก ไม่ต้องให้ยา — นัดติดตามอาการและ CBC
+- **Splenectomy**: พิจารณาในผู้ป่วยที่ดื้อต่อยาและเป็นโรค **Chronic ITP (`≥ 12 เดือน`)** โดยปรึกษา Hematology
+- **H. pylori Eradication**: พิจารณาตรวจและกำจัดเชื้อหากพบผลบวกในผู้ใหญ่
+
+### 4. Supportive Care
+- **Platelet Transfusion (เฉพาะ Life-Threatening)**: สั่งเติมเกล็ดเลือด **เฉพาะเมื่อมี ICH หรือเลือดออกรุนแรงถึงชีวิต** คู่กับ Pulse Steroid + IVIG เท่านั้น
+- **หลีกเลี่ยงยาต้านเกล็ดเลือดและหัตถการเสี่ยง**: งด NSAIDs, Aspirin, ยาฉีดเข้ากล้าม (IM) และระมัดระวังการกระทบกระแทก
+
+### 5. Monitoring & Lab Follow-up
+- **Steroid Duration Cap (ASH 2019)**: ติดตามการตอบสนองและ taper หยุด Corticosteroid **ไม่เกิน 6 สัปดาห์** หากดื้อยาให้ส่ง Hematology ปรับเป็น 2nd-Line (TPO-RA / Rituximab)
+- **CBC & LFT Follow-up**: ผู้ป่วย OPD ที่คงที่ `Plt ≥ 20,000` นัดตรวจ CBC ซ้ำใน **3–7 วัน**; ตรวจ **LFT เป็นระยะ** ในผู้ป่วยที่ได้รับ Eltrombopag และเช็ก **HBsAg + Anti-HBc** ก่อนเริ่ม Rituximab/Steroid เสมอ
 
 ## Disposition & Follow-up
 

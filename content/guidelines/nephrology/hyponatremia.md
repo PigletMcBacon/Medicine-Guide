@@ -11,7 +11,7 @@ guidelineOrg: "European Clinical Practice Guideline (ESE/ERA-EDTA) & US Expert P
 guidelineYear: 2024
 thaiCpg: "Nephrology Society of Thailand Electrolyte Handbook"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["corrected-na", "crcl"]
@@ -59,6 +59,10 @@ sources:
 - **เฝ้าระวัง "Auto-Correction (Water Diuresis)"!** ในผู้ป่วย Hypovolemic, Thiazide-induced, Beer potomania หรือ Adrenal insufficiency — ทันทีที่ได้ NSS หรือ Steroid ร่างกายจะหยุดหลั่ง ADH และ **ปัสสาวะใสๆ ออกมามาก (> 100–150 mL/hr)** ทำให้ Na⁺ พุ่งทะลุ 12–15 mEq/L ในไม่กี่ชั่วโมง! **ต้องบันทึก Hourly UOP และเจาะ Na⁺ ทุก 2–4 ชม. เสมอ!**
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: ยืนยัน **Serum Na⁺** + **Corrected Na** (ตัด Hyperglycemia) แล้วประเมิน **3-Step**: **Serum Osmolality** → **Urine Osmolality (UOsm)** → **Volume Status + Urine Sodium (UNa)** พร้อม Rule out Adrenal insufficiency และ Hypothyroidism ก่อนวินิจฉัย SIADH
+- **ค่า Cutoff ยืนยันโรค**: **Hyponatremia `Na⁺ < 135 mEq/L`** • **True Hypotonic**: `Serum Osm < 275 mOsm/kg` • **`UOsm < 100`** = Polydipsia/Beer potomania vs **`UOsm ≥ 100`** + **`UNa ≥ 30 mEq/L`** (Euvolemic) = SIADH / Adrenal / Hypothyroid
 
 ### Hyponatremia Diagnostic & Safety Flowchart (ESE / ERA-EDTA & SALSA)
 ```mermaid
@@ -110,21 +114,32 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Priority Order)
-1. **Step 1 (Severe Symptoms Rescue)**: หากมีอาการสมองบวม (ชัก, ซึมมาก, อาเจียนพุ่ง) → ฉีด **`3% NaCl 100–150 mL IV bolus` ใน 10–20 นาที** เป้าดัน Na⁺ ขึ้น **4–6 mEq/L** แล้วหยุดดันเพิ่ม!
-2. **Step 2 (Cause-Specific Correction)**: แก้ตาม Volume status (**Hypovolemic**: 0.9% NaCl ช้าๆ + หยุด Thiazide; **SIADH**: จำกัดน้ำ < 800–1,000 mL/d — *ห้ามให้ 0.9% NaCl เมื่อ UOsm > 300–500!*; **Hypervolemic**: จำกัดน้ำ + Furosemide; **Adrenal crisis**: Hydrocortisone 100 mg IV stat)
-3. **Step 3 (Guard ODS Cap & Overcorrection Rescue)**: เจาะ Na⁺ ทุก 2–4 ชม. + บันทึก Hourly UOP → หาก Na⁺ พุ่งเกิน **6–8 mEq/L ใน 24 ชม.** หรือมี Water Diuresis (`UOP > 100–150 mL/hr`) → **หยุดเกลือ + ให้ DDAVP 1–2 mcg IV/SC + เติม D5W ดึง Na⁺ กลับลงทันที!**
+### 1. Immediate / ทำทันที
+- **Severe Symptomatic Rescue (ชัก, ซึมมาก/โคม่า, อาเจียนพุ่ง, หยุดหายใจ)**: ฉีด **`3% NaCl 100–150 mL IV bolus` ใน 10–20 นาที** ทาง Peripheral IV ได้ทันที (ซ้ำได้ 1–2 ครั้งทุก 20 นาทีหากอาการยังไม่ดีขึ้น) — **เป้าดัน Na⁺ ขึ้น 4–6 mEq/L ใน 1–2 ชม. แล้วหยุดดันเพิ่ม!**
+- **สงสัย Adrenal Crisis (Hyponatremia + Hyperkalemia + Hypotension + น้ำตาลต่ำ)**: เจาะ Cortisol แล้วฉีด **Hydrocortisone 100 mg IV stat** ทันทีโดยไม่ต้องรอผล
+- **หยุดยาต้นเหตุ**: หยุด Thiazide, SSRI, Carbamazepine หรือยาที่กระตุ้น SIADH ทันที
 
-### 1. การรักษาตามความรุนแรงและสาเหตุ (Adult — 1 แถว = 1 รายการ)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
 | ยา / การรักษา | Line of Therapy | ขนาดยา / วิธีให้ | ข้อควรระวังสำคัญ | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
 |---|---|---|---|---|
 | 3% NaCl (Rapid Intermittent Bolus — SALSA) | 1st-Line (Severe Symptomatic) | 100–150 mL IV over 10–20 นาที (ซ้ำได้ 1–2 ครั้งใน 1 ชม.) | ให้ทาง Peripheral IV ได้; **หยุดเมื่อ Na⁺ ขึ้น 4–6 mEq/L** เพื่อคุมเพดาน ≤ 8 mEq/L/24h | ผู้ป่วยที่มี **ชัก, ซึมมาก/โคม่า, อาเจียนพุ่ง, หยุดหายใจ** (ไม่ว่าเฉียบพลันหรือเรื้อรัง!) |
 | 0.9% NaCl (NSS) | 1st-Line (Hypovolemic) | หยด IV ช้าๆ เพื่อคืนสารน้ำ + หยุด Thiazide | **ห้ามใช้ใน SIADH ที่ UOsm > 300–500** (Na⁺ ยิ่งตก!) และ **ระวัง Auto-correction** เมื่อน้ำเต็ม | **Hypovolemic Hyponatremia** (ขาดน้ำ, อาเจียน, ท้องเสีย, Thiazide) |
-| Fluid Restriction | 1st-Line (Euvolemic SIADH / Hypervolemic) | จำกัดน้ำ **< 800–1,000 mL/day** + รักษาต้นเหตุ | ได้ผลดีเมื่อ Furst ratio `(UNa + UK) / PNa < 0.5` | **SIADH** (Step 1) และ **Hypervolemic** (Heart Failure / Cirrhosis คู่ Loop diuretic) |
 | NaCl Tablet + Furosemide (หรือ Oral Urea) | 2nd-Line (SIADH Refractory) | NaCl 1–3 g TID + Furosemide 20 mg OD–BID (หรือ Oral Urea 15–30 g/d) | เพิ่ม solute ให้ไตขับน้ำฟรีออกได้มากขึ้น | SIADH ที่ไม่ตอบสนองต่อ Fluid restriction หรือมี **UOsm > 500 mOsm/kg** / Furst ratio > 1 |
 | Furosemide (Loop Diuretic) | 1st-Line (Hypervolemic Add-on) | 20–40 mg PO/IV ตาม Volume status | ระวัง Hypokalemia (ซึ่งการเติม KCl จะดัน Na⁺ ขึ้น!) | **Heart Failure, Cirrhosis, Nephrotic Syndrome** (หลีกเลี่ยง 0.9% NaCl!) |
 | Hydrocortisone (IV) | 1st-Line (Adrenal Insufficiency) | 100 mg IV stat → 50 mg IV q6–8h | หลังได้ Steroid จะเกิด **Water Diuresis เร็วมาก** → เฝ้าระวัง Na⁺ พุ่งเกินเพดาน! | **Hyponatremia + Hyperkalemia + Hypotension + น้ำตาลต่ำ** หรือสงสัย Secondary Adrenal Insufficiency |
 | DDAVP (Desmopressin) + D5W | 1st-Line (Overcorrection Rescue / Proactive Clamp) | DDAVP 1–2 mcg IV/SC q6–8h + D5W `3 mL/kg/hr` | หยุด 3% NaCl / NSS ทันทีและดึง Na⁺ กลับให้อยู่ในเพดาน **≤ 8 mEq/L/24h** | Na⁺ ขึ้น **> 6–8 mEq/L ใน < 24 ชม.**, มี Water Diuresis (`UOP > 100–150 mL/hr`), หรือใช้ Proactive Clamp ในกลุ่ม High ODS Risk (`Na < 115–120`) |
+
+### 3. Non-Pharmacologic & Procedures
+- **Fluid Restriction (1st-Line ใน Euvolemic SIADH / Hypervolemic)**: จำกัดน้ำดื่มและน้ำรวม **< 800–1,000 mL/day** + รักษาต้นเหตุ (ได้ผลดีเมื่อ Furst ratio `(UNa + UK) / PNa < 0.5`)
+- **Proactive / Rescue DDAVP Clamp Strategy**: ในผู้ป่วย High ODS Risk (`Na < 115–120`) หรือเกิด Water Diuresis (`UOP > 100–150 mL/hr`) ให้หยุดเกลือและใช้ **DDAVP + D5W** คุมเพดาน Na⁺
+
+### 4. Supportive Care
+- **คำนวณรวมผลจาก KCl**: อย่าลืมว่าการเติม **K⁺ 1 mEq ดัน Serum Na⁺ ขึ้นเท่ากับ Na⁺ 1 mEq** — หากต้องเติม KCl ปริมาณมากในผู้ป่วย Na⁺ ต่ำมาก ให้ลดการให้ Na⁺ หรือใช้ DDAVP clamp ร่วม
+- **Treat Underlying Cause**: รักษาการติดเชื้อ (TB, ปอดบวม), มะเร็ง, Heart failure, หรือ Cirrhosis ที่เป็นต้นเหตุ
+
+### 5. Monitoring & Lab Follow-up
+- **กฎทองคุมเพดานป้องกัน ODS**: Chronic Hyponatremia ตั้งเป้าขึ้น **4–6 mEq/L ใน 24 ชม.** และ **ห้ามเกิน `8 mEq/L/24 ชม.`** (กลุ่ม High ODS Risk: Na `≤ 105`, สุรา, ขาดอาหาร, ตับแข็ง, HypoK **ห้ามเกิน `6–8 mEq/L/24 ชม.`**)
+- **Serial Serum Na⁺ ทุก 2–4 ชม. + Strict Hourly UOP**: จับตา **Water Diuresis (`UOP > 100–150 mL/hr` + ปัสสาวะใส `SpGr < 1.005`)** หลังให้ NSS หรือ Hydrocortisone เพื่อแก้ Overcorrection ทันที!
 
 ## Disposition & Follow-up
 

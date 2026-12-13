@@ -11,7 +11,7 @@ guidelineOrg: "WHO & Thailand National Tuberculosis Control Programme (NTP)"
 guidelineYear: 2024
 thaiCpg: "แนวทางการควบคุมวัณโรคประเทศไทย (NTP Guidelines — กรมควบคุมโรค)"
 thaiCpgYear: 2024
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -50,13 +50,15 @@ sources:
 
 ## Red Flags & Immediate Stabilization
 
-- **Airborne Infection Isolation ทันที!** ผู้ป่วยที่สงสัยวัณโรคปอด (ไอเรื้อรัง, ไอเป็นเลือด, CXR มี cavity/upper lobe infiltrate) → สวม **Surgical mask ให้ผู้ป่วย** + บุคลากรสวม **N95 respirator** + แยกห้องความดันลบ (Negative pressure / Airborne room) จนได้ยาวัณโรคครบ ≥ 2 สัปดาห์และอาการดีขึ้น
-- **Massive Hemoptysis (> 100–200 mL/ครั้ง หรือเสี่ยงอุดกั้นทางเดินหายใจ)**: จัดท่านอนตะแคง **เอาข้างที่มีรอยโรค/เลือดออกไว้ด้านล่าง** (ป้องกันเลือดไหลท่วมปอดข้างดี!), ใส่ท่อช่วยหายใจ, จองเลือด และประสาน **Bronchoscopy / Bronchial Artery Embolization (BAE)** ด่วน!
-- **Anti-TB Drug-Induced Liver Injury (DILI — หยุดยา H, R, Z ทันทีเมื่อเข้าเกณฑ์!)**:
-  - **ALT/AST ≥ 3× ULN ร่วมกับมีอาการ** (คลื่นไส้ อาเจียน เบื่ออาหาร ตัวเหลืองตาเหลือง ปวดชายโครงขวา) **หรือ**
-  - **ALT/AST ≥ 5× ULN แม้ไม่มีอาการ!** (หรือ Total Bilirubin ≥ 2–3 mg/dL)
+- **Airborne Isolation ทันที**: สวม Surgical mask ให้ผู้ป่วย + บุคลากรสวม **N95 respirator** + แยกห้องความดันลบจนได้ยาวัณโรคครบ ≥ 2 สัปดาห์และอาการดีขึ้น
+- **Massive Hemoptysis (> 100–200 mL/ครั้ง)**: นอนตะแคง **เอาข้างที่มีรอยโรคไว้ด้านล่าง** (กันเลือดท่วมปอดข้างดี), ใส่ท่อช่วยหายใจ, จองเลือด และประสาน **Bronchoscopy / BAE** ด่วน
+- **Anti-TB DILI (หยุด H, R, Z ทันที!)**: เมื่อ **ALT/AST ≥ 3× ULN ร่วมกับมีอาการ** หรือ **ALT/AST ≥ 5× ULN แม้ไม่มีอาการ** (หรือ Total Bilirubin ≥ 2–3 mg/dL)
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: อาการสงสัยวัณโรค (ไอเรื้อรัง/ไอเป็นเลือด/ไข้/น้ำหนักลด) + CXR ร่วมกับตรวจเสมหะ **Sputum GeneXpert MTB/RIF (Xpert Ultra)** เป็นด่านแรก + **Sputum AFB (×2)** และ TB Culture/DST
+- **ค่า Cutoff ยืนยันโรค**: ไอเรื้อรัง **≥ 2 สัปดาห์**, **GeneXpert MTB/RIF (+)** หรือ AFB (+); เกณฑ์ **Anti-TB DILI**: **ALT/AST ≥ 3× ULN + มีอาการ** หรือ **≥ 5× ULN ไม่มีอาการ**; **CKD**: **CrCl < 30 mL/min** ปรับ Z & E เป็น **3×/สัปดาห์**
 
 ### Pulmonary TB Diagnostic & DILI Management Flowchart (WHO / Thai NTP 2024)
 ```mermaid
@@ -100,12 +102,13 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Priority Order)
-1. **Step 1 (Isolate & Baseline Safety)**: แยกห้อง Airborne + ตรวจ Baseline LFT, CrCl, Anti-HIV, FPG และ Visual acuity ก่อนเริ่มยา
-2. **Step 2 (Start 2HRZE / 4HR)**: เริ่มสูตรมาตรฐานตามน้ำหนักตัว (ให้ **Pyridoxine 50 mg/day** ในกลุ่มเสี่ยงปลายประสาทอักเสบ) และปรับความถี่ Z/E ใน CrCl < 30 หรือเสริม DTG BID ใน HIV
-3. **Step 3 (Monitor DILI & Sputum)**: เฝ้าระวัง Anti-TB DILI (หยุด H, R, Z ทันทีเมื่อ ALT ≥ 3× มีอาการ หรือ ≥ 5× ไม่มีอาการ) และตรวจเสมหะซ้ำที่เดือน 2, 5, 6
+### 1. Immediate / ทำทันที
+- **Airborne Isolation & Masking**: แยกห้องความดันลบ, สวม Surgical mask ให้ผู้ป่วย และใช้ N95 respirator ก่อนซักประวัติ/ทำหัตถการ
+- **Baseline Safety Check ก่อนเริ่มยา**: ตรวจ Baseline **LFT, BUN/Cr (CrCl), Anti-HIV, FPG/HbA1c** และ **Visual Acuity / Color Vision** ให้เรียบร้อย
+- **Stop H, R, Z ทันทีถ้าเกิด DILI**: เมื่อ `ALT/AST ≥ 3× ULN + มีอาการ` หรือ `≥ 5× ULN แม้ไม่มีอาการ` (ให้ Bridge `E + Levofloxacin + Amikacin` ชั่วคราวหากเป็น TB รุนแรง)
 
-### 1. สูตรยามาตรฐาน Drug-Susceptible Pulmonary TB: **`2HRZE / 4HR`** (รวม 6 เดือน — 1 แถว = 1 ยา)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
+#### สูตรยามาตรฐาน Drug-Susceptible Pulmonary TB: **`2HRZE / 4HR`** (รวม 6 เดือน — 1 แถว = 1 ยา)
 > ให้กินวันละ 1 ครั้งตอนท้องว่าง (ก่อนอาหาร 1 ชม. หรือก่อนนอน)
 
 | ยา (Drug) | Line of Therapy | ขนาดยา (Adult — นน. 50–65 kg) | วิธีให้ / ระยะเวลา | เหมาะกับผู้ป่วยกลุ่มไหน & การปรับยาเฉพาะกลุ่ม |
@@ -117,11 +120,20 @@ flowchart TD
 | Pyridoxine (Vitamin B6) | Adjunctive (Prevent Neuropathy) | 50 mg | PO OD ตลอดช่วงกิน INH | DM, HIV, ตั้งครรภ์, ดื่มสุรา, CKD, ขาดสารอาหาร |
 | Ethambutol + Levofloxacin + Amikacin | 2nd-Line / Bridge (Anti-TB DILI รุนแรง) | E 15–20 mg/kg + Levo 750 mg OD + Amikacin 15 mg/kg | IV/PO ชั่วคราวระหว่างรอตับฟื้น | **Anti-TB DILI ที่มี TB รุนแรง** (Miliary, Meningitis, Severe cavitary) หรือตับแข็งรุนแรง (Child-Pugh C) — **ห้ามให้ Fluoroquinolone เดี่ยวก่อนวินิจฉัย TB!** |
 
-### 2. แนวทางจัดการ Anti-TB DILI & การ Rechallenge
-1. **หยุด H, R, Z ทันที!** เมื่อ `ALT/AST ≥ 3× ULN + มีอาการ` หรือ `≥ 5× ULN แม้ไม่มีอาการ` (หากวัณโรครุนแรงให้สูตรไม่เป็นพิษต่อตับชั่วคราวข้างต้น)
-2. ตรวจหาสาเหตุอื่นร่วม (Viral hepatitis A/B/C, ยาสมุนไพร, แอลกอฮอล์)
-3. เมื่อ **ALT ลดลง < 2× ULN** และหายเหลือง → **Rechallenge ทีละตัว ห่างกันทุก 3–7 วัน** พร้อมตรวจ LFT:
-   - เริ่ม **Rifampicin (R)** ก่อน → ถัดมา **Isoniazid (H)** → สุดท้ายพิจารณา **Pyrazinamide (Z)** *(หาก DILI รุนแรงมากมัก **ตัด Z ทิ้งถาวร** แล้วให้สูตร **`2HRE / 7HR`** รวม **9 เดือน** แทน!)*
+### 3. Non-Pharmacologic & Procedures
+- **DOT / VOT (Video Observed Therapy)**: กำกับการกินยาอย่างต่อเนื่องและให้คำแนะนำตั้งแต่รับยาวันแรกว่า Rifampicin ทำให้น้ำตา/ปัสสาวะสีส้มแดง (ปกติ ไม่ใช่เลือด)
+- **Massive Hemoptysis Intervention**: นอนตะแคงข้างที่มีรอยโรคลงล่าง, ประสาน Bronchoscopy / Bronchial Artery Embolization (BAE) หากเลือดออกมาก
+- **MDR-TB Referral**: หาก GeneXpert พบ Rifampicin resistance ส่งต่อคลินิก MDR-TB พิจารณาสูตรกินล้วน 6 เดือน **BPaLM**
+
+### 4. Supportive Care
+- **Pyridoxine (Vit B6) 50 mg/day**: ป้องกัน Peripheral neuropathy ในกลุ่มเสี่ยง (DM, HIV, ตั้งครรภ์, ดื่มสุรา, CKD, ขาดสารอาหาร)
+- **DILI Workup & Rechallenge Protocol**: เมื่อหยุด H, R, Z ให้ตรวจหา Viral hepatitis A/B/C, สมุนไพร, แอลกอฮอล์ร่วมด้วย; เมื่อ **ALT < 2× ULN** และหายเหลืองให้ **Rechallenge ทีละตัวทุก 3–7 วัน** (เริ่ม **R → H → Z**; หาก DILI รุนแรงมักตัด Z ทิ้งถาวรแล้วให้ **`2HRE / 7HR` รวม 9 เดือน**)
+- **คุม Drug Interactions**: เพิ่ม **DTG 50 mg BID** ในผู้ป่วย HIV ที่กิน Rifampicin (และต่ออีก 2 สัปดาห์หลังหยุด R), ปรับ Warfarin ตาม INR ถี่ๆ และแนะนำวิธีคุมกำเนิดที่ไม่ใช่ฮอร์โมน
+
+### 5. Monitoring & Lab Follow-up
+- **Sputum AFB Follow-up**: ตรวจเสมหะซ้ำที่ **เดือนที่ 2** (จบ Intensive phase — หากยังบวกให้ส่ง GeneXpert/Culture หาเชื้อดื้อยา), **เดือนที่ 5** และ **เดือนที่ 6**
+- **LFT & Visual Monitoring**: ติดตาม LFT เมื่อมีอาการคลื่นไส้/เบื่ออาหาร/ตัวเหลืองหรือในกลุ่มเสี่ยงโรคตับ และซักถามอาการตามัว/แยกสีทุกเดือนขณะกิน Ethambutol
+- **Contact Tracing**: คัดกรองผู้สัมผัสร่วมบ้าน (โดยเฉพาะเด็ก < 5 ปี และผู้ติดเชื้อ HIV) เพื่อประเมิน CXR และให้ **TB Preventive Therapy (TPT)**
 
 ## Disposition & Follow-up
 

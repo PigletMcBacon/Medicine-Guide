@@ -11,7 +11,7 @@ guidelineOrg: "ATA (American Thyroid Association)"
 guidelineYear: 2024
 thaiCpg: "Endocrine Society of Thailand Thyroid CPG"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-10"
 status: current
 calculators: []
@@ -59,6 +59,10 @@ references:
 
 ## Diagnostic Criteria & Differential Diagnosis
 
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: ส่ง **Serum TSH** (First-line) คู่กับ **Free T4 (FT4)** เพื่อแยก Overt Primary vs Subclinical vs Central Hypothyroidism (*ห้ามส่งช่วงป่วยหนัก ICU หากไม่สงสัย Myxedema Coma!*)
+- **ค่า Cutoff ยืนยันโรค**: **Overt Primary**: `TSH > 4.5–5.0 mIU/L` (มัก `> 10`) + **FT4 ต่ำ** • **Subclinical**: `TSH 4.5–9.9` หรือ `≥ 10` + **FT4 ปกติ** • **Central**: **TSH ต่ำ/ปกติต่ำ + FT4 ต่ำ** *(Myxedema Coma = คลินิกซึมโคม่า + ตัวเย็น `< 35.5°C` + CO₂ คั่ง)*
+
 ### 1. เกณฑ์การวินิจฉัยและแยกชนิด Hypothyroidism ด้วย TSH & Free T4 (ATA Criteria)
 | ภาวะ / ชนิด | ค่า **TSH** (ปกติ ~0.4–4.5 mIU/L) | ค่า **Free T4 (FT4)** | แนวทางรักษาหลัก |
 |---|---|---|---|
@@ -98,13 +102,13 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับขั้นการรักษา (Priority Order: Step 1 → Step 2 → Step 3 — ATA Guidelines)
-1. **Step 1 (แยกภาวะวิกฤต Myxedema Coma & Central AI ก่อน)**: หากสงสัย Myxedema Coma หรือ Central Hypothyroidism → **ให้ Hydrocortisone ก่อน T4 เสมอ!**
-2. **Step 2 (เริ่ม Levothyroxine ตามลักษณะผู้ป่วย — 1st-Line Monotherapy ทุกราย)**:
-   - เลือกขนาดเริ่มต้นตามอายุ, โรคหลอดเลือดหัวใจ (CAD), และการตั้งครรภ์
-   - **กฎการกินยา (สำคัญที่สุด!)**: กิน **ตอนท้องว่าง ก่อนอาหารเช้า 30–60 นาที** (หรือก่อนนอนห่างอาหาร ≥ 3–4 ชม.) และ **แยกห่างจาก Calcium, ธาตุเหล็ก (Ferrous), PPI/ยาลดกรด อย่างน้อย ≥ 4 ชั่วโมง!**
-3. **Step 3 (Titration & Monitoring)**: เจาะ **TSH ซ้ำทุก 4–6 สัปดาห์** (ไม่ต้องเจาะเร็วกว่า 4 สัปดาห์เพราะ Half-life T4 = 7 วัน!) ปรับเพิ่มทีละ 12.5–25 mcg จน TSH เข้าช่วงปกติ (ใน Central Hypothyroidism ติดตาม **FT4** ให้อยู่ครึ่งบนของค่าปกติ!)
+### 1. Immediate / ทำทันที
+- **Myxedema Coma (ICU — ห้ามสลับลำดับและห้ามรอผล Lab!)**:
+  1. **ABC + Airway**: ใส่ท่อช่วยหายใจหากซึมหรือ Hypercapnia + แก้ Hypoglycemia ทันที
+  2. **Hydrocortisone 100 mg IV q8h ก่อนให้ Thyroid Hormone เสมอ!** (หลังเจาะ TSH, FT4, Random Cortisol — หากให้ T4 ก่อนเสี่ยง Acute Adrenal Crisis!)
+  3. **Loading Levothyroxine**: ให้ **IV LT4 200–400 mcg** (หรือ **LT4 300–500 mcg บดให้ทาง NG tube**) → ต่อด้วย `50–100 mcg/day` + Empirical IV Antibiotics หากสงสัยติดเชื้อ
 
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
 | ลำดับ / กลุ่มผู้ป่วย | ยา / การรักษา | ขนาดยาเริ่มต้น (Adult) | เป้าหมายการรักษา & การติดตาม | ข้อควรระวังสำคัญ |
 |---|---|---|---|---|
 | **1st-Line (วัยหนุ่มสาว แข็งแรง ไม่มี CAD)** | **Levothyroxine (LT4)** | **`1.6 mcg/kg/day` PO OD** *(ทั่วไป 75–100 mcg/day)* | เป้า **TSH 0.5–2.5–4.0 mIU/L**; เจาะ TSH ซ้ำที่ 4–6 สัปดาห์ | ใช้ **Ideal Body Weight** ในคนอ้วนมากเพื่อเลี่ยง Over-replacement |
@@ -113,6 +117,19 @@ flowchart TD
 | **1st-Line (Subclinical Hypothyroidism ที่ต้องรักษา)** | **Levothyroxine (Low-Dose)** | **25 – 50 mcg/day PO OD** | ปรับตาม TSH ที่ 6 สัปดาห์ | หลีกเลี่ยงการรักษา Subclinical TSH < 10 ในผู้สูงอายุที่ไม่มีอาการ |
 | **Emergency (Myxedema Coma — ICU)** | **Hydrocortisone IV → Levothyroxine IV/NG** | **Hydrocortisone 100 mg IV q8h ก่อน!** → **LT4 200–400 mcg IV** (หรือ 300–500 mcg NG) → 50–100 mcg/day | ติดตาม FT4 ทุก 1–2 วัน + คุม Airway, Rewarming, Antibiotic | **ห้ามให้ LT4 ก่อน Hydrocortisone!** เสี่ยง Adrenal Crisis |
 | **Alternative (แพ้ส่วนประกอบเม็ดยา / ดูดซึมผิดปกติ)** | **เปลี่ยนยี่ห้อ / Soft-gel หรือ Liquid LT4** | ใช้ขนาดเทียบเท่า (ไม่แนะนำ Desiccated thyroid extract [DTE] หรือ T3 routine ตาม ATA!) | เช็ก TSH ซ้ำ 6 สัปดาห์หลังเปลี่ยนยี่ห้อ | ควรใช้ LT4 ยี่ห้อเดิมสม่ำเสมอเพราะ Bioequivalence ต่างกันเล็กน้อย |
+
+### 3. Non-Pharmacologic & Procedures
+- **Passive Rewarming (Myxedema Coma)**: ใช้ผ้าห่มอุ่นเพิ่มอุณหภูมิช้าๆ — **ห้ามประคบร้อนจัด (Active external rewarming)** เพราะทำให้ Vasodilation จนช็อก!
+- **กฎการกินยา LT4 (Drug Absorption Rules)**: กิน **ตอนท้องว่าง ก่อนอาหารเช้า 30–60 นาที** (หรือก่อนนอนห่างอาหาร `≥ 3–4 ชม.`) และ **แยกห่างจาก Calcium, ธาตุเหล็ก (Ferrous), PPI/ยาลดกรด และกาแฟ อย่างน้อย ≥ 4 ชั่วโมง!**
+
+### 4. Supportive Care
+- **Central Hypothyroidism Safety**: ต้อง **Rule out Adrenal Insufficiency** (8 AM Cortisol) ก่อนให้ LT4 และส่ง MRI Pituitary
+- **Myxedema Coma Supportive**: แก้ Hyponatremia อย่างระมัดระวัง, แก้ Hypoglycemia และให้ Empirical Antibiotics เพราะผู้ป่วยมักไม่แสดงอาการไข้แม้ติดเชื้อรุนแรง
+
+### 5. Monitoring & Lab Follow-up
+- **OPD Titration (ทุก 4–6 สัปดาห์)**: เจาะ **TSH** หลังเริ่มหรือปรับขนาด (ไม่ต้องเจาะเร็วกว่า 4 สัปดาห์เพราะ Half-life T4 = 7 วัน); เมื่อคงที่แล้วตรวจทุก **6–12 เดือน**
+- **Central Hypothyroidism Monitoring**: **ห้ามใช้ TSH ติดตาม!** ให้ใช้ **Free T4** ให้อยู่ครึ่งบนของค่าปกติแทน
+- **Pregnancy & ICU**: หญิงตั้งครรภ์เจาะ TSH ทุก **4 สัปดาห์** ในครึ่งแรก (เป้า `< 2.5 mIU/L`); Myxedema Coma ติดตาม **FT4 ทุก 1–2 วัน**
 
 ## Disposition & Follow-up
 

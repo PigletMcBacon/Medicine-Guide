@@ -11,7 +11,7 @@ guidelineOrg: "IDSA (2025 cUTI Guideline)"
 guidelineYear: 2025
 thaiCpg: "IDAT / Nephrology Society of Thailand UTI Recommendations"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["crcl"]
@@ -50,12 +50,15 @@ sources:
 
 ## Red Flags & Immediate Stabilization
 
-- **Obstructive Pyelonephritis (Infected Stone + Hydronephrosis — Urologic Emergency!)**:
-  - ผู้ป่วยไข้สูงหนาวสั่น ปวดบั้นเอวรุนแรง หรือ **Urosepsis** ที่มีประวัติโรคนิ่ว/ไตข้างเดียว/ปัสสาวะไม่ออก → ทำ **Bedside Renal Ultrasound** ทันที! หากพบ **Hydronephrosis** ต้องให้ **IV Antibiotics + ปรึกษา Urology ทำ Urgent Decompression (DJ Stent หรือ PCN) ทันที!** (ให้ยาอย่างเดียวไม่หายและช็อกเสียชีวิตได้!)
-- **Emphysematous Pyelonephritis** (มักพบในผู้ป่วย **เบาหวานคุมไม่ดี**): ไข้สูงช็อก ตรวจ KUB/CT พบแก๊สในเนื้อไต → รีบให้ Carbapenem + ปรึกษา Urology ฉุกเฉิน!
-- **ห้ามรักษา Asymptomatic Bacteriuria (ASB)!** ตรวจ UA เจอแบคทีเรีย/เม็ดเลือดขาวในผู้สูงอายุ, ผู้ป่วยเบาหวาน, หรือคนคาสาย Foley ที่ **ไม่มีอาการทางเดินปัสสาวะและไม่มีไข้/sepsis** → **ห้ามให้ยาปฏิชีวนะ!** (รักษา ASB เฉพาะ **หญิงตั้งครรภ์** และผู้ที่กำลังจะทำ **Invasive Urologic Procedure ที่มีเลือดออก** เท่านั้น!)
+- **Obstructive Pyelonephritis (Urologic Emergency!)**: ไข้สูงหนาวสั่น ปวดบั้นเอวรุนแรง หรือ Urosepsis ที่มีประวัตินิ่ว/ไตข้างเดียว → ทำ **Bedside Renal US** ทันที หากพบ Hydronephrosis ต้องให้ **IV ATB + ปรึกษา Urology ทำ Urgent Decompression (DJ Stent / PCN)**
+- **Emphysematous Pyelonephritis** (มักพบในเบาหวานคุมไม่ดี): ไข้สูงช็อก + KUB/CT พบแก๊สในเนื้อไต → ให้ **Carbapenem + ปรึกษา Urology ฉุกเฉิน**
+- **ห้ามรักษา Asymptomatic Bacteriuria (ASB)**: UA เจอแบคทีเรีย/WBC แต่ไม่มีอาการ UTI และไม่มีไข้/sepsis ห้ามให้ยาปฏิชีวนะ (รักษาเฉพาะ **หญิงตั้งครรภ์** และผู้จะทำ **Invasive Urologic Procedure ที่มีเลือดออก**)
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: อาการทางเดินปัสสาวะร่วมกับ **Urinalysis (Pyuria/Nitrite/LE)** และส่ง **Urine C/S** (ก่อนให้ยาใน cUTI/Pyelonephritis/ชาย/ตั้งครรภ์) + **Bedside Renal US** คัดกรองการอุดกั้นในรายไข้สูง/Urosepsis
+- **ค่า Cutoff ยืนยันโรค**: **UA Pyuria: WBC ≥ 5–10/HPF**; **ASB: Urine C/S ≥ 10⁵ CFU/mL** โดยไม่มีอาการ (ห้ามรักษา!); **cUTI / Pyelonephritis**: มีไข้/ปวดบั้นเอว/CVA tenderness/สายสวน/อุดกั้น (เบาหวานคุมได้/BPH เล็กน้อยไม่นับเป็น cUTI — IDSA 2025)
 
 ### UTI / Pyelonephritis Diagnostic & Treatment Flowchart (IDSA 2025)
 ```mermaid
@@ -99,12 +102,13 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Priority Order)
-1. **Step 1 (Exclude ASB & Obstruction)**: ยืนยันว่าไม่ใช่ ASB → คัดกรอง **Obstructive Pyelonephritis** ด้วย Renal US (หากมี Hydronephrosis ให้ IV ATB + Urgent Urology decompression ทันที!)
-2. **Step 2 (Stratify Cystitis vs cUTI & ESBL Risk)**: ส่ง Urine C/S ก่อนให้ยาใน cUTI → เลือก Empirical IV Antibiotic ตามภาวะ **Sepsis / ESBL risk / Allergy** (ในไทย ESBL สูง 30–40%!)
-3. **Step 3 (Short-Course & De-escalate — IDSA 2025)**: ปรับยาตามผล C/S ให้เร็วที่สุดและหยุดครบ **5–7 วัน** (แม้มี Gram-negative bacteremia ร่วม ยกเว้น Prostatitis 10–14 วัน) + ถอดสาย Foley ทันทีเมื่อไม่จำเป็น
+### 1. Immediate / ทำทันที
+- **Exclude ASB & Obstruction**: ยืนยันว่ามีอาการ UTI จริง → ทำ **Bedside Renal US** ทันทีใน Urosepsis/ประวัตินิ่ว/AKI ใหม่ (หากมี Hydronephrosis ให้ IV ATB + ประสาน Urology ใส่ DJ Stent/PCN ด่วน!)
+- **Culture Before Antibiotics**: เก็บ **Urine C/S** (+ Hemoculture 2 sets ใน IPD/Sepsis) และเปลี่ยนสาย Foley ใหม่ก่อนเก็บตัวอย่างใน CAUTI
+- **Stratify ESBL Risk**: เลือก Empirical IV Antibiotic ตามภาวะ Sepsis และความเสี่ยง ESBL ในไทย (สูง 30–40%)
 
-### 1. Uncomplicated Cystitis (OPD — 1 แถว = 1 ยา)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
+#### Uncomplicated Cystitis (OPD — 1 แถว = 1 ยา)
 | ยา (Drug) | Line of Therapy | ขนาดยาและระยะเวลา | ข้อควรระวัง | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
 |---|---|---|---|---|
 | Nitrofurantoin (Macrobid) | 1st-Line | 100 mg PO BID × 5 วัน | **ห้ามใช้ใน Pyelonephritis** (ไม่เข้าเนื้อไต!) | หญิงไม่ตั้งครรภ์ที่ **CrCl ≥ 30 mL/min** (เลี่ยงช่วงคลอดไตรมาส 3) |
@@ -112,7 +116,7 @@ flowchart TD
 | Amoxicillin-Clavulanate | 2nd-Line (ทางเลือกในไทย) | 875/125 mg PO BID × 5–7 วัน | อัตราหายต่ำกว่า 1st-Line เล็กน้อย | ใช้ได้ใน **หญิงตั้งครรภ์** หรือแพ้ Nitrofurantoin/ไม่มี Fosfomycin |
 | Cefixime / Cefdinir | 2nd-Line (ทางเลือกในไทย) | Cefixime 400 mg OD × 5 วัน | ระวังเชื้อดื้อ ESBL ในไทย | ใช้ได้ในหญิงตั้งครรภ์ (หลีกเลี่ยง Ciprofloxacin & TMP-SMX เป็น empirical ในไทยเพราะดื้อ > 30–50%) |
 
-### 2. Acute Pyelonephritis & Complicated UTI (IDSA 2025 — 1 แถว = 1 ยา)
+#### Acute Pyelonephritis & Complicated UTI (IDSA 2025 — 1 แถว = 1 ยา)
 | ยา (Drug) | Line of Therapy | ขนาดยาและระยะเวลา (IDSA 2025) | ข้อควรระวังสำคัญ | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
 |---|---|---|---|---|
 | Ceftriaxone | 1st-Line (Non-Sepsis, Low ESBL Risk) | 1–2 g IV OD → Step-down PO รวม **7 วัน** | ติดตามไข้ใน 48 ชม.; ปรับตาม Urine C/S | IPD Non-Sepsis ไม่มีประวัติได้ ATB 90 วันก่อนหน้า, **หญิงตั้งครรภ์**, **CKD** (ไม่ต้องปรับขนาด) |
@@ -123,6 +127,18 @@ flowchart TD
 | Amikacin / Gentamicin | Alternative (แพ้ Beta-lactam หรือ Add-on Shock) | Amikacin 15 mg/kg IV OD (ระยะสั้น/รอผล C/S) | พิษต่อไตและหู — ห้ามใช้ยาวใน CKD/ตั้งครรภ์! | แพ้ Beta-lactam รุนแรงที่ไม่มี Aztreonam หรือให้ 1 dose เสริมใน Septic shock เสี่ยง ESBL |
 | Ciprofloxacin / Levofloxacin | Step-Down PO (ตามผล C/S) / Prostatitis | Cipro 500 mg PO BID หรือ Levo 750 mg OD (**5–7 วัน**; Prostatitis **10–14 วัน**) | **ห้ามใช้ในหญิงตั้งครรภ์**; ไทยดื้อ > 30–50% จึงใช้เมื่อผล C/S ไวหรือแพ้ยาอื่น | Oral step-down เมื่อผล C/S ไว และ **1st-Line ใน Acute Bacterial Prostatitis (10–14 วัน)** |
 | TMP-SMX (PO) | Step-Down PO / Prostatitis (ตาม C/S) | 160/800 mg (1 DS) PO BID × **7 วัน** (Prostatitis **14 วัน**) | ไทยดื้อสูง ใช้ตามผล C/S เท่านั้น; ห้ามในแพ้ Sulfa / CrCl < 15 / ไตรมาส 1 & 3 | Oral step-down หรือผู้ป่วยชายที่เป็น Prostatitis ที่ผล C/S ไวต่อ TMP-SMX |
+
+### 3. Non-Pharmacologic & Procedures
+- **Urgent Decompression**: ปรึกษา Urology ใส่ DJ Stent หรือ Percutaneous Nephrostomy (PCN) ทันทีเมื่อมี Obstructive pyelonephritis
+- **Foley Catheter Hygiene**: ถอดสาย Foley ทันทีเมื่อหมดข้อบ่งชี้ หากจำเป็นต้องคาสายต่อให้เปลี่ยนสายใหม่ก่อนเก็บ Urine C/S และเริ่มยา
+
+### 4. Supportive Care
+- **Hydration & Antipyretic**: ให้สารน้ำ IV/PO เพียงพอและ Paracetamol ลดไข้ (เลี่ยง NSAIDs หากมี AKI)
+- **Short-Course Duration (IDSA 2025)**: หยุดยาครบ **5–7 วัน (FQ)** หรือ **7 วัน (Non-FQ)** แม้มี Gram-negative bacteremia ร่วม ยกเว้น **Prostatitis (10–14 วัน)**
+
+### 5. Monitoring & Lab Follow-up
+- **48–72 Hour Clinical & De-escalation Check**: ปรับยาให้แคบลงทันทีเมื่อผล Urine/Hemoculture ออก; หาก **ไข้ไม่ลงภายใน 48–72 ชม.** ให้ส่ง **Renal US หรือ Non-Contrast CT KUB** ค้นหานิ่วอุดกั้นหรือ Renal abscess
+- **Renal Function Check**: ติดตาม BUN/Cr และ CrCl เพื่อปรับขนาดยา (ห้ามใช้ Nitrofurantoin เมื่อ CrCl < 30 mL/min)
 
 ## Disposition & Follow-up
 

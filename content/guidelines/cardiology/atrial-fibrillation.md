@@ -11,7 +11,7 @@ guidelineOrg: "ESC 2024 (AF-CARE) • ACC/AHA 2023"
 guidelineYear: 2024
 thaiCpg: "Thai Heart Association AFib CPG"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["cha2ds2-va", "crcl"]
@@ -49,6 +49,12 @@ references: []
 - **Secondary AFib RVR**: หากเกิดจาก Sepsis, เลือดออก, PE, Thyrotoxicosis → รักษาต้นเหตุก่อน อย่ารีบอัด IV Diltiazem/Beta-blocker จนความดันตก!
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: **12-Lead ECG** (หรือ Single-lead ECG ≥ 30 วินาที) + **Echocardiogram (TTE)** (ตรวจ LVEF และ Mechanical valve / Mod–Severe MS) + คะแนน **CHA₂DS₂-VA**
+- **ค่า Cutoff ยืนยันโรค**:
+  - **ECG**: Irregularly irregular R–R intervals + ไม่มี distinct P waves (RVR เมื่อ HR > 110 bpm)
+  - **เกณฑ์ OAC (ESC 2024 CHA₂DS₂-VA ไม่คิดเพศหญิง)**: **≥ 2 คะแนน** = **Class I**; **1 คะแนน** = **Class IIa**; Mechanical Valve / Mod–Severe MS = **Warfarin (INR 2.0–3.0)** เสมอ
 
 ### 1. เกณฑ์วินิจฉัย 12-Lead ECG & CHA₂DS₂-VA Score (ESC 2024 AF-CARE)
 - **ECG Diagnosis (Class I)**: บันทึก **12-Lead ECG** (หรือ Single-lead ECG นาน **≥ 30 วินาที**) พบ **Irregularly irregular R–R intervals** และ **ไม่มี distinct P waves** (เห็น fibrillatory waves)
@@ -107,12 +113,14 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (AF-CARE Priority Order)
-1. **Step 1 — Stabilize & Rule Out Secondary/WPW**: ช็อกไฟฟ้า **≥ 200 J** หาก Unstable; ห้ามให้ AV nodal blockers หากสงสัย WPW; แก้ต้นเหตุก่อนหากเป็น Secondary AFib
-2. **Step 2 — Rate Control (Lenient Target HR < 110 bpm)**: เลือกยาตาม **LVEF** และโรคร่วม (Asthma/COPD, ADHF, BP)
-3. **Step 3 — Stroke Prevention (OAC) & Rhythm Control**: คำนวณ **CHA₂DS₂-VA** + **CrCl** เริ่ม DOAC (หรือ Warfarin ใน Valvular AF) และเช็ก **กฎ 48 ชั่วโมง** ก่อน Cardioversion (หาก ≥ 48 ชม. หรือไม่ทราบเวลา → OAC ≥ 3 สัปดาห์ หรือ TEE rule out LA thrombus ก่อนช็อก + OAC ต่อ ≥ 4 สัปดาห์)
+### 1. Immediate / ทำทันที
+- **Unstable AFib with RVR**: ทำ **Synchronized Cardioversion ≥ 200 J Biphasic** ทันที
+- **Pre-Excited AFib (WPW — Wide Irregular > 200/min)**: **ห้ามให้ AV Nodal Blockers** (Beta-blocker, Diltiazem, Verapamil, Digoxin, Amiodarone)! → ช็อกไฟฟ้าหรือให้ **Procainamide**
+- **Secondary AFib RVR**: แก้ต้นเหตุ (Sepsis, Hypovolemia, PE, Thyrotoxicosis) ก่อนเร่งกด HR
+- **กฎ 48 ชั่วโมงก่อน Cardioversion**: หากเป็น **≥ 48 ชม.** หรือไม่ทราบเวลา → ต้องให้ OAC **≥ 3 สัปดาห์** (หรือทำ TEE rule out LA thrombus) ก่อนช็อก + ให้ OAC ต่อ **≥ 4 สัปดาห์**
 
-### 1. Acute Rate Control (เป้า HR เริ่มต้น < 110 bpm — 1 แถว = 1 ยา)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
+#### 2.1 Acute Rate Control (เป้า HR เริ่มต้น < 110 bpm — 1 แถว = 1 ยา)
 | ยา (Drug) | ระดับการเลือก (Line) | ขนาดยาและวิธีให้ | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / ข้อห้าม |
 |---|---|---|---|---|
 | IV Metoprolol | 1st-Line | 2.5–5 mg IV over 2 min ซ้ำ q5min (max 15 mg) → PO | **LVEF ≥ 40%**, CAD, Thyrotoxicosis (ใช้ Propranolol ได้ใน Thyroid storm) | ห้ามใช้ใน **Decompensated ADHF**, SBP < 90, Severe Asthma/Bronchospasm |
@@ -120,7 +128,7 @@ flowchart TD
 | Digoxin | 1st-Line (ร่วมใน HFrEF) / 2nd-Line | 0.25–0.5 mg IV/PO load → 0.125–0.25 mg OD | **HFrEF / ADHF / ความดันต่ำ** หรือผู้ป่วยติดเตียง (คุม HR ตอนพักดี) | ปรับลดขนาดใน **CKD / ผู้สูงอายุ**; ระวัง Digoxin toxicity เมื่อ HypoK |
 | IV Amiodarone | 2nd-Line / Rescue | 150 mg IV over 10 min → 1 mg/min × 6 ชม. → 0.5 mg/min × 18 ชม. | **HFrEF / ICU / ดื้อต่อยาอื่น** และ BP ปริ่มๆ | **อาจเกิด Pharmacologic cardioversion เอง → เสี่ยง Stroke หากเป็น > 48 ชม. และไม่ได้ OAC!** |
 
-### 2. Oral Anticoagulants (DOACs เหนือกว่า Warfarin — ยกเว้น Mechanical Valve & Mod–Severe MS!)
+#### 2.2 Oral Anticoagulants (DOACs เหนือกว่า Warfarin — ยกเว้น Mechanical Valve & Mod–Severe MS!)
 | ยา (Drug) | ระดับการเลือก (Line) | ขนาดมาตรฐาน → เกณฑ์ลดขนาด | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / ปรับไต (CrCl) |
 |---|---|---|---|---|
 | Apixaban | 1st-Line (DOAC) | 5 mg PO BID → ลดเหลือ **2.5 mg BID** เมื่อมี **≥ 2 ใน 3 ข้อ** (อายุ ≥80, นน. ≤60 kg, Cr ≥1.5) | **ผู้สูงอายุ, CKD (CrCl ≥ 15), เสี่ยงเลือดออก GI สูง** | ห้ามลดขนาดถ้ามีแค่ 1 ข้อ! ใช้ระมัดระวังใน CrCl < 15 |
@@ -128,6 +136,18 @@ flowchart TD
 | Edoxaban | 1st-Line (DOAC) | 60 mg PO OD → ลดเหลือ **30 mg OD** (CrCl 15–50 หรือ นน. ≤60 kg) | ผู้ป่วยที่ต้องการกินวันละ 1 ครั้งและ CrCl 15–95 | ประสิทธิภาพลดลงหาก **CrCl > 95 mL/min**; ห้ามใช้หาก CrCl < 15 |
 | Dabigatran | 1st-Line (DOAC) | 150 mg PO BID → ลดเหลือ **110 mg BID** (อายุ ≥80 / เสี่ยงเลือดออก) | ผู้ป่วยไตดี (CrCl ≥ 50) และมี Antidote จำเพาะ (Idarucizumab) | **ห้ามใช้หาก CrCl < 30 mL/min!** ระวัง Dyspepsia/GI bleed |
 | Warfarin | 1st-Line (Valvular AF) / Alternative (CKD/สิทธิ) | เริ่ม 2–3 mg PO OD ปรับตาม **INR 2.0–3.0** (TTR ≥ 70%) | **ตัวเลือกเดียวใน Mechanical Valve, Mod–Severe Mitral Stenosis**, และ **ESRD/HD (CrCl < 15)** | ระวัง Drug/Food interaction (ผักใบเขียว/สมุนไพรไทย) |
+
+### 3. Non-Pharmacologic & Procedures
+- **Electrical Cardioversion**: ใช้ Synchronized Biphasic ≥ 200 J พร้อม Sedation ในผู้ป่วยไม่คงที่ หรือ Rhythm-control candidate ที่พ้นเกณฑ์ 48 ชม./TEE แล้ว
+- **Catheter Ablation / Comorbidity Care (AF-CARE "C")**: คุม HTN, DM, Heart failure, ลดน้ำหนัก, รักษา OSA และงดแอลกอฮอล์
+
+### 4. Supportive Care
+- **Electrolyte Correction**: เติม **K⁺ > 4.0 mEq/L** และ **Mg²⁺ > 2.0 mg/dL** เพื่อลดความไวต่อการเต้นผิดจังหวะ
+- **Bleeding Risk Optimization**: แก้ไขปัจจัยเลือดออกที่แก้ได้ (คุม SBP < 140, หยุด NSAIDs/Antiplatelet ที่ไม่จำเป็น, ให้ PPI หากเสี่ยง GI bleed)
+
+### 5. Monitoring & Lab Follow-up
+- **Rate Control Target**: ประเมินอาการและ HR เป้าหมายเริ่มต้น **< 110 bpm** (Lenient control)
+- **Renal & Anticoagulant Monitoring**: คำนวณ CrCl (Cockcroft-Gault) ทุก 6–12 เดือน (บ่อยขึ้นหาก CrCl < 60); ติดตาม **INR 2.0–3.0 (TTR ≥ 70%)** ในผู้ได้ Warfarin และประเมิน CHA₂DS₂-VA ซ้ำเป็นระยะ (AF-CARE "E")
 
 ## Disposition & Follow-up
 
@@ -141,7 +161,13 @@ flowchart TD
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### ACC/AHA 2023 Stages of AFib & CHA₂DS₂-VASc
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: **12-Lead ECG** + ประเมิน Stages of AF (Stage 1–4) + **CHA₂DS₂-VASc** และ TTE
+- **ค่า Cutoff ยืนยันโรค**:
+  - **Clinical AF (Stage 3)**: ECG พบ Irregularly irregular R–R + ไม่มี P waves (3A Paroxysmal, 3B Persistent, 3C Long-standing, 3D Successful ablation)
+  - **เกณฑ์ OAC (CHA₂DS₂-VASc)**: ชาย **≥ 2** / หญิง **≥ 3** = **Class I** (ชาย 1 / หญิง 2 = **Class IIa**) หรือ Annual stroke risk **≥ 2%/yr** = **Class I**
+
+### 1. ACC/AHA 2023 Stages of AFib & CHA₂DS₂-VASc
 | ระยะ (Stage) | นิยาม ACC/AHA 2023 | แนวทางหลัก |
 |---|---|---|
 | **Stage 1: At Risk for AF** | มีปัจจัยเสี่ยง (HTN, Obesity, OSA, Alcohol, DM, HF) | ควบคุมปัจจัยเสี่ยงอย่างเข้มงวด |
@@ -165,18 +191,27 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (ACC/AHA 2023 Priority Order)
-1. **Step 1 — Lifestyle & Risk Factor Modification (Class I)**: ลดน้ำหนัก ≥ 10%, ออกกำลังกาย ≥ 210 นาที/สัปดาห์, งดแอลกอฮอล์ และคุม BP
-2. **Step 2 — Stroke Prevention**: เริ่ม DOAC เมื่อ CHA₂DS₂-VASc ชาย ≥ 2 / หญิง ≥ 3 (หรือ LAAO หากมีข้อห้ามระยะยาวต่อ OAC)
-3. **Step 3 — Early Rhythm Control / Catheter Ablation**: พิจารณา **Catheter Ablation เป็น First-line (Class I)** ใน Symptomatic Paroxysmal AF อายุน้อย และผู้ป่วย **HFrEF**
+### 1. Immediate / ทำทันที
+- **Stabilize & Screen**: ช็อกไฟฟ้าทันทีหาก Unstable, เลี่ยง AV nodal blockers ใน WPW และประเมิน Stage 1–4 พร้อมเริ่ม OAC ทันทีหาก CHA₂DS₂-VASc ชาย ≥ 2 / หญิง ≥ 3
 
-### จุดเน้นเฉพาะของ ACC/AHA 2023 (1 แถว = 1 แนวทาง)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
 | การรักษา (Therapy) | ระดับการเลือก (Line / Class) | คำแนะนำ ACC/AHA 2023 | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง |
 |---|---|---|---|---|
 | Catheter Ablation (Paroxysmal AF) | 1st-Line (Class I) | แนะนำเป็น First-line Rhythm Control เหนือยาต้านหัวใจเต้นผิดจังหวะ | Symptomatic Paroxysmal AF อายุน้อย โรคร่วมน้อย | ต้องคง OAC ตาม CHA₂DS₂-VASc แม้ทำ Ablation สำเร็จ |
 | Catheter Ablation (HFrEF) | 1st-Line (Class I) | แนะนำเพื่อลดอัตราตายและ HF hospitalization | ผู้ป่วย **HFrEF (LVEF ≤ 40%)** ที่มี AFib | ประเมินความพร้อมร่วมกับ GDMT |
 | Lifestyle & Risk Factor Modification | 1st-Line (Class I) | ลดน้ำหนัก ≥10%, ออกกำลังกาย ≥210 นาที/สัปดาห์, งดแอลกอฮอล์ | ผู้ป่วย AFib ทุกรายตั้งแต่ Stage 1–4 | ช่วยลด AF burden และเพิ่มผลสำเร็จของ Ablation |
 | Left Atrial Appendage Occlusion (LAAO) | Alternative (Class IIa) | อัปเกรดเป็นทางเลือกป้องกัน Stroke | ผู้ป่วยที่มี**ข้อห้ามระยะยาวต่อ OAC** (เช่น Recurrent major bleeding) | ยังต้องได้ Antiplatelet/OAC ระยะสั้นหลังทำหัตถการ |
+
+### 3. Non-Pharmacologic & Procedures
+- **Early Catheter Ablation (Class I)**: เสนอเป็น First-line rhythm control ใน Paroxysmal AF อายุน้อยและผู้ป่วย **HFrEF (LVEF ≤ 40%)**
+- **LAAO (Class IIa)**: ทางเลือกในผู้ป่วยที่มีข้อห้ามถาวรต่อ OAC
+- **Lifestyle Prescription (Class I)**: ลดน้ำหนัก **≥ 10%**, ออกกำลังกาย **≥ 210 นาที/สัปดาห์**, งดแอลกอฮอล์ และรักษา OSA/HTN
+
+### 4. Supportive Care
+- **Comorbidity Control (Stage 1–3)**: คุม BP, เบาหวาน, น้ำหนัก และคัดกรอง OSA เพื่อชะลอการลุกลามของ AFib
+
+### 5. Monitoring & Lab Follow-up
+- **OAC Continuation Post-Ablation**: ต้องประเมิน CHA₂DS₂-VASc และคง OAC ตามความเสี่ยงเดิมแม้หลัง Ablation สำเร็จแล้ว พร้อมติดตามการทำงานของไต (CrCl) ทุก 6–12 เดือน
 
 <!-- source: comparison -->
 

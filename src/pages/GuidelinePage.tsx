@@ -1,11 +1,13 @@
 import { useEffect, useMemo, useState } from 'react';
-import { Link, useParams } from 'react-router-dom';
+import { marked } from 'marked';
+import DOMPurify from 'dompurify';
+import { Link, useParams, useSearchParams } from 'react-router-dom';
+import { normalizeClinicalBold } from '../lib/markdownUtils';
 import {
   AlertTriangle,
   ArrowLeft,
   Bookmark,
   BookOpen,
-  Calculator,
   CheckCircle2,
   CheckSquare,
   ExternalLink,
@@ -19,17 +21,27 @@ import {
   Square,
   Stethoscope,
   StickyNote,
-  X,
 } from 'lucide-react';
 import { GuidelineSection, ParsedGuideline, SPECIALTY_MAP } from '../types/guideline';
 import { StalenessBadge, UrgencyBadge } from '../components/GuidelineCard';
 import { MarkdownRenderer } from '../components/MarkdownRenderer';
-import { CALCULATOR_LIST, type CalculatorId } from '../lib/calculators';
-import { CalculatorWidget } from '../components/CalculatorWidget';
 import { WardNotesDrawer } from '../components/WardNotesDrawer';
 import type { WardNoteEntry } from '../hooks/useLocalStore';
 
 type CategoryTab = 'red-flags' | 'diagnosis' | 'workup' | 'management' | 'updates' | 'all';
+
+function InlineSubtext({ text }: { text: string }) {
+  const html = useMemo(() => {
+    const raw = marked.parseInline(normalizeClinicalBold(text), { async: false }) as string;
+    return DOMPurify.sanitize(raw);
+  }, [text]);
+  return (
+    <div
+      className="mt-0.5 text-xs leading-relaxed text-slate-600 dark:text-slate-400 [&_code]:rounded [&_code]:bg-slate-200/70 [&_code]:px-1 [&_code]:py-0.5 [&_code]:font-mono [&_code]:text-[11px] [&_code]:text-teal-800 dark:[&_code]:bg-slate-800 dark:[&_code]:text-teal-300 [&_strong]:font-semibold [&_strong]:text-slate-800 dark:[&_strong]:text-slate-200"
+      dangerouslySetInnerHTML={{ __html: html }}
+    />
+  );
+}
 
 function SectionIcon({ kind }: { kind: GuidelineSection['kind'] }) {
   switch (kind) {
@@ -128,6 +140,7 @@ export function GuidelinePage({
   onDeleteNote: (slug: string) => void;
 }) {
   const { slug } = useParams<{ slug: string }>();
+  const [searchParams] = useSearchParams();
   const guideline = useMemo(
     () => guidelines.find((g) => g.meta.slug === slug),
     [guidelines, slug],
@@ -139,21 +152,49 @@ export function GuidelinePage({
   const [activeTab, setActiveTab] = useState<CategoryTab>('all');
   // Per-case transient interactive checklist state
   const [checkedIds, setCheckedIds] = useState<Record<string, boolean>>({});
-  // Contextual calculator drawer
-  const [activeCalc, setActiveCalc] = useState<CalculatorId | null>(null);
+  // Highlighted section when jumped from Deep Search
+  const [highlightSecId, setHighlightSecId] = useState<string | null>(null);
   // Personal ward notes drawer
   const [noteOpen, setNoteOpen] = useState(false);
+
+  const requestedSource = searchParams.get('source');
+  const requestedSection = searchParams.get('section');
 
   useEffect(() => {
     if (guideline && slug) {
       onVisit(slug);
-      setActiveSourceId(guideline.meta.sources[0]?.id ?? '');
+      const validSource =
+        requestedSource &&
+        (requestedSource === 'comparison' ||
+          guideline.meta.sources.some((s) => s.id === requestedSource));
+      setActiveSourceId(
+        validSource ? requestedSource! : (guideline.meta.sources[0]?.id ?? ''),
+      );
       setActiveTab('all');
       setCheckedIds({});
-      setActiveCalc(null);
-      window.scrollTo({ top: 0 });
+      if (!requestedSection) {
+        window.scrollTo({ top: 0 });
+      }
     }
-  }, [slug, guideline, onVisit]);
+  }, [slug, guideline, onVisit, requestedSource, requestedSection]);
+
+  useEffect(() => {
+    if (!requestedSection || !guideline) {
+      setHighlightSecId(null);
+      return;
+    }
+
+    const timer = window.setTimeout(() => {
+      const el = document.getElementById(`sec-${requestedSection}`);
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        setHighlightSecId(requestedSection);
+        window.setTimeout(() => setHighlightSecId(null), 2200);
+      }
+    }, 100);
+
+    return () => window.clearTimeout(timer);
+  }, [guideline, requestedSection, requestedSource]);
 
   if (!guideline) {
     return (
@@ -189,10 +230,6 @@ export function GuidelinePage({
     currentSourceId === 'comparison'
       ? comparisonSections
       : sourceBundles[currentSourceId] ?? [];
-
-  const linkedCalculators = meta.calculators
-    .map((id) => CALCULATOR_LIST.find((c) => c.id === id))
-    .filter((c): c is (typeof CALCULATOR_LIST)[number] => Boolean(c));
 
   const sectionsByTab = useMemo(() => {
     const groups: Record<Exclude<CategoryTab, 'all'>, GuidelineSection[]> = {
@@ -355,27 +392,6 @@ export function GuidelinePage({
         <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
           {meta.summary}
         </p>
-
-        {/* Linked Calculators Bar */}
-        {linkedCalculators.length > 0 && (
-          <div className="mt-4 flex flex-wrap items-center gap-2 border-t border-slate-100 pt-3.5 dark:border-slate-800">
-            <span className="inline-flex items-center gap-1 text-xs font-semibold text-slate-500 dark:text-slate-400">
-              <Calculator className="h-3.5 w-3.5 text-teal-600 dark:text-teal-400" />
-              Calculators:
-            </span>
-            {linkedCalculators.map((calc) => (
-              <button
-                key={calc.id}
-                type="button"
-                onClick={() => setActiveCalc(calc.id)}
-                className="inline-flex items-center gap-1.5 rounded-xl border border-teal-200 bg-teal-50/80 px-3 py-1.5 text-xs font-semibold text-teal-800 transition hover:bg-teal-100 dark:border-teal-800 dark:bg-teal-950/50 dark:text-teal-300 dark:hover:bg-teal-950"
-              >
-                <Calculator className="h-3.5 w-3.5" />
-                {calc.name}
-              </button>
-            ))}
-          </div>
-        )}
       </header>
 
       {/* Personal Note Banner */}
@@ -538,6 +554,7 @@ export function GuidelinePage({
       <div className="space-y-5">
         {visibleSections.map((sec) => {
           const isDanger = sec.kind === 'red-flags';
+          const isHighlighted = highlightSecId === sec.id;
           const hasChecklist = sec.checklistItems.length > 0;
           const secChecked = sec.checklistItems.filter((item) => checkedIds[item.id]).length;
 
@@ -545,11 +562,11 @@ export function GuidelinePage({
             <section
               key={sec.id}
               id={`sec-${sec.id}`}
-              className={`rounded-2xl border p-5 shadow-xs sm:p-6 ${
+              className={`rounded-2xl border p-5 shadow-xs transition-all sm:p-6 ${
                 isDanger
                   ? 'border-rose-300 bg-rose-50/60 dark:border-rose-900/80 dark:bg-rose-950/25'
                   : 'border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900'
-              }`}
+              } ${isHighlighted ? 'section-jump-highlight ring-2 ring-teal-500/50' : ''}`}
             >
               <div className="mb-4 flex flex-wrap items-center justify-between gap-2 border-b border-slate-200/70 pb-3 dark:border-slate-800">
                 <div className="flex flex-wrap items-center gap-2">
@@ -624,11 +641,7 @@ export function GuidelinePage({
                               >
                                 {item.text}
                               </div>
-                              {item.subtext && (
-                                <div className="mt-0.5 text-xs text-slate-600 dark:text-slate-400">
-                                  {item.subtext}
-                                </div>
-                              )}
+                              {item.subtext && <InlineSubtext text={item.subtext} />}
                             </div>
                           </button>
                         );
@@ -700,11 +713,7 @@ export function GuidelinePage({
                                   >
                                     {item.text}
                                   </div>
-                                  {item.subtext && (
-                                    <div className="mt-0.5 text-xs text-slate-600 dark:text-slate-400">
-                                      {item.subtext}
-                                    </div>
-                                  )}
+                                  {item.subtext && <InlineSubtext text={item.subtext} />}
                                 </div>
                               </button>
                             );
@@ -812,43 +821,6 @@ export function GuidelinePage({
           ))}
         </ul>
       </section>
-
-      {/* Contextual Calculator Slide-Over Drawer */}
-      {activeCalc && (
-        <div
-          className="fixed inset-0 z-50 flex justify-end bg-slate-950/50 backdrop-blur-xs"
-          onClick={() => setActiveCalc(null)}
-          role="dialog"
-          aria-modal="true"
-          aria-label="Clinical Calculator"
-        >
-          <div
-            className="flex h-full w-full max-w-lg flex-col bg-slate-50 shadow-2xl dark:bg-slate-950"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <div className="flex items-center justify-between border-b border-slate-200 bg-white px-5 py-4 dark:border-slate-800 dark:bg-slate-900">
-              <div>
-                <h2 className="text-sm font-bold text-slate-900 dark:text-white">
-                  {CALCULATOR_LIST.find((c) => c.id === activeCalc)?.name}
-                </h2>
-                <p className="text-xs text-slate-500 dark:text-slate-400">
-                  {CALCULATOR_LIST.find((c) => c.id === activeCalc)?.nameTh}
-                </p>
-              </div>
-              <button
-                type="button"
-                onClick={() => setActiveCalc(null)}
-                className="rounded-lg p-1.5 text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800"
-              >
-                <X className="h-5 w-5" />
-              </button>
-            </div>
-            <div className="flex-1 overflow-y-auto p-5">
-              <CalculatorWidget id={activeCalc} />
-            </div>
-          </div>
-        </div>
-      )}
 
       {/* Personal Ward Note Drawer */}
       <WardNotesDrawer

@@ -11,7 +11,7 @@ guidelineOrg: "NEJM Physiological Approach to Acid-Base Assessment (Berend et al
 guidelineYear: 2024
 thaiCpg: "Nephrology Society of Thailand Acid-Base & Electrolyte Handbook"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-10"
 status: current
 calculators: ["anion-gap", "crcl"]
@@ -56,6 +56,10 @@ references:
 
 ## Diagnostic Criteria & Differential Diagnosis
 
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: ใช้ **ABG (pH, PaCO₂, HCO₃⁻)** ร่วมกับ **Serum Electrolytes + Serum Albumin** เพื่อคำนวณ Winter's Formula, **Albumin-Corrected Anion Gap**, และ **Delta-Delta** (รวมถึง Osmolar Gap / Urine Cl⁻ / Urine AG ตามบริบท)
+- **ค่า Cutoff ยืนยันโรค**: **Acidemia `pH < 7.35`** / **Alkalemia `pH > 7.45`** • **Corrected AG `> 12 mEq/L`** = HAGMA (GOLD MARK) • **ΔAG/ΔHCO₃ `< 1` = NAGMA ซ้อน**, **`> 2` = Metabolic Alkalosis ซ้อน** • **Osmolar Gap `> 10–15 mOsm/kg`** = Toxic Alcohol!
+
 ### 1. กฎ 5 ขั้นตอนอ่าน ABG และสูตรค่า Cutoff ที่ต้องแม่น (NEJM Physiological Approach)
 | ขั้นตอน | สูตรคำนวณ / ค่า Cutoff ปกติ | การแปลผล (จับ Mixed Disorder ให้ขาด!) |
 |---|---|---|
@@ -96,22 +100,31 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับขั้นการรักษา (Priority Order: Step 1 → Step 2 → Step 3)
-1. **Step 1 (รักษาต้นเหตุเสมอ — อย่ารีบฉีด NaHCO₃ ปิดเลข Lab!)**: กู้ชีพช็อก/Sepsis (Lactic acidosis), ให้ Insulin + Fluid (DKA), ให้ BiPAP/Intubation (Respiratory acidosis)
-2. **Step 2 (พิจารณา IV Sodium Bicarbonate เฉพาะเมื่อมีข้อบ่งชี้ชัดเจน)**:
-   - **NAGMA รุนแรง** (ท้องเสียหนัก/RTA) ที่ pH < 7.20
-   - **Severe Metabolic Acidemia (`pH < 7.15–7.20`) ร่วมกับ AKI Stage 2–3** (BICAR-ICU Trial ลดความต้องการฟอกไตและลดอัตราตายในกลุ่ม AKI!)
-   - **Hyperkalemia รุนแรงร่วมกับ Acidosis**, **TCA / Sodium-channel blocker overdose**, หรือ **Salicylate toxicity** (Alkalinize urine!)
-   - **ข้อห้าม/ไม่แนะนำ**: DKA ที่ pH ≥ 6.9–7.0, Lactic acidosis ที่ pH ≥ 7.15–7.20, และ **ห้ามใช้ใน Respiratory Acidosis!**
-3. **Step 3 (แก้ไขความผิดปกติเฉพาะกลุ่ม)**: Saline + KCl ใน Saline-responsive Metabolic Alkalosis; Fomepizole/Ethanol + HD ใน Toxic alcohol
+### 1. Immediate / ทำทันที
+- **รักษาต้นเหตุเสมอ — อย่ารีบฉีด NaHCO₃ ปิดเลข Lab**: กู้ชีพช็อก/Sepsis (Lactic acidosis), ให้ Insulin + Fluid (DKA), หรือช่วยหายใจทันทีใน Respiratory acidosis
+- **Acute Severe Respiratory Acidosis (`pH < 7.25–7.30` + ซึม)**: เริ่ม **BiPAP (NIV)** ใน AECOPD/Pulmonary edema หรือ **Intubation** ทันทีหากไม่ปกป้องทางเดินหายใจ (**ห้ามฉีด NaHCO₃!**)
+- **สงสัย Toxic Alcohol (Severe HAGMA + Osmolar Gap `> 10–15`)**: เริ่ม **Fomepizole** (หรือ Ethanol) + **Folic acid** และประสาน **Emergent Hemodialysis** ทันที
 
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
 | ลำดับ / ภาวะ | ยา / การรักษา | ขนาดยาและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังสำคัญ |
 |---|---|---|---|---|
 | **1st-Line (HAGMA — Sepsis / DKA)** | **รักษาต้นเหตุ (Balanced Crystalloid / Vasopressor / Insulin)** | ตามโปรโตคอล Sepsis / DKA | Lactic acidosis (`pH ≥ 7.15`) และ DKA (`pH ≥ 7.0`) | การฉีด NaHCO₃ พร่ำเพรื่อทำให้ **CO₂ คั่งในเซลล์, Ca²⁺ ตก, และ Na⁺ เกิน!** |
-| **Targeted (Severe Acidemia `pH < 7.15–7.20` + AKI / NAGMA)** | **Sodium Bicarbonate (IV Isotonic Infusion)** | ผสม **7.5% NaHCO₃ 3 amps (150 mEq) ใน D5W 850–1,000 mL** หยดช้าๆ เป้า **`pH ≥ 7.20–7.25`** *(BICAR-ICU)* | **Severe Metabolic Acidemia (`pH < 7.15–7.20`) + AKI Stage 2–3**, Severe NAGMA, Salicylate/TCA toxicity | ระวัง **Volume overload, Hypernatremia, Hypokalemia, และ Hypocalcemia (Ionized Ca ตก!)** |
+| **Targeted (Severe Acidemia `pH < 7.15–7.20` + AKI / NAGMA)** | **Sodium Bicarbonate (IV Isotonic Infusion)** | ผสม **7.5% NaHCO₃ 3 amps (150 mEq) ใน D5W 850–1,000 mL** หยดช้าๆ เป้า **`pH ≥ 7.20–7.25`** *(BICAR-ICU)* | **Severe Metabolic Acidemia (`pH < 7.15–7.20`) + AKI Stage 2–3**, Severe NAGMA (`pH < 7.20`), HyperK+Acidosis, Salicylate/TCA toxicity | ระวัง **Volume overload, Hypernatremia, Hypokalemia, และ Hypocalcemia (Ionized Ca ตก!)**; ไม่แนะนำใน DKA (`pH ≥ 6.9–7.0`) หรือ Lactic acidosis (`pH ≥ 7.15–7.20`) |
 | **1st-Line (Saline-Responsive Metabolic Alkalosis — `UCl < 20`)** | **0.9% NaCl + KCl** | **0.9% NaCl IV + เติม KCl** (แก้ Cl⁻ และ K⁺ พร้อมกัน!) | อาเจียนมาก, NG suction, หลังได้ยาขับปัสสาวะ | **ต้องแก้ทั้ง Cl⁻ และ K⁺** ไตจึงจะยอมขับ HCO₃⁻ ส่วนเกินทิ้ง! |
 | **Alternative (Metabolic Alkalosis ใน HF / น้ำเกิน)** | **Acetazolamide** | **250–500 mg PO/IV OD–BID** (ระยะสั้น 1–2 วัน) | **Post-hypercapnic หรือ Diuretic-induced Metabolic Alkalosis** ที่ให้ NSS ไม่ได้ (น้ำเกิน/HF) | เฝ้าระวัง Hypokalemia |
-| **1st-Line (Acute Respiratory Acidosis)** | **BiPAP (NIV) หรือ Intubation** | ปรับ IPAP/Minute ventilation เพิ่มการขับ CO₂ | AECOPD (`pH ≤ 7.35`), Obesity hypoventilation, Opioid overdose (+ **Naloxone**) | ใน Chronic CO₂ retainer อย่าลด PaCO₂ เร็วเกินไป (เกิด Post-hypercapnic alkalosis + ชัก!) |
+
+### 3. Non-Pharmacologic & Procedures
+- **Ventilatory Support (Acute Respiratory Acidosis)**: ใช้ **BiPAP (NIV)** ใน AECOPD (`pH ≤ 7.35`) / Obesity hypoventilation หรือ **Intubation** ปรับ Minute ventilation เพิ่มการขับ CO₂ (ระวังอย่าลด PaCO₂ เร็วเกินใน Chronic CO₂ retainer)
+- **Emergent Hemodialysis**: ทำทันทีใน **Toxic Alcohol (Methanol / Ethylene glycol)**, Salicylate toxicity รุนแรง, หรือ Severe Uremic Acidosis ที่มีข้อบ่งชี้ AEIOU
+- **Opioid Reversal**: ให้ **Naloxone** เมื่อ Respiratory acidosis เกิดจาก Opioid overdose
+
+### 4. Supportive Care
+- **Balanced Fluid vs NSS**: ใช้ Balanced crystalloid / 0.9% NaCl แก้ Hypoperfusion ตามภาวะกรด-ด่าง (หลีกเลี่ยง NSS ปริมาณมากเกินไปเมื่อไม่มี Metabolic alkalosis เพราะทำให้เกิด Hyperchloremic NAGMA)
+- **Electrolyte Repletion**: เติม **KCl** ควบคู่กับ `0.9% NaCl` ใน Metabolic alkalosis และประคอง **K⁺ / Ionized Ca²⁺** ระหว่างให้ Isotonic NaHCO₃
+
+### 5. Monitoring & Lab Follow-up
+- **Serial ABG / VBG + Electrolytes**: ติดตามซ้ำทุก **2–4 ชม.** หลังให้ NaHCO₃ หรือปรับเครื่องช่วยหายใจ (จับตา **K⁺ และ Ionized Ca²⁺** ตก)
+- **Reassess Compensation & Delta-Delta**: ตรวจซ้ำ **Albumin-Corrected AG** และ **Winter's Formula** เพื่อจับ Mixed disorder ที่อาจโผล่หลังเริ่มรักษา
 
 ## Disposition & Follow-up
 

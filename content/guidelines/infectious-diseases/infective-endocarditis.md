@@ -11,7 +11,7 @@ guidelineOrg: "ISCVID (2023 Duke-ISCVID) & ESC (2023 Endocarditis Guideline)"
 guidelineYear: 2023
 thaiCpg: "IDAT / Thai Heart Association IE Recommendations"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-10"
 status: current
 calculators: ["crcl"]
@@ -58,6 +58,10 @@ references:
 - **New PR Prolongation / Heart Block ในผู้ป่วย Aortic Valve IE**: เป็นสัญญาณเตือน **Aortic Root Abscess!** ต้องทำ **TEE / Cardiac CT** และปรึกษาผ่าตัดทันที!
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: ใช้เกณฑ์ **2023 Duke-ISCVID Criteria** โดยอาศัย **Hemoculture 3 separate sets** (ก่อนให้ ATB), **TTE/TEE** (± **Cardiac CT / ¹⁸F-FDG PET-CT** ใน Prosthetic valve) และอาการแสดงทางคลินิก
+- **ค่า Cutoff ยืนยันโรค**: **Definite IE**: **2 Major** หรือ **1 Major + 3 Minor** หรือ **5 Minor**; **Possible IE**: **1 Major + 1 Minor** หรือ **3 Minor** (ไข้ **≥ 38.0°C**, Typical organism **≥ 2 sets**, Coxiella Phase I IgG **> 1:800**)
 
 ### 1. เกณฑ์การวินิจฉัย 2023 Duke-ISCVID Criteria (Major & Minor Criteria อย่างเป็นทางการ)
 > **เกณฑ์สรุปการวินิจฉัย (Clinical Criteria)**:
@@ -111,11 +115,13 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับขั้นการรักษา (Priority Order: Step 1 → Step 2 → Step 3)
-1. **Step 1 (ก่อนเริ่มยา)**: เจาะ **Hemoculture 3 Sets** → ประเมินข้อบ่งชี้ผ่าตัดฉุกเฉิน (Shock/Acute severe AR-MR/Abscess)
-2. **Step 2 (Empirical IV Antibiotics — แยกตาม Native vs Prosthetic Valve)**: เริ่มทันทีหลังเจาะเลือด (โดยเฉพาะใน Acute/Septic IE) และ **De-escalate เป็น Targeted Therapy ทันทีที่ผลเพาะเชื้อและ MIC ออก!**
-3. **Step 3 (ติดตามผล & ระยะยา 4–6 สัปดาห์)**: เจาะ **Repeat Hemoculture ทุก 48–72 ชม.** จนผลลบ (เพื่อเริ่มนับ Day 1 ของระยะเวลาการรักษา!)
+### 1. Immediate / ทำทันที
+- **เจาะ Hemoculture 3 Separate Sets ก่อนเริ่มยา**: ในผู้ป่วย Subacute IE ที่อาการคงที่ต้องเจาะให้ครบ 3 sets ก่อน; หากมี **Septic Shock** เจาะ 2–3 sets ทันทีแล้วให้ยาภายใน **≤ 1 ชม.**
+- **ประเมินข้อบ่งชี้ผ่าตัดฉุกเฉิน ("H-I-E")**: Heart failure (Acute severe AR/MR, Cardiogenic shock), Uncontrolled infection (Abscess / **New AV Block / PR ยาวขึ้น**), หรือ Embolism prevention (Vegetation **> 10 mm** + เคย Emboli หรือ **> 15 mm**)
+- **12-Lead ECG ทันที**: เฝ้าระวัง New PR prolongation ใน Aortic valve IE ซึ่งเป็นสัญญาณเตือน Aortic Root Abscess
 
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
+#### Empirical & Targeted IV Antibiotics (ESC 2023 — Adult ไตปกติ; 1 แถว = 1 สูตร)
 | ลำดับ / Line & ชนิดลิ้น | สูตรยา IV Antibiotic (ESC 2023) | ขนาดยาและวิธีให้ (Adult — ไตปกติ) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / กรณีแพ้ Penicillin |
 |---|---|---|---|---|
 | **1st-Line Empirical (Native Valve / Late PVE ≥ 12 เดือน)** | **Ampicillin + (Flu)Cloxacillin + Gentamicin** | Ampicillin 12 g/day (2 g q4h) + Cloxacillin 12 g/day (2 g q4h) + Gentamicin 3 mg/kg/day OD | Community-acquired Native Valve IE หรือ Late Prosthetic IE ที่ไม่แพ้ Penicillin | ติดตาม Cr และระดับ Gentamicin; สลับเป็น Targeted ทันทีเมื่อรู้เชื้อ |
@@ -125,6 +131,21 @@ flowchart TD
 | **Targeted: MSSA (Native Valve)** | **Cloxacillin** *(หรือ Cefazolin)* | Cloxacillin **2 g IV q4h** (หรือ Cefazolin 2 g IV q8h) × **4–6 สัปดาห์** | MSSA Native Valve IE (**ห้ามใช้ Vancomycin ใน MSSA!** อัตราตายสูงกว่า!) | หากแพ้ Penicillin แบบไม่รุนแรง (ผื่นธรรมดา) ใช้ **Cefazolin**; หากแพ้รุนแรง (Anaphylaxis) ใช้ **Daptomycin** หรือ Desensitization |
 | **Targeted: MRSA (Native Valve)** | **Vancomycin** หรือ **Daptomycin** | Vancomycin 15–20 mg/kg q8–12h หรือ **Daptomycin 10 mg/kg IV OD** × **4–6 สัปดาห์** | MRSA Native Valve IE | **ห้ามใช้ Daptomycin ในผู้ป่วยที่มีปอดอักเสบ (Pneumonia)** ร่วมเพราะถูก Surfactant ทำลาย; เจาะ CK ทุกสัปดาห์เมื่อใช้ Daptomycin |
 | **Targeted: *Enterococcus faecalis*** | **Ampicillin + Ceftriaxone** *(Preferred — ปลอดภัยต่อไต!)* | Ampicillin **2 g IV q4h + Ceftriaxone 2 g IV q12h** × **6 สัปดาห์** | *E. faecalis* ทั้ง Native และ Prosthetic (ดีกว่า Ampicillin + Gentamicin ในคนสูงอายุ/ไตเสื่อม!) | หากแพ้ Penicillin → **Vancomycin + Gentamicin × 6 สัปดาห์** (หรือ Desensitization) |
+
+### 3. Non-Pharmacologic & Procedures
+- **CVT Surgical Intervention**: ปรึกษาศัลยศาสตร์ทรวงอกผ่าตัดฉุกเฉิน/เร่งด่วนเมื่อเข้าเกณฑ์ H-I-E (โดยเฉพาะ Acute severe AR/MR, Perivalvular abscess, เชื้อรา, หรือ Vegetation > 10–15 mm)
+- **Endocarditis Team & Partial Oral Step-Down (POET)**: หลังให้ IV ≥ 10 วันใน Left-sided IE ที่อาการคงที่ ไข้ลง ไม่มี Abscess และผ่าน TEE ยืนยัน อาจพิจารณา step-down ยากินภายใต้ทีมเฉพาะทาง
+- **Dental Eradication**: ส่งตรวจและกำจัดแหล่งติดเชื้อในช่องปากเพื่อลดการกลับเป็นซ้ำ
+
+### 4. Supportive Care
+- **Endocarditis Prophylaxis (ESC 2023)**: ให้เฉพาะกลุ่ม High-Risk (Prosthetic valve, เคยเป็น IE, Cyanotic CHD) ก่อนทำหัตถการทันตกรรมที่มีเลือดออก (**Amoxicillin 2 g PO** ก่อน 30–60 นาที; หากแพ้ Penicillin ใช้ **Cephalexin 2 g** หรือ **Azithromycin 500 mg** — ห้ามใช้ Clindamycin!)
+- **Colonoscopy Screening**: ส่งตรวจลำไส้ใหญ่ในผู้ป่วย ***S. gallolyticus*** หรือ ***E. faecalis*** bacteremia หลังพ้นระยะเฉียบพลัน
+
+### 5. Monitoring & Lab Follow-up
+- **Repeat Hemoculture ทุก 48–72 ชม.**: จนผลลบเพื่อเริ่มนับ **Day 1** ของระยะเวลาการรักษา 4–6 สัปดาห์ (หากยังขึ้นต่อเนื่อง **≥ 5–7 วัน** = Uncontrolled infection → ผ่าตัด!)
+- **Serial 12-Lead ECG ทุก 24–48 ชม.**: เฝ้าระวัง New PR Prolongation / AV Block (สัญญาณ Aortic Root Abscess)
+- **Drug TDM & Safety**: ติดตาม Vancomycin AUC/Trough (400–600), ระดับ Gentamicin, ค่า Cr และเจาะ **CK ทุกสัปดาห์** หากใช้ Daptomycin
+- **Repeat TTE ก่อนจบยา**: เก็บเป็น Baseline ใหม่ของลิ้นหัวใจหลังจบคอร์สการรักษา
 
 ## Disposition & Follow-up
 

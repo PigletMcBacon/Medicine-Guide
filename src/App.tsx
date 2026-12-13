@@ -1,12 +1,12 @@
 import { useEffect, useState } from 'react';
-import { HashRouter, Route, Routes } from 'react-router-dom';
+import { HashRouter, Navigate, Route, Routes } from 'react-router-dom';
 import guidelines from 'virtual:guidelines';
 import { Layout } from './components/Layout';
 import { SearchModal } from './components/SearchModal';
 import { HomePage } from './pages/HomePage';
 import { SpecialtyPage } from './pages/SpecialtyPage';
 import { GuidelinePage } from './pages/GuidelinePage';
-import { CalculatorsPage } from './pages/CalculatorsPage';
+import { WardBasicsPage } from './pages/WardBasicsPage';
 import { UpdateTrackerPage } from './pages/UpdateTrackerPage';
 import { NotesPage } from './pages/NotesPage';
 import {
@@ -91,7 +91,9 @@ export default function App() {
               />
             }
           />
-          <Route path="/calculators" element={<CalculatorsPage />} />
+          <Route path="/ward-basics" element={<WardBasicsPage />} />
+          <Route path="/ward-basics/:moduleId" element={<WardBasicsPage />} />
+          <Route path="/calculators" element={<Navigate to="/ward-basics" replace />} />
           <Route path="/updates" element={<UpdateTrackerPage guidelines={guidelines} />} />
           <Route
             path="/notes"

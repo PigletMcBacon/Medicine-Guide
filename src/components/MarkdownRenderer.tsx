@@ -1,6 +1,15 @@
 import { useMemo } from 'react';
 import { marked } from 'marked';
 import DOMPurify from 'dompurify';
+import {
+  Activity,
+  AlertOctagon,
+  ClipboardCheck,
+  HeartHandshake,
+  Pill,
+  Stethoscope,
+} from 'lucide-react';
+import { normalizeClinicalBold } from '../lib/markdownUtils';
 import { MermaidDiagram } from './MermaidDiagram';
 
 marked.setOptions({
@@ -11,6 +20,127 @@ marked.setOptions({
 interface ContentSegment {
   type: 'markdown' | 'mermaid';
   content: string;
+}
+
+type SubCardRole =
+  | 'diag-summary'
+  | 'immediate'
+  | 'pharmacologic'
+  | 'non-pharmacologic'
+  | 'supportive'
+  | 'monitoring'
+  | 'default';
+
+interface SubCardBlock {
+  heading?: string;
+  role: SubCardRole;
+  segments: ContentSegment[];
+}
+
+function detectSubCardRole(heading: string): SubCardRole {
+  if (/สรุปเกณฑ์วินิจฉัย|how\s*to\s*diagnose|diagnostic\s*summary/i.test(heading)) {
+    return 'diag-summary';
+  }
+  if (/^\s*(?:\d+\.?\s*)?(immediate|ทำทันที|resuscitation|emergency\s*step)/i.test(heading)) {
+    return 'immediate';
+  }
+  if (
+    /^\s*(?:\d+\.?\s*)?(pharmacologic|การใช้ยา|drug\s*therapy|medication)/i.test(heading) &&
+    !/non-pharmacologic/i.test(heading)
+  ) {
+    return 'pharmacologic';
+  }
+  if (/non-pharmacologic|procedure|หัตถการ|อาหาร|lifestyle/i.test(heading)) {
+    return 'non-pharmacologic';
+  }
+  if (/^\s*(?:\d+\.?\s*)?(supportive|ประคับประคอง|fluid|prophylaxis)/i.test(heading)) {
+    return 'supportive';
+  }
+  if (/monitoring|lab\s*follow|follow-up|ติดตาม|เฝ้าระวัง/i.test(heading)) {
+    return 'monitoring';
+  }
+  return 'default';
+}
+
+function getSubCardMeta(role: SubCardRole): {
+  containerClass: string;
+  headerBorderClass: string;
+  badgeClass: string;
+  badgeLabel?: string;
+  titleClass: string;
+  Icon?: typeof AlertOctagon;
+} {
+  switch (role) {
+    case 'diag-summary':
+      return {
+        containerClass:
+          'rounded-2xl border border-teal-300/90 bg-teal-50/75 p-4 sm:p-5 shadow-xs dark:border-teal-800/80 dark:bg-teal-950/35',
+        headerBorderClass: 'border-teal-200/80 dark:border-teal-800/60',
+        badgeClass:
+          'bg-teal-700 text-white dark:bg-teal-500 dark:text-slate-950',
+        badgeLabel: 'HOW TO DIAGNOSE',
+        titleClass: 'text-teal-950 dark:text-teal-100',
+        Icon: Stethoscope,
+      };
+    case 'immediate':
+      return {
+        containerClass:
+          'rounded-2xl border border-rose-200/90 border-l-4 border-l-rose-500 bg-rose-50/50 p-4 sm:p-5 dark:border-rose-900/70 dark:border-l-rose-500 dark:bg-rose-950/25',
+        headerBorderClass: 'border-rose-200/70 dark:border-rose-900/50',
+        badgeClass: 'bg-rose-600 text-white',
+        badgeLabel: '1. IMMEDIATE',
+        titleClass: 'text-rose-950 dark:text-rose-100',
+        Icon: AlertOctagon,
+      };
+    case 'pharmacologic':
+      return {
+        containerClass:
+          'rounded-2xl border border-emerald-200/90 border-l-4 border-l-emerald-600 bg-emerald-50/35 p-4 sm:p-5 dark:border-emerald-900/70 dark:border-l-emerald-500 dark:bg-emerald-950/20',
+        headerBorderClass: 'border-emerald-200/70 dark:border-emerald-900/50',
+        badgeClass: 'bg-emerald-700 text-white dark:bg-emerald-600',
+        badgeLabel: '2. PHARMACOLOGIC',
+        titleClass: 'text-emerald-950 dark:text-emerald-100',
+        Icon: Pill,
+      };
+    case 'non-pharmacologic':
+      return {
+        containerClass:
+          'rounded-2xl border border-sky-200/90 border-l-4 border-l-sky-600 bg-sky-50/35 p-4 sm:p-5 dark:border-sky-900/70 dark:border-l-sky-500 dark:bg-sky-950/20',
+        headerBorderClass: 'border-sky-200/70 dark:border-sky-900/50',
+        badgeClass: 'bg-sky-700 text-white dark:bg-sky-600',
+        badgeLabel: '3. NON-PHARMACOLOGIC',
+        titleClass: 'text-sky-950 dark:text-sky-100',
+        Icon: ClipboardCheck,
+      };
+    case 'supportive':
+      return {
+        containerClass:
+          'rounded-2xl border border-amber-200/90 border-l-4 border-l-amber-500 bg-amber-50/40 p-4 sm:p-5 dark:border-amber-900/70 dark:border-l-amber-500 dark:bg-amber-950/20',
+        headerBorderClass: 'border-amber-200/70 dark:border-amber-900/50',
+        badgeClass: 'bg-amber-600 text-white',
+        badgeLabel: '4. SUPPORTIVE',
+        titleClass: 'text-amber-950 dark:text-amber-100',
+        Icon: HeartHandshake,
+      };
+    case 'monitoring':
+      return {
+        containerClass:
+          'rounded-2xl border border-indigo-200/90 border-l-4 border-l-indigo-500 bg-indigo-50/35 p-4 sm:p-5 dark:border-indigo-900/70 dark:border-l-indigo-400 dark:bg-indigo-950/20',
+        headerBorderClass: 'border-indigo-200/70 dark:border-indigo-900/50',
+        badgeClass: 'bg-indigo-600 text-white',
+        badgeLabel: '5. MONITORING & F/U',
+        titleClass: 'text-indigo-950 dark:text-indigo-100',
+        Icon: Activity,
+      };
+    default:
+      return {
+        containerClass:
+          'rounded-2xl border border-slate-200/80 bg-slate-50/55 p-4 sm:p-5 dark:border-slate-800 dark:bg-slate-950/40',
+        headerBorderClass: 'border-slate-200/80 dark:border-slate-800',
+        badgeClass: '',
+        titleClass: 'text-slate-900 dark:text-slate-100',
+      };
+  }
 }
 
 function splitMermaidSegments(markdown: string): ContentSegment[] {
@@ -37,6 +167,49 @@ function splitMermaidSegments(markdown: string): ContentSegment[] {
   }
 
   return segments;
+}
+
+function splitIntoSubCards(markdown: string): SubCardBlock[] {
+  const lines = markdown.split(/\r?\n/);
+  const rawBlocks: Array<{ heading?: string; lines: string[] }> = [];
+  let current: { heading?: string; lines: string[] } = { lines: [] };
+  let inCodeFence = false;
+
+  for (const line of lines) {
+    const trimmed = line.trim();
+    if (/^```/.test(trimmed)) {
+      inCodeFence = !inCodeFence;
+      current.lines.push(line);
+      continue;
+    }
+
+    if (!inCodeFence) {
+      const h3Match = line.match(/^###\s+(.+)$/);
+      if (h3Match) {
+        if (current.heading || current.lines.some((l) => l.trim() !== '')) {
+          rawBlocks.push(current);
+        }
+        current = { heading: h3Match[1].trim(), lines: [] };
+        continue;
+      }
+    }
+
+    current.lines.push(line);
+  }
+
+  if (current.heading || current.lines.some((l) => l.trim() !== '')) {
+    rawBlocks.push(current);
+  }
+
+  return rawBlocks.map((b) => {
+    const body = b.lines.join('\n').trim();
+    const role = b.heading ? detectSubCardRole(b.heading) : 'default';
+    return {
+      heading: b.heading,
+      role,
+      segments: body ? splitMermaidSegments(body) : [],
+    };
+  });
 }
 
 function enhanceTablesWithLabels(rawHtml: string): string {
@@ -82,7 +255,8 @@ function MarkdownProseChunk({
 }) {
   const html = useMemo(() => {
     if (!markdown.trim()) return '';
-    const rawHtml = marked.parse(markdown, { async: false }) as string;
+    const normalized = normalizeClinicalBold(markdown);
+    const rawHtml = marked.parse(normalized, { async: false }) as string;
     const enhanced = enhanceTablesWithLabels(rawHtml);
     return DOMPurify.sanitize(enhanced, {
       ADD_ATTR: ['data-label'],
@@ -106,19 +280,70 @@ export function MarkdownRenderer({
   markdown: string;
   variant?: 'default' | 'danger';
 }) {
-  const segments = useMemo(() => splitMermaidSegments(markdown), [markdown]);
+  const subCards = useMemo(() => splitIntoSubCards(markdown), [markdown]);
 
-  if (segments.length === 0) return null;
+  if (subCards.length === 0) return null;
 
   return (
-    <div className="space-y-3">
-      {segments.map((seg, idx) =>
-        seg.type === 'mermaid' ? (
-          <MermaidDiagram key={`mmd-${idx}`} code={seg.content} />
-        ) : (
-          <MarkdownProseChunk key={`md-${idx}`} markdown={seg.content} variant={variant} />
-        ),
-      )}
+    <div className="space-y-4">
+      {subCards.map((block, bIdx) => {
+        if (!block.heading) {
+          return (
+            <div key={`lead-${bIdx}`} className="space-y-3">
+              {block.segments.map((seg, sIdx) =>
+                seg.type === 'mermaid' ? (
+                  <MermaidDiagram key={`mmd-${bIdx}-${sIdx}`} code={seg.content} />
+                ) : (
+                  <MarkdownProseChunk
+                    key={`md-${bIdx}-${sIdx}`}
+                    markdown={seg.content}
+                    variant={variant}
+                  />
+                ),
+              )}
+            </div>
+          );
+        }
+
+        const style = getSubCardMeta(block.role);
+        const RoleIcon = style.Icon;
+
+        return (
+          <div key={`sub-${bIdx}`} className={style.containerClass}>
+            <div
+              className={`mb-3 flex flex-wrap items-center justify-between gap-2 border-b pb-2.5 ${style.headerBorderClass}`}
+            >
+              <div className="flex items-center gap-2">
+                {RoleIcon && <RoleIcon className={`h-4 w-4 shrink-0 ${style.titleClass}`} />}
+                <h3 className={`text-[15px] font-bold tracking-tight ${style.titleClass}`}>
+                  {block.heading}
+                </h3>
+              </div>
+              {style.badgeLabel && (
+                <span
+                  className={`rounded-md px-2 py-0.5 font-mono text-[10px] font-bold tracking-wide ${style.badgeClass}`}
+                >
+                  {style.badgeLabel}
+                </span>
+              )}
+            </div>
+
+            <div className="space-y-3">
+              {block.segments.map((seg, sIdx) =>
+                seg.type === 'mermaid' ? (
+                  <MermaidDiagram key={`mmd-${bIdx}-${sIdx}`} code={seg.content} />
+                ) : (
+                  <MarkdownProseChunk
+                    key={`md-${bIdx}-${sIdx}`}
+                    markdown={seg.content}
+                    variant={variant}
+                  />
+                ),
+              )}
+            </div>
+          </div>
+        );
+      })}
     </div>
   );
 }

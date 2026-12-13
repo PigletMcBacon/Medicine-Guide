@@ -11,7 +11,7 @@ guidelineOrg: "ESC / ERS & CHEST / ASH"
 guidelineYear: 2024
 thaiCpg: "Thoracic Society of Thailand / Thai Heart VTE CPG"
 thaiCpgYear: 2022
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["wells", "crcl"]
@@ -57,6 +57,13 @@ sources:
 - **Pre-test Probability สูง (PE Likely) แต่ต้องรอ CTPA นาน**: ให้ **Empirical Anticoagulation (เช่น Enoxaparin หรือ UFH)** ทันทีระหว่างรอผลหากไม่มีข้อห้ามเลือดออก!
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: ประเมินความคงที่ทางระบบไหลเวียน + **Wells Score (PE)** + **PERC Rule** (ใน Low risk) + **Age-Adjusted D-dimer** → ยืนยันด้วย **CTPA** (หรือ **Bedside Echo RV strain** ใน High-Risk PE / **Compression Venous US** ขาเมื่อทำ CTPA ไม่ได้)
+- **ค่า Cutoff ยืนยันโรค**:
+  - **Wells PE (2-Tier)**: **≤ 4** = PE Unlikely; **> 4** = PE Likely (ส่ง CTPA เลย)
+  - **Age-Adjusted D-dimer**: อายุ ≤ 50 ปี **< 500 ng/mL**; อายุ > 50 ปี **< Age × 10 ng/mL**
+  - **ESC Risk Classification**: High-Risk = **Shock / SBP < 90**; Intermediate-High = **sPESI ≥ 1 + RV strain (RV/LV > 0.9–1.0) + hs-cTn สูง**; Low-Risk = **sPESI = 0**
 
 ### 1. Formal Pretest Probability: Wells Score (PE), PERC Rule & Age-Adjusted D-dimer
 | เกณฑ์ประเมิน (Diagnostic Criteria) | รายละเอียดและค่าตัดตัดสิน (Exact Cutoffs) | การแปลผล |
@@ -113,12 +120,13 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Priority Order)
-1. **Step 1 — Hemodynamic Support & Immediate Anticoagulation**: ห้ามโหลดน้ำเกิน 500 mL ใน RV failure (ใช้ **Norepinephrine** แทน); เริ่ม **UFH** ใน High-Risk PE หรือ **Empirical LMWH/UFH** ระหว่างรอ CTPA ในราย Pretest probability สูง
-2. **Step 2 — Reperfusion (เฉพาะ High-Risk / Rescue Intermediate-High)**: ให้ **Alteplase 100 mg IV in 2 hr** (หรือ PERT Catheter/Surgical thrombectomy หากมีข้อห้ามเลือดออก)
-3. **Step 3 — Definitive Anticoagulation & Duration Planning**: เลือก DOAC / LMWH / Warfarin ตาม **CrCl, โรคมะเร็ง, การตั้งครรภ์, APS และประวัติแพ้ยา/HIT** + กำหนดระยะเวลา (**Provoked = 3 เดือน**; **Unprovoked = ≥ 3 เดือน → Indefinite**; **Active Cancer = ต่อเนื่อง**)
+### 1. Immediate / ทำทันที
+- **Hemodynamic Support (ห้ามโหลดน้ำเยอะ!)**: ใน RV failure จาก PE **ห้ามโหลด NSS เกิน 500 mL** (ให้เฉพาะถ้าดูแห้งจริงๆ) → ใช้ **Norepinephrine** เพื่อคง Coronary perfusion ของ RV แทน
+- **Immediate Anticoagulation**: เริ่ม **IV UFH** ทันทีใน High-Risk PE หรือให้ **Empirical LMWH/UFH** ระหว่างรอ CTPA หาก Pretest probability สูง (> 4) และไม่มีข้อห้ามเลือดออก
+- **Reperfusion (High-Risk PE)**: ให้ **Alteplase 100 mg IV in 2 hr** (หรือปรึกษา PERT ทำ Catheter/Surgical thrombectomy หากมีข้อห้ามเลือดออก)
 
-### 1. Anticoagulation Regimens (Adult — 1 แถว = 1 ยา)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
+#### 2.1 Anticoagulation Regimens (Adult — 1 แถว = 1 ยา)
 | ยา (Drug) | ระดับการเลือก (Line) | ขนาดยาสำหรับ Acute VTE (PE / DVT) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / ปรับไต / ทางเลือกกรณีแพ้ยา |
 |---|---|---|---|---|
 | Apixaban | 1st-Line (Single-drug DOAC) | **10 mg PO BID × 7 วัน** → **5 mg PO BID** (หลัง 6 เดือนลดเป็น 2.5 mg BID เพื่อป้องกันซ้ำได้) | Acute PE/DVT ส่วนใหญ่, **Cancer-associated VTE** (ปลอดภัยต่อ GI bleed กว่า Rivaroxaban), CrCl ≥ 15 | ไม่ต้องฉีด LMWH นำ; ห้ามใช้ใน **Pregnancy** หรือ **APS** |
@@ -128,10 +136,22 @@ flowchart TD
 | Fondaparinux | Alternative (ประวัติ HIT / แพ้ Heparin) | **7.5 mg SC OD** (<50 kg: 5 mg; >100 kg: 10 mg) | **ผู้ป่วยที่มีประวัติ HIT หรือแพ้ Heparin/LMWH** (ไม่มี cross-reactivity กับ HIT antibodies) | **ห้ามใช้หาก CrCl < 30 mL/min** |
 | Warfarin | 1st-Line (APS / ESRD) / Alternative | เริ่ม 2–5 mg OD + **Bridge ด้วย LMWH/UFH ≥ 5 วัน** จน **INR 2.0–3.0 ต่อเนื่อง ≥ 24 ชม.** | **ตัวเลือกเดียวใน Antiphospholipid Syndrome (APS)**, ESRD (CrCl < 15), หรือข้อจำกัดสิทธิยา | ห้ามหยุด Heparin ก่อน INR ได้เป้า! ห้ามใช้ใน **หญิงตั้งครรภ์ไตรมาส 1** (Teratogen) |
 
-### 2. Systemic Thrombolysis (High-Risk PE หรือ Rescue ใน Intermediate-High ที่ทรุดลง)
+#### 2.2 Systemic Thrombolysis (High-Risk PE หรือ Rescue ใน Intermediate-High ที่ทรุดลง)
 | ยา (Thrombolytic) | ระดับการเลือก (Line) | ขนาดยาและวิธีให้ | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / ข้อห้าม |
 |---|---|---|---|---|
 | Alteplase (rt-PA) | 1st-Line (High-Risk PE) | **100 mg IV infusion over 2 hours** (หรือ 50 mg IV bolus ใน Cardiac arrest) | **High-Risk (Massive) PE** หรือ Intermediate-High PE ที่เริ่มช็อก/ความดันตก | ห้ามใช้ในประวัติ ICH, Active bleeding, ผ่าตัดใหญ่/Stroke ใน 3 เดือน → ส่ง PERT ทำ **Catheter/Surgical Thrombectomy** แทน |
+
+### 3. Non-Pharmacologic & Procedures
+- **PERT / Thrombectomy**: ส่งทำ Catheter-directedหรือ Surgical thrombectomy ใน High-Risk PE ที่มีข้อห้าม Thrombolysis
+- **IVC Filter (ไม่ทำ Routine!)**: พิจารณาเฉพาะ Acute Proximal DVT/PE ที่มี **Absolute Contraindication ต่อ Anticoagulation** (เช่น ICH หรือ Active GI bleed) และต้องนัดเอาออกทันทีที่เริ่มยาได้
+
+### 4. Supportive Care
+- **Duration of Anticoagulation**: **Provoked VTE = 3 เดือน**; **Unprovoked VTE = ≥ 3 เดือน → Indefinite** (ประเมิน Bleeding risk ร่วม); **Active Cancer = ต่อเนื่อง**
+- **Oxygen & Analgesia**: ให้ O₂ เมื่อ SpO₂ < 90% และระงับอาการปวด Pleuritic chest pain
+
+### 5. Monitoring & Lab Follow-up
+- **48-Hour Telemetry (Intermediate-High)**: เฝ้าระวังใกล้ชิดเผื่อทรุดลงต้องทำ Rescue Thrombolysis
+- **3-Month Follow-up**: นัดตรวจประเมินอาการหอบค้าง (คัดกรอง **CTEPH** ด้วย Echo หากยังเหนื่อย!), คัดกรองมะเร็งตามวัยใน Unprovoked VTE และติดตาม INR 2.0–3.0 / CrCl ต่อเนื่อง
 
 ## Disposition & Follow-up
 

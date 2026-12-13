@@ -1,8 +1,8 @@
 import { ReactNode, useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import {
-  Calculator,
   CalendarClock,
+  ClipboardList,
   Home,
   Menu,
   Moon,
@@ -98,7 +98,7 @@ export function Layout({
             หน้าหลัก (Dashboard)
           </NavLink>
           <NavLink
-            to="/calculators"
+            to="/ward-basics"
             className={({ isActive }) =>
               `flex items-center gap-2.5 rounded-xl px-3 py-2 text-sm font-medium transition ${
                 isActive
@@ -107,8 +107,8 @@ export function Layout({
               }`
             }
           >
-            <Calculator className="h-4 w-4" />
-            Clinical Calculators
+            <ClipboardList className="h-4 w-4" />
+            Basic Ward Orders
           </NavLink>
           <NavLink
             to="/updates"
@@ -283,15 +283,15 @@ export function Layout({
           ค้นหา
         </button>
         <NavLink
-          to="/calculators"
+          to="/ward-basics"
           className={({ isActive }) =>
             `flex flex-col items-center gap-0.5 rounded-lg py-1 text-[10px] font-medium ${
               isActive ? 'text-teal-700 dark:text-teal-400' : 'text-slate-500 dark:text-slate-400'
             }`
           }
         >
-          <Calculator className="h-5 w-5" />
-          Calc
+          <ClipboardList className="h-5 w-5" />
+          Ward
         </NavLink>
         <NavLink
           to="/updates"

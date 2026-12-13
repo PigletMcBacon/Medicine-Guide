@@ -11,7 +11,7 @@ guidelineOrg: "ACC/AHA 2025 • ESC 2023 • Thai Heart"
 guidelineYear: 2025
 thaiCpg: "Thai Heart Association ACS Guideline"
 thaiCpgYear: 2020
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-13"
 nextReviewDue: "2027-12-08"
 status: current
 calculators: ["heart-score", "crcl"]
@@ -59,6 +59,13 @@ references: []
 - **Cardiogenic Shock / Malignant Arrhythmia**: ติด defibrillator pads พร้อมทันทีและ Activate Cath Lab เร่งด่วน
 
 ## Diagnostic Criteria & Differential Diagnosis
+
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: อาการเจ็บหน้าอก/Anginal equivalent + **12-Lead ECG ≤ 10 นาที** (ตรวจ V3R–V4R ใน Inferior MI และ V7–V9 เมื่อ STD V1–V3) + **Serial hs-cTn (0h และ 1–2h)** (ห้ามรอ Troponin ใน STEMI!)
+- **ค่า Cutoff ยืนยันโรค**:
+  - **STEMI**: New J-point STE ใน ≥ 2 contiguous leads — V2–V3 ชาย ≥40 ปี **≥ 2.0 mm**, ชาย <40 ปี **≥ 2.5 mm**, หญิง **≥ 1.5 mm**; Leads อื่น **≥ 1.0 mm**; V3R–V4R **≥ 0.5 mm** (≥ 1.0 mm ชาย <30 ปี); V7–V9 **≥ 0.5 mm**; หรือ Modified Sgarbossa **ST/S ≤ −0.25**
+  - **NSTEMI**: อาการขาดเลือด ± STD ≥ 0.5 mm / TWI + **hs-cTn > 99th percentile URL** ร่วมกับ Rise/Fall ชัดเจน
+  - **Unstable Angina**: อาการขาดเลือด (Rest / New-onset / Crescendo) โดย **Serial hs-cTn ≤ 99th percentile URL**
 
 ### 1. เกณฑ์วินิจฉัย Fourth Universal Definition of MI & ACS (ACC/AHA 2025)
 | ภาวะ (Entity) | เกณฑ์ ECG / Biomarker ชัดเจน | ข้อสังเกตสำคัญ |
@@ -115,14 +122,15 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Priority Order)
-1. **Step 1 — Stabilize & Anti-Ischemic (0–10 นาที)**: O₂ เฉพาะเมื่อ SpO₂ < 90%, เคี้ยว **Aspirin 300–325 mg** ทันที (หรือ P2Y12 หากแพ้ ASA รุนแรง), และให้ **Nitroglycerin** ลดเจ็บหน้าอก (หลัง Rule out RV MI / SBP < 90 / PDE-5i)
-2. **Step 2 — Reperfusion & Antithrombotic**:
-   - **STEMI**: **Primary PCI ≤ 90 นาที** (หรือ ≤ 120 นาทีส่งต่อ — Radial access + IVUS/OCT เป็น Class I) หรือ **Fibrinolysis ≤ 30 นาที** แล้วส่งทำ Pharmaco-invasive PCI ใน 2–24 ชม.
-   - **NSTE-ACS**: ให้ **Anticoagulant** (UFH หรือ Enoxaparin) + เลือกเวลาทำ Coronary angiography ตามความเสี่ยง (Immediate < 2 ชม. vs Early < 24 ชม.)
-3. **Step 3 — Secondary Prevention & Lipid/GDMT**: เริ่ม **High-Intensity Statin** ทันที, ปรับ **P2Y12 Inhibitor (DAPT)**, **PPI** ป้องกัน GI bleed, และเริ่ม Beta-blocker + ACEi/ARB เมื่อ Hemodynamic คงที่
+### 1. Immediate / ทำทันที
+- **Anti-ischemic & Antiplatelet (0–10 นาที)**: เคี้ยว **Aspirin 300–325 mg** ทันที (หรือ P2Y12 หากแพ้ ASA รุนแรง) + **Nitroglycerin** ลดเจ็บหน้าอก (หลัง Rule out RV MI, SBP < 90 mmHg, HR < 50 หรือ > 100/min และ PDE-5i ใน 24–48 ชม.)
+- **STEMI Reperfusion**: **Primary PCI ≤ 90 นาที** (หรือ ≤ 120 นาทีกรณีส่งต่อ) หรือ **Fibrinolysis ≤ 30 นาที** แล้วส่งทำ Pharmaco-invasive PCI ใน **2–24 ชม.**
+- **NSTE-ACS Anticoagulation & Risk Timing**: เริ่ม **UFH** หรือ **Enoxaparin** + แยกกลุ่ม Immediate Invasive (**< 2 ชม.** ใน Shock/Refractory pain/Arrhythmia/Acute HF) vs Early Invasive (**< 24 ชม.** เมื่อ GRACE > 140)
+- **เตรียม Cath Lab กรณีแพ้สารทึบแสง**: ใน **STEMI** ห้ามชะลอ Primary PCI ให้ **IV Hydrocortisone 200 mg + Antihistamine** ระหว่างนำเข้า Cath Lab และเลือก Iso-osmolar contrast; ใน **NSTE-ACS** ที่รอได้ ให้ Prednisolone 50 mg PO (13h, 7h, 1h ก่อนทำ) + Diphenhydramine
 
-### ยาและขนาดยาหลัก (ACC/AHA 2025 — 1 แถว = 1 ยา)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
+- **หมายเหตุกรณีแพ้ยา Aspirin**: หากเป็นเพียงผื่นเล็กน้อย/AERD และอาการคงที่สามารถทำ **Rapid Aspirin Desensitization**; แต่หากมีประวัติ **Anaphylaxis/Angioedema รุนแรง** ให้ใช้ **P2Y12 Inhibitor (Clopidogrel หรือ Ticagrelor)** ทันที
+
 | ยา (Drug) | ระดับการเลือก (Line) | ขนาดยา Loading → Maintenance | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / ปรับไต |
 |---|---|---|---|---|
 | Aspirin (ASA) | 1st-Line | 300–325 mg เคี้ยว → 81 mg PO OD | ผู้ป่วย ACS ทุกรายที่ไม่มีข้อห้ามเลือดออกรุนแรง | ไม่ต้องปรับไต; ใช้คู่ PPI ในกลุ่มเสี่ยงเลือดออก GI |
@@ -136,8 +144,20 @@ flowchart TD
 | Nitroglycerin (ISDN SL / NTG IV) | 1st-Line (Anti-ischemic) | ISDN 5 mg SL q5min (max 3) หรือ NTG 5–10 mcg/min IV drip | เจ็บหน้าอกต่อเนื่อง, HTN, หรือ Acute Pulmonary Edema | **ห้ามให้ใน RV Infarction, SBP < 90, HR < 50/> 100 หรือใช้ PDE-5i ใน 24–48 ชม.** |
 | Pantoprazole | 1st-Line (GI Protection) | 40 mg PO OD ตลอดช่วง DAPT | ผู้ป่วย DAPT ที่อายุ ≥ 65 ปี, ประวัติแผลกระเพาะ/GI bleed, กิน OAC/Steroid/NSAIDs | ปลอดภัยเมื่อใช้คู่ Clopidogrel (ไม่ยับยั้ง CYP2C19) |
 
-- **หมายเหตุกรณีแพ้ยา Aspirin**: หากเป็นเพียงผื่นเล็กน้อย/AERD และอาการคงที่สามารถทำ **Rapid Aspirin Desensitization**; แต่หากมีประวัติ **Anaphylaxis/Angioedema รุนแรง** ให้ใช้ **P2Y12 Inhibitor (Clopidogrel หรือ Ticagrelor)** ทันที
-- **หมายเหตุกรณีแพ้สารทึบแสง (Contrast Allergy)**: ใน **STEMI** ห้ามชะลอ Primary PCI ให้ IV Hydrocortisone 200 mg + Antihistamine ระหว่างนำเข้า Cath Lab และเลือก Iso-osmolar contrast; ใน **NSTE-ACS** ที่รอได้ ให้ Prednisolone 50 mg PO (13h, 7h, 1h ก่อนทำ) + Diphenhydramine
+### 3. Non-Pharmacologic & Procedures
+- **Primary PCI (ACC/AHA 2025 Class I)**: ใช้ **Radial access** เป็นหลัก, ใช้ **Intracoronary imaging (IVUS/OCT)** นำทางใน Complex PCI และพิจารณา **Complete revascularization** ใน Multivessel disease
+- **Pharmaco-invasive / Rescue PCI**: หลัง Fibrinolysis ให้ประเมินซ้ำที่ **60–90 นาที** — หากไม่เปิดให้ทำ Rescue PCI ทันที; หากเปิดได้ให้ส่งทำ Angiography ภายใน **2–24 ชม.**
+- **Cardiac Rehabilitation & Lifestyle**: ส่งเข้าโปรแกรม Cardiac Rehab, งดสูบบุหรี่ 100% และคุมอาหารลดไขมันอิ่มตัว/โซเดียม
+
+### 4. Supportive Care
+- **Oxygen Therapy**: ให้เฉพาะเมื่อ **`SpO₂ < 90%`** หรือมี Respiratory distress เท่านั้น (ไม่ให้ routine O₂ เมื่อ SpO₂ ปกติ)
+- **GDMT & Secondary Prevention**: เริ่ม **Beta-blocker** และ **ACEi/ARB** (ใน LVEF ≤ 40%, HTN, DM หรือ Anterior MI) เมื่อ Hemodynamic คงที่ภายใน 24 ชม.
+- **GI & Bleeding Protection**: ให้ Pantoprazole 40 mg PO OD คู่ DAPT ในกลุ่มเสี่ยงสูง (อายุ ≥ 65 ปี, ประวัติ UGIB/PUD, กิน OAC/NSAIDs/Steroid)
+
+### 5. Monitoring & Lab Follow-up
+- **Continuous ECG & Defibrillator Pads**: เฝ้าระวัง VF/VT, Complete AV block และ Hemodynamic instability ตลอด 24–48 ชม. แรก
+- **Serial hs-cTn & Repeat ECG**: ตรวจซ้ำทุก 15–30 นาทีหากยังเจ็บหน้าอก และตรวจหลัง Reperfusion (60–90 นาที) เพื่อดู ST-segment resolution ≥ 50%
+- **Electrolytes & Lipid Target**: คง **K⁺ > 4.0 mEq/L**, **Mg²⁺ > 2.0 mg/dL** และนัดเช็ก **Lipid Profile ใน 4–8 สัปดาห์** (ACC/AHA 2025: เพิ่ม non-statin หาก LDL-C ≥ 70 mg/dL)
 
 ## Disposition & Follow-up
 
@@ -153,7 +173,14 @@ flowchart TD
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-### ESC 0h/1h hs-cTn Algorithm & Risk Stratification (Class I)
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: อาการเจ็บหน้าอกขาดเลือด + **12-Lead ECG ≤ 10 นาที** + **ESC 0h/1h hs-cTn Algorithm** (Class I) และคำนวณ **GRACE Score** / ประเมิน **ARC-HBR**
+- **ค่า Cutoff ยืนยันโรค**:
+  - **Rule-Out (0h/1h)**: hs-cTnT 0h **< 5 ng/L** (เมื่อเจ็บ > 3 ชม.) หรือ 0h **< 12 ng/L** + Δ1h **< 3 ng/L**
+  - **Rule-In (0h/1h)**: hs-cTnT 0h **≥ 52 ng/L** หรือ Δ1h **≥ 5 ng/L**
+  - **High-Risk NSTE-ACS**: Confirmed NSTEMI, Dynamic ST/T changes, Transient STE, หรือ **GRACE Score > 140**
+
+### 1. ESC 0h/1h hs-cTn Algorithm & Risk Stratification (Class I)
 | กลุ่มความเสี่ยง (ESC 2023) | เกณฑ์วินิจฉัย / Cutoffs | แนวทางและระยะเวลาทำ Invasive |
 |---|---|---|
 | **Rule-Out (0h/1h Algorithm)** | hs-cTn 0h ต่ำมาก (เช่น hs-cTnT < 5 ng/L เมื่อเจ็บ >3 ชม.) หรือ 0h ต่ำ (< 12 ng/L) + Δ1h < 3 ng/L | ปลอดภัยในการ Rule-out NSTEMI; หาสาเหตุอื่น |
@@ -176,12 +203,12 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (ESC 2023 Priority Order)
-1. **Step 1 — Immediate Stabilization & ASA**: ให้ Aspirin load + Anti-ischemic therapy และประเมิน ARC-HBR bleeding risk
-2. **Step 2 — Anticoagulation & Timing of P2Y12**: เริ่ม **Fondaparinux** (หากทำ Cath ล่าช้า) หรือ **UFH** (หากทำ Cath เร็ว) โดย **ไม่ให้ Routine P2Y12 Pretreatment** ใน NSTE-ACS ที่วางแผนทำ Cath ≤ 24 ชม. (Class III)
-3. **Step 3 — Revascularization & Aggressive Lipid Target**: ทำ PCI ตาม Risk window + ตั้งเป้า **LDL-C < 55 mg/dL** (เริ่ม High-intensity statin ± Ezetimibe ตั้งแต่ Admit)
+### 1. Immediate / ทำทันที
+- **Stabilization & Anti-Ischemic**: เคี้ยว **Aspirin 150–300 mg** ทันที + Anti-ischemic therapy และประเมิน **ARC-HBR bleeding risk**
+- **Invasive Timing Strategy**: Very High-Risk NSTE-ACS ส่ง **Immediate Invasive < 2 ชม.**; High-Risk (GRACE > 140 / Confirmed NSTEMI) ส่ง **Early Invasive < 24 ชม.**
+- **P2Y12 Pretreatment Rule (ESC 2023 Class III)**: **ห้ามให้ Routine P2Y12 Pretreatment** ใน NSTE-ACS ที่วางแผนทำ Coronary angiography **≤ 24 ชม.**
 
-### จุดเน้นเฉพาะของ ESC 2023 (1 แถว = 1 ยา)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
 | ยา (Drug) | ระดับการเลือก (Line) | ขนาดยา (Dose) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง |
 |---|---|---|---|---|
 | Aspirin | 1st-Line | 150–300 mg PO load → 75–100 mg PO OD | ผู้ป่วย ACS ทุกราย | หากแพ้ ASA รุนแรง ให้ P2Y12 monotherapy |
@@ -190,6 +217,18 @@ flowchart TD
 | Clopidogrel | 2nd-Line / Alternative | 300–600 mg load → 75 mg PO OD | ผู้ป่วย High Bleeding Risk (ARC-HBR), สูงอายุ ≥ 70 ปี (เลือกพิจารณาได้), กิน OAC, หรือแพ้ยาอื่น | หลีกเลี่ยง Omeprazole |
 | Fondaparinux | 1st-Line (NSTE-ACS รอ Cath > 24 ชม.) | 2.5 mg SC OD | NSTE-ACS ที่ไม่ได้ทำ Cath ทันที (เสี่ยงเลือดออกต่ำสุด) | **ห้ามใช้หาก eGFR < 20 mL/min** และต้องเสริม **UFH bolus** ตอนทำ PCI! |
 | High-Intensity Statin (Atorvastatin / Rosuvastatin) | 1st-Line | Atorvastatin 80 mg หรือ Rosuvastatin 40 mg PO OD | ACS ทุกราย; เพิ่ม **Ezetimibe 10 mg** ทันทีหากเดิมกิน Statin อยู่แล้ว LDL-C ยัง ≥ 55 | **ESC Target: LDL-C < 55 mg/dL** และลดลง ≥ 50% จาก baseline |
+
+### 3. Non-Pharmacologic & Procedures
+- **PCI & Access**: เลือก Radial access + Complete revascularization ใน Multivessel disease ตามความเหมาะสม
+- **De-escalation / Abbreviated DAPT**: พิจารณา **Abbreviated DAPT (1–3 เดือน)** แล้วต่อ P2Y12 monotherapy ในผู้ป่วย High Bleeding Risk (ARC-HBR)
+
+### 4. Supportive Care
+- **Oxygen**: ให้เฉพาะเมื่อ `SpO₂ < 90%` หรือมี Hypoxemia
+- **PPI Gastroprotection**: ให้คู่ DAPT ตลอดระยะเวลารักษาในผู้ป่วยเสี่ยงเลือดออก GI
+
+### 5. Monitoring & Lab Follow-up
+- **0h/1h hs-cTn & ARC-HBR**: ติดตามอาการ/ECG ต่อเนื่องและประเมิน Bleeding risk
+- **Lipid Profile Follow-up (4–6 สัปดาห์)**: เป้าหมาย **LDL-C < 55 mg/dL** และลดลง **≥ 50%** จาก baseline (เพิ่ม Ezetimibe/PCSK9i หากไม่ถึงเป้า)
 
 ## Disposition & Follow-up
 
@@ -204,8 +243,15 @@ flowchart TD
 
 ## Diagnostic Criteria & Differential Diagnosis
 
-- ใช้เกณฑ์ ECG STEMI (J-point ≥ 1.0 mm ใน ≥ 2 leads; V2–V3 ชาย ≥ 2.0 mm / หญิง ≥ 1.5 mm) และ NSTEMI สากลร่วมกับระบบส่งภาพ ECG ปรึกษาอายุรแพทย์โรคหัวใจประจำเครือข่ายจังหวัด (**Tele-ECG STEMI Fast Track**)
-- **เช็ก Absolute Contraindications ก่อน Fibrinolysis ทุกราย**: ประวัติ ICH ตลอดชีวิต, Ischemic stroke ใน 3 เดือน, Active internal bleeding, สงสัย Aortic dissection, Brain tumor/AVM, อุบัติเหตุศีรษะรุนแรงใน 3 เดือน
+### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
+- **วินิจฉัยจากอะไร**: อาการเจ็บหน้าอกขาดเลือด + **12-Lead ECG (≤ 10 นาที)** ส่งเข้าเครือข่าย **Tele-ECG STEMI Fast Track** พร้อมเช็ก Fibrinolytic Contraindications
+- **ค่า Cutoff ยืนยันโรค**:
+  - **STEMI**: J-point STE **≥ 1.0 mm** ใน ≥ 2 contiguous leads (V2–V3 ชาย **≥ 2.0 mm** / หญิง **≥ 1.5 mm**) — **ห้ามรอผล hs-cTn ก่อนฉีดยาละลายลิ่มเลือด!**
+  - **NSTEMI**: อาการขาดเลือด + ผล **hs-cTnI / hs-cTnT** สูงกว่า 99th URL
+
+### 1. เกณฑ์ Tele-ECG & ข้อห้ามเด็ดขาดก่อนให้ Fibrinolysis
+- **Tele-ECG Fast Track**: ใช้เกณฑ์ ECG STEMI (J-point ≥ 1.0 mm ใน ≥ 2 leads; V2–V3 ชาย ≥ 2.0 mm / หญิง ≥ 1.5 mm) และ NSTEMI สากลร่วมกับระบบส่งภาพ ECG ปรึกษาอายุรแพทย์โรคหัวใจประจำเครือข่ายจังหวัด
+- **Absolute Contraindications ก่อน Fibrinolysis ทุกราย**: ประวัติ ICH ตลอดชีวิต, Ischemic stroke ใน 3 เดือน, Active internal bleeding, สงสัย Aortic dissection, Brain tumor/AVM, อุบัติเหตุศีรษะรุนแรงใน 3 เดือน
 
 ## Lab & Imaging Workup
 
@@ -223,18 +269,29 @@ flowchart TD
 
 ## Treatment & Practical Order Set
 
-### ลำดับความสำคัญในการรักษา (Thai STEMI Fast Track Priority)
-1. **Step 1 — Tele-ECG & Aspirin/Clopidogrel**: เคี้ยว **Aspirin 300 mg** + **Clopidogrel 300 mg** (หรือ 75 mg หากอายุ >75 ปี) และเช็ก Fibrinolytic checklist
-2. **Step 2 — Fibrinolysis ≤ 30 นาที**: ฉีด **Tenecteplase** (Preferred) หรือ **Streptokinase** พร้อม **Enoxaparin/UFH**
-3. **Step 3 — Pharmaco-invasive Transfer**: ประเมิน ECG ที่ **60–90 นาที** (หาก ST ลด < 50% หรือยังเจ็บ = **Rescue PCI ทันที**; หากเปิดได้ = ส่งต่อทำ Cath ภายใน **2–24 ชม.**)
+### 1. Immediate / ทำทันที
+- **Tele-ECG & Dual Antiplatelet**: เคี้ยว **Aspirin 300 mg** + **Clopidogrel 300 mg** (หรือ **75 mg** หากอายุ > 75 ปี) และเช็ก Fibrinolytic checklist
+- **Fibrinolysis ≤ 30 นาที (Door-to-Needle)**: หากส่งต่อไปทำ Primary PCI ไม่ทัน **120 นาที** → ฉีด **Tenecteplase** (Preferred) หรือ **Streptokinase** พร้อม **Enoxaparin/UFH** ทันที (ห้ามให้ Streptokinase ซ้ำในชีวิต!)
 
-### ยาละลายลิ่มเลือดและยาร่วมที่มีใช้จริงใน รพ.ไทย (1 แถว = 1 ยา)
+### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
 | ยา (Drug) | ระดับการเลือก (Line) | ขนาดยา (Dose) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังในบริบทไทย |
 |---|---|---|---|---|
 | Tenecteplase (TNK) | 1st-Line (Fibrin-specific) | 30–50 mg ตามน้ำหนัก (0.5 mg/kg) IV bolus ใน 5–10 วิ | ผู้ป่วย STEMI ที่ส่ง PCI ไม่ทัน 120 นาที โดยเฉพาะผู้เคยได้ SK มาก่อน | **ลดขนาดลง 50% หากอายุ ≥ 75 ปี!** |
 | Streptokinase (SK) | 2nd-Line / Alternative (รพช.) | 1.5 million units IV drip ใน 60 นาที | ใช้เมื่อไม่มี TNK/Alteplase ใน รพช. และ**ไม่เคยได้รับ SK มาก่อนในชีวิต** | ระวัง Hypotension / Allergic reaction และ **ห้ามให้ซ้ำในชีวิต!** |
 | Clopidogrel (คู่ Fibrinolysis) | 1st-Line (P2Y12 คู่ยาละลายลิ่มเลือด) | 300 mg PO load → 75 mg OD (อายุ >75y: 75 mg ไม่ load) | ผู้ป่วย STEMI ที่ได้ Fibrinolysis ทุกราย (หรือแพ้ Aspirin ใช้เดี่ยว) | **ห้าม load Ticagrelor หรือ Prasugrel คู่ Fibrinolysis!** |
 | Enoxaparin (คู่ Fibrinolysis) | 1st-Line (Anticoagulant) | <75y: 30 mg IV bolus + 1 mg/kg SC q12h | ผู้ป่วย STEMI ที่ได้ Fibrinolysis และ CrCl ≥ 30 (อายุ ≥75y: 0.75 mg/kg SC ไม่ bolus) | **CrCl < 30 mL/min**: ลดเป็น 1 mg/kg SC q24h หรือเปลี่ยนเป็น UFH |
+
+### 3. Non-Pharmacologic & Procedures
+- **Pharmaco-invasive Transfer (2–24 ชม.)**: ส่งต่อผู้ป่วยที่เปิดหลอดเลือดสำเร็จไปยัง รพ.ศูนย์ เพื่อทำ Coronary angiography ภายใน **2–24 ชม.**
+- **Rescue PCI**: ส่งต่อทำ PCI ฉุกเฉินทันทีหากประเมินไม่ตอบสนองต่อ Fibrinolysis ที่ 60–90 นาที
+
+### 4. Supportive Care
+- **Oxygen & Hemodynamic Monitoring**: ให้ O₂ เฉพาะเมื่อ `SpO₂ < 90%`; เตรียม Atropine/IV fluid กรณีเกิด Hypotension ระหว่างหยด Streptokinase
+- **Anti-ischemic & Statin**: ให้ High-intensity statin + PPI ร่วมด้วยตั้งแต่แรกรับ
+
+### 5. Monitoring & Lab Follow-up
+- **Reperfusion Check (60–90 นาทีหลัง Fibrinolysis)**: ทำ 12-Lead ECG ซ้ำ — หาก ST ลด **< 50%** หรือยังเจ็บหน้าอก → **Rescue PCI ทันที!**
+- **Bleeding & Renal Check**: เฝ้าระวัง ICH/GI bleed และเช็ก CrCl เพื่อปรับขนาด Enoxaparin (ลดเป็น q24h เมื่อ CrCl < 30 mL/min)
 
 <!-- source: comparison -->
 
