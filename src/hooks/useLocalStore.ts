@@ -18,7 +18,48 @@ const STORAGE_KEYS = {
   recents: 'medguide:recents:v1',
   notes: 'medguide:notes:v1',
   theme: 'medguide:theme:v1',
+  fontScale: 'medguide:font-scale:v1',
 } as const;
+
+export const FONT_SCALE_STEPS = [0.92, 1, 1.08, 1.18] as const;
+
+export function useFontScale() {
+  const [scaleIndex, setScaleIndex] = useState<number>(() => {
+    const raw = localStorage.getItem(STORAGE_KEYS.fontScale);
+    const parsed = raw !== null ? Number.parseInt(raw, 10) : 1;
+    if (Number.isNaN(parsed) || parsed < 0 || parsed >= FONT_SCALE_STEPS.length) {
+      return 1;
+    }
+    return parsed;
+  });
+
+  useEffect(() => {
+    const scale = FONT_SCALE_STEPS[scaleIndex] ?? 1;
+    document.documentElement.style.setProperty('--reading-scale', String(scale));
+    localStorage.setItem(STORAGE_KEYS.fontScale, String(scaleIndex));
+  }, [scaleIndex]);
+
+  const decrease = useCallback(() => {
+    setScaleIndex((prev) => Math.max(0, prev - 1));
+  }, []);
+
+  const increase = useCallback(() => {
+    setScaleIndex((prev) => Math.min(FONT_SCALE_STEPS.length - 1, prev + 1));
+  }, []);
+
+  const reset = useCallback(() => {
+    setScaleIndex(1);
+  }, []);
+
+  return {
+    scaleIndex,
+    canDecrease: scaleIndex > 0,
+    canIncrease: scaleIndex < FONT_SCALE_STEPS.length - 1,
+    decrease,
+    increase,
+    reset,
+  };
+}
 
 function safeReadJson<T>(key: string, fallback: T): T {
   try {

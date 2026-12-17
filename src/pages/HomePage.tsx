@@ -11,6 +11,7 @@ import {
   List,
   Search,
   Sparkles,
+  X,
 } from 'lucide-react';
 import {
   ClinicalSetting,
@@ -120,76 +121,101 @@ export function HomePage({
         </div>
       </section>
 
-      {/* Bookmarks & Recently Viewed */}
-      {(bookmarkedItems.length > 0 || recentItems.length > 0) && (
-        <section className="grid grid-cols-1 gap-6 md:grid-cols-2">
-          {bookmarkedItems.length > 0 && (
-            <div className="min-w-0 overflow-hidden rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
-              <div className="mb-3 flex items-center gap-2 text-sm font-bold text-slate-900 dark:text-slate-100">
-                <Bookmark className="h-4 w-4 shrink-0 fill-amber-400 text-amber-500" />
-                ปักหมุดไว้ (Bookmarks)
-              </div>
-              <div className="space-y-1.5">
-                {bookmarkedItems.map((g) => (
+      {/* Enhanced Pinned Bookmarks Quick-Access Shelf */}
+      {bookmarkedItems.length > 0 ? (
+        <section
+          aria-label="ทางลัดโรคที่ปักหมุดไว้"
+          className="rounded-2xl border border-amber-200/80 bg-amber-50/45 p-3.5 sm:p-4 dark:border-amber-900/50 dark:bg-amber-950/20"
+        >
+          <div className="mb-2.5 flex items-center justify-between gap-2">
+            <div className="flex items-center gap-2 text-xs font-bold text-amber-900 sm:text-sm dark:text-amber-200">
+              <Bookmark className="h-4 w-4 shrink-0 fill-amber-400 text-amber-500" />
+              ปักหมุดที่ใช้บ่อย ({bookmarkedItems.length})
+            </div>
+            <span className="text-[11px] text-amber-700/80 dark:text-amber-300/75">
+              กดเพื่อเปิดทันที
+            </span>
+          </div>
+          <div className="flex flex-wrap gap-2">
+            {bookmarkedItems.map((g) => {
+              const spec = SPECIALTY_MAP[g.meta.specialty];
+              return (
+                <div
+                  key={`pin-${g.meta.id}`}
+                  className="inline-flex max-w-full items-center overflow-hidden rounded-xl border border-amber-200/90 bg-white shadow-xs transition hover:border-teal-500 dark:border-amber-800/60 dark:bg-slate-900"
+                >
                   <Link
-                    key={g.meta.id}
                     to={`/guideline/${g.meta.slug}`}
-                    className="flex min-w-0 items-center justify-between gap-2 rounded-xl px-3 py-2 text-sm transition hover:bg-slate-50 dark:hover:bg-slate-800"
+                    className="flex min-w-0 items-center gap-2 px-3 py-1.5 text-xs font-semibold text-slate-800 hover:text-teal-700 dark:text-slate-100 dark:hover:text-teal-300"
                   >
-                    <div className="min-w-0 flex-1">
-                      <div className="truncate font-semibold text-slate-900 dark:text-slate-100">
-                        {g.meta.title}
-                      </div>
-                      <div className="truncate text-xs text-slate-500 dark:text-slate-400">
-                        {g.meta.titleTh}
-                      </div>
-                    </div>
-                    <span className="shrink-0 rounded-md bg-slate-100 px-2 py-0.5 font-mono text-[11px] font-semibold text-slate-600 dark:bg-slate-800 dark:text-slate-300">
+                    <span
+                      className="h-2 w-2 shrink-0 rounded-full"
+                      style={{ backgroundColor: spec.accentHex }}
+                    />
+                    <span className="truncate">{g.meta.title}</span>
+                    <span className="shrink-0 font-mono text-[10px] text-slate-400">
                       {g.meta.guidelineYear}
                     </span>
                   </Link>
-                ))}
-              </div>
-            </div>
-          )}
+                  <button
+                    type="button"
+                    onClick={() => onToggleBookmark(g.meta.slug)}
+                    className="border-l border-amber-100 px-2 py-1.5 text-slate-400 transition hover:bg-rose-50 hover:text-rose-600 dark:border-slate-800 dark:hover:bg-rose-950/40 dark:hover:text-rose-400"
+                    aria-label={`เอา ${g.meta.title} ออกจากที่ปักหมุด`}
+                    title="เอาออกจากที่ปักหมุด"
+                  >
+                    <X className="h-3.5 w-3.5" />
+                  </button>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+      ) : (
+        <div className="flex items-center gap-2 rounded-2xl border border-dashed border-slate-200 bg-white/70 px-3.5 py-2.5 text-xs text-slate-500 dark:border-slate-800 dark:bg-slate-900/50 dark:text-slate-400">
+          <Bookmark className="h-3.5 w-3.5 shrink-0 text-amber-500" />
+          <span>
+            กดไอคอนบุ๊กมาร์กข้างชื่อโรค เพื่อปักหมุดโรคที่ใช้บ่อย (เช่น DKA, Sepsis, HF) ไว้เปิดเร็วในแถวบนสุด
+          </span>
+        </div>
+      )}
 
-          {recentItems.length > 0 && (
-            <div className="min-w-0 overflow-hidden rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
-              <div className="mb-3 flex items-center gap-2 text-sm font-bold text-slate-900 dark:text-slate-100">
-                <Clock className="h-4 w-4 shrink-0 text-teal-600 dark:text-teal-400" />
-                เปิดดูล่าสุด (Recently Viewed)
-              </div>
-              <div className="space-y-1.5">
-                {recentItems.slice(0, 5).map((g) => (
-                  <Link
-                    key={g.meta.id}
-                    to={`/guideline/${g.meta.slug}`}
-                    className="flex min-w-0 items-center justify-between gap-2 rounded-xl px-3 py-2 text-sm transition hover:bg-slate-50 dark:hover:bg-slate-800"
-                  >
-                    <div className="min-w-0 flex-1">
-                      <div className="truncate font-semibold text-slate-900 dark:text-slate-100">
-                        {g.meta.title}
-                      </div>
-                      <div className="truncate text-xs text-slate-500 dark:text-slate-400">
-                        {g.meta.titleTh}
-                      </div>
-                    </div>
-                    <span className="shrink-0 rounded-md bg-slate-100 px-2 py-0.5 font-mono text-[11px] font-semibold text-slate-600 dark:bg-slate-800 dark:text-slate-300">
-                      {g.meta.guidelineYear}
-                    </span>
-                  </Link>
-                ))}
-              </div>
-            </div>
-          )}
+      {/* Recently Viewed */}
+      {recentItems.length > 0 && (
+        <section className="min-w-0 overflow-hidden rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
+          <div className="mb-3 flex items-center gap-2 text-sm font-bold text-slate-900 dark:text-slate-100">
+            <Clock className="h-4 w-4 shrink-0 text-teal-600 dark:text-teal-400" />
+            เปิดดูล่าสุด (Recently Viewed)
+          </div>
+          <div className="grid grid-cols-1 gap-1.5 sm:grid-cols-2 lg:grid-cols-3">
+            {recentItems.slice(0, 6).map((g) => (
+              <Link
+                key={g.meta.id}
+                to={`/guideline/${g.meta.slug}`}
+                className="flex min-w-0 items-center justify-between gap-2 rounded-xl px-3 py-2 text-sm transition hover:bg-slate-50 dark:hover:bg-slate-800"
+              >
+                <div className="min-w-0 flex-1">
+                  <div className="truncate font-semibold text-slate-900 dark:text-slate-100">
+                    {g.meta.title}
+                  </div>
+                  <div className="truncate text-xs text-slate-500 dark:text-slate-400">
+                    {g.meta.titleTh}
+                  </div>
+                </div>
+                <span className="shrink-0 rounded-md bg-slate-100 px-2 py-0.5 font-mono text-[11px] font-semibold text-slate-600 dark:bg-slate-800 dark:text-slate-300">
+                  {g.meta.guidelineYear}
+                </span>
+              </Link>
+            ))}
+          </div>
         </section>
       )}
 
-      {/* 10 Specialties Grid */}
+      {/* Specialties Grid */}
       <section>
         <div className="mb-3 flex items-center justify-between">
           <h2 className="text-base font-bold text-slate-900 dark:text-slate-100">
-            หมวดหมู่ตามสาขาอายุรศาสตร์ (10 สาขา)
+            หมวดหมู่ตามสาขา ({SPECIALTIES.length} สาขา)
           </h2>
           <span className="text-xs text-slate-500 dark:text-slate-400">
             ทั้งหมด {guidelines.length} Guidelines
@@ -272,7 +298,7 @@ export function HomePage({
               className="rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 focus:border-teal-500 focus:outline-none dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200"
               aria-label="กรองตามสาขา"
             >
-              <option value="ALL">ทุกสาขา (10 สาขา)</option>
+              <option value="ALL">ทุกสาขา ({SPECIALTIES.length} สาขา)</option>
               {SPECIALTIES.map((s) => (
                 <option key={s.id} value={s.id}>
                   {s.shortName} — {s.nameTh}

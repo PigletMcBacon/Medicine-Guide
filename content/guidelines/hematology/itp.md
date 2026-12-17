@@ -33,84 +33,84 @@ changelog:
 references: []
 ---
 
-## Red Flags & Immediate Stabilization
-
-- **Life-Threatening / Intracranial Bleeding (ICH หรือ Massive GI Bleed)**: ให้พร้อมกัน **3 อย่างทันที**:
-  1. **IV Methylprednisolone 1 g/day** (หรือ IV Dexamethasone 40 mg)
-  2. **IVIG 1 g/kg/day × 1–2 วัน** (ดันเกล็ดเลือดขึ้นเร็วที่สุดใน 24–48 ชม.)
-  3. **Platelet Transfusion** (เฉพาะในเลือดออกวิกฤตถึงชีวิต!)
-- **ห้ามเติมเกล็ดเลือดใน ITP ที่ไม่มีเลือดออกรุนแรง!** (เกล็ดเลือดจะถูกแอนติบอดีทำลายทันทีในไม่กี่นาที)
-- **เช็ก PBS ก่อนเสมอ**: ตัด **EDTA-Induced Pseudothrombocytopenia (Platelet clumping)** ออกก่อนสั่งรักษา!
-
 ## Diagnostic Criteria & Differential Diagnosis
 
 ### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
-- **วินิจฉัยจากอะไร**: เป็น **Diagnosis of Exclusion** — ต้องดู **CBC + Peripheral Blood Smear (PBS)** (ตัด Pseudothrombocytopenia / Schistocytes / Blasts), **PT/aPTT ปกติ**, และตรวจ **HIV / HBsAg / Anti-HCV** ในผู้ใหญ่ทุกราย
-- **ค่า Cutoff ยืนยันโรค**: **Isolated `Plt < 100,000/µL`** • **เกณฑ์เริ่มรักษา**: **`Plt < 30,000/µL`** หรือมี **Active mucosal bleeding (Wet purpura)** • **เกณฑ์ Admit**: วินิจฉัยใหม่ **`Plt < 20,000/µL`** หรือมีเลือดออกตามเยื่อบุ/ICH
+- **แนวทางวินิจฉัย**: เป็น Diagnosis of Exclusion ต้องตรวจ CBC + Peripheral Blood Smear (PBS) เพื่อตัด Pseudothrombocytopenia, Schistocytes และ Blasts ร่วมกับ PT/aPTT ปกติ และส่งตรวจ **HIV / HBsAg / Anti-HCV** ในผู้ใหญ่ทุกราย
+- **ค่าตัดตัดสินสำคัญ**: Isolated **Plt < 100,000/µL** • เกณฑ์เริ่มรักษาคือ **Plt < 30,000/µL** หรือมี Active mucosal bleeding (Wet purpura) • เกณฑ์ Admit คือวินิจฉัยใหม่ที่มี **Plt < 20,000/µL** หรือมีเลือดออกตามเยื่อบุ/ICH
 
 ### 1. เกณฑ์การวินิจฉัยและระยะโรค ITP (ASH 2019 — Diagnosis of Exclusion)
 | เกณฑ์ / หมวดหมู่ | ค่า Cutoff และลักษณะจำเพาะ | หมายเหตุสำคัญ |
 |---|---|---|
 | **เกณฑ์วินิจฉัย Primary ITP** | **Isolated Thrombocytopenia `Plt < 100,000/µL`** โดย Hb, WBC, PT/aPTT ปกติ | ต้องตัดสาเหตุ Secondary ITP และ Pseudothrombocytopenia ออกแล้ว |
-| **Peripheral Blood Smear (PBS)** | เห็น **Large / Giant platelets**; **ไม่มี Schistocytes, ไม่มี Blasts, ไม่มี Clumping** | หากสงสัย EDTA clumping ให้เจาะซ้ำหลอดฝาฟ้า (Citrate tube) |
-| **เกณฑ์เริ่มรักษา (ASH 2019)** | **`Plt < 30,000/µL`** หรือมี **Active mucosal bleeding** (Wet purpura!) | หาก **`Plt ≥ 30,000/µL`** และไม่มีเลือดออก → **Observe ไม่ต้องให้ยา** |
-| **เกณฑ์รับไว้รักษา (Admission)** | ITP วินิจฉัยใหม่ที่มี **`Plt < 20,000/µL`** หรือมีเลือดออกตามเยื่อบุ/ICH | หากเป็น ITP เดิมที่คงที่ `Plt ≥ 20,000` ไม่มีเลือดออก ดูแลแบบ OPD ได้ |
+| **Peripheral Blood Smear (PBS)** | พบ Large / Giant platelets; ไม่มี Schistocytes, ไม่มี Blasts, ไม่มี Clumping | หากสงสัย EDTA clumping ให้เจาะซ้ำหลอดฝาฟ้า (Citrate tube) |
+| **เกณฑ์เริ่มรักษา (ASH 2019)** | **Plt < 30,000/µL** หรือมี Active mucosal bleeding (Wet purpura) | หาก `Plt ≥ 30,000/µL` และไม่มีเลือดออก ให้ติดตามอาการโดยไม่ต้องให้ยา |
+| **เกณฑ์รับไว้รักษา (Admission)** | ITP วินิจฉัยใหม่ที่มี **Plt < 20,000/µL** หรือมีเลือดออกตามเยื่อบุ/ICH | หากเป็น ITP เดิมที่อาการคงที่ `Plt ≥ 20,000` ไม่มีเลือดออก สามารถดูแลแบบ OPD ได้ |
 | **ระยะของโรค (Phases)** | Newly diagnosed (**< 3 เดือน**), Persistent (**3–12 เดือน**), Chronic (**> 12 เดือน**) | ใช้กำหนดจังหวะการพิจารณา 2nd-Line (TPO-RA/Rituximab/Splenectomy) |
 
-### 2. ภาวะที่ต้องแยกจาก Primary ITP (Secondary Causes — สำคัญในไทย!)
-- **การติดเชื้อ**: **HIV, HCV, HBV** (ต้องตรวจทุกราย!), *H. pylori*, และในบริบทไทยหากมีไข้ร่วมด้วยต้องแยก **Dengue Fever / Leptospirosis / Scrub Typhus**!
+### 2. ภาวะที่ต้องแยกจาก Primary ITP (Secondary Causes — บริบทไทย)
+- **การติดเชื้อ**: **HIV, HCV, HBV** (ต้องตรวจทุกราย), *H. pylori* และในบริบทไทยหากมีไข้ร่วมด้วยต้องแยก **Dengue Fever / Leptospirosis / Scrub Typhus**
 - **โรคภูมิคุ้มกัน / ยา / ตั้งครรภ์**: SLE / APS, ยา (Rifampicin, Vancomycin, TMP-SMX, Quinine, Heparin [HIT]), Gestational thrombocytopenia / HELLP
 
 ## Lab & Imaging Workup
 
 ### 1. STAT / ทำทันที (Immediate Priority)
-- [ ] **CBC + Peripheral Blood Smear (STAT)** — ยืนยัน Isolated `Plt < 100,000/µL`, ตัด **Pseudothrombocytopenia (Platelet clumping)** และตัด **Schistocytes (TTP/DIC) / Blasts (Leukemia)**
-- [ ] **PT / INR & aPTT** — ยืนยันว่า Coagulogram ปกติ (แยกจาก DIC / Cirrhosis)
+- [ ] **CBC + Peripheral Blood Smear (STAT)** — ยืนยัน Isolated `Plt < 100,000/µL`, ตัด Pseudothrombocytopenia (Platelet clumping) และตัด Schistocytes (TTP/DIC) / Blasts (Leukemia)
+- [ ] **PT / INR & aPTT** — ยืนยันว่า Coagulogram ปกติ เพื่อแยกจาก DIC และ Cirrhosis
 
 ### 2. Core Diagnostic / ยืนยันการวินิจฉัย
-- [ ] **Anti-HIV, HBsAg, Anti-HCV (บังคับส่งในผู้ใหญ่ที่เป็น ITP ใหม่ทุกราย!)** — คัดกรอง Secondary ITP และป้องกัน **HBV Reactivation** ก่อนให้ Steroid/Rituximab
-- [ ] **Urine Pregnancy Test** — ในหญิงวัยเจริญพันธุ์ทุกราย (แยก Gestational thrombocytopenia / HELLP และช่วยเลือกยาที่ปลอดภัย)
+- [ ] **Anti-HIV, HBsAg, Anti-HCV (ส่งในผู้ใหญ่ที่เป็น ITP ใหม่ทุกราย)** — คัดกรอง Secondary ITP และป้องกัน HBV Reactivation ก่อนให้ Steroid หรือ Rituximab
+- [ ] **Urine Pregnancy Test** — ส่งในหญิงวัยเจริญพันธุ์ทุกราย เพื่อแยก Gestational thrombocytopenia / HELLP และช่วยเลือกยาที่ปลอดภัย
 
 ### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
 - [ ] **H. pylori Test (Urea breath / Stool Ag) & ANA / Antiphospholipid** — ส่งเมื่อมีอาการเข้าได้กับ SLE/APS หรือพิจารณา *H. pylori* eradication ในผู้ใหญ่
-- [ ] **Bone Marrow Exam?** — **ไม่จำเป็นต้องทำ Routine!** ทำเฉพาะเมื่ออายุ > 60 ปีที่มีอาการผิดปกติ, มี Cytopenia อื่นร่วม, ม้ามโต หรือไม่ตอบสนองต่อ First-line therapy
+- [ ] **Bone Marrow Exam** — ไม่จำเป็นต้องทำเป็นประจำ ให้ทำเฉพาะเมื่ออายุ > 60 ปีที่มีอาการผิดปกติ, มี Cytopenia อื่นร่วม, ม้ามโต หรือไม่ตอบสนองต่อ First-line therapy
 
 ## Treatment & Practical Order Set
 
 ### 1. Immediate / ทำทันที
-- **Life-Threatening / ICH / Massive GI Bleed / Wet Purpura รุนแรง**: ให้พร้อมกัน **3 อย่างทันที**: **IV Methylprednisolone 1 g/day** (หรือ IV Dexamethasone 40 mg) + **IVIG 1 g/kg/day × 1–2 วัน** + **Platelet Transfusion**
-- **ห้ามเติมเกล็ดเลือดในรายไม่มีเลือดออกรุนแรง**: เกล็ดเลือดจะถูกแอนติบอดีทำลายทันทีในไม่กี่นาที
+- **Life-Threatening / ICH / Massive GI Bleed / Wet Purpura รุนแรง**: ให้พร้อมกัน 3 อย่างทันที ได้แก่ **IV Methylprednisolone 1 g/day** (หรือ **IV Dexamethasone 40 mg**) + **IVIG 1 g/kg/day × 1–2 วัน** + **Platelet Transfusion**
+- **หลีกเลี่ยงการเติมเกล็ดเลือดในรายที่ไม่มีเลือดออกรุนแรง**: เกล็ดเลือดที่ให้เข้าไปจะถูกแอนติบอดีทำลายในไม่กี่นาที
 - **ตัด Pseudothrombocytopenia ก่อนเสมอ**: ดู PBS หากสงสัย EDTA clumping ให้เจาะซ้ำหลอดฝาฟ้า (Citrate tube)
 
 ### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
 | ยา (Drug) | ระดับคำแนะนำ (Line of Therapy) | ขนาดยาและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังสำคัญ |
 |---|---|---|---|---|
-| **Dexamethasone** | **1st-Line (Preferred ขึ้นเร็ว)** | **40 mg PO หรือ IV OD × 4 วัน** (ซ้ำได้อีก 1–2 รอบห่าง 2–4 สัปดาห์) | ต้องการให้เกล็ดเลือดขึ้นเร็ว (**2–4 วัน**), ลดระยะเวลาสัมผัสสเตียรอยด์ | ระวังน้ำตาลพุ่งใน DM, นอนไม่หลับ, ความดันสูง; เช็ก HBsAg ก่อนเสมอ |
-| **Prednisolone** | **1st-Line (มาตรฐาน)** | **1 mg/kg/day** (max 80 mg) PO OD × 2–3 สัปดาห์แล้วรีบ taper | ผู้ป่วย ITP ทั่วไปที่ไม่รีบด่วน หรือ **หญิงตั้งครรภ์** (ใช้ขนาดต่ำสุดที่คุมได้) | **ห้ามให้ Steroid รวมเกิน 6 สัปดาห์!** (ASH 2019 คัดค้านชัดเจน) |
-| **IVIG** | **1st-Line Adjunct / Alternative (เร่งด่วน)** | **1 g/kg/day IV × 1–2 วัน** | เลือดออกรุนแรง (Wet purpura/ICH), เตรียมผ่าตัดฉุกเฉิน, **มีข้อห้ามต่อ Steroid** หรือหญิงตั้งครรภ์ใกล้คลอด | เกล็ดเลือดขึ้นเร็วสุดใน **24–48 ชม.**; ระวังปวดหัว, AKI, ลิ่มเลือด, TACO |
-| **IV Methylprednisolone** | **1st-Line (Emergency Life-Threatening)** | **1 g IV OD × 3 วัน** (คู่กับ IVIG + Platelet) | **Intracranial Hemorrhage (ICH) หรือ Massive GI Bleed** | ให้ร่วมกับ **Platelet transfusion** เฉพาะในเลือดออกวิกฤตถึงชีวิตเท่านั้น! |
-| **Eltrombopag / Romiplostim (TPO-RA)** | **2nd-Line (Steroid-Refractory/Dependent)** | Eltrombopag 25–75 mg PO OD (ท้องว่าง ห่างแคลเซียม/นม) | ITP ที่ดื้อหรือกลับเป็นซ้ำหลัง Steroid (เป็นโรค ≥ 3 เดือน) ต้องการเลี่ยงยากดภูมิ | ตรวจ LFT เป็นระยะ (Eltrombopag) และเฝ้าระวังลิ่มเลือดอุดตัน |
-| **Rituximab** | **2nd-Line (Alternative)** | **375 mg/m² IV สัปดาห์ละครั้ง × 4 สัปดาห์** | ผู้ป่วยที่ไม่ต้องการกินยาต่อเนื่อง (TPO-RA) และยังไม่ต้องการตัดม้าม | **บังคับเช็ก HBsAg + Anti-HBc ก่อนให้!** (เสี่ยง HBV Reactivation ถึงตาย!) |
+| **Dexamethasone** | 1st-Line (Preferred ขึ้นเร็ว) | **40 mg PO หรือ IV OD × 4 วัน** (ซ้ำได้อีก 1–2 รอบห่าง 2–4 สัปดาห์) | ต้องการให้เกล็ดเลือดขึ้นเร็ว (**2–4 วัน**) และลดระยะเวลาสัมผัสสเตียรอยด์ | ระวังน้ำตาลพุ่งใน DM, นอนไม่หลับ, ความดันสูง; ตรวจ HBsAg ก่อนเสมอ |
+| **Prednisolone** | 1st-Line (มาตรฐาน) | **1 mg/kg/day (max 80 mg) PO OD** × 2–3 สัปดาห์แล้วรีบ taper | ผู้ป่วย ITP ทั่วไปที่ไม่รีบด่วน หรือหญิงตั้งครรภ์ (ใช้ขนาดต่ำสุดที่คุมได้) | **ไม่ควรให้ Steroid รวมเกิน 6 สัปดาห์** (ASH 2019 คัดค้านการใช้ระยะยาว) |
+| **IVIG** | 1st-Line Adjunct / Alternative (เร่งด่วน) | **1 g/kg/day IV × 1–2 วัน** | เลือดออกรุนแรง (Wet purpura/ICH), เตรียมผ่าตัดฉุกเฉิน, มีข้อห้ามต่อ Steroid หรือหญิงตั้งครรภ์ใกล้คลอด | เกล็ดเลือดขึ้นเร็วสุดใน **24–48 ชม.**; ระวังปวดศีรษะ, AKI, ลิ่มเลือด, TACO |
+| **IV Methylprednisolone** | 1st-Line (Emergency Life-Threatening) | **1 g IV OD × 3 วัน** (คู่กับ IVIG + Platelet) | Intracranial Hemorrhage (ICH) หรือ Massive GI Bleed | ให้ร่วมกับ Platelet transfusion เฉพาะในเลือดออกวิกฤตถึงชีวิตเท่านั้น |
+| **Eltrombopag / Romiplostim (TPO-RA)** | 2nd-Line (Steroid-Refractory/Dependent) | **Eltrombopag 25–75 mg PO OD** (ท้องว่าง ห่างแคลเซียม/นม) | ITP ที่ดื้อหรือกลับเป็นซ้ำหลัง Steroid (เป็นโรค ≥ 3 เดือน) ต้องการเลี่ยงยากดภูมิ | ตรวจ LFT เป็นระยะ (Eltrombopag) และเฝ้าระวังลิ่มเลือดอุดตัน |
+| **Rituximab** | 2nd-Line (Alternative) | **375 mg/m² IV สัปดาห์ละครั้ง × 4 สัปดาห์** | ผู้ป่วยที่ไม่ต้องการกินยาต่อเนื่อง (TPO-RA) และยังไม่ต้องการตัดม้าม | **ต้องตรวจ HBsAg + Anti-HBc ก่อนให้เสมอ** เพื่อป้องกัน HBV Reactivation |
 
 ### 3. Non-Pharmacologic & Procedures
-- **Watchful Waiting (Observation)**: หาก **`Plt ≥ 30,000/µL`** และไม่มีเลือดออก ไม่ต้องให้ยา — นัดติดตามอาการและ CBC
-- **Splenectomy**: พิจารณาในผู้ป่วยที่ดื้อต่อยาและเป็นโรค **Chronic ITP (`≥ 12 เดือน`)** โดยปรึกษา Hematology
+- **Watchful Waiting (Observation)**: หาก `Plt ≥ 30,000/µL` และไม่มีเลือดออก ไม่ต้องให้ยา ให้นัดติดตามอาการและ CBC
+- **Splenectomy**: พิจารณาในผู้ป่วยที่ดื้อต่อยาและเป็นโรค Chronic ITP (`≥ 12 เดือน`) โดยปรึกษา Hematology
 - **H. pylori Eradication**: พิจารณาตรวจและกำจัดเชื้อหากพบผลบวกในผู้ใหญ่
 
 ### 4. Supportive Care
-- **Platelet Transfusion (เฉพาะ Life-Threatening)**: สั่งเติมเกล็ดเลือด **เฉพาะเมื่อมี ICH หรือเลือดออกรุนแรงถึงชีวิต** คู่กับ Pulse Steroid + IVIG เท่านั้น
-- **หลีกเลี่ยงยาต้านเกล็ดเลือดและหัตถการเสี่ยง**: งด NSAIDs, Aspirin, ยาฉีดเข้ากล้าม (IM) และระมัดระวังการกระทบกระแทก
+- **Platelet Transfusion (เฉพาะ Life-Threatening)**: สั่งเติมเกล็ดเลือดเฉพาะเมื่อมี ICH หรือเลือดออกรุนแรงถึงชีวิต ร่วมกับ Pulse Steroid และ IVIG เท่านั้น
+- **หลีกเลี่ยงยาต้านเกล็ดเลือดและหัตถการเสี่ยง**: งด NSAIDs, Aspirin, การฉีดยาเข้ากล้าม (IM) และระมัดระวังการกระทบกระแทก
 
 ### 5. Monitoring & Lab Follow-up
-- **Steroid Duration Cap (ASH 2019)**: ติดตามการตอบสนองและ taper หยุด Corticosteroid **ไม่เกิน 6 สัปดาห์** หากดื้อยาให้ส่ง Hematology ปรับเป็น 2nd-Line (TPO-RA / Rituximab)
-- **CBC & LFT Follow-up**: ผู้ป่วย OPD ที่คงที่ `Plt ≥ 20,000` นัดตรวจ CBC ซ้ำใน **3–7 วัน**; ตรวจ **LFT เป็นระยะ** ในผู้ป่วยที่ได้รับ Eltrombopag และเช็ก **HBsAg + Anti-HBc** ก่อนเริ่ม Rituximab/Steroid เสมอ
+- **Steroid Duration Cap (ASH 2019)**: ติดตามการตอบสนองและลดขนาดหยุด Corticosteroid **ไม่เกิน 6 สัปดาห์** หากดื้อยาให้ส่ง Hematology ปรับเป็น 2nd-Line (TPO-RA / Rituximab)
+- **CBC & LFT Follow-up**: ผู้ป่วย OPD ที่อาการคงที่ `Plt ≥ 20,000` นัดตรวจ CBC ซ้ำใน **3–7 วัน**; ตรวจ LFT เป็นระยะในผู้ป่วยที่ได้รับ Eltrombopag และตรวจ HBsAg + Anti-HBc ก่อนเริ่ม Rituximab/Steroid เสมอ
+
+## Red Flags & Immediate Stabilization
+
+- **Life-Threatening / Intracranial Bleeding (ICH หรือ Massive GI Bleed)**: ให้พร้อมกัน 3 อย่างทันที:
+  1. **IV Methylprednisolone 1 g/day** (หรือ **IV Dexamethasone 40 mg**)
+  2. **IVIG 1 g/kg/day × 1–2 วัน** (ดันเกล็ดเลือดขึ้นเร็วสุดใน **24–48 ชม.**)
+  3. **Platelet Transfusion** (เฉพาะในเลือดออกวิกฤตถึงชีวิต)
+- **ไม่เติมเกล็ดเลือดใน ITP ที่ไม่มีเลือดออกรุนแรง**: เกล็ดเลือดจะถูกแอนติบอดีทำลายในไม่กี่นาที
+- **ตรวจ PBS ก่อนเสมอ**: ตัด EDTA-Induced Pseudothrombocytopenia (Platelet clumping) ออกก่อนสั่งเริ่มรักษา
 
 ## Disposition & Follow-up
 
-- **Admit IPD**: ITP วินิจฉัยใหม่ที่มี **`Plt < 20,000/µL`** (ASH recommendation), มีเลือดออกตามเยื่อบุ (ปาก จมูก ประจำเดือนมาก ปัสสาวะเป็นเลือด) หรือสงสัยเลือดออกในสมอง
-- **OPD**: ผู้ป่วยที่เคยเป็น ITP อยู่เดิม อาการคงที่ `Plt ≥ 20,000` ไม่มีเลือดออก — นัดตรวจ CBC ซ้ำใน 3–7 วัน
+- **Admit IPD**: ITP วินิจฉัยใหม่ที่มี **Plt < 20,000/µL** (ASH recommendation), มีเลือดออกตามเยื่อบุ (ปาก จมูก ประจำเดือนมาก ปัสสาวะเป็นเลือด) หรือสงสัยเลือดออกในสมอง
+- **OPD**: ผู้ป่วยที่เป็น ITP อยู่เดิม อาการคงที่ `Plt ≥ 20,000` ไม่มีเลือดออก นัดตรวจ CBC ซ้ำใน 3–7 วัน
 
 ## Clinical Pearls & Pitfalls
 
-- **Pearl**: หญิงไทยที่มี **Wet Purpura** (ตุ่มเลือดออกในช่องปาก/กระพุ้งแก้ม — Blood blisters!) มีความเสี่ยงเกิด **Intracranial Hemorrhage (ICH)** สูงมาก → ต้อง Admit และให้ Steroid + IVIG ทันที!
-- **Pitfall**: จ่าย Prednisolone 60 mg/day นาน 3–4 เดือนไม่ยอมลดขนาด → ทำให้เกิด Cushingoid, ติดเชื้อรุนแรง และกระดูกพรุน (ASH ย้ำให้ Steroid รวมไม่เกิน **6 สัปดาห์** แล้วส่งปรึกษา Hematology ปรับ Second-line!)
+- **Pearl**: ผู้ป่วยที่มี Wet Purpura (ตุ่มเลือดออกในช่องปากหรือกระพุ้งแก้ม — Blood blisters) มีความเสี่ยงเกิด Intracranial Hemorrhage (ICH) สูง จึงควร Admit และให้ Steroid + IVIG ทันที
+- **Pitfall**: การจ่าย Prednisolone 60 mg/day ต่อเนื่องนาน 3–4 เดือนโดยไม่ลดขนาด ทำให้เกิด Cushingoid ติดเชื้อรุนแรง และกระดูกพรุน ตามแนวทาง ASH ควรให้ Steroid รวมไม่เกิน **6 สัปดาห์** แล้วส่งปรึกษา Hematology เพื่อปรับเป็น Second-line

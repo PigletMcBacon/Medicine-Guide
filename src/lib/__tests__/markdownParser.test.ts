@@ -6,6 +6,7 @@ import {
   parseGuidelineMarkdown,
 } from '../markdownParser';
 import { normalizeClinicalBold } from '../markdownUtils';
+import { sortGuidelineSections } from '../sectionOrder';
 
 const MULTI_SOURCE_SAMPLE = `---
 id: sample-acs
@@ -128,5 +129,32 @@ describe('Multi-Source Markdown Parser & Table Linter', () => {
       expect(html).not.toContain('**');
       expect(html).toContain('<strong>');
     }
+  });
+
+  it('accepts dermatology specialty and orders Red Flags after Management globally', () => {
+    const dermaSample = MULTI_SOURCE_SAMPLE.replace(
+      'specialty: cardiology',
+      'specialty: dermatology',
+    );
+    const parsed = parseGuidelineMarkdown(dermaSample, 'content/guidelines/dermatology/sample.md');
+    expect(parsed.meta.specialty).toBe('dermatology');
+
+    const sorted = sortGuidelineSections(parsed.sourceBundles['acc-aha-2025']);
+    expect(sorted.map((s) => s.kind)).toEqual([
+      'diagnosis',
+      'workup',
+      'treatment',
+      'red-flags',
+    ]);
+
+    const cautionHeadingSample = MULTI_SOURCE_SAMPLE.replace(
+      '## Red Flags & Immediate Stabilization',
+      '## Red Flags & ข้อควรระวัง',
+    );
+    const parsedCaution = parseGuidelineMarkdown(
+      cautionHeadingSample,
+      'content/guidelines/cardiology/sample.md',
+    );
+    expect(parsedCaution.sourceBundles['acc-aha-2025'][0].kind).toBe('red-flags');
   });
 });

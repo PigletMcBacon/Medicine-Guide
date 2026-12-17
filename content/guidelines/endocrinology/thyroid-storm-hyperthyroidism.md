@@ -48,24 +48,14 @@ sources:
     region: international
 ---
 
-## Red Flags & Immediate Stabilization
-
-- **Thyroid Storm (Clinical Diagnosis — ห้ามรอผล TFT ก่อนรักษาหากอาการชัด!)**:
-  - ไข้สูงจัด (>38.5–40°C) + หัวใจเต้นเร็วจัด (HR > 130–140 / AFib RVR) + **อาการทางระบบประสาท (กระสับกระส่าย เพ้อ ซึม ชัก โคม่า)** ± หัวใจวาย/ตัวเหลือง/ท้องเสีย!
-- **กฎเหล็กเรื่องลำดับยา ("BLOCK SYNTHESIS FIRST — ให้ Iodine หลัง ATD ≥ 1 ชม. เสมอ!")**:
-  1. **ให้ PTU (หรือ MMI) ก่อน** เพื่อบล็อกการสร้างฮอร์โมนใหม่
-  2. **รออย่างน้อย 1 ชั่วโมง** แล้วจึงให้ **Lugol's Iodine / SSKI** เพื่อบล็อกการหลั่งฮอร์โมน (Wolff-Chaikoff effect) — *หากให้ Iodine ก่อน ATD ต่อมไทรอยด์จะเอาไอโอดีนไปสร้างฮอร์โมนเพิ่มจนวิกฤตหนักกว่าเดิม (Jod-Basedow)!*
-- **ห้ามใช้ Aspirin (Salicylates) ลดไข้ใน Thyroid Storm!** เพราะ Aspirin จะไปแย่งจับ TBG ทำให้ **Free T4 พุ่งสูงขึ้นทันที!** → ใช้ **Paracetamol + เช็ดตัว/Cooling blanket** แทน!
-- **Agranulocytosis Emergency (จากยา PTU / MMI)**: ผู้ป่วยกินยาไทรอยด์แล้วมาด้วย **ไข้สูง + เจ็บคอมาก** → **สั่งหยุด PTU/MMI ทันที** และเจาะ **CBC + Diff STAT!** (หาก ANC < 500–1,000 → รักษาเหมือน Febrile Neutropenia และห้ามใช้ยากลุ่ม Thionamide ซ้ำตลอดชีวิต!)
-
 ## Diagnostic Criteria & Differential Diagnosis
 
 ### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
-- **วินิจฉัยจากอะไร**: **Hyperthyroidism** ใช้ **TSH + Free T4/Free T3**; ส่วน **Thyroid Storm** เป็น **Clinical Diagnosis** ด้วยคะแนน **Burch-Wartofsky Point Scale (BWPS)** (ห้ามรอผล TFT ก่อนรักษา!)
-- **ค่า Cutoff ยืนยันโรค**: **Overt Hyperthyroidism**: `TSH < 0.01 mIU/L` + FT4/FT3 สูง • **Thyroid Storm**: **BWPS `≥ 45 คะแนน`** (`25–44` = Impending Storm) • **Agranulocytosis (จาก ATD)**: **`ANC < 500 cells/µL`**
+- **วินิจฉัยจากอะไร**: **Hyperthyroidism** ใช้ **TSH + Free T4/Free T3**; ส่วน **Thyroid Storm** เป็น Clinical Diagnosis ด้วยคะแนน **Burch-Wartofsky Point Scale (BWPS)** โดยไม่ต้องรอผล TFT ก่อนรักษา
+- **ค่า Cutoff ยืนยันโรค**: **Overt Hyperthyroidism**: `TSH < 0.01 mIU/L` + FT4/FT3 สูง • **Thyroid Storm**: BWPS **≥ 45 คะแนน** (`25–44` = Impending Storm) • **Agranulocytosis (จาก ATD)**: **`ANC < 500 cells/µL`**
 
 ### 1. Burch-Wartofsky Point Scale (BWPS) สำหรับวินิจฉัย Thyroid Storm
-*(การแปลผลรวม: **≥ 45 คะแนน** = Highly suggestive of **Thyroid Storm** รักษาเต็มรูปแบบทันที | **25–44 คะแนน** = Impending Storm | **< 25 คะแนน** = Unlikely)*
+*(การแปลผลรวม: **≥ 45 คะแนน** = Highly suggestive of Thyroid Storm ให้รักษาเต็มรูปแบบทันที | **25–44 คะแนน** = Impending Storm | **< 25 คะแนน** = Unlikely)*
 
 | หมวดอาการ (Category) | เกณฑ์และคะแนน (Points) | รายละเอียดสำคัญ |
 |---|---|---|
@@ -80,20 +70,20 @@ sources:
 ### 2. เกณฑ์ทางห้องปฏิบัติการ (Thyroid Function Tests)
 | ภาวะ | TSH | Free T4 / Free T3 | ข้อสังเกตสำคัญ |
 |---|---|---|---|
-| **Overt Hyperthyroidism** | **< 0.01 mIU/L** (Suppressed) | **สูงเกินค่าปกติ** | ระดับ FT4/FT3 **ไม่ได้แยก Storm จากไม่ Storm** — ต้องใช้ BWPS! |
+| **Overt Hyperthyroidism** | **< 0.01 mIU/L** (Suppressed) | สูงเกินค่าปกติ | ระดับ FT4/FT3 ไม่ได้แยก Storm จากภาวะทั่วไป — ต้องประเมินด้วย BWPS |
 | **Subclinical Hyperthyroidism** | **< 0.1–0.4 mIU/L** | ปกติ | พิจารณารักษาในอายุ ≥ 65 ปี, AFib, Osteoporosis หรือ TSH < 0.1 |
-| **Agranulocytosis (จาก ATD)** | — | — | **ANC < 500 cells/µL** (พบไข้ + เจ็บคอ → หยุด ATD ทันที!) |
+| **Agranulocytosis** (จาก ATD) | — | — | **ANC < 500 cells/µL** (พบไข้ + เจ็บคอให้หยุด ATD ทันที) |
 
 ## Lab & Imaging Workup
 
 ### 1. STAT / ทำทันที (Immediate Priority)
-- [ ] **12-Lead ECG** — ตรวจหา **AFib with RVR** (`HR ≥ 140/min`) หรือ Sinus tachycardia รุนแรง และคัดกรอง Ischemia
-- [ ] **Electrolytes (เช็ก K⁺!) + DTX + BUN/Cr** — คัดกรอง **Thyrotoxic Periodic Paralysis (TPP — `K⁺ < 3.0 mEq/L`)** ที่พบบ่อยมากในชายไทย
-- [ ] **CBC + Manual Differential** — Baseline ก่อนให้ ATD และ **STAT หากมีไข้+เจ็บคอเพื่อจับ Agranulocytosis (`ANC < 500/µL`)**
+- [ ] **12-Lead ECG** — ตรวจหา AFib with RVR (`HR ≥ 140/min`) หรือ Sinus tachycardia รุนแรง และคัดกรอง Ischemia
+- [ ] **Electrolytes (เช็ก K⁺) + DTX + BUN/Cr** — คัดกรอง Thyrotoxic Periodic Paralysis (TPP — `K⁺ < 3.0 mEq/L`) ที่พบบ่อยในชายไทย
+- [ ] **CBC + Manual Differential** — Baseline ก่อนให้ ATD และส่ง STAT หากมีไข้ร่วมกับเจ็บคอเพื่อคัดกรอง Agranulocytosis (`ANC < 500/µL`)
 
 ### 2. Core Diagnostic / ยืนยันการวินิจฉัย
-- [ ] **TSH, Free T4, Free T3** — ยืนยัน Overt Thyrotoxicosis (`TSH < 0.01 mIU/L`, FT4/FT3 สูง) — **ห้ามรอผลก่อนรักษา Thyroid Storm!**
-- [ ] **Urine Pregnancy Test** — บังคับส่งในหญิงวัยเจริญพันธุ์ทุกรายเพื่อเลือก **PTU (ไตรมาส 1)** vs **MMI (ไตรมาส 2–3)**
+- [ ] **TSH, Free T4, Free T3** — ยืนยัน Overt Thyrotoxicosis (`TSH < 0.01 mIU/L`, FT4/FT3 สูง) — ไม่ต้องรอผลก่อนรักษา Thyroid Storm
+- [ ] **Urine Pregnancy Test** — ส่งตรวจในหญิงวัยเจริญพันธุ์ทุกรายเพื่อเลือก **PTU** (ไตรมาส 1) vs **MMI** (ไตรมาส 2–3)
 
 ### 3. Baseline & Supportive / หาสาเหตุร่วมและติดตาม
 - [ ] **LFT (AST, ALT, Total/Direct Bilirubin)** — Baseline ก่อนให้ PTU/MMI และคัดกรอง Cholestasis/ตัวเหลือง (BWPS +20)
@@ -103,41 +93,51 @@ sources:
 ## Treatment & Practical Order Set
 
 ### 1. Immediate / ทำทันที
-- **Thyroid Storm — กฎลำดับยา "BLOCK SYNTHESIS FIRST" (ห้ามสลับลำดับ!)**:
-  1. **ให้ PTU (500–1,000 mg PO/NG load)** หรือ MMI ทันที + **Beta-blocker** (Propranolol หรือ Esmolol ใน HFrEF/Asthma) + **Hydrocortisone 300 mg IV load**
-  2. **รออย่างน้อย ≥ 1 ชั่วโมงหลัง ATD** แล้วจึงให้ **Lugol's Solution 8–10 drops PO/NG q8h** (*ห้ามให้ Iodine ก่อน ATD เด็ดขาด!* เสี่ยง Jod-Basedow!)
-- **Agranulocytosis Warning (ไข้สูง + เจ็บคอระหว่างกิน PTU/MMI)**: **หยุดยา ATD ทันที** + เจาะ CBC/Diff STAT และห้ามใช้ยากลุ่ม Thionamide ซ้ำตลอดชีวิต!
+- **Thyroid Storm — ลำดับการให้ยา (Block Synthesis First)**:
+  1. ให้ **PTU** (**500–1,000 mg PO/NG load**) หรือ MMI ทันที ร่วมกับ **Beta-blocker** (Propranolol หรือ Esmolol ใน HFrEF/Asthma) และ **Hydrocortisone 300 mg IV load**
+  2. รออย่างน้อย **≥ 1 ชั่วโมงหลัง ATD** แล้วจึงให้ **Lugol's Solution 8–10 drops PO/NG q8h** (หลีกเลี่ยงการให้ Iodine ก่อน ATD เพราะเสี่ยงเกิด Jod-Basedow)
+- **Agranulocytosis Warning (ไข้สูง + เจ็บคอระหว่างกิน PTU/MMI)**: หยุดยา ATD ทันที พร้อมเจาะ CBC/Diff STAT และหลีกเลี่ยงยากลุ่ม Thionamide ซ้ำตลอดชีวิต
 
 ### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
 #### การรักษา Thyroid Storm — "5 B's" (ICU)
 | ยาและกลไก | ระดับคำแนะนำ (Line of Therapy) | ขนาดยา (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังสำคัญ |
 |---|---|---|---|---|
-| **PTU (Propylthiouracil)** *(Block synthesis + T4→T3)* | **1st-Line (Storm)** | **500–1,000 mg PO/NG load** → **250 mg q4h** | Thyroid Storm ทุกราย และ **หญิงตั้งครรภ์ไตรมาส 1** | ให้ก่อน Iodine ≥ 1 ชม.; หากกิน/ใส่ NG ไม่ได้ ให้ทาง Rectal enema ได้ |
-| **Methimazole (MMI)** *(Block synthesis)* | **Alternative / 2nd-Line (Storm)** | **20 mg PO/NG q4–6h** | กรณีไม่มี PTU หรือมีตับอักเสบจาก PTU (แต่ไม่บล็อก T4→T3 โดยตรง) | ห้ามใช้หากมีประวัติ Agranulocytosis จาก Thionamide |
-| **Propranolol** *(Block Beta + T4→T3)* | **1st-Line (Rate Control)** | **60–80 mg PO/NG q4–6h** (หรือ 1–2 mg IV ช้าๆ q10–15min) | ผู้ป่วย Thyroid Storm ที่ **ไม่มี Severe HFrEF/Shock และไม่มี Severe Asthma** | ระวังความดันตก/Cardiogenic shock ใน Thyrotoxic cardiomyopathy |
-| **Esmolol IV Drip** *(Ultra-short Beta-1)* | **Alternative (HFrEF / Asthma)** | **250–500 mcg/kg IV load** → **50–100 mcg/kg/min** | ผู้ป่วย **HFrEF / Borderline BP / Asthma / COPD** ที่ต้องปรับขนาดไว | หยุดยาได้ทันทีหากความดันตกหรือหลอดลมตีบ |
-| **Lugol's Solution (5%)** *(Block Release)* | **1st-Line (หลัง ATD ≥ 1 ชม.)** | **8–10 drops PO/NG q8h** × 5–7 วัน (หรือ SSKI 5 drops q6h) | Thyroid Storm ทุกราย **เฉพาะเมื่อได้ PTU/MMI ไปแล้ว ≥ 1 ชม.** | **ห้ามให้ก่อน ATD เด็ดขาด!** (กระตุ้น Jod-Basedow effect) |
-| **Hydrocortisone IV** *(Block T4→T3 & AI)* | **1st-Line (Storm)** | **300 mg IV load** → **100 mg IV q8h** (หรือ Dexa 2 mg IV q6h) | Thyroid Storm ทุกราย | ลดอัตราตาย + ครอบคลุม Relative Adrenal Insufficiency |
-| **Cholestyramine** *(Block Enterohepatic)* | **2nd-Line / Adjunct** | **4 g PO/NG q6h** | รายที่รุนแรงดื้อยา หรือ **แพ้/ห้ามใช้ ATD (Agranulocytosis/ตับวาย)** | ให้ห่างจากยาอื่น 1–2 ชม. เพื่อไม่ให้ลดการดูดซึม; เตรียมส่งต่อ TPE/ผ่าตัดหากห้ามใช้ ATD |
+| **PTU (Propylthiouracil)** (Block synthesis + T4→T3) | 1st-Line (Storm) | **500–1,000 mg PO/NG load** → **250 mg q4h** | Thyroid Storm ทุกราย และหญิงตั้งครรภ์ไตรมาส 1 | ให้ก่อน Iodine ≥ 1 ชม.; หากกิน/ใส่ NG ไม่ได้ ให้ทาง Rectal enema ได้ |
+| **Methimazole (MMI)** (Block synthesis) | Alternative / 2nd-Line (Storm) | **20 mg PO/NG q4–6h** | กรณีไม่มี PTU หรือมีตับอักเสบจาก PTU (แต่ไม่บล็อก T4→T3 โดยตรง) | ห้ามใช้หากมีประวัติ Agranulocytosis จาก Thionamide |
+| **Propranolol** (Block Beta + T4→T3) | 1st-Line (Rate Control) | **60–80 mg PO/NG q4–6h** (หรือ 1–2 mg IV ช้าๆ q10–15min) | ผู้ป่วย Thyroid Storm ที่ไม่มี Severe HFrEF/Shock และไม่มี Severe Asthma | ระวังความดันตก/Cardiogenic shock ใน Thyrotoxic cardiomyopathy |
+| **Esmolol IV Drip** (Ultra-short Beta-1) | Alternative (HFrEF / Asthma) | **250–500 mcg/kg IV load** → **50–100 mcg/kg/min** | ผู้ป่วย HFrEF, Borderline BP, Asthma หรือ COPD ที่ต้องปรับขนาดไว | หยุดยาได้ทันทีหากความดันตกหรือหลอดลมตีบ |
+| **Lugol's Solution (5%)** (Block Release) | 1st-Line (หลัง ATD ≥ 1 ชม.) | **8–10 drops PO/NG q8h** × 5–7 วัน (หรือ SSKI 5 drops q6h) | Thyroid Storm ทุกราย เฉพาะเมื่อได้ PTU/MMI ไปแล้ว ≥ 1 ชม. | ไม่ให้ก่อน ATD เพื่อป้องกัน Jod-Basedow effect |
+| **Hydrocortisone IV** (Block T4→T3 & AI) | 1st-Line (Storm) | **300 mg IV load** → **100 mg IV q8h** (หรือ Dexa 2 mg IV q6h) | Thyroid Storm ทุกราย | ลดอัตราตายและครอบคลุม Relative Adrenal Insufficiency |
+| **Cholestyramine** (Block Enterohepatic) | 2nd-Line / Adjunct | **4 g PO/NG q6h** | รายที่รุนแรงดื้อยา หรือแพ้/ห้ามใช้ ATD (Agranulocytosis/ตับวาย) | ให้ห่างจากยาอื่น 1–2 ชม. เพื่อไม่ให้ลดการดูดซึม; เตรียมส่งต่อ TPE/ผ่าตัดหากห้ามใช้ ATD |
 
 #### การรักษา Uncomplicated Hyperthyroidism (OPD — Graves' Disease)
 | ยา (Drug) | ระดับคำแนะนำ (Line of Therapy) | ขนาดยาเริ่มต้น (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวังสำคัญ |
 |---|---|---|---|---|
-| **Methimazole (MMI)** | **1st-Line (คนทั่วไป & Pregnancy T2–T3)** | **10–30 mg PO OD** | ผู้ใหญ่ Graves' ทั่วไป และ **หญิงตั้งครรภ์ไตรมาสที่ 2–3** | พิษต่อตับน้อยกว่า PTU มาก; นัดตรวจ FT4/FT3 ทุก 4–6 สัปดาห์ |
-| **Propylthiouracil (PTU)** | **1st-Line (เฉพาะ Pregnancy T1)** | **50–150 mg PO TID** | **หญิงตั้งครรภ์ไตรมาสที่ 1** (ป้องกัน MMI embryopathy) | พอเข้าสู่ **ไตรมาสที่ 2 ให้สลับกลับเป็น MMI** เพื่อลดพิษต่อตับมารดา! |
-| **Propranolol / Atenolol** | **1st-Line (Symptom Control)** | Propranolol **10–40 mg PO TID–QID** (หรือ Atenolol 25–50 mg OD) | ผู้ป่วยที่ใจสั่น มือสั่น HR > 90/min | เลือก Cardioselective (Atenolol/Metoprolol) ในผู้ป่วย Asthma/COPD อ่อนๆ |
+| **Methimazole (MMI)** | 1st-Line (คนทั่วไป & Pregnancy T2–T3) | **10–30 mg PO OD** | ผู้ใหญ่ Graves' ทั่วไป และหญิงตั้งครรภ์ไตรมาสที่ 2–3 | พิษต่อตับน้อยกว่า PTU มาก; นัดตรวจ FT4/FT3 ทุก 4–6 สัปดาห์ |
+| **Propylthiouracil (PTU)** | 1st-Line (เฉพาะ Pregnancy T1) | **50–150 mg PO TID** | หญิงตั้งครรภ์ไตรมาสที่ 1 (ป้องกัน MMI embryopathy) | พอเข้าสู่ไตรมาสที่ 2 ให้สลับกลับเป็น MMI เพื่อลดพิษต่อตับมารดา |
+| **Propranolol / Atenolol** | 1st-Line (Symptom Control) | Propranolol **10–40 mg PO TID–QID** (หรือ Atenolol 25–50 mg OD) | ผู้ป่วยที่ใจสั่น มือสั่น HR > 90/min | เลือก Cardioselective (Atenolol/Metoprolol) ในผู้ป่วย Asthma/COPD อ่อนๆ |
 
 ### 3. Non-Pharmacologic & Procedures
-- **Cooling Blanket & เช็ดตัวลดไข้**: ใช้ลดไข้ควบคู่กับ Paracetamol (**ห้ามใช้ Aspirin เด็ดขาด!**)
+- **Cooling Blanket & เช็ดตัวลดไข้**: ใช้ลดไข้ควบคู่กับ Paracetamol (หลีกเลี่ยง Aspirin)
 - **TPE / Definitive Therapy**: เตรียม **Therapeutic Plasma Exchange (TPE)** หรือผ่าตัดฉุกเฉินเมื่อแพ้/ห้ามใช้ ATD (Agranulocytosis/ตับวาย) และวางแผน **RAI (I-131) หรือ Thyroidectomy** หลังคุม Euthyroid แล้วในรายที่รอดจาก Thyroid Storm
 
 ### 4. Supportive Care
-- **Paracetamol 500–1,000 mg PO/IV q6h**: ยาลดไข้ตัวเลือกแรก (**ห้าม Aspirin** เพราะไล่ Free T4 ออกจากโปรตีน TBG!)
-- **IV Fluid & Treat Precipitant**: ชดเชยสารน้ำ (ไข้สูง/เหงื่อ/ท้องเสีย) + ให้ Empirical Antibiotics หากสงสัยติดเชื้อกระตุ้น + พิจารณา **Bedside Echo** ก่อนให้ Propranolol ขนาดสูงเมื่อสงสัย CHF
+- **Paracetamol 500–1,000 mg PO/IV q6h**: ยาลดไข้ตัวเลือกแรก (หลีกเลี่ยง Aspirin เพราะจะไปไล่ Free T4 ออกจากโปรตีน TBG)
+- **IV Fluid & Treat Precipitant**: ชดเชยสารน้ำ (จากไข้สูง เหงื่อออกมาก หรือท้องเสีย) ร่วมกับให้ Empirical Antibiotics หากสงสัยติดเชื้อกระตุ้น และพิจารณาทำ Bedside Echo ก่อนให้ Propranolol ขนาดสูงเมื่อสงสัย CHF
 
 ### 5. Monitoring & Lab Follow-up
 - **ICU Telemetry & Hemodynamics**: เฝ้าระวัง AFib with RVR, ความดันตก และ Cardiogenic shock จาก Beta-blocker
-- **OPD Follow-up**: ตรวจ **FT4/FT3 ทุก 4–6 สัปดาห์** หลังเริ่ม/ปรับยา ATD (TSH อาจยังคงถูกกดต่ำอยู่นานหลายเดือน) และย้ำอาการเตือน **ไข้+เจ็บคอ (CBC STAT)** หรือ **ตัวเหลืองตาเหลือง (LFT)** ทุกครั้งที่จ่ายยา!
+- **OPD Follow-up**: ตรวจ **FT4/FT3 ทุก 4–6 สัปดาห์** หลังเริ่มหรือปรับยา ATD (TSH อาจยังคงถูกกดต่ำอยู่นานหลายเดือน) และย้ำอาการเตือนไข้ร่วมกับเจ็บคอ (CBC STAT) หรือตัวเหลืองตาเหลือง (LFT) ทุกครั้งที่จ่ายยา
+
+## Red Flags & Immediate Stabilization
+
+- **Thyroid Storm (Clinical Diagnosis — ไม่ต้องรอผล TFT ก่อนรักษาหากอาการชัดเจน)**:
+  - ไข้สูงจัด (>38.5–40°C) ร่วมกับหัวใจเต้นเร็วมาก (HR > 130–140 / AFib RVR) และอาการทางระบบประสาท (กระสับกระส่าย เพ้อ ซึม ชัก โคม่า) ± หัวใจวาย ตัวเหลือง หรือท้องเสีย
+- **ลำดับการให้ยา (Block Synthesis First — ให้ Iodine หลัง ATD ≥ 1 ชม. เสมอ)**:
+  1. ให้ **PTU** (หรือ **MMI**) ก่อนเพื่อบล็อกการสร้างฮอร์โมนใหม่
+  2. รออย่างน้อย **1 ชั่วโมง** แล้วจึงให้ **Lugol's Iodine / SSKI** เพื่อบล็อกการหลั่งฮอร์โมน (Wolff-Chaikoff effect) — หากให้ Iodine ก่อน ATD ต่อมไทรอยด์จะนำไอโอดีนไปสร้างฮอร์โมนเพิ่มจนอาการแย่ลง (Jod-Basedow)
+- **หลีกเลี่ยง Aspirin (Salicylates) ลดไข้ใน Thyroid Storm**: เพราะ Aspirin จะแย่งจับ TBG ทำให้ Free T4 เพิ่มสูงขึ้นทันที — ให้ใช้ **Paracetamol** ร่วมกับเช็ดตัวหรือ Cooling blanket แทน
+- **Agranulocytosis Emergency (จากยา PTU / MMI)**: ผู้ป่วยที่กินยาไทรอยด์แล้วมาด้วยไข้สูงร่วมกับเจ็บคอมาก ให้หยุด PTU/MMI ทันทีและเจาะ **CBC + Diff STAT** (หาก ANC < 500–1,000 ให้รักษาแบบ Febrile Neutropenia และงดใช้ยากลุ่ม Thionamide ซ้ำตลอดชีวิต)
 
 ## Disposition & Follow-up
 
@@ -147,16 +147,16 @@ sources:
 ## What's New & Changelog
 
 - **ATA / JTA Contemporary Practice**:
-  - เน้นความระมัดระวังเรื่อง **Beta-blocker-induced Cardiogenic Shock** ในผู้ป่วย Thyroid Storm ที่มี Thyrotoxic cardiomyopathy ร่วมด้วย → แนะนำใช้ **Ultra-short-acting IV Esmolol** (หรือ Landiolol) และทำ Bedside Echo ประเมิน LVEF ก่อนอัด Propranolol ขนาดสูง!
+  - เน้นความระมัดระวังเรื่อง Beta-blocker-induced Cardiogenic Shock ในผู้ป่วย Thyroid Storm ที่มี Thyrotoxic cardiomyopathy ร่วมด้วย — แนะนำใช้ Ultra-short-acting **IV Esmolol** (หรือ Landiolol) และทำ Bedside Echo ประเมิน LVEF ก่อนให้ Propranolol ขนาดสูง
 
 ## Thai CPG & Local Context
 
-- **Thyrotoxic Periodic Paralysis (TPP — พบบ่อยมากใน ER ไทย!)**:
-  - ผู้ชายไทยอายุน้อย (20–40 ปี) ตื่นเช้ามา **แขนขาอ่อนแรง 2 ข้าง (Flaccid paralysis)** หลังกินข้าวเหนียว/อาหารแป้งเยอะหรือออกกำลังกาย เจาะเลือดพบ **Severe Hypokalemia (K⁺ 1.5–2.5 mEq/L)**!
-  - **การรักษา**: ให้ **Non-selective Beta-blocker (Propranolol 3 mg/kg PO หรือ 40–80 mg PO)** จะช่วยหยุด K⁺ shift เข้าเซลล์ได้เร็วมาก + เติม **KCl อย่างระมัดระวัง (ไม่เกิน 10 mEq/hr และรวมไม่เกิน 60–90 mEq)** เพื่อป้องกัน **Rebound Hyperkalemia** เวลา K⁺ ไหลกลับออกจากเซลล์!
+- **Thyrotoxic Periodic Paralysis (TPP — พบบ่อยใน ER ไทย)**:
+  - ผู้ชายไทยอายุน้อย (20–40 ปี) ตื่นเช้ามาแขนขาอ่อนแรง 2 ข้าง (Flaccid paralysis) หลังรับประทานอาหารแป้งสูงหรือออกกำลังกาย เจาะเลือดพบ Severe Hypokalemia (**K⁺ 1.5–2.5 mEq/L**)
+  - **การรักษา**: ให้ Non-selective Beta-blocker (**Propranolol 3 mg/kg PO** หรือ **40–80 mg PO**) เพื่อหยุดการย้าย K⁺ เข้าเซลล์ ร่วมกับเติม **KCl** อย่างระมัดระวัง (ไม่เกิน **10 mEq/hr** และรวมไม่เกิน **60–90 mEq**) เพื่อป้องกัน Rebound Hyperkalemia เวลา K⁺ ไหลกลับออกจากเซลล์
 
 ## Clinical Pearls & Pitfalls
 
-- **Pearl**: เจอผู้ป่วย **สูงอายุ (>65 ปี)** มาด้วย **AFib RVR + น้ำหนักลด + ซึม/อ่อนเพลีย** โดยไม่มีอาการขี้ร้อนหรือตาโปน → อย่าลืม **"Apathetic Hyperthyroidism"**! เจาะ TSH เสมอ!
-- **Pitfall 1**: เติม KCl 200 mEq อย่างบ้าคลั่งในผู้ป่วย **TPP** → พอ Propranolol ออกฤทธิ์ K⁺ ดีดกลับออกมาในเลือดพุ่งไป **7.5 mEq/L เกิด Rebound Hyperkalemic Cardiac Arrest!**
-- **Pitfall 2**: ลืมเตือนผู้ป่วยที่เพิ่งรับยา MMI/PTU ว่า **"ถ้ามีไข้ + เจ็บคอ ให้หยุดยาทันทีแล้วรีบมาเจาะ CBC!"** (Agranulocytosis)
+- **Pearl**: ผู้ป่วยสูงอายุ (>65 ปี) ที่มาด้วย AFib RVR ร่วมกับน้ำหนักลดและซึมหรืออ่อนเพลีย โดยไม่มีอาการขี้ร้อนหรือตาโปน ควรนึกถึง "Apathetic Hyperthyroidism" และส่งตรวจ TSH เสมอ
+- **Pitfall 1**: การเติม KCl ปริมาณมากในผู้ป่วย TPP เมื่อ Propranolol ออกฤทธิ์แล้ว K⁺ จะไหลกลับออกจากเซลล์ ทำให้ระดับ K⁺ ในเลือดพุ่งสูงจนเกิด Rebound Hyperkalemic Cardiac Arrest ได้
+- **Pitfall 2**: การลืมเตือนผู้ป่วยที่เพิ่งเริ่มยา MMI/PTU ว่าหากมีไข้ร่วมกับเจ็บคอให้หยุดยาทันทีแล้วรีบมาเจาะ CBC (Agranulocytosis)

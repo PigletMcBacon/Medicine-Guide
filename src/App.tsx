@@ -11,6 +11,7 @@ import { UpdateTrackerPage } from './pages/UpdateTrackerPage';
 import { NotesPage } from './pages/NotesPage';
 import {
   useBookmarks,
+  useFontScale,
   useRecentGuidelines,
   useTheme,
   useWardNotes,
@@ -18,6 +19,7 @@ import {
 
 export default function App() {
   const { dark, toggle } = useTheme();
+  const { canDecrease, canIncrease, decrease, increase } = useFontScale();
   const { bookmarks, toggleBookmark, isBookmarked } = useBookmarks();
   const { recents, recordVisit } = useRecentGuidelines();
   const { notes, saveNote, deleteNote, exportBackup, importBackup } = useWardNotes();
@@ -51,6 +53,10 @@ export default function App() {
         onToggleDark={toggle}
         onOpenSearch={() => setSearchOpen(true)}
         noteCount={Object.keys(notes).length}
+        canDecreaseFont={canDecrease}
+        canIncreaseFont={canIncrease}
+        onDecreaseFont={decrease}
+        onIncreaseFont={increase}
       >
         <Routes>
           <Route

@@ -23,12 +23,14 @@ import {
   StickyNote,
 } from 'lucide-react';
 import { GuidelineSection, ParsedGuideline, SPECIALTY_MAP } from '../types/guideline';
+import { sortGuidelineSections } from '../lib/sectionOrder';
 import { StalenessBadge, UrgencyBadge } from '../components/GuidelineCard';
 import { MarkdownRenderer } from '../components/MarkdownRenderer';
 import { WardNotesDrawer } from '../components/WardNotesDrawer';
+import { BackToTopButton } from '../components/BackToTopButton';
 import type { WardNoteEntry } from '../hooks/useLocalStore';
 
-type CategoryTab = 'red-flags' | 'diagnosis' | 'workup' | 'management' | 'updates' | 'all';
+type CategoryTab = 'diagnosis' | 'workup' | 'management' | 'red-flags' | 'updates' | 'all';
 
 function InlineSubtext({ text }: { text: string }) {
   const html = useMemo(() => {
@@ -226,10 +228,15 @@ export function GuidelinePage({
       ? null
       : meta.sources.find((s) => s.id === currentSourceId) ?? meta.sources[0];
 
-  const activeSections =
+  const rawSections =
     currentSourceId === 'comparison'
       ? comparisonSections
       : sourceBundles[currentSourceId] ?? [];
+
+  const activeSections = useMemo(
+    () => (currentSourceId === 'comparison' ? rawSections : sortGuidelineSections(rawSections)),
+    [currentSourceId, rawSections],
+  );
 
   const sectionsByTab = useMemo(() => {
     const groups: Record<Exclude<CategoryTab, 'all'>, GuidelineSection[]> = {
@@ -261,7 +268,7 @@ export function GuidelinePage({
       ? 'all'
       : activeTab === 'all' || sectionsByTab[activeTab].length > 0
         ? activeTab
-        : (['red-flags', 'diagnosis', 'workup', 'management', 'updates'] as const).find(
+        : (['diagnosis', 'workup', 'management', 'red-flags', 'updates'] as const).find(
             (t) => sectionsByTab[t].length > 0,
           ) ?? 'all';
 
@@ -283,13 +290,6 @@ export function GuidelinePage({
     badge?: string;
   }> = [
     {
-      id: 'red-flags',
-      label: 'Red Flags',
-      icon: AlertTriangle,
-      activeClass:
-        'border-rose-500 bg-rose-50 text-rose-800 dark:border-rose-500 dark:bg-rose-950/60 dark:text-rose-200',
-    },
-    {
       id: 'diagnosis',
       label: 'Diagnosis',
       icon: Stethoscope,
@@ -310,6 +310,13 @@ export function GuidelinePage({
       icon: Pill,
       activeClass:
         'border-emerald-600 bg-emerald-50 text-emerald-800 dark:border-emerald-500 dark:bg-emerald-950/60 dark:text-emerald-200',
+    },
+    {
+      id: 'red-flags',
+      label: 'Red Flags',
+      icon: AlertTriangle,
+      activeClass:
+        'border-rose-500 bg-rose-50 text-rose-800 dark:border-rose-500 dark:bg-rose-950/60 dark:text-rose-200',
     },
     {
       id: 'updates',
@@ -368,7 +375,7 @@ export function GuidelinePage({
       </div>
 
       {/* Disease Header Card */}
-      <header className="rounded-3xl border border-slate-200 bg-white p-5 shadow-xs sm:p-6 dark:border-slate-800 dark:bg-slate-900">
+      <header className="rounded-2xl border border-slate-200 bg-white p-4 shadow-xs sm:rounded-3xl sm:p-6 dark:border-slate-800 dark:bg-slate-900">
         <div className="flex flex-wrap items-center gap-2">
           <span className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${spec.badgeBg} ${spec.badgeText}`}>
             {spec.nameEn}
@@ -503,14 +510,14 @@ export function GuidelinePage({
         </div>
       )}
 
-      {/* 3. CLEAN CATEGORY TAB BAR (แสดงทั้งหมด FIRST by default, then focused clinical tabs!) */}
+      {/* 3. STICKY CATEGORY JUMP BAR (แสดงทั้งหมด FIRST by default, then Diagnosis → Lab → Management → Red Flags → Pearls) */}
       {currentSourceId !== 'comparison' && (
-        <div className="border-b border-slate-200 pb-3 dark:border-slate-800">
+        <div className="sticky top-[57px] z-20 -mx-2.5 border-b border-slate-200/90 bg-slate-50/95 px-2.5 py-2.5 backdrop-blur-md sm:-mx-4 sm:px-4 dark:border-slate-800/90 dark:bg-slate-950/95">
           <div className="no-scrollbar flex gap-1.5 overflow-x-auto sm:flex-wrap sm:overflow-visible">
             <button
               type="button"
               onClick={() => setActiveTab('all')}
-              className={`inline-flex shrink-0 items-center gap-1.5 rounded-xl border px-3 py-2 text-xs font-bold transition ${
+              className={`inline-flex shrink-0 items-center gap-1.5 rounded-xl border px-3 py-1.5 text-xs font-semibold transition sm:py-2 ${
                 effectiveTab === 'all'
                   ? 'border-slate-800 bg-slate-800 text-white shadow-xs dark:border-slate-100 dark:bg-slate-100 dark:text-slate-900'
                   : 'border-slate-200 bg-white text-slate-600 hover:border-slate-300 hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:bg-slate-800'
@@ -530,7 +537,7 @@ export function GuidelinePage({
                     key={tab.id}
                     type="button"
                     onClick={() => setActiveTab(tab.id)}
-                    className={`inline-flex shrink-0 items-center gap-1.5 rounded-xl border px-3 py-2 text-xs font-bold transition ${
+                    className={`inline-flex shrink-0 items-center gap-1.5 rounded-xl border px-3 py-1.5 text-xs font-semibold transition sm:py-2 ${
                       isActive
                         ? tab.activeClass
                         : 'border-slate-200 bg-white text-slate-600 hover:border-slate-300 hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:hover:bg-slate-800'
@@ -551,7 +558,7 @@ export function GuidelinePage({
       )}
 
       {/* 4. ACTIVE SECTIONS CONTENT */}
-      <div className="space-y-5">
+      <div className="space-y-4 sm:space-y-5">
         {visibleSections.map((sec) => {
           const isDanger = sec.kind === 'red-flags';
           const isHighlighted = highlightSecId === sec.id;
@@ -562,9 +569,9 @@ export function GuidelinePage({
             <section
               key={sec.id}
               id={`sec-${sec.id}`}
-              className={`rounded-2xl border p-5 shadow-xs transition-all sm:p-6 ${
+              className={`scroll-mt-32 rounded-xl border p-3.5 shadow-xs transition-all sm:rounded-2xl sm:p-6 ${
                 isDanger
-                  ? 'border-rose-300 bg-rose-50/60 dark:border-rose-900/80 dark:bg-rose-950/25'
+                  ? 'border-rose-300 bg-rose-50/55 dark:border-rose-900/80 dark:bg-rose-950/25'
                   : 'border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900'
               } ${isHighlighted ? 'section-jump-highlight ring-2 ring-teal-500/50' : ''}`}
             >
@@ -832,6 +839,8 @@ export function GuidelinePage({
         onSave={onSaveNote}
         onDelete={onDeleteNote}
       />
+
+      <BackToTopButton />
     </div>
   );
 }

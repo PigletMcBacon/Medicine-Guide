@@ -8,6 +8,7 @@ import {
   Microscope,
   ShieldAlert,
   Siren,
+  Sparkles,
   Stethoscope,
   Wind,
 } from 'lucide-react';
@@ -23,6 +24,7 @@ const ICON_MAP: Record<string, typeof Stethoscope> = {
   Brain,
   Bone,
   Siren,
+  Sparkles,
 };
 
 export function SpecialtyIcon({

@@ -1,4 +1,4 @@
-import { useMemo } from 'react';
+import { useMemo, useState } from 'react';
 import { marked } from 'marked';
 import DOMPurify from 'dompurify';
 import {
@@ -6,8 +6,10 @@ import {
   AlertOctagon,
   ClipboardCheck,
   HeartHandshake,
+  LayoutGrid,
   Pill,
   Stethoscope,
+  Table2,
 } from 'lucide-react';
 import { normalizeClinicalBold } from '../lib/markdownUtils';
 import { MermaidDiagram } from './MermaidDiagram';
@@ -35,6 +37,12 @@ interface SubCardBlock {
   heading?: string;
   role: SubCardRole;
   segments: ContentSegment[];
+}
+
+interface ParsedHtmlPart {
+  type: 'prose' | 'table';
+  html: string;
+  colCount: number;
 }
 
 function detectSubCardRole(heading: string): SubCardRole {
@@ -74,10 +82,9 @@ function getSubCardMeta(role: SubCardRole): {
     case 'diag-summary':
       return {
         containerClass:
-          'rounded-2xl border border-teal-300/90 bg-teal-50/75 p-4 sm:p-5 shadow-xs dark:border-teal-800/80 dark:bg-teal-950/35',
+          'rounded-xl sm:rounded-2xl border border-teal-300/90 bg-teal-50/70 px-3 py-3.5 sm:p-5 shadow-xs dark:border-teal-800/80 dark:bg-teal-950/35',
         headerBorderClass: 'border-teal-200/80 dark:border-teal-800/60',
-        badgeClass:
-          'bg-teal-700 text-white dark:bg-teal-500 dark:text-slate-950',
+        badgeClass: 'bg-teal-700 text-white dark:bg-teal-500 dark:text-slate-950',
         badgeLabel: 'HOW TO DIAGNOSE',
         titleClass: 'text-teal-950 dark:text-teal-100',
         Icon: Stethoscope,
@@ -85,7 +92,7 @@ function getSubCardMeta(role: SubCardRole): {
     case 'immediate':
       return {
         containerClass:
-          'rounded-2xl border border-rose-200/90 border-l-4 border-l-rose-500 bg-rose-50/50 p-4 sm:p-5 dark:border-rose-900/70 dark:border-l-rose-500 dark:bg-rose-950/25',
+          'rounded-xl sm:rounded-2xl border border-rose-200/90 border-l-4 border-l-rose-500 bg-rose-50/45 px-3 py-3.5 sm:p-5 dark:border-rose-900/70 dark:border-l-rose-500 dark:bg-rose-950/25',
         headerBorderClass: 'border-rose-200/70 dark:border-rose-900/50',
         badgeClass: 'bg-rose-600 text-white',
         badgeLabel: '1. IMMEDIATE',
@@ -95,7 +102,7 @@ function getSubCardMeta(role: SubCardRole): {
     case 'pharmacologic':
       return {
         containerClass:
-          'rounded-2xl border border-emerald-200/90 border-l-4 border-l-emerald-600 bg-emerald-50/35 p-4 sm:p-5 dark:border-emerald-900/70 dark:border-l-emerald-500 dark:bg-emerald-950/20',
+          'rounded-xl sm:rounded-2xl border border-emerald-200/90 border-l-4 border-l-emerald-600 bg-emerald-50/30 px-3 py-3.5 sm:p-5 dark:border-emerald-900/70 dark:border-l-emerald-500 dark:bg-emerald-950/20',
         headerBorderClass: 'border-emerald-200/70 dark:border-emerald-900/50',
         badgeClass: 'bg-emerald-700 text-white dark:bg-emerald-600',
         badgeLabel: '2. PHARMACOLOGIC',
@@ -105,7 +112,7 @@ function getSubCardMeta(role: SubCardRole): {
     case 'non-pharmacologic':
       return {
         containerClass:
-          'rounded-2xl border border-sky-200/90 border-l-4 border-l-sky-600 bg-sky-50/35 p-4 sm:p-5 dark:border-sky-900/70 dark:border-l-sky-500 dark:bg-sky-950/20',
+          'rounded-xl sm:rounded-2xl border border-sky-200/90 border-l-4 border-l-sky-600 bg-sky-50/30 px-3 py-3.5 sm:p-5 dark:border-sky-900/70 dark:border-l-sky-500 dark:bg-sky-950/20',
         headerBorderClass: 'border-sky-200/70 dark:border-sky-900/50',
         badgeClass: 'bg-sky-700 text-white dark:bg-sky-600',
         badgeLabel: '3. NON-PHARMACOLOGIC',
@@ -115,7 +122,7 @@ function getSubCardMeta(role: SubCardRole): {
     case 'supportive':
       return {
         containerClass:
-          'rounded-2xl border border-amber-200/90 border-l-4 border-l-amber-500 bg-amber-50/40 p-4 sm:p-5 dark:border-amber-900/70 dark:border-l-amber-500 dark:bg-amber-950/20',
+          'rounded-xl sm:rounded-2xl border border-amber-200/90 border-l-4 border-l-amber-500 bg-amber-50/35 px-3 py-3.5 sm:p-5 dark:border-amber-900/70 dark:border-l-amber-500 dark:bg-amber-950/20',
         headerBorderClass: 'border-amber-200/70 dark:border-amber-900/50',
         badgeClass: 'bg-amber-600 text-white',
         badgeLabel: '4. SUPPORTIVE',
@@ -125,7 +132,7 @@ function getSubCardMeta(role: SubCardRole): {
     case 'monitoring':
       return {
         containerClass:
-          'rounded-2xl border border-indigo-200/90 border-l-4 border-l-indigo-500 bg-indigo-50/35 p-4 sm:p-5 dark:border-indigo-900/70 dark:border-l-indigo-400 dark:bg-indigo-950/20',
+          'rounded-xl sm:rounded-2xl border border-indigo-200/90 border-l-4 border-l-indigo-500 bg-indigo-50/30 px-3 py-3.5 sm:p-5 dark:border-indigo-900/70 dark:border-l-indigo-400 dark:bg-indigo-950/20',
         headerBorderClass: 'border-indigo-200/70 dark:border-indigo-900/50',
         badgeClass: 'bg-indigo-600 text-white',
         badgeLabel: '5. MONITORING & F/U',
@@ -135,7 +142,7 @@ function getSubCardMeta(role: SubCardRole): {
     default:
       return {
         containerClass:
-          'rounded-2xl border border-slate-200/80 bg-slate-50/55 p-4 sm:p-5 dark:border-slate-800 dark:bg-slate-950/40',
+          'rounded-xl sm:rounded-2xl border border-slate-200/75 bg-slate-50/45 px-3 py-3.5 sm:p-5 dark:border-slate-800 dark:bg-slate-950/35',
         headerBorderClass: 'border-slate-200/80 dark:border-slate-800',
         badgeClass: '',
         titleClass: 'text-slate-900 dark:text-slate-100',
@@ -212,38 +219,114 @@ function splitIntoSubCards(markdown: string): SubCardBlock[] {
   });
 }
 
-function enhanceTablesWithLabels(rawHtml: string): string {
+function splitAndEnhanceHtmlTables(sanitizedHtml: string): ParsedHtmlPart[] {
   if (typeof DOMParser === 'undefined') {
-    return rawHtml
-      .replaceAll('<table>', '<div class="table-wrap"><table>')
-      .replaceAll('</table>', '</table></div>');
+    return [{ type: 'prose', html: sanitizedHtml, colCount: 0 }];
   }
 
-  const doc = new DOMParser().parseFromString(rawHtml, 'text/html');
-  const tables = Array.from(doc.querySelectorAll('table'));
+  const doc = new DOMParser().parseFromString(sanitizedHtml, 'text/html');
+  const parts: ParsedHtmlPart[] = [];
+  let proseBuffer = '';
 
-  for (const table of tables) {
-    const headers = Array.from(table.querySelectorAll('thead th')).map((th) =>
-      (th.textContent ?? '').trim(),
-    );
-
-    const bodyRows = Array.from(table.querySelectorAll('tbody tr'));
-    for (const tr of bodyRows) {
-      const cells = Array.from(tr.querySelectorAll('td'));
-      cells.forEach((td, idx) => {
-        if (headers[idx]) {
-          td.setAttribute('data-label', headers[idx]);
-        }
-      });
+  const flushProse = () => {
+    if (proseBuffer.trim()) {
+      parts.push({ type: 'prose', html: proseBuffer, colCount: 0 });
     }
+    proseBuffer = '';
+  };
 
-    const wrap = doc.createElement('div');
-    wrap.className = headers.length >= 3 ? 'table-wrap table-card-mobile' : 'table-wrap';
-    table.parentNode?.insertBefore(wrap, table);
-    wrap.appendChild(table);
+  for (const node of Array.from(doc.body.childNodes)) {
+    if (node.nodeType === Node.ELEMENT_NODE && (node as Element).tagName === 'TABLE') {
+      flushProse();
+      const table = node as HTMLTableElement;
+      const headers = Array.from(table.querySelectorAll('thead th')).map((th) =>
+        (th.textContent ?? '').trim(),
+      );
+
+      for (const tr of Array.from(table.querySelectorAll('tbody tr'))) {
+        const cells = Array.from(tr.querySelectorAll('td'));
+        cells.forEach((td, idx) => {
+          if (headers[idx]) {
+            td.setAttribute('data-label', headers[idx]);
+          }
+        });
+      }
+
+      parts.push({
+        type: 'table',
+        html: table.outerHTML,
+        colCount: headers.length,
+      });
+    } else if (node.nodeType === Node.ELEMENT_NODE) {
+      proseBuffer += (node as Element).outerHTML;
+    } else if (node.nodeType === Node.TEXT_NODE && node.textContent) {
+      proseBuffer += node.textContent;
+    }
   }
 
-  return doc.body.innerHTML;
+  flushProse();
+  return parts;
+}
+
+function ResponsiveClinicalTable({
+  tableHtml,
+  colCount,
+}: {
+  tableHtml: string;
+  colCount: number;
+}) {
+  const canUseCard = colCount >= 2;
+  const [mobileView, setMobileView] = useState<'card' | 'table'>(
+    canUseCard ? 'card' : 'table',
+  );
+
+  const wrapClass =
+    mobileView === 'card' && canUseCard
+      ? 'table-wrap table-card-mobile'
+      : 'table-wrap table-scroll-mobile';
+
+  return (
+    <div className="my-3">
+      {canUseCard && (
+        <div className="mb-1.5 flex items-center justify-between gap-2 sm:hidden">
+          <span className="text-[11px] font-medium text-slate-400 dark:text-slate-500">
+            {mobileView === 'card' ? 'มุมมองอ่านง่ายบนมือถือ' : 'เลื่อนซ้าย-ขวาเพื่อเทียบคอลัมน์'}
+          </span>
+          <div
+            className="inline-flex rounded-lg border border-slate-200 bg-white p-0.5 dark:border-slate-700 dark:bg-slate-900"
+            role="group"
+            aria-label="สลับรูปแบบตารางบนมือถือ"
+          >
+            <button
+              type="button"
+              onClick={() => setMobileView('card')}
+              className={`inline-flex items-center gap-1 rounded-md px-2 py-1 text-[11px] font-semibold transition ${
+                mobileView === 'card'
+                  ? 'bg-teal-600 text-white'
+                  : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800'
+              }`}
+            >
+              <LayoutGrid className="h-3 w-3" />
+              การ์ด
+            </button>
+            <button
+              type="button"
+              onClick={() => setMobileView('table')}
+              className={`inline-flex items-center gap-1 rounded-md px-2 py-1 text-[11px] font-semibold transition ${
+                mobileView === 'table'
+                  ? 'bg-teal-600 text-white'
+                  : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800'
+              }`}
+            >
+              <Table2 className="h-3 w-3" />
+              ตาราง
+            </button>
+          </div>
+        </div>
+      )}
+      <div className={wrapClass} dangerouslySetInnerHTML={{ __html: tableHtml }} />
+    </div>
+  );
 }
 
 function MarkdownProseChunk({
@@ -253,23 +336,32 @@ function MarkdownProseChunk({
   markdown: string;
   variant: 'default' | 'danger';
 }) {
-  const html = useMemo(() => {
-    if (!markdown.trim()) return '';
+  const parts = useMemo(() => {
+    if (!markdown.trim()) return [];
     const normalized = normalizeClinicalBold(markdown);
     const rawHtml = marked.parse(normalized, { async: false }) as string;
-    const enhanced = enhanceTablesWithLabels(rawHtml);
-    return DOMPurify.sanitize(enhanced, {
+    const cleanHtml = DOMPurify.sanitize(rawHtml, {
       ADD_ATTR: ['data-label'],
     });
+    return splitAndEnhanceHtmlTables(cleanHtml);
   }, [markdown]);
 
-  if (!html) return null;
+  if (parts.length === 0) return null;
 
   return (
-    <div
-      className={`clinical-prose ${variant === 'danger' ? 'clinical-prose-danger' : ''}`}
-      dangerouslySetInnerHTML={{ __html: html }}
-    />
+    <div className={`clinical-prose ${variant === 'danger' ? 'clinical-prose-danger' : ''}`}>
+      {parts.map((part, idx) =>
+        part.type === 'table' ? (
+          <ResponsiveClinicalTable
+            key={`tbl-${idx}`}
+            tableHtml={part.html}
+            colCount={part.colCount}
+          />
+        ) : (
+          <div key={`prose-${idx}`} dangerouslySetInnerHTML={{ __html: part.html }} />
+        ),
+      )}
+    </div>
   );
 }
 
@@ -285,7 +377,7 @@ export function MarkdownRenderer({
   if (subCards.length === 0) return null;
 
   return (
-    <div className="space-y-4">
+    <div className="space-y-3.5 sm:space-y-4">
       {subCards.map((block, bIdx) => {
         if (!block.heading) {
           return (
@@ -315,13 +407,13 @@ export function MarkdownRenderer({
             >
               <div className="flex items-center gap-2">
                 {RoleIcon && <RoleIcon className={`h-4 w-4 shrink-0 ${style.titleClass}`} />}
-                <h3 className={`text-[15px] font-bold tracking-tight ${style.titleClass}`}>
+                <h3 className={`text-[15px] font-semibold tracking-tight ${style.titleClass}`}>
                   {block.heading}
                 </h3>
               </div>
               {style.badgeLabel && (
                 <span
-                  className={`rounded-md px-2 py-0.5 font-mono text-[10px] font-bold tracking-wide ${style.badgeClass}`}
+                  className={`rounded-md px-2 py-0.5 font-mono text-[10px] font-semibold tracking-wide ${style.badgeClass}`}
                 >
                   {style.badgeLabel}
                 </span>

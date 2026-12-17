@@ -58,16 +58,10 @@ references:
 ---
 
 <!-- source: aha-acc-2025 -->
-## Red Flags & Immediate Stabilization
-
-- **แยก Hypertensive Emergency ออกก่อนเสมอ!** หาก `BP ≥ 180/120 mmHg` ร่วมกับมี **Acute Target Organ Damage (HMOD)** (เจ็บหน้าอก/ACS, น้ำท่วมปอด, แขนขาอ่อนแรง/Stroke, ซึม/ชัก, ฉีกขาดของ Aorta, AKI เฉียบพลัน, Papilledema) → **ส่ง ER ทันทีเพื่อลดความดันด้วย IV drug** (ดูหน้า *Hypertensive Crisis*)
-- **BP ≥ 180/120 mmHg แต่ไม่มีอาการอวัยวะพัง (Severe Asymptomatic HTN)**: ห้ามให้ Sublingual Nifedipine หรือรีบลดความดันฮวบใน OPD — พัก 15–30 นาที วัดซ้ำ แล้วปรับ/เริ่มยารับประทานและนัดติดตามใน 1–7 วัน
-- **สัญญาณสงสัย Secondary Hypertension (ต้องตรวจหาสาเหตุ)**: อายุ < 30 ปีที่ไม่อ้วน/ไม่มีประวัติครอบครัว, ความดันพุ่งสูงเฉียบพลันหรือคุมยาก (Resistant HTN ≥ 3 ตัวรวมยาขับปัสสาวะ), **Hypokalemia (`K⁺ < 3.5 mEq/L`)** ที่ไม่ได้กินยาขับปัสสาวะ, ไตวายเฉียบพลันหลังเริ่ม ACEi/ARB (SCr ขึ้น > 30%), หรืออาการเป็นชุด (ใจสั่น เหงื่อแตก ปวดหัว — Pheochromocytoma)
-
 ## Diagnostic Criteria & Differential Diagnosis
 
 ### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
-- **วินิจฉัยจากอะไร**: **Office BP** (วัดมาตรฐานอย่างน้อย ≥ 2 ครั้ง ใน ≥ 2 วัน) ร่วมกับยืนยันด้วย **Out-of-Office BP (HBPM หรือ 24h ABPM)** เพื่อตัด White-coat HTN + ประเมิน **PREVENT 10-yr CVD Risk** และ **Spot uACR**
+- **วินิจฉัยจากอะไร**: **Office BP** (วัดมาตรฐานอย่างน้อย ≥ 2 ครั้ง ใน ≥ 2 วัน) ร่วมกับยืนยันด้วย **Out-of-Office BP (HBPM หรือ 24h ABPM)** เพื่อตัด White-coat HTN รวมถึงประเมิน **PREVENT 10-yr CVD Risk** และ **Spot uACR**
 - **ค่า Cutoff ยืนยันโรค (AHA/ACC 2025)**:
   - **Stage 1 HTN**: Office BP **`130–139` หรือ `80–89 mmHg`** (HBPM `130–139 / 80–89`)
   - **Stage 2 HTN**: Office BP **`≥ 140` หรือ `≥ 90 mmHg`** (HBPM `≥ 135 / ≥ 85`, 24h ABPM `≥ 130/80`)
@@ -101,63 +95,64 @@ flowchart TD
 
 ### 2. Core Diagnostic / ยืนยันโรคและคัดกรอง Target Organ Damage (AHA/ACC 2025 Routine)
 - [ ] **Home BP Monitoring (HBPM) หรือ 24-hr ABPM** — ยืนยันการวินิจฉัย (เกณฑ์ HBPM เฉลี่ย ≥ 130/80–135/85) และแยก White-coat / Masked HTN
-- [ ] **Spot Urine Albumin-to-Creatinine Ratio (uACR) + Urinalysis** — **AHA/ACC 2025 แนะนำส่งทุกรายตั้งแต่แรก!** (uACR ≥ 30 mg/g บ่งชี้ Albuminuria → ต้องเลือก ACEi/ARB!)
+- [ ] **Spot Urine Albumin-to-Creatinine Ratio (uACR) + Urinalysis** — AHA/ACC 2025 แนะนำส่งทุกรายตั้งแต่แรก (uACR ≥ 30 mg/g บ่งชี้ Albuminuria ควรเลือกใช้ ACEi/ARB)
 - [ ] **Serum Creatinine (eGFR) + Serum Electrolytes (Na⁺, K⁺)** — คัดกรอง CKD และดู Hypokalemia (เบาะแส Primary Aldosteronism)
 
 ### 3. Baseline & Supportive / หาโรคร่วมและ Secondary HTN
 - [ ] **FPG / HbA1c + Fasting Lipid Profile** — คำนวณ 10-year PREVENT CVD Risk และคัดกรองเบาหวาน/ไขมันสูง
 - [ ] **TSH + CBC + Serum Calcium** — คัดกรองภาวะไทรอยด์และ Hypercalcemia
-- [ ] **Plasma Aldosterone-to-Renin Ratio (ARR)** — ส่งเมื่อมี Resistant HTN, Hypokalemia, Adrenal incidentaloma หรือ HTN อายุน้อย (AHA/ACC 2025 ขยายเกณฑ์คัดกรองกว้างขึ้น!)
+- [ ] **Plasma Aldosterone-to-Renin Ratio (ARR)** — ส่งเมื่อมี Resistant HTN, Hypokalemia, Adrenal incidentaloma หรือ HTN อายุน้อย (AHA/ACC 2025 ขยายเกณฑ์คัดกรองกว้างขึ้น)
 
 ## Treatment & Practical Order Set
 
 ### 1. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
 - **เป้าหมายความดันโลหิต (AHA/ACC 2025)**: **`< 130/80 mmHg`** (สนับสนุนลดลง **`< 120 mmHg`** หากทนได้ดี)
-- **กลยุทธ์เริ่มยา**: Stage 1 เสี่ยงสูงเริ่ม 1 ตัว; **Stage 2 (`≥ 140/90`) เริ่ม 2 ตัวทันที (แนะนำ Single-Pill Combination — SPC)** จาก 4 กลุ่มหลัก (`ACEi` / `ARB` / `DHP-CCB` / `Thiazide-like`) — **ห้ามใช้ ACEi คู่ ARB!**
+- **กลยุทธ์เริ่มยา**: Stage 1 เสี่ยงสูงเริ่ม 1 ตัว; **Stage 2 (`≥ 140/90`)** เริ่ม 2 ตัวทันที (แนะนำ Single-Pill Combination — SPC) จาก 4 กลุ่มหลัก (`ACEi` / `ARB` / `DHP-CCB` / `Thiazide-like`) และไม่ใช้ ACEi คู่ ARB
 
 | ลำดับ / Line | ยา / กลุ่มยา | ขนาดยาเริ่มต้น–สูงสุด (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / กรณีแพ้ยา |
 |---|---|---|---|---|
-| **1st-Line (RASi — ACEi)** | **Enalapril** / **Lisinopril** / **Perindopril** | Enalapril 5–20 mg PO OD–BID; Lisinopril 10–40 mg OD | **DM, CKD ที่มี Albuminuria (`uACR ≥ 30`), HFrEF, Post-MI** | **ห้ามใช้ในตั้งครรภ์, Bilateral RAS, K⁺ > 5.5, ประวัติ Angioedema!** หากไอแห้ง/แพ้ → เปลี่ยนเป็น **ARB** |
+| **1st-Line (RASi — ACEi)** | **Enalapril** / **Lisinopril** / **Perindopril** | Enalapril 5–20 mg PO OD–BID; Lisinopril 10–40 mg OD | **DM, CKD ที่มี Albuminuria (`uACR ≥ 30`), HFrEF, Post-MI** | ห้ามใช้ในตั้งครรภ์, Bilateral RAS, K⁺ > 5.5, ประวัติ Angioedema; หากไอแห้งหรือแพ้ให้เปลี่ยนเป็น **ARB** |
 | **1st-Line (RASi — ARB)** | **Losartan** / **Valsartan** / **Telmisartan** | Losartan 50–100 mg OD; Telmisartan 40–80 mg OD | ใช้แทน ACEi ในกลุ่ม DM / CKD / HFrEF หรือผู้ที่ **ไอแห้งจาก ACEi** | ห้ามใช้ในตั้งครรภ์และห้ามให้ร่วมกับ ACEi; ตรวจ Cr + K⁺ ซ้ำใน 2–4 สัปดาห์ |
 | **1st-Line (DHP-CCB)** | **Amlodipine** | **5–10 mg PO OD** | **ผู้สูงอายุ, Isolated Systolic HTN, โรคหลอดเลือดสมอง, Angina, หรือแพ้/มีข้อห้ามต่อ RASi** | ขาบวม (Ankle edema — ลดลงเมื่อจับคู่กับ ACEi/ARB), ท้องผูก, เหงือกบวม |
-| **1st-Line (Thiazide / Thiazide-like)** | **Chlorthalidone** / **Indapamide** / **HCTZ** | Indapamide SR 1.5 mg OD; Chlorthalidone 12.5–25 mg OD; HCTZ 12.5–25 mg OD | **ผู้สูงอายุ, บวมน้ำ/Salt-sensitive, Post-Stroke** (คู่กับ ACEi/ARB) | ระวัง **Hypokalemia, Hyponatremia, Hyperuricemia (Gout!)**; ลดประสิทธิภาพเมื่อ eGFR < 30 (ยกเว้น Chlorthalidone) |
-| **2nd-Line / Compelling Indication** | **Beta-Blocker (Bisoprolol / Carvedilol / Metoprolol)** | Bisoprolol 2.5–10 mg OD; Carvedilol 6.25–25 mg BID | **ไม่ใช้เป็น 1st-Line ใน HTN เดี่ยวๆ!** เลือกเมื่อมี **CAD/Post-MI, HFrEF, AFib rate control, หรือตั้งครรภ์ (Labetalol)** | ห้ามใช้ใน Severe Bradycardia, 2nd/3rd AV block, Severe Asthma (เลี่ยง Non-selective) |
+| **1st-Line (Thiazide / Thiazide-like)** | **Chlorthalidone** / **Indapamide** / **HCTZ** | Indapamide SR 1.5 mg OD; Chlorthalidone 12.5–25 mg OD; HCTZ 12.5–25 mg OD | **ผู้สูงอายุ, บวมน้ำ/Salt-sensitive, Post-Stroke** (คู่กับ ACEi/ARB) | ระวัง **Hypokalemia, Hyponatremia, Hyperuricemia (Gout)**; ลดประสิทธิภาพเมื่อ eGFR < 30 (ยกเว้น Chlorthalidone) |
+| **2nd-Line / Compelling Indication** | **Beta-Blocker (Bisoprolol / Carvedilol / Metoprolol)** | Bisoprolol 2.5–10 mg OD; Carvedilol 6.25–25 mg BID | ไม่ใช้เป็น 1st-Line ใน HTN เดี่ยวๆ; เลือกเมื่อมี **CAD/Post-MI, HFrEF, AFib rate control, หรือตั้งครรภ์ (Labetalol)** | ห้ามใช้ใน Severe Bradycardia, 2nd/3rd AV block, Severe Asthma (เลี่ยง Non-selective) |
 | **4th-Line (Resistant HTN)** | **Spironolactone (MRA)** | **25–50 mg PO OD** | **Resistant HTN** ที่คุมไม่ได้หลังได้ RASi + CCB + Thiazide (PATHWAY-2) | ต้องเช็ก **K⁺ < 4.5–5.0** และ **eGFR ≥ 30**; หากเกิดเต้านมโต (Gynecomastia) เปลี่ยนเป็น Eplerenone/Amiloride |
-| **Alternative (หญิงตั้งครรภ์)** | **Labetalol** / **Nifedipine ER** / **Methyldopa** | Nifedipine SR 30–60 mg OD; Methyldopa 250–500 mg BID–TID; Labetalol 100–400 mg BID | **หญิงตั้งครรภ์หรือวางแผนตั้งครรภ์เท่านั้น!** | **ห้ามใช้ ACEi, ARB, MRA, Direct Renin Inhibitor ตลอดการตั้งครรภ์!** (Teratogenic) |
+| **Alternative (หญิงตั้งครรภ์)** | **Labetalol** / **Nifedipine ER** / **Methyldopa** | Nifedipine SR 30–60 mg OD; Methyldopa 250–500 mg BID–TID; Labetalol 100–400 mg BID | **หญิงตั้งครรภ์หรือวางแผนตั้งครรภ์เท่านั้น** | ห้ามใช้ ACEi, ARB, MRA, Direct Renin Inhibitor ตลอดการตั้งครรภ์ (Teratogenic) |
 
 ### 2. Non-Pharmacologic & Lifestyle
-- **โซเดียมและโภชนาการ**: ลดเกลือโซเดียม **`< 2,300 mg/day`** (เป้าเหมาะ **`< 1,500 mg/day`**) และกินอาหารแบบ **DASH diet**
+- **โซเดียมและโภชนาการ**: ลดเกลือโซเดียม **`< 2,300 mg/day`** (เป้าเหมาะ **`< 1,500 mg/day`**) และรับประทานอาหารแบบ **DASH diet**
 - **การออกกำลังกายและน้ำหนัก**: ออกกำลังกายแอโรบิก **150 นาที/สัปดาห์**, ลดน้ำหนัก, งดบุหรี่ และลดแอลกอฮอล์
 
 ### 3. Supportive Care & Screening
-- **ยืนยันความสม่ำเสมอและแยก Secondary HTN**: ใน Resistant HTN (≥ 3 ตัวรวมยาขับปัสสาวะ) ให้เช็ก Adherence, ตรวจ **ARR (Aldosterone/Renin Ratio)**, คัดกรอง OSA / Renal artery stenosis ก่อนเพิ่ม Spironolactone
-- **Orthostatic & Pregnancy Safety**: หลีกเลี่ยง Sublingual Nifedipine ใน Severe asymptomatic HTN และห้ามจ่าย RASi/MRA ในหญิงตั้งครรภ์
+- **ยืนยันความสม่ำเสมอและแยก Secondary HTN**: ใน Resistant HTN (≥ 3 ตัวรวมยาขับปัสสาวะ) ให้เช็ก Adherence, ตรวจ **ARR (Aldosterone/Renin Ratio)**, คัดกรอง OSA และ Renal artery stenosis ก่อนเพิ่ม Spironolactone
+- **Orthostatic & Pregnancy Safety**: หลีกเลี่ยง Sublingual Nifedipine ใน Severe asymptomatic HTN และไม่จ่าย RASi/MRA ในหญิงตั้งครรภ์
 
 ### 4. Monitoring & Lab Follow-up
 - **นัดติดตามความดัน**: ทุก **1 เดือน** จนถึงเป้า `< 130/80 mmHg` จากนั้นทุก **3–6 เดือน** พร้อมสมุดจด Home BP
-- **ตรวจเลือดซ้ำ (Renal & Electrolytes)**: เจาะ **Serum Cr + K⁺** ภายใน **2–4 สัปดาห์** หลังเริ่ม/ปรับ ACEi, ARB, Diuretic หรือ MRA (ยอมรับ SCr ขึ้นได้ `≤ 30%`)
+- **ตรวจเลือดซ้ำ (Renal & Electrolytes)**: เจาะ **Serum Cr + K⁺** ภายใน **2–4 สัปดาห์** หลังเริ่มหรือปรับ ACEi, ARB, Diuretic หรือ MRA (ยอมรับ SCr ขึ้นได้ `≤ 30%`)
 
 ## Disposition & Follow-up
 
 - นัดติดตามและปรับยาทุก **1 เดือน** จนความดันถึงเป้า (`< 130/80 mmHg`) จากนั้นนัดทุก **3–6 เดือน**
 - เจาะ **Serum Cr + K⁺** ซ้ำภายใน **2–4 สัปดาห์** หลังเริ่มหรือปรับเพิ่มขนาด ACEi/ARB/Diuretic/MRA (ยอมรับ SCr ขึ้นได้ `≤ 30%`)
 
-<!-- source: esc-2024 -->
 ## Red Flags & Immediate Stabilization
 
-- คัดกรอง **Hypertensive Emergency** (`BP ≥ 180/120` + Acute HMOD) และส่ง ER ทันที
-- ประเมิน **Orthostatic Hypotension** (วัด BP ท่านอน/นั่ง และหลังยืน 1 และ 3 นาที) ก่อนเริ่มหรือปรับเพิ่มยาในผู้สูงอายุ/เบาหวาน
+- **แยก Hypertensive Emergency ออกก่อนเสมอ**: หาก `BP ≥ 180/120 mmHg` ร่วมกับมี **Acute Target Organ Damage (HMOD)** (เจ็บหน้าอก/ACS, น้ำท่วมปอด, แขนขาอ่อนแรง/Stroke, ซึม/ชัก, Aortic dissection, AKI เฉียบพลัน, Papilledema) ควรส่ง ER ทันทีเพื่อลดความดันด้วย IV drug (ดูหน้า *Hypertensive Crisis*)
+- **BP ≥ 180/120 mmHg แต่ไม่มีอาการอวัยวะพัง (Severe Asymptomatic HTN)**: หลีกเลี่ยงการให้ Sublingual Nifedipine หรือลดความดันลงอย่างรวดเร็วใน OPD ให้พัก 15–30 นาทีแล้ววัดซ้ำ จากนั้นปรับหรือเริ่มยารับประทานและนัดติดตามใน 1–7 วัน
+- **สัญญาณสงสัย Secondary Hypertension**: อายุ < 30 ปีที่ไม่อ้วนและไม่มีประวัติครอบครัว, ความดันพุ่งสูงเฉียบพลันหรือคุมยาก (Resistant HTN ≥ 3 ตัวรวมยาขับปัสสาวะ), **Hypokalemia (`K⁺ < 3.5 mEq/L`)** ที่ไม่ได้กินยาขับปัสสาวะ, ไตวายเฉียบพลันหลังเริ่ม ACEi/ARB (SCr ขึ้น > 30%), หรืออาการเป็นชุด (ใจสั่น เหงื่อแตก ปวดหัว — Pheochromocytoma)
 
+<!-- source: esc-2024 -->
 ## Diagnostic Criteria & Differential Diagnosis
 
 ### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
-- **วินิจฉัยจากอะไร**: **Office BP** + ยืนยันด้วย **HBPM / 24h ABPM** เพื่อแบ่งเป็น 3 กลุ่ม (Non-Elevated, Elevated BP, Hypertension) + ประเมิน **SCORE2 / SCORE2-OP**
+- **วินิจฉัยจากอะไร**: **Office BP** + ยืนยันด้วย **HBPM / 24h ABPM** เพื่อแบ่งเป็น 3 กลุ่ม (Non-Elevated, Elevated BP, Hypertension) และประเมิน **SCORE2 / SCORE2-OP**
 - **ค่า Cutoff ยืนยันโรค (ESC 2024)**:
   - **Non-Elevated**: `< 120 / < 70 mmHg`
   - **Elevated BP**: Office **`120–139 / 70–89`** (เริ่มยาหาก BP `≥ 130/80` หลัง Lifestyle 3 เดือน + มี CVD/CKD/DM/HMOD หรือ **SCORE2 ≥ 10%**)
   - **Hypertension**: Office **`≥ 140 / ≥ 90 mmHg`**, HBPM **`≥ 135 / ≥ 85`**, 24h ABPM **`≥ 130 / ≥ 80`**
 
-### 1. เกณฑ์แบ่งกลุ่มความดันโลหิตใหม่ตาม ESC 2024 (3 กลุ่มกระชับ)
+### 1. เกณฑ์แบ่งกลุ่มความดันโลหิตใหม่ตาม ESC 2024 (3 กลุ่ม)
 | กลุ่มความดัน (ESC 2024) | Office BP (mmHg) | Home BP (HBPM) | 24h ABPM | แนวทางหลัก |
 |---|---|---|---|---|
 | **Non-Elevated BP** | `< 120 / < 70` | `< 120 / < 70` | `< 115 / < 65` | ไม่ต้องใช้ยา ตรวจซ้ำทุก 3 ปี (หรือทุกปีในอายุ ≥ 40) |
@@ -203,11 +198,12 @@ flowchart TD
 
 - ติดตามอาการและวัด Home BP ทุก 1–3 เดือนจนได้เป้า `120–129/70–79 mmHg`
 
-<!-- source: thai-htn-2024 -->
 ## Red Flags & Immediate Stabilization
 
-- ตรวจคัดกรอง **Hypertensive Emergency** และ **Secondary HTN** ในคนอายุน้อย (< 40 ปี) หรือ BP พุ่งเร็ว
+- คัดกรอง **Hypertensive Emergency** (`BP ≥ 180/120` + Acute HMOD) และส่ง ER ทันที
+- ประเมิน **Orthostatic Hypotension** (วัด BP ท่านอน/นั่ง และหลังยืน 1 และ 3 นาที) ก่อนเริ่มหรือปรับเพิ่มยาในผู้สูงอายุหรือผู้ป่วยเบาหวาน
 
+<!-- source: thai-htn-2024 -->
 ## Diagnostic Criteria & Differential Diagnosis
 
 ### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
@@ -221,7 +217,7 @@ flowchart TD
 | กลุ่มความดัน (Thai HTN 2024) | Office BP (mmHg) | แนวทางหลักในบริบทไทย |
 |---|---|---|
 | **Normal** | `< 130 / < 80` | ตรวจเช็กทุก 1–3 ปี |
-| **BP at Risk (หมวดใหม่ 2024!)** | `130–139 / 80–89` | ปรับพฤติกรรมเคร่งครัด + ตรวจ HBPM; พิจารณาเริ่มยาหากมี CVD / CKD / DM เสี่ยงสูง |
+| **BP at Risk (หมวดใหม่ 2024)** | `130–139 / 80–89` | ปรับพฤติกรรมเคร่งครัด + ตรวจ HBPM; พิจารณาเริ่มยาหากมี CVD / CKD / DM เสี่ยงสูง |
 | **Hypertension (Grade 1–3)** | `≥ 140 / ≥ 90` | ยืนยันด้วย HBPM (`≥ 135/85`) และเริ่มยาลดความดัน |
 
 ## Lab & Imaging Workup
@@ -239,20 +235,20 @@ flowchart TD
 ## Treatment & Practical Order Set
 
 ### 1. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
-- **กลยุทธ์เริ่มยา (Thai HTN 2024)**: เริ่ม **2 ชนิด (แนะนำ SPC)** ในผู้ป่วยส่วนใหญ่ (ยกเว้นความเสี่ยงต่ำที่ BP 140–149/90–99 หรือผู้สูงอายุเปราะบาง → เริ่ม 1 ตัวได้)
+- **กลยุทธ์เริ่มยา (Thai HTN 2024)**: เริ่ม **2 ชนิด (แนะนำ SPC)** ในผู้ป่วยส่วนใหญ่ (ยกเว้นความเสี่ยงต่ำที่ BP 140–149/90–99 หรือผู้สูงอายุเปราะบางที่อาจเริ่ม 1 ตัวได้)
 
 | ลำดับ / Line | ยาหลักในบัญชียาหลักไทย (NLEM) | ขนาดยา (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน | ข้อควรระวัง / แพ้ยา |
 |---|---|---|---|---|
-| **1st-Line (คู่หลักใน รพ.ไทย)** | **Enalapril (หรือ Losartan) + Amlodipine** | Enalapril 5–20 mg + Amlodipine 5–10 mg OD | ผู้ป่วย HTN ทั่วไป, เบาหวาน, CKD | หากไอแห้งจาก Enalapril → สลับเป็น **Losartan 50–100 mg OD** |
+| **1st-Line (คู่หลักใน รพ.ไทย)** | **Enalapril (หรือ Losartan) + Amlodipine** | Enalapril 5–20 mg + Amlodipine 5–10 mg OD | ผู้ป่วย HTN ทั่วไป, เบาหวาน, CKD | หากไอแห้งจาก Enalapril ให้สลับเป็น **Losartan 50–100 mg OD** |
 | **1st-Line (คู่ทางเลือก)** | **Losartan + HCTZ** (หรือ Indapamide) | Losartan 50–100 mg + HCTZ 12.5–25 mg OD | ผู้สูงอายุ, Salt-sensitive, บวมน้ำ | เลี่ยง HCTZ ในโรคเกาต์กำเริบหรือ Hyponatremia |
 | **2nd-Line (Triple)** | **RASi + Amlodipine + HCTZ/Indapamide** | ปรับขนาดตามการตอบสนอง | คุมไม่ได้ด้วย 2 ตัว | ตรวจ K⁺, Na⁺, Cr หลังปรับยา 2–4 สัปดาห์ |
 | **4th-Line (Resistant)** | **Spironolactone** | 25 mg PO OD | Resistant HTN หลังครบ 3 ตัว | ตรวจ K⁺ < 4.5–5.0 ก่อนเริ่ม |
 
 ### 2. Non-Pharmacologic & Lifestyle
-- **ลดโซเดียมแฝงในอาหารไทย**: งดซดน้ำซุปก๋วยเตี๋ยว ลดน้ำปลา/ซีอิ๊ว/ปลาร้า/บะหมี่กึ่งสำเร็จรูป (ลด SBP ได้ถึง **5–8 mmHg**!) ร่วมกับออกกำลังกายสม่ำเสมอ
+- **ลดโซเดียมแฝงในอาหารไทย**: งดซดน้ำซุปก๋วยเตี๋ยว ลดน้ำปลา/ซีอิ๊ว/ปลาร้า/บะหมี่กึ่งสำเร็จรูป (ลด SBP ได้ถึง **5–8 mmHg**) ร่วมกับออกกำลังกายสม่ำเสมอ
 
 ### 3. Supportive Care & Screening
-- **ประเมินแพ้/ผลข้างเคียงยา**: หากไอแห้งจาก Enalapril เปลี่ยนเป็น Losartan; หากขาบวมจาก Amlodipine ให้ลดขนาดหรือจับคู่ ACEi/ARB (ห้ามจ่าย Furosemide แก้ขาบวมจาก CCB)
+- **ประเมินแพ้/ผลข้างเคียงยา**: หากไอแห้งจาก Enalapril เปลี่ยนเป็น Losartan; หากขาบวมจาก Amlodipine ให้ลดขนาดหรือจับคู่ ACEi/ARB (ไม่จ่าย Furosemide แก้ขาบวมจาก CCB)
 
 ### 4. Monitoring & Lab Follow-up
 - **เป้าหมายความดัน (Thai HTN 2024)**: อายุ 18–65 ปี **`120–130 / 70–79 mmHg`**; อายุ > 65 ปี **`130–139 / 70–79 mmHg`** (ผ่อนคลายหากเปราะบาง)
@@ -260,17 +256,21 @@ flowchart TD
 
 ## Disposition & Follow-up
 
-- สอนการวัด **HBPM** ที่ถูกวิธี (นั่งพัก 5 นาที เท้าราบพื้น แขนวางระดับหัวใจ ไม่ดื่มกาแฟ/สูบบุหรี่ก่อน 30 นาที) และจดสมุดความดันมาให้แพทย์ดูทุกนัด
+- สอนการวัด **HBPM** ที่ถูกวิธี (นั่งพัก 5 นาที เท้าราบพื้น แขนวางระดับหัวใจ ไม่ดื่มกาแฟหรือสูบบุหรี่ก่อน 30 นาที) และจดสมุดความดันมาให้แพทย์ดูทุกนัด
+
+## Red Flags & Immediate Stabilization
+
+- ตรวจคัดกรอง **Hypertensive Emergency** และ **Secondary HTN** ในคนอายุน้อย (< 40 ปี) หรือ BP สูงขึ้นอย่างรวดเร็ว
 
 ## Thai CPG & Local Context
 
-- **อาหารไทยโซเดียมสูงแฝง**: น้ำปลา ซีอิ๊ว ซอสปรุงรส น้ำซุปก๋วยเตี๋ยว ส้มตำปลาร้า และบะหมี่กึ่งสำเร็จรูป — การลดโซเดียมให้ได้จริง (งดซดน้ำซุป ลดปรุงเพิ่ม) ลด SBP ได้ถึง **5–8 mmHg** เทียบเท่ายา 1 ตัว!
-- **Enalapril-induced dry cough** พบบ่อยในคนไทย/เอเชีย (~10–20%) — หากไอแห้งเรื้อรังไม่มีไข้/CXR ปกติ ให้เปลี่ยนเป็น **Losartan** ได้เลยในบัญชียาหลัก!
+- **อาหารไทยโซเดียมสูงแฝง**: น้ำปลา ซีอิ๊ว ซอสปรุงรส น้ำซุปก๋วยเตี๋ยว ส้มตำปลาร้า และบะหมี่กึ่งสำเร็จรูป การลดโซเดียมอย่างจริงจัง (งดซดน้ำซุป ลดปรุงเพิ่ม) ช่วยลด SBP ได้ถึง **5–8 mmHg** เทียบเท่ายาลดความดัน 1 ตัว
+- **Enalapril-induced dry cough**: พบบ่อยในคนไทย/เอเชีย (~10–20%) หากไอแห้งเรื้อรังโดยไม่มีไข้และ CXR ปกติ สามารถเปลี่ยนเป็น **Losartan** ในบัญชียาหลักได้เลย
 
 ## Clinical Pearls & Pitfalls
 
-- **Pearl**: ขาบวมจาก **Amlodipine** ไม่ใช่น้ำเกิน (เกิดจาก Precapillary arteriolar vasodilation) การให้ Furosemide จะไม่ได้ผล — วิธีแก้คือ **ลดขนาด Amlodipine หรือจับคู่กับ ACEi/ARB** (ช่วยขยาย Postcapillary venule ลดขาบวมได้ชัดเจน!)
-- **Pitfall**: วัด BP ครั้งเดียวที่ OPD ได้ 155/95 แล้วรีบจ่ายยาตลอดชีวิตโดยไม่ตรวจ **HBPM** → พลาด **White-Coat Hypertension** ทำให้คนไข้ความดันตกหน้ามืดอยู่ที่บ้าน!
+- **Pearl**: อาการขาบวมจาก **Amlodipine** ไม่ใช่ภาวะน้ำเกิน (เกิดจาก Precapillary arteriolar vasodilation) การให้ Furosemide จึงไม่ได้ผล วิธีแก้ไขคือ **ลดขนาด Amlodipine หรือจับคู่กับ ACEi/ARB** เพื่อช่วยขยาย Postcapillary venule และลดขาบวม
+- **Pitfall**: การวัด BP ครั้งเดียวที่ OPD ได้ 155/95 แล้วรีบจ่ายยาต่อเนื่องโดยไม่ตรวจ **HBPM** อาจพลาด **White-Coat Hypertension** จนทำให้ผู้ป่วยความดันต่ำหน้ามืดที่บ้าน
 
 <!-- source: comparison -->
 ## Key Differences (AHA/ACC 2025 vs ESC 2024 vs Thai HTN 2024)

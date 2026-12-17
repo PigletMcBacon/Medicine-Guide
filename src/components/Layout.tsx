@@ -23,6 +23,10 @@ export function Layout({
   onToggleDark,
   onOpenSearch,
   noteCount,
+  canDecreaseFont,
+  canIncreaseFont,
+  onDecreaseFont,
+  onIncreaseFont,
 }: {
   children: ReactNode;
   guidelines: ParsedGuideline[];
@@ -30,6 +34,10 @@ export function Layout({
   onToggleDark: () => void;
   onOpenSearch: () => void;
   noteCount: number;
+  canDecreaseFont: boolean;
+  canIncreaseFont: boolean;
+  onDecreaseFont: () => void;
+  onIncreaseFont: () => void;
 }) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [isOffline, setIsOffline] = useState(!navigator.onLine);
@@ -146,7 +154,7 @@ export function Layout({
         </div>
 
         <div className="mb-2 px-3 text-[11px] font-bold tracking-wider text-slate-400 uppercase">
-          10 สาขาอายุรศาสตร์
+          {SPECIALTIES.length} สาขาอายุรศาสตร์
         </div>
         <nav className="space-y-0.5">
           {SPECIALTIES.map((spec) => (
@@ -203,21 +211,21 @@ export function Layout({
 
       {/* Main Column */}
       <div className="flex min-w-0 flex-1 flex-col overflow-x-clip pb-20 lg:pb-0">
-        <header className="sticky top-0 z-30 flex w-full min-w-0 items-center justify-between gap-2 border-b border-slate-200/90 bg-white/90 px-3 py-3 backdrop-blur-md sm:gap-3 sm:px-4 lg:px-6 dark:border-slate-800/90 dark:bg-slate-900/90">
-          <div className="flex shrink-0 items-center gap-1.5 sm:gap-2.5">
+        <header className="sticky top-0 z-30 flex h-[57px] w-full min-w-0 items-center justify-between gap-1.5 border-b border-slate-200/90 bg-white/95 px-2.5 backdrop-blur-md sm:gap-3 sm:px-4 lg:px-6 dark:border-slate-800/90 dark:bg-slate-900/95">
+          <div className="flex shrink-0 items-center gap-1 sm:gap-2.5">
             <button
               type="button"
               onClick={() => setMobileMenuOpen(true)}
-              className="rounded-xl p-2 text-slate-600 hover:bg-slate-100 lg:hidden dark:text-slate-300 dark:hover:bg-slate-800"
+              className="rounded-xl p-1.5 text-slate-600 hover:bg-slate-100 lg:hidden dark:text-slate-300 dark:hover:bg-slate-800"
               aria-label="เปิดเมนูหมวดหมู่"
             >
               <Menu className="h-5 w-5" />
             </button>
-            <Link to="/" className="flex shrink-0 items-center gap-2 lg:hidden">
-              <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-teal-600 text-white">
+            <Link to="/" className="flex shrink-0 items-center gap-1.5 lg:hidden">
+              <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-teal-600 text-white sm:h-8 sm:w-8">
                 <Stethoscope className="h-4 w-4" />
               </div>
-              <span className="whitespace-nowrap text-sm font-bold text-slate-900 dark:text-white">
+              <span className="whitespace-nowrap text-[13px] font-bold text-slate-900 sm:text-sm dark:text-white">
                 MedGuide TH
               </span>
             </Link>
@@ -226,7 +234,7 @@ export function Layout({
           <button
             type="button"
             onClick={onOpenSearch}
-            className="flex min-w-0 flex-1 max-w-md items-center justify-between gap-2 rounded-xl border border-slate-200 bg-slate-100/80 px-2.5 py-2 text-left text-xs text-slate-500 transition hover:border-teal-500/60 hover:bg-white sm:px-3.5 sm:text-sm dark:border-slate-700 dark:bg-slate-800/80 dark:text-slate-400 dark:hover:bg-slate-800"
+            className="flex min-w-[78px] flex-1 max-w-md items-center justify-between gap-1.5 rounded-xl border border-slate-200 bg-slate-100/80 px-2.5 py-1.5 text-left text-xs text-slate-500 transition hover:border-teal-500/60 hover:bg-white sm:gap-2 sm:px-3.5 sm:py-2 sm:text-sm dark:border-slate-700 dark:bg-slate-800/80 dark:text-slate-400 dark:hover:bg-slate-800"
           >
             <span className="flex min-w-0 flex-1 items-center gap-1.5 sm:gap-2">
               <Search className="h-4 w-4 shrink-0 text-teal-600 dark:text-teal-400" />
@@ -238,13 +246,40 @@ export function Layout({
             </kbd>
           </button>
 
-          <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
+          <div className="flex shrink-0 items-center gap-1 sm:gap-2">
             {isOffline && (
               <span className="inline-flex items-center gap-1 rounded-full bg-amber-100 px-2 py-1 text-[11px] font-semibold text-amber-800 dark:bg-amber-950 dark:text-amber-300">
                 <WifiOff className="h-3.5 w-3.5" />
                 <span className="hidden sm:inline">Offline</span>
               </span>
             )}
+            <div
+              className="inline-flex items-center overflow-hidden rounded-xl border border-slate-200 bg-white dark:border-slate-700 dark:bg-slate-800"
+              role="group"
+              aria-label="ปรับขนาดตัวอักษร"
+            >
+              <button
+                type="button"
+                onClick={onDecreaseFont}
+                disabled={!canDecreaseFont}
+                className="px-2 py-1.5 text-[11px] font-semibold text-slate-600 transition hover:bg-slate-100 hover:text-teal-700 disabled:cursor-not-allowed disabled:opacity-35 dark:text-slate-300 dark:hover:bg-slate-700 dark:hover:text-teal-400"
+                aria-label="ลดขนาดตัวอักษร"
+                title="ลดขนาดตัวอักษร"
+              >
+                ก-
+              </button>
+              <span className="h-4 w-px bg-slate-200 dark:bg-slate-700" aria-hidden="true" />
+              <button
+                type="button"
+                onClick={onIncreaseFont}
+                disabled={!canIncreaseFont}
+                className="px-2 py-1.5 text-xs font-semibold text-slate-600 transition hover:bg-slate-100 hover:text-teal-700 disabled:cursor-not-allowed disabled:opacity-35 dark:text-slate-300 dark:hover:bg-slate-700 dark:hover:text-teal-400"
+                aria-label="เพิ่มขนาดตัวอักษร"
+                title="เพิ่มขนาดตัวอักษร"
+              >
+                ก+
+              </button>
+            </div>
             <button
               type="button"
               onClick={onToggleDark}
@@ -257,7 +292,9 @@ export function Layout({
           </div>
         </header>
 
-        <main className="mx-auto w-full min-w-0 max-w-5xl flex-1 px-4 py-6 lg:px-8">{children}</main>
+        <main className="mx-auto w-full min-w-0 max-w-5xl flex-1 px-2.5 py-4 sm:px-4 sm:py-6 lg:px-8">
+          {children}
+        </main>
       </div>
 
       {/* Mobile Bottom Nav */}

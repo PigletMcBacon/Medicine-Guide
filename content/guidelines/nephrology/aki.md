@@ -33,22 +33,11 @@ changelog:
 references: []
 ---
 
-## Red Flags & Immediate Stabilization
-
-- **ประเมินภาวะแทรกซ้อนถึงชีวิตใน 5 นาทีแรก**: ตรวจ **12-Lead ECG + Serum K⁺** ทันที (หาก K⁺ ≥ 6.0 หรือมี ECG changes → เปิดหน้า **Acute Severe Hyperkalemia**)
-- **Emergent Renal Replacement Therapy (RRT) — "AEIOU"**:
-  - **A** — Refractory Metabolic **Acidosis** (pH < 7.1–7.2)
-  - **E** — Refractory **Electrolytes** (Severe Hyperkalemia ดื้อต่อยา)
-  - **I** — Dialyzable **Intoxications** (Methanol, Ethylene glycol, Lithium, Salicylate)
-  - **O** — Refractory Volume **Overload** (Pulmonary edema ดื้อต่อ Diuretic)
-  - **U** — Symptomatic **Uremia** (Encephalopathy, Pericarditis, Bleeding)
-- **หยุด Nephrotoxins ทันทีทุกราย**: NSAIDs, Aminoglycosides, ยาชุด/สมุนไพร, Contrast media ที่ไม่จำเป็น และพัก ACEi/ARB/SGLT2i/Metformin ชั่วคราวช่วง AKI
-
 ## Diagnostic Criteria & Differential Diagnosis
 
 ### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
-- **วินิจฉัยจากอะไร**: ใช้เกณฑ์ **KDIGO 2026 ระบบ "C + U + B"** จาก **Serum Creatinine (เทียบ Baseline)**, **Urine Output (UOP)**, และ **Damage Biomarkers** (ถ้ามี) ร่วมกับ UA microscopy / FENa / Renal US แยกสาเหตุ
-- **ค่า Cutoff ยืนยันโรค**: **SCr เพิ่ม ≥ `0.3 mg/dL` ใน 48 ชม.** หรือ **≥ `1.5×` baseline ใน 7 วัน** หรือ **UOP `< 0.5 mL/kg/hr` นาน ≥ 6 ชม.** *(AKD = คงอยู่ `7–90 วัน`; Stage 3 = SCr `≥ 3×` หรือ `≥ 4.0 mg/dL` หรือ `UOP < 0.3 × ≥ 24 ชม.`)*
+- **วินิจฉัยจากอะไร**: ใช้เกณฑ์ **KDIGO 2026 ระบบ "C + U + B"** จาก **Serum Creatinine (เทียบ Baseline)**, **Urine Output (UOP)**, และ **Damage Biomarkers** (ถ้ามี) ร่วมกับ UA microscopy / FENa / Renal US เพื่อแยกสาเหตุ
+- **ค่า Cutoff ยืนยันโรค**: **SCr เพิ่ม ≥ `0.3 mg/dL` ใน 48 ชม.** หรือ **≥ `1.5×` baseline ใน 7 วัน** หรือ **UOP `< 0.5 mL/kg/hr` นาน ≥ 6 ชม.** (AKD = คงอยู่ `7–90 วัน`; Stage 3 = SCr `≥ 3×` หรือ `≥ 4.0 mg/dL` หรือ `UOP < 0.3 × ≥ 24 ชม.`)
 
 ### AKI Diagnostic & Management Flowchart (KDIGO 2026)
 ```mermaid
@@ -68,15 +57,15 @@ flowchart TD
     K -->|"RBC Casts / Dysmorphic RBC"| N["GN: Urgent Nephrology Consult + Autoimmune Workup"]
 ```
 
-### เกณฑ์ KDIGO 2026 AKI Staging — ระบบ **"C + U + B"** & นิยาม AKD
+### เกณฑ์ KDIGO 2026 AKI Staging — ระบบ "C + U + B" & นิยาม AKD
 | ระยะ (Stage) | **C** — Serum Creatinine (SCr) | **U** — Urine Output (UOP) | **B** — Damage Biomarkers (KDIGO 2026) |
 |---|---|---|---|
-| **Subclinical (C0, U0, B1)** | ยังไม่ถึงเกณฑ์ SCr | UOP ปกติ | **B1 (Positive)**: `[TIMP-2]·[IGFBP7]`, NGAL, KIM-1, L-FABP สูง → รีบหยุด Nephrotoxins! |
-| **Stage 1 (C1 / U1)** | เพิ่มขึ้น **1.5–1.9× baseline** หรือเพิ่ม **≥ 0.3 mg/dL ใน 48 ชม.** | **< 0.5 mL/kg/hr** นาน 6–12 ชม. | ระบุคู่ **B0** (ลบ) หรือ **B1** (บวก) |
-| **Stage 2 (C2 / U2)** | เพิ่มขึ้น **2.0–2.9× baseline** | **< 0.5 mL/kg/hr** นาน ≥ 12 ชม. | ระบุคู่ **B0** หรือ **B1** |
-| **Stage 3 (C3 / U3)** | เพิ่มขึ้น **≥ 3.0× baseline** หรือ **SCr ≥ 4.0 mg/dL** หรือเริ่ม RRT | **< 0.3 mL/kg/hr** นาน ≥ 24 ชม. หรือ **Anuria ≥ 12 ชม.** | ระบุคู่ **B0** หรือ **B1** |
+| **Subclinical (C0, U0, B1)** | ยังไม่ถึงเกณฑ์ SCr | UOP ปกติ | B1 (Positive): `[TIMP-2]·[IGFBP7]`, NGAL, KIM-1, L-FABP สูง — รีบหยุด Nephrotoxins |
+| **Stage 1 (C1 / U1)** | เพิ่มขึ้น **1.5–1.9× baseline** หรือเพิ่ม **≥ 0.3 mg/dL ใน 48 ชม.** | **< 0.5 mL/kg/hr** นาน 6–12 ชม. | ระบุคู่ B0 (ลบ) หรือ B1 (บวก) |
+| **Stage 2 (C2 / U2)** | เพิ่มขึ้น **2.0–2.9× baseline** | **< 0.5 mL/kg/hr** นาน ≥ 12 ชม. | ระบุคู่ B0 หรือ B1 |
+| **Stage 3 (C3 / U3)** | เพิ่มขึ้น **≥ 3.0× baseline** หรือ **SCr ≥ 4.0 mg/dL** หรือเริ่ม RRT | **< 0.3 mL/kg/hr** นาน ≥ 24 ชม. หรือ **Anuria ≥ 12 ชม.** | ระบุคู่ B0 หรือ B1 |
 
-- **AKD (Acute Kidney Disease)**: ภาวะไตบาดเจ็บที่คงอยู่ระหว่าง **7–90 วัน** (รอยต่อระหว่าง AKI < 7 วัน และ CKD > 90 วัน) — ต้องนัดติดตามที่ 3 เดือน!
+- **AKD (Acute Kidney Disease)**: ภาวะไตบาดเจ็บที่คงอยู่ระหว่าง **7–90 วัน** (รอยต่อระหว่าง AKI < 7 วัน และ CKD > 90 วัน) — ควรนัดติดตามที่ 3 เดือน
 
 ### แยกกลุ่มสาเหตุ AKI ด้วย UA และ Urine Indices (Numeric Cutoffs)
 | กลุ่มสาเหตุ | ตัวอย่างโรคที่พบบ่อย | ลักษณะ UA และ Urine Indices (Cutoffs) |
@@ -91,7 +80,7 @@ flowchart TD
 
 ### 1. STAT / ทำทันที (Immediate Priority)
 - [ ] **12-Lead ECG + Serum Electrolytes (K⁺, Na⁺, HCO₃⁻) + VBG/ABG** — คัดกรอง Hyperkalemia (`K⁺ ≥ 6.0` / ECG change) และ Severe Acidosis (`pH < 7.1–7.2`) สำหรับเกณฑ์ AEIOU
-- [ ] **Bladder Scan / Bedside Renal Ultrasound** — ต้อง Rule out **Postrenal obstruction** (Hydronephrosis / Urinary retention) และเช็กขนาดไตแยก AKI vs CKD (`< 9 cm`) ทุกราย
+- [ ] **Bladder Scan / Bedside Renal Ultrasound** — ต้อง Rule out Postrenal obstruction (Hydronephrosis / Urinary retention) และเช็กขนาดไตแยก AKI vs CKD (`< 9 cm`) ทุกราย
 
 ### 2. Core Diagnostic / ยืนยันการวินิจฉัย
 - [ ] **BUN / Cr (เทียบ Baseline SCr)** — จัดระยะ KDIGO Stage 1–3 (`≥ 0.3 mg/dL` ใน 48 ชม. หรือ `≥ 1.5×`) และคำนวณ BUN/Cr ratio (`> 20` = Prerenal)
@@ -105,29 +94,40 @@ flowchart TD
 ## Treatment & Practical Order Set
 
 ### 1. Immediate / ทำทันที
-- **คัดกรอง Emergent RRT ("AEIOU")**: ตรวจ **12-Lead ECG + Serum K⁺ + VBG** ทันที หากมี Refractory **Acidosis** (`pH < 7.1–7.2`), **Electrolytes** (HyperK), **Intoxications**, **Overload** (Pulmonary edema), หรือ **Uremia** → เตรียมฟอกไตฉุกเฉิน
+- **คัดกรอง Emergent RRT ("AEIOU")**: ตรวจ **12-Lead ECG + Serum K⁺ + VBG** ทันที หากมี Refractory Acidosis (`pH < 7.1–7.2`), Electrolytes (HyperK), Intoxications, Overload (Pulmonary edema), หรือ Uremia ให้เตรียมฟอกไตฉุกเฉิน
 - **หยุด Nephrotoxins และพักยา SADMANS**: หยุด NSAIDs, Aminoglycosides, ยาชุด/สมุนไพร, Contrast ที่ไม่จำเป็น และพัก ACEi/ARB/SGLT2i/Metformin/Diuretics ชั่วคราว
 - **ตัด Postrenal Obstruction**: ทำ **Bladder scan / Renal US** ทันที และใส่สาย Foley หรือปรึกษา Urology หากมีปัสสาวะคั่ง/Hydronephrosis
 
 ### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
 | รายการยา / การรักษา | Line of Therapy | ขนาดยา (Dose) | วิธีให้ / เป้าหมาย | เหมาะกับผู้ป่วยกลุ่มไหน (Patient-Specific Selection) |
 |---|---|---|---|---|
-| Balanced Crystalloid (LRS / Acetar) | 1st-Line (Prerenal Fluid) | 250–500 mL bolus | IV ประเมินซ้ำตาม Volume status / Dynamic responsiveness | Prerenal AKI / ขาดน้ำ (ลด Hyperchloremic acidosis เหนือ NSS; ใช้ NSS เฉพาะ Hyperkalemia รุนแรงหรือ Metabolic alkalosis) |
-| Norepinephrine | 1st-Line (Vasopressor) | 0.05–0.5 mcg/kg/min | IV drip คง **MAP ≥ 65 mmHg** | Septic / Vasodilatory AKI ที่ให้สารน้ำเพียงพอแล้ว |
-| Furosemide | Conditional (เฉพาะ Volume Overload) | 40–80 mg IV (หรือ 1–1.5 mg/kg ใน FST) | IV bolus / infusion เพื่อลดน้ำท่วมปอด | **เฉพาะผู้ป่วยที่มี Volume overload / Pulmonary edema** (**ห้ามให้ใน Prerenal ที่ขาดน้ำ!** ไม่ช่วยรักษา ATN) |
+| **Balanced Crystalloid** (LRS / Acetar) | 1st-Line (Prerenal Fluid) | **250–500 mL bolus** | IV ประเมินซ้ำตาม Volume status / Dynamic responsiveness | Prerenal AKI / ขาดน้ำ (ลด Hyperchloremic acidosis เหนือ NSS; ใช้ NSS เฉพาะ Hyperkalemia รุนแรงหรือ Metabolic alkalosis) |
+| **Norepinephrine** | 1st-Line (Vasopressor) | **0.05–0.5 mcg/kg/min** | IV drip คง **MAP ≥ 65 mmHg** | Septic / Vasodilatory AKI ที่ให้สารน้ำเพียงพอแล้ว |
+| **Furosemide** | Conditional (เฉพาะ Volume Overload) | **40–80 mg IV** (หรือ 1–1.5 mg/kg ใน FST) | IV bolus / infusion เพื่อลดน้ำท่วมปอด | เฉพาะผู้ป่วยที่มี Volume overload / Pulmonary edema (ไม่ใช้ใน Prerenal ที่ขาดน้ำ ไม่ช่วยรักษา ATN) |
 
 ### 3. Non-Pharmacologic & Procedures
-- **Foley Catheter / Urgent Decompression**: ใส่สายสวนปัสสาวะหรือปรึกษา Urology ทำ **DJ stent / PCN** ทันทีใน Postrenal AKI (**เฝ้าระวัง Post-obstructive diuresis `> 200 mL/hr`**)
-- **Intermittent Hemodialysis (IHD)**: เป็น **1st-Line RRT** เมื่อสัญญาณชีพคงที่และมีข้อบ่งชี้ **AEIOU** (ไม่เริ่มเร็วเกินจำเป็นหากยังไม่มี Emergent indication ตาม STARRT-AKI)
-- **CRRT (Regional Citrate Anticoagulation — KDIGO 2026)**: เลือกเป็น **1st-Line RRT** ในผู้ป่วยวิกฤตที่ **Hemodynamic unstable / Septic shock / สมองบวม** (หลีกเลี่ยง Citrate ในตับวายรุนแรง/Lactic acidosis สูงมาก)
+- **Foley Catheter / Urgent Decompression**: ใส่สายสวนปัสสาวะหรือปรึกษา Urology ทำ **DJ stent / PCN** ทันทีใน Postrenal AKI (เฝ้าระวัง Post-obstructive diuresis `> 200 mL/hr`)
+- **Intermittent Hemodialysis (IHD)**: เป็น 1st-Line RRT เมื่อสัญญาณชีพคงที่และมีข้อบ่งชี้ AEIOU (ไม่เริ่มเร็วเกินจำเป็นหากยังไม่มี Emergent indication ตาม STARRT-AKI)
+- **CRRT (Regional Citrate Anticoagulation — KDIGO 2026)**: เลือกเป็น 1st-Line RRT ในผู้ป่วยวิกฤตที่ Hemodynamic unstable / Septic shock / สมองบวม (หลีกเลี่ยง Citrate ในตับวายรุนแรง/Lactic acidosis สูงมาก)
 
 ### 4. Supportive Care
-- **Renal Dose Adjustment**: ปรับขนาดยาที่ขับทางไตทันที (Vancomycin, Cefepime, Meropenem, Enoxaparin) และ **หยุด Metformin ทันทีเมื่อ `eGFR < 30 mL/min`**
+- **Renal Dose Adjustment**: ปรับขนาดยาที่ขับทางไตทันที (Vancomycin, Cefepime, Meropenem, Enoxaparin) และหยุด **Metformin** ทันทีเมื่อ `eGFR < 30 mL/min`
 - **Fluid & Electrolyte Balance**: คุม Intake/Output ไม่ให้เกิด Volume overload ใน Oliguric ATN และแก้ Hyperkalemia/Metabolic acidosis ตามแนวทางเฉพาะ
 
 ### 5. Monitoring & Lab Follow-up
 - **Strict Hourly Urine Output + Daily SCr/Electrolytes**: ติดตาม UOP ทุกชั่วโมงเพื่อประเมิน Volume responsiveness และ Post-obstructive diuresis
 - **Post-AKI Follow-up (KDIGO 2026)**: นัดตรวจ **SCr/eGFR และ Spot UACR ภายใน 3 เดือน** เพื่อคัดกรอง AKD/CKD และประเมินการกลับมาเริ่ม ACEi/ARB/SGLT2i คืนเมื่อไตฟื้นตัว
+
+## Red Flags & Immediate Stabilization
+
+- **ประเมินภาวะแทรกซ้อนถึงชีวิตใน 5 นาทีแรก**: ตรวจ **12-Lead ECG + Serum K⁺** ทันที (หาก `K⁺ ≥ 6.0` หรือมี ECG changes ให้จัดการตามแนวทาง Acute Severe Hyperkalemia)
+- **Emergent Renal Replacement Therapy (RRT) — "AEIOU"**:
+  - **A** — Refractory Metabolic Acidosis (`pH < 7.1–7.2`)
+  - **E** — Refractory Electrolytes (Severe Hyperkalemia ดื้อต่อยา)
+  - **I** — Dialyzable Intoxications (Methanol, Ethylene glycol, Lithium, Salicylate)
+  - **O** — Refractory Volume Overload (Pulmonary edema ดื้อต่อ Diuretic)
+  - **U** — Symptomatic Uremia (Encephalopathy, Pericarditis, Bleeding)
+- **หยุด Nephrotoxins ทันทีทุกราย**: NSAIDs, Aminoglycosides, ยาชุด/สมุนไพร, Contrast media ที่ไม่จำเป็น และพัก ACEi/ARB/SGLT2i/Metformin ชั่วคราวช่วง AKI
 
 ## Disposition & Follow-up
 
@@ -136,9 +136,9 @@ flowchart TD
 
 ## What's New & Changelog
 
-- **KDIGO 2026 AKI/AKD**: ขยายการดูแลครอบคลุมช่วง **AKD (7–90 วัน)**, นำ **Kidney Damage Biomarkers (ระบบ C + U + B)** มาช่วยคัดกรองความเสี่ยงเร็วขึ้น และย้ำ Post-AKI follow-up ภายใน 3 เดือน
+- **KDIGO 2026 AKI/AKD**: ขยายการดูแลครอบคลุมช่วง **AKD (7–90 วัน)**, นำ Kidney Damage Biomarkers (ระบบ **C + U + B**) มาช่วยคัดกรองความเสี่ยงเร็วขึ้น และย้ำ Post-AKI follow-up ภายใน 3 เดือน
 
 ## Clinical Pearls & Pitfalls
 
-- **Pearl**: ในผู้ป่วย **Furosemide Stress Test (FST)** หากให้ Furosemide 1–1.5 mg/kg IV ใน euvolemic AKI แล้วปัสสาวะออก `< 200 mL ใน 2 ชม.` ทำนายว่าจะลุกลามเป็น AKI Stage 3 / ต้องฟอกไตสูงมาก
-- **Pitfall**: สั่ง Furosemide เพื่อ "เปลี่ยน Oliguric AKI เป็น Non-oliguric" ในผู้ป่วยที่ขาดน้ำ → ยิ่งทำให้ไตขาดเลือดและ AKI แย่ลง
+- **Pearl**: ใน **Furosemide Stress Test (FST)** หากให้ **Furosemide 1–1.5 mg/kg IV** ใน euvolemic AKI แล้วปัสสาวะออก `< 200 mL ใน 2 ชม.` ทำนายว่าจะลุกลามเป็น AKI Stage 3 หรือต้องฟอกไตสูงมาก
+- **Pitfall**: การสั่ง Furosemide เพื่อเปลี่ยน Oliguric AKI เป็น Non-oliguric ในผู้ป่วยที่ยังขาดน้ำ จะยิ่งทำให้ไตขาดเลือดและ AKI แย่ลง

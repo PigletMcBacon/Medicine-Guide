@@ -58,16 +58,10 @@ references:
 ---
 
 <!-- source: esc-eas-2025 -->
-## Red Flags & Immediate Stabilization
-
-- **Severe Hypertriglyceridemia (`TG ≥ 500 mg/dL` โดยเฉพาะ `≥ 1,000 mg/dL`)**: เสี่ยงเกิด **Acute Pancreatitis เฉียบพลัน!** → ให้ลด TG เป็นอันดับแรกทันที (คุมอาหารไขมันต่ำมาก `< 15–20%`, งดแอลกอฮอล์ 100%, คุมน้ำตาลเบาหวาน + เริ่ม **Fenofibrate** ± Omega-3) ก่อนโฟกัส LDL!
-- **Suspected Familial Hypercholesterolemia (FH)**: หาก **`LDL-C ≥ 190 mg/dL`** ร่วมกับประวัติโรคหัวใจก่อนวัยอันควรในครอบครัว หรือพบ Tendon xanthoma / Arcus cornealis (< 45 ปี) → จัดเป็น High Risk ทันทีและต้องเริ่ม High-Intensity Statin + คัดกรองสมาชิกครอบครัว!
-- **Statin-Associated Rhabdomyolysis**: หากปวดกล้ามเนื้อรุนแรง + ปัสสาวะสีโค้ก + **CK > 10× ULN** (หรือ > 4× ULN ร่วมกับมีอาการ) → **หยุด Statin ทันที!** และให้สารน้ำ IV เพื่อป้องกัน AKI
-
 ## Diagnostic Criteria & Differential Diagnosis
 
 ### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
-- **วินิจฉัยจากอะไร**: **Lipid Profile** (TC, TG, HDL-C, LDL-C, Non-HDL-C) + คัดกรอง Secondary causes (TSH, HbA1c, eGFR, LFT) + ประเมินความเสี่ยง **SCORE2 / SCORE2-OP** และ **Lp(a)**
+- **วินิจฉัยจากอะไร**: **Lipid Profile** (TC, TG, HDL-C, LDL-C, Non-HDL-C) ร่วมกับคัดกรอง Secondary causes (TSH, HbA1c, eGFR, LFT) และประเมินความเสี่ยง **SCORE2 / SCORE2-OP** รวมถึง **Lp(a)**
 - **ค่า Cutoff ยืนยันโรคและเป้าหมาย**:
   - **Severe HyperTG (เสี่ยงตับอ่อนอักเสบ)**: **`TG ≥ 500 mg/dL`** (โดยเฉพาะ ≥ 1,000 mg/dL)
   - **Suspected FH**: **`LDL-C ≥ 190 mg/dL`** (TC > 310 mg/dL)
@@ -101,59 +95,61 @@ flowchart TD
 
 ## Lab & Imaging Workup
 
-### 1. STAT / ทำทันที (เฉพาะเมื่อสงสัยแทรกซ้อน)
-- [ ] **Serum CK + BUN/Cr + UA** — ส่งเมื่อผู้ป่วยมีอาการปวดกล้ามเนื้อรุนแรง/อ่อนแรงขณะกิน Statin *(ไม่จำเป็นต้องเจาะ CK เป็นประจำหากไม่มีอาการ!)*
+### 1. STAT / ทำทันที (เฉพาะเมื่อสงสัยภาวะแทรกซ้อน)
+- [ ] **Serum CK + BUN/Cr + UA** — ส่งเมื่อผู้ป่วยมีอาการปวดกล้ามเนื้อรุนแรงหรืออ่อนแรงขณะใช้ Statin *(ไม่จำเป็นต้องเจาะ CK เป็นประจำหากไม่มีอาการ)*
 
 ### 2. Core Diagnostic / ยืนยันโรคและแบ่งความเสี่ยง
-- [ ] **Lipid Profile (TC, TG, HDL-C, LDL-C, คำนวณ Non-HDL-C = TC − HDL-C)** — ใช้ Non-fasting ได้ในการคัดกรองทั่วไป; **ต้องอดอาหาร (Fasting 9–12 ชม.)** หาก TG ≥ 400 mg/dL (เพราะสมการ Friedewald คำนวณ LDL คลาดเคลื่อน!)
-- [ ] **Lipoprotein(a) [Lp(a)]** — ESC/EAS 2025 แนะนำตรวจ **อย่างน้อย 1 ครั้งในชีวิต** (`> 50 mg/dL` = Risk enhancer; `> 180 mg/dL` เทียบเท่า FH!)
+- [ ] **Lipid Profile (TC, TG, HDL-C, LDL-C, คำนวณ Non-HDL-C = TC − HDL-C)** — ใช้ Non-fasting ได้ในการคัดกรองทั่วไป แต่ควรอดอาหาร (Fasting 9–12 ชม.) หาก TG ≥ 400 mg/dL เพราะสมการ Friedewald จะคำนวณ LDL คลาดเคลื่อน
+- [ ] **Lipoprotein(a) [Lp(a)]** — ESC/EAS 2025 แนะนำตรวจ **อย่างน้อย 1 ครั้งในชีวิต** (`> 50 mg/dL` = Risk enhancer; `> 180 mg/dL` เทียบเท่า FH)
 
 ### 3. Baseline & Supportive / คัดกรอง Secondary Dyslipidemia และก่อนเริ่มยา
-- [ ] **Baseline ALT (LFT)** — ตรวจก่อนเริ่ม Statin และตรวจซ้ำ 8–12 สัปดาห์ *(หาก ALT < 3× ULN ยังเริ่ม/กิน Statin ต่อได้ปลอดภัย!)*
-- [ ] **TSH, FPG/HbA1c, BUN/Cr (eGFR), Urinalysis** — คัดกรอง **Secondary Dyslipidemia** (Hypothyroidism, DM, Nephrotic syndrome, CKD, Cholestasis!)
+- [ ] **Baseline ALT (LFT)** — ตรวจก่อนเริ่ม Statin และตรวจซ้ำ 8–12 สัปดาห์ *(หาก ALT < 3× ULN ยังสามารถเริ่มหรือใช้ Statin ต่อได้อย่างปลอดภัย)*
+- [ ] **TSH, FPG/HbA1c, BUN/Cr (eGFR), Urinalysis** — คัดกรอง **Secondary Dyslipidemia** (Hypothyroidism, DM, Nephrotic syndrome, CKD, Cholestasis)
 
 ## Treatment & Practical Order Set
 
 ### 1. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
-- **ACS Upfront Combination**: ในผู้ป่วย ACS พิจารณาเริ่ม **High-Intensity Statin + Ezetimibe** ตั้งแต่แรกหากคาดว่า Statin เดี่ยวไม่ถึง `< 55 mg/dL`
-- **แก้ TG ≥ 500 mg/dL ก่อน**: เริ่ม **Fenofibrate** เพื่อป้องกัน Acute Pancreatitis (**ห้ามใช้ Gemfibrozil คู่ Statin!**)
+- **ACS Upfront Combination**: ในผู้ป่วย ACS พิจารณาเริ่ม **High-Intensity Statin + Ezetimibe** ตั้งแต่แรกหากคาดว่า Statin เดี่ยวจะไม่ถึงเป้า `< 55 mg/dL`
+- **จัดการ TG ≥ 500 mg/dL ก่อน**: เริ่ม **Fenofibrate** เพื่อป้องกัน Acute Pancreatitis (หลีกเลี่ยงการใช้ Gemfibrozil คู่ Statin)
 
 | ลำดับ / Line | ยา / การรักษา | ขนาดยาและวิธีให้ (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / กรณีแพ้หรือทนยาไม่ได้ |
 |---|---|---|---|---|
-| **1st-Line (High-Intensity Statin)** | **Atorvastatin** | **40–80 mg PO OD** (เวลาใดก็ได้) | **ASCVD/ACS, Very-High/High Risk, CKD (ไม่ต้องปรับขนาด!), DM เสี่ยงสูง** | ลด LDL ~50%; ปวดกล้ามเนื้อ/ALT ขึ้น → ลดขนาดหรือสลับไป Rosuvastatin/Pitavastatin |
-| **1st-Line (High-Intensity Statin)** | **Rosuvastatin** | **20–40 mg PO OD** *(คนเอเชียเริ่ม 10–20 mg, ระวัง 40 mg ใน eGFR < 30!)* | **ASCVD, LDL สูงมาก (FH)**, ลด LDL แรงที่สุด (~55%) | ไม่ใช้ขนาด 40 mg ใน eGFR < 30; ตีกับ CYP3A4 น้อยกว่า Atorvastatin/Simvastatin |
-| **1st-Line (Moderate-Intensity)** | **Pitavastatin** หรือ **Atorvastatin 10–20 mg** | Pitavastatin **2–4 mg PO OD**; Atorvastatin 10–20 mg OD | **ผู้ติดเชื้อ HIV อายุ ≥ 40 ปี (REPRIEVE trial — ESC 2025!)**, ผู้สูงอายุ, หรือผู้มี **Statin-associated muscle symptoms (SAMS)** | Pitavastatin ไม่ผ่าน CYP3A4 จึงตีกับยาต้านไวรัส (ART) น้อยมากและกระทบน้ำตาลน้อย |
+| **1st-Line (High-Intensity Statin)** | **Atorvastatin** | **40–80 mg PO OD** (เวลาใดก็ได้) | **ASCVD/ACS, Very-High/High Risk, CKD (ไม่ต้องปรับขนาด)**, DM เสี่ยงสูง | ลด LDL ~50%; หากปวดกล้ามเนื้อหรือ ALT สูงขึ้น พิจารณาลดขนาดหรือสลับเป็น Rosuvastatin/Pitavastatin |
+| **1st-Line (High-Intensity Statin)** | **Rosuvastatin** | **20–40 mg PO OD** *(คนเอเชียเริ่ม 10–20 mg, ระวังขนาด 40 mg ใน eGFR < 30)* | **ASCVD, LDL สูงมาก (FH)**, ลด LDL แรงที่สุด (~55%) | ไม่ใช้ขนาด 40 mg ใน eGFR < 30; ตีกับ CYP3A4 น้อยกว่า Atorvastatin/Simvastatin |
+| **1st-Line (Moderate-Intensity)** | **Pitavastatin** หรือ **Atorvastatin 10–20 mg** | Pitavastatin **2–4 mg PO OD**; Atorvastatin 10–20 mg OD | **ผู้ติดเชื้อ HIV อายุ ≥ 40 ปี (REPRIEVE trial — ESC 2025)**, ผู้สูงอายุ, หรือผู้มี **Statin-associated muscle symptoms (SAMS)** | Pitavastatin ไม่ผ่าน CYP3A4 จึงมีปฏิกิริยากับยาต้านไวรัส (ART) น้อยมากและกระทบน้ำตาลน้อย |
 | **2nd-Line (Add-on / Statin Intolerance)** | **Ezetimibe** | **10 mg PO OD** | เพิ่มต่อจาก Statin เมื่อไม่ถึงเป้า LDL (ลดเพิ่มอีก ~20–24%) หรือใช้เป็นตัวหลักใน **Statin intolerance** | ผลข้างเคียงน้อยมาก ปลอดภัยใน CKD ทุก Stage |
-| **3rd-Line (Non-Statin — แพ้/ทน Statin ไม่ได้)** | **Bempedoic Acid** *(ESC 2025 — CLEAR Outcomes)* | **180 mg PO OD** (เดี่ยวหรือคู่ Ezetimibe) | **ผู้ที่ทน Statin ไม่ได้ (Statin Intolerance)** หรือไม่ถึงเป้า LDL | ไม่ทำให้ปวดกล้ามเนื้อ; **ระวัง Uric acid สูง/กระตุ้น Gout!** |
+| **3rd-Line (Non-Statin — แพ้/ทน Statin ไม่ได้)** | **Bempedoic Acid** *(ESC 2025 — CLEAR Outcomes)* | **180 mg PO OD** (เดี่ยวหรือคู่ Ezetimibe) | **ผู้ที่ทน Statin ไม่ได้ (Statin Intolerance)** หรือไม่ถึงเป้า LDL | ไม่ทำให้ปวดกล้ามเนื้อ; ระวัง Uric acid สูงและกระตุ้น Gout |
 | **3rd-Line (Very-High Risk ไม่ถึงเป้า)** | **Evolocumab / Alirocumab (PCSK9i)** หรือ **Inclisiran** | Evolocumab 140 mg SC q2wk; Inclisiran 284 mg SC (0, 3 เดือน แล้ว q6mo) | Very-High Risk / FH ที่ LDL ยังสูงหลังได้ Max Statin + Ezetimibe (ลด LDL เพิ่ม ~50–60%) | ราคาสูง ควรประเมินโดยแพทย์เฉพาะทาง |
-| **1st-Line (Severe HyperTG ≥ 500)** | **Fenofibrate** | **160–200 mg PO OD** *(ปรับขนาดเมื่อ eGFR 30–59; **ห้ามใช้เมื่อ eGFR < 30!**)* | **`TG ≥ 500 mg/dL`** เพื่อป้องกัน Acute Pancreatitis *(**ห้ามใช้ Gemfibrozil คู่ Statin!**)* | อาจทำให้ SCr ขึ้นเล็กน้อยแบบชั่วคราว (reversible); เลี่ยง Gemfibrozil เด็ดขาดเมื่อกิน Statin |
+| **1st-Line (Severe HyperTG ≥ 500)** | **Fenofibrate** | **160–200 mg PO OD** *(ปรับขนาดเมื่อ eGFR 30–59; ห้ามใช้เมื่อ eGFR < 30)* | **`TG ≥ 500 mg/dL`** เพื่อป้องกัน Acute Pancreatitis *(ห้ามใช้ Gemfibrozil คู่ Statin)* | อาจทำให้ SCr ขึ้นเล็กน้อยแบบชั่วคราว (reversible); เลี่ยง Gemfibrozil เมื่อใช้ร่วมกับ Statin |
 
 ### 2. Non-Pharmacologic & Lifestyle
 - **โภชนาการลด LDL และ TG**: ลดไขมันอิ่มตัว (< 7% ของพลังงาน), งดไขมันทรานส์, เพิ่มกากใยละลายน้ำ; หาก **TG ≥ 500 mg/dL** ให้คุมไขมันรวม **< 15–20%** และ**งดแอลกอฮอล์ 100%**
-- **การออกกำลังกายและน้ำหนัก**: ออกกำลังกายสม่ำเสมอ, ควบคุมน้ำหนักและงดสูบบุหรี่ในผู้ป่วยทุกราย
+- **การออกกำลังกายและน้ำหนัก**: ออกกำลังกายสม่ำเสมอ ควบคุมน้ำหนัก และงดสูบบุหรี่ในผู้ป่วยทุกราย
 
 ### 3. Supportive Care & Screening
-- **Pregnancy Safety**: **ห้ามใช้ Statin ในหญิงตั้งครรภ์หรือให้นมบุตร** (หยุด Statin ก่อนวางแผนตั้งครรภ์ 1–2 เดือน)
-- **Secondary Causes & Cascade Screening**: คุมน้ำตาลเบาหวาน, รักษา Hypothyroidism และคัดกรองสมาชิกครอบครัวหากเข้าเกณฑ์ FH (`LDL-C ≥ 190 mg/dL`)
+- **Pregnancy Safety**: ห้ามใช้ Statin ในหญิงตั้งครรภ์หรือให้นมบุตร (หยุด Statin ก่อนวางแผนตั้งครรภ์ 1–2 เดือน)
+- **Secondary Causes & Cascade Screening**: คุมน้ำตาลเบาหวาน รักษา Hypothyroidism และคัดกรองสมาชิกครอบครัวหากเข้าเกณฑ์ FH (`LDL-C ≥ 190 mg/dL`)
 
 ### 4. Monitoring & Lab Follow-up
-- **Lipid Profile + ALT**: เจาะซ้ำที่ **4–8 สัปดาห์** หลังเริ่มหรือปรับยา (หาก ALT < 3× ULN ยังกิน Statin ต่อได้) — เมื่อถึงเป้าแล้วติดตามทุก **6–12 เดือน**
-- **CK Check**: ไม่ต้องเจาะ routine; ส่งเฉพาะเมื่อปวดกล้ามเนื้อรุนแรง/ปัสสาวะสีเข้ม (หยุดทันทีหาก **CK > 10× ULN** หรือ > 4× ULN ร่วมกับมีอาการ)
+- **Lipid Profile + ALT**: เจาะซ้ำที่ **4–8 สัปดาห์** หลังเริ่มหรือปรับยา (หาก ALT < 3× ULN ยังใช้ Statin ต่อได้) และเมื่อถึงเป้าแล้วติดตามทุก **6–12 เดือน**
+- **CK Check**: ไม่ต้องเจาะ routine ส่งเฉพาะเมื่อปวดกล้ามเนื้อรุนแรงหรือปัสสาวะสีเข้ม (หยุดทันทีหาก **CK > 10× ULN** หรือ > 4× ULN ร่วมกับมีอาการ)
 
 ## Disposition & Follow-up
 
 - เจาะ **Lipid Profile + ALT** ซ้ำที่ **4–8 สัปดาห์** หลังเริ่มหรือปรับยา หากถึงเป้าแล้วตรวจติดตามทุก **6–12 เดือน**
-- **ห้ามใช้ Statin ในหญิงตั้งครรภ์หรือให้นมบุตร** (ให้หยุด Statin ก่อนวางแผนตั้งครรภ์ 1–2 เดือน)
+- ห้ามใช้ Statin ในหญิงตั้งครรภ์หรือให้นมบุตร (แนะนำหยุด Statin ก่อนวางแผนตั้งครรภ์ 1–2 เดือน)
 
-<!-- source: thai-rcpt-2024 -->
 ## Red Flags & Immediate Stabilization
 
-- แยก **TG ≥ 500 mg/dL** (เสี่ยงตับอ่อนอักเสบ) และ **LDL ≥ 190 mg/dL** (สงสัย FH) ออกตั้งแต่แรก
+- **Severe Hypertriglyceridemia (`TG ≥ 500 mg/dL` โดยเฉพาะ `≥ 1,000 mg/dL`)**: เสี่ยงเกิด **Acute Pancreatitis** เฉียบพลัน ควรเน้นลดระดับ TG เป็นอันดับแรกทันที (คุมอาหารไขมันต่ำมาก `< 15–20%`, งดแอลกอฮอล์ 100%, คุมน้ำตาลเบาหวาน และเริ่ม **Fenofibrate** ± Omega-3) ก่อนจัดการระดับ LDL
+- **Suspected Familial Hypercholesterolemia (FH)**: หาก **`LDL-C ≥ 190 mg/dL`** ร่วมกับประวัติโรคหัวใจก่อนวัยอันควรในครอบครัว หรือพบ Tendon xanthoma / Arcus cornealis (< 45 ปี) จัดเป็น High Risk ทันทีและควรเริ่ม High-Intensity Statin ร่วมกับคัดกรองสมาชิกในครอบครัว
+- **Statin-Associated Rhabdomyolysis**: หากปวดกล้ามเนื้อรุนแรง ร่วมกับปัสสาวะสีโค้ก และ **CK > 10× ULN** (หรือ > 4× ULN ร่วมกับมีอาการ) ให้หยุด Statin ทันทีและให้สารน้ำ IV เพื่อป้องกัน AKI
 
+<!-- source: thai-rcpt-2024 -->
 ## Diagnostic Criteria & Differential Diagnosis
 
 ### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
-- **วินิจฉัยจากอะไร**: **Fasting Lipid Profile** + ประเมินความเสี่ยง **Thai CV Risk Score** (10-year risk) ใน Primary prevention และคัดกรอง ASCVD / DM / CKD
+- **วินิจฉัยจากอะไร**: **Fasting Lipid Profile** ร่วมกับประเมินความเสี่ยง **Thai CV Risk Score** (10-year risk) ใน Primary prevention และคัดกรอง ASCVD / DM / CKD
 - **ค่า Cutoff ยืนยันโรค**:
   - **Clinical ASCVD**: เป้า **`LDL-C < 55–70 mg/dL`** และลด ≥ 50% (Very-High Risk เน้น `< 55 mg/dL`)
   - **LDL-C ≥ 190 mg/dL**: ลด ≥ 50% (เป้า `< 100` หรือ `< 70 mg/dL`)
@@ -166,12 +162,12 @@ flowchart TD
 | **2. LDL-C ≥ 190 mg/dL** | ไขมันสูงมาก (รวม FH) | ลด ≥ 50% และเป้า **`< 100 mg/dL`** (`< 70` หากมีปัจจัยเสี่ยงอื่น) |
 | **3. เบาหวาน (DM)** | อายุ ≥ 40 ปี (หรืออายุน้อยที่มีปัจจัยเสี่ยง) | **`< 70 mg/dL`** (เสี่ยงสูง/มี TOD) หรือ **`< 100 mg/dL`** (ทั่วไป) |
 | **4. CKD (eGFR < 60 ที่ยังไม่ฟอกไต)** | อายุ ≥ 50 ปี (หรือมีปัจจัยเสี่ยง) | Moderate-to-High Intensity Statin ± Ezetimibe |
-| **5. Primary Prevention ทั่วไป** | คำนวณ **Thai CV Risk Score (10-year risk)** | หาก **≥ 10%** → เริ่ม Statin เป้าลด ≥ 30–50% (`< 100 mg/dL`) |
+| **5. Primary Prevention ทั่วไป** | คำนวณ **Thai CV Risk Score (10-year risk)** | หาก **≥ 10%** ให้เริ่ม Statin เป้าลด ≥ 30–50% (`< 100 mg/dL`) |
 
 ## Lab & Imaging Workup
 
 ### 1. STAT / ทำทันที (หากมีอาการปวดกล้ามเนื้อรุนแรง)
-- [ ] **Serum CK** — ส่งเฉพาะเมื่อปวดกล้ามเนื้อมาก/ปัสสาวะสีเข้ม
+- [ ] **Serum CK** — ส่งเฉพาะเมื่อปวดกล้ามเนื้อมากหรือปัสสาวะสีเข้ม
 
 ### 2. Core Diagnostic / ยืนยันโรค
 - [ ] **Fasting Lipid Profile (TC, TG, HDL-C, LDL-C)** — ประเมินค่าตั้งต้นและคำนวณ Thai CV Risk Score
@@ -185,15 +181,15 @@ flowchart TD
 | ลำดับ / Line | ยาในบัญชียาหลักไทย | ขนาดยา (Adult) | เหมาะกับใคร | ข้อควรระวังสำคัญใน รพ.ไทย |
 |---|---|---|---|---|
 | **1st-Line (High-Intensity)** | **Atorvastatin** | **40–80 mg PO OD** | ASCVD, DM เสี่ยงสูง, LDL ≥ 190 | มีในทุก รพ.ไทย ปลอดภัยใน CKD ทุก Stage |
-| **1st-Line (Moderate-Intensity)** | **Simvastatin** หรือ **Atorvastatin 10–20 mg** | Simvastatin 20–40 mg ก่อนนอน; Atorvastatin 10–20 mg OD | Primary Prevention ที่ Thai CV Risk ≥ 10% | **ห้ามใช้ Simvastatin คู่ Amlodipine > 20 mg, Clarithromycin, Azole, หรือ Protease Inhibitor!** (เสี่ยง Rhabdomyolysis!) |
+| **1st-Line (Moderate-Intensity)** | **Simvastatin** หรือ **Atorvastatin 10–20 mg** | Simvastatin 20–40 mg ก่อนนอน; Atorvastatin 10–20 mg OD | Primary Prevention ที่ Thai CV Risk ≥ 10% | ห้ามใช้ Simvastatin คู่ Amlodipine เกิน 20 mg, Clarithromycin, Azole, หรือ Protease Inhibitor เพราะเสี่ยง Rhabdomyolysis |
 | **2nd-Line (Add-on)** | **Ezetimibe** | **10 mg PO OD** | เพิ่มเมื่อ Atorvastatin สูงสุดแล้วยังไม่ถึงเป้า LDL | ปลอดภัย ใช้ร่วมกับ Statin ใน CKD ได้ดี |
 | **1st-Line (TG ≥ 500)** | **Fenofibrate** | **160–200 mg PO OD** | ป้องกัน Acute Pancreatitis เมื่อ TG ≥ 500 | ลดขนาดใน CKD Stage 3; ห้ามใช้เมื่อ eGFR < 30 |
 
 ### 2. Non-Pharmacologic & Lifestyle
-- **อาหารและพฤติกรรม**: ลดของทอด กะทิ ไขมันอิ่มตัว น้ำหวาน และงดแอลกอฮอล์เมื่อ TG สูง + ออกกำลังกายแอโรบิกสม่ำเสมอ
+- **อาหารและพฤติกรรม**: ลดของทอด กะทิ ไขมันอิ่มตัว น้ำหวาน และงดแอลกอฮอล์เมื่อ TG สูง ร่วมกับออกกำลังกายแอโรบิกสม่ำเสมอ
 
 ### 3. Supportive Care & Screening
-- **เช็ก Drug Interaction ไทย**: ระวังคู่ **Simvastatin + Amlodipine** (Max Simvastatin ≤ 20 mg/day) หรือเปลี่ยนเป็น Atorvastatin; ตรวจหา DM/Hypothyroid/CKD ร่วมด้วย
+- **เช็ก Drug Interaction ไทย**: ระวังคู่ **Simvastatin + Amlodipine** (Max Simvastatin ≤ 20 mg/day) หรือเปลี่ยนเป็น Atorvastatin; ตรวจหา DM, Hypothyroid และ CKD ร่วมด้วย
 
 ### 4. Monitoring & Lab Follow-up
 - **Lipid Profile Follow-up**: นัดตรวจซ้ำใน **4–12 สัปดาห์** พร้อมประเมินความสม่ำเสมอในการกินยาและอาการปวดกล้ามเนื้อ
@@ -202,15 +198,15 @@ flowchart TD
 
 - นัดตรวจ Lipid Profile ซ้ำใน **4–12 สัปดาห์** พร้อมประเมินความสม่ำเสมอในการกินยาและอาการปวดกล้ามเนื้อ
 
-<!-- source: acc-aha-lipid -->
 ## Red Flags & Immediate Stabilization
 
-- ประเมิน **ASCVD / Very-High Risk ASCVD** และ **TG ≥ 500 mg/dL** เป็นอันดับแรก
+- แยก **TG ≥ 500 mg/dL** (เสี่ยงตับอ่อนอักเสบ) และ **LDL ≥ 190 mg/dL** (สงสัย FH) ออกตั้งแต่แรก
 
+<!-- source: acc-aha-lipid -->
 ## Diagnostic Criteria & Differential Diagnosis
 
 ### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
-- **วินิจฉัยจากอะไร**: Lipid Profile + จัดกลุ่ม **4 Statin Benefit Groups** (ASCVD / LDL ≥ 190 / DM 40–75y / Primary prevention) + Risk enhancers / CAC Score
+- **วินิจฉัยจากอะไร**: Lipid Profile ร่วมกับจัดกลุ่ม **4 Statin Benefit Groups** (ASCVD / LDL ≥ 190 / DM 40–75y / Primary prevention) และประเมิน Risk enhancers / CAC Score
 - **ค่า Cutoff ยืนยันโรค**:
   - **4 Statin Benefit Groups**: Clinical ASCVD, **`LDL-C ≥ 190 mg/dL`**, DM (40–75 ปี, LDL 70–189), หรือ 10-yr ASCVD risk **`≥ 7.5%`**
   - **Add-on Threshold (ACC 2022)**: Very-High Risk ASCVD เพิ่ม nonstatin เมื่อ **`LDL-C ≥ 55 mg/dL`**; Non-Very-High ASCVD เมื่อ **`LDL-C ≥ 70 mg/dL`**
@@ -235,12 +231,12 @@ flowchart TD
 | ลำดับ / Line | ยา / แนวทาง (ACC/AHA) | เกณฑ์การตัดสินใจ (Threshold) | หมายเหตุ |
 |---|---|---|---|
 | **1st-Line (ASCVD / LDL ≥ 190)** | **High-Intensity Statin** (Atorvastatin 40–80 / Rosuvastatin 20–40) | ลด LDL-C **≥ 50%** | เริ่มทันทีหลังวินิจฉัย |
-| **2nd-Line (Very-High Risk ASCVD)** | เพิ่ม **Ezetimibe 10 mg OD** (± **PCSK9i**) | เมื่อ **LDL-C ≥ 55 mg/dL** (ACC 2022 Nonstatin Consensus!) | ปรับเกณฑ์ Add-on ลงจาก 70 เป็น 55 mg/dL ใน Very-High Risk |
+| **2nd-Line (Very-High Risk ASCVD)** | เพิ่ม **Ezetimibe 10 mg OD** (± **PCSK9i**) | เมื่อ **LDL-C ≥ 55 mg/dL** (ACC 2022 Nonstatin Consensus) | ปรับเกณฑ์ Add-on ลงจาก 70 เป็น 55 mg/dL ใน Very-High Risk |
 | **2nd-Line (Non-Very-High ASCVD)** | เพิ่ม **Ezetimibe 10 mg OD** | เมื่อ **LDL-C ≥ 70 mg/dL** | — |
 | **Alternative (Statin Intolerance)** | **Ezetimibe + Bempedoic Acid** (± PCSK9i) | หลังทดลอง Rechallenge ด้วย Statin ≥ 2 ตัว (รวมขนาดต่ำ/วันเว้นวัน) ไม่สำเร็จ | ยืนยัน True Statin Intolerance ก่อนเสมอ |
 
 ### 2. Non-Pharmacologic & Lifestyle
-- **Heart-Healthy Lifestyle**: อาหารลดไขมันอิ่มตัว/น้ำตาลทรานส์ ออกกำลังกายสม่ำเสมอ และควบคุมน้ำหนักทุกราย
+- **Heart-Healthy Lifestyle**: อาหารลดไขมันอิ่มตัว/ไขมันทรานส์ ออกกำลังกายสม่ำเสมอ และควบคุมน้ำหนักทุกราย
 
 ### 3. Supportive Care & Screening
 - **Risk Enhancers & Statin Rechallenge**: ประเมิน Lp(a) ≥ 50, ApoB ≥ 130, hs-CRP ≥ 2, CAC Score ในกลุ่ม Borderline/Intermediate และทำ Statin rechallenge ก่อนสรุปว่า Statin intolerance
@@ -252,15 +248,19 @@ flowchart TD
 
 - ติดตามซ้ำใน 4–12 สัปดาห์ และทุก 3–12 เดือนเพื่อประเมิน Adherence และ LDL response
 
+## Red Flags & Immediate Stabilization
+
+- ประเมิน **ASCVD / Very-High Risk ASCVD** และ **TG ≥ 500 mg/dL** เป็นอันดับแรก
+
 ## Thai CPG & Local Context
 
-- **Drug Interaction ที่พบบ่อยมากใน OPD ไทย**: ผู้ป่วยไทยมักได้ **Simvastatin 40 mg + Amlodipine 10 mg** คู่กัน → เพิ่มระดับ Simvastatin เสี่ยง **Myopathy/Rhabdomyolysis!** (Max Simvastatin เมื่อกินคู่ Amlodipine คือ **ไม่เกิน 20 mg/day** หรือเปลี่ยนเป็น **Atorvastatin / Rosuvastatin** ซึ่งไม่ตีกับ Amlodipine!)
-- **Fatty Liver (MASLD) กับ Statin**: ผู้ป่วยไขมันพอกตับที่มี **ALT ขึ้นเล็กน้อย (< 3× ULN)** **ไม่ใช่ข้อห้ามของ Statin!** ตรงกันข้าม Statin ช่วยลดอัตราตายจากโรคหัวใจในผู้ป่วย MASLD ได้ชัดเจน!
+- **Drug Interaction ที่พบบ่อยใน OPD ไทย**: ผู้ป่วยมักได้รับ **Simvastatin 40 mg + Amlodipine 10 mg** คู่กัน ซึ่งเพิ่มระดับ Simvastatin และเสี่ยงต่อ **Myopathy/Rhabdomyolysis** (Max Simvastatin เมื่อใช้คู่ Amlodipine คือ **ไม่เกิน 20 mg/day** หรือเปลี่ยนเป็น **Atorvastatin / Rosuvastatin** ที่ไม่ตีกับ Amlodipine)
+- **Fatty Liver (MASLD) กับ Statin**: ผู้ป่วยไขมันพอกตับที่มี **ALT ขึ้นเล็กน้อย (< 3× ULN)** ไม่ใช่ข้อห้ามของ Statin โดย Statin ยังช่วยลดอัตราตายจากโรคหัวใจและหลอดเลือดในผู้ป่วย MASLD ได้ชัดเจน
 
 ## Clinical Pearls & Pitfalls
 
-- **Pearl (จัดการ Statin-Associated Muscle Symptoms — SAMS)**: หากผู้ป่วยปวดเมื่อยกล้ามเนื้อแต่ CK ปกติ → พักยา 2–4 สัปดาห์จนหายปวด แล้ว **Rechallenge ด้วย Statin ตัวอื่นที่ละลายน้ำหรือขนาดต่ำกว่า** (เช่น **Rosuvastatin 5–10 mg วันเว้นวัน/สัปดาห์ละ 2–3 ครั้ง** หรือ **Pitavastatin**) ผู้ป่วย >70% สามารถกลับมากิน Statin ได้!
-- **Pitfall**: จ่าย **Gemfibrozil คู่กับ Statin** → ยับยั้งการขับ Statin ทำให้เกิด **Severe Rhabdomyolysis + AKI!** หากจำเป็นต้องให้ Fibrate ร่วมกับ Statin ให้ใช้ **Fenofibrate** เท่านั้น!
+- **Pearl (จัดการ Statin-Associated Muscle Symptoms — SAMS)**: หากผู้ป่วยปวดเมื่อยกล้ามเนื้อแต่ CK ปกติ ให้พักยา 2–4 สัปดาห์จนหายปวด แล้ว **Rechallenge ด้วย Statin ตัวอื่นที่ละลายน้ำหรือขนาดต่ำกว่า** (เช่น **Rosuvastatin 5–10 mg วันเว้นวัน หรือสัปดาห์ละ 2–3 ครั้ง** หรือ **Pitavastatin**) ผู้ป่วย >70% สามารถกลับมาใช้ Statin ต่อได้
+- **Pitfall**: การสั่ง **Gemfibrozil คู่กับ Statin** จะยับยั้งการขับ Statin ทำให้เสี่ยง **Severe Rhabdomyolysis และ AKI** หากจำเป็นต้องใช้ Fibrate ร่วมกับ Statin ให้เลือก **Fenofibrate** เท่านั้น
 
 <!-- source: comparison -->
 ## Key Differences (ESC/EAS 2025 vs Thai RCPT 2024 vs ACC/AHA)

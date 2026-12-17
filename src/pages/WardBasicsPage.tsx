@@ -16,6 +16,7 @@ import {
 } from 'lucide-react';
 import { WARD_BASICS, type WardBasicModule } from '../data/wardBasics';
 import { MarkdownRenderer } from '../components/MarkdownRenderer';
+import { BackToTopButton } from '../components/BackToTopButton';
 
 function ModuleIcon({ id, className = 'h-4 w-4' }: { id: string; className?: string }) {
   switch (id) {
@@ -144,7 +145,7 @@ export function WardBasicsPage() {
       </div>
 
       {/* Active Module Header Card */}
-      <header className="rounded-3xl border border-slate-200 bg-white p-5 shadow-xs sm:p-6 dark:border-slate-800 dark:bg-slate-900">
+      <header className="rounded-2xl border border-slate-200 bg-white p-4 shadow-xs sm:rounded-3xl sm:p-6 dark:border-slate-800 dark:bg-slate-900">
         <div className="flex flex-wrap items-center gap-2">
           <span className="rounded-full bg-teal-50 px-2.5 py-0.5 text-xs font-semibold text-teal-800 dark:bg-teal-950/60 dark:text-teal-300">
             {current.category}
@@ -164,15 +165,36 @@ export function WardBasicsPage() {
         </p>
       </header>
 
+      {/* Sticky Section Jump Strip */}
+      {current.sections.length > 1 && (
+        <div className="sticky top-[57px] z-20 -mx-2.5 border-b border-slate-200/90 bg-slate-50/95 px-2.5 py-2 backdrop-blur-md sm:-mx-4 sm:px-4 dark:border-slate-800/90 dark:bg-slate-950/95">
+          <div className="no-scrollbar flex gap-1.5 overflow-x-auto sm:flex-wrap sm:overflow-visible">
+            {current.sections.map((sec) => (
+              <button
+                key={`jump-${sec.id}`}
+                type="button"
+                onClick={() => {
+                  const el = document.getElementById(`sec-${sec.id}`);
+                  if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }}
+                className="shrink-0 rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 transition hover:border-teal-500 hover:text-teal-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 dark:hover:text-teal-300"
+              >
+                {sec.heading}
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
+
       {/* Module Sections */}
-      <div className="space-y-5">
+      <div className="space-y-4 sm:space-y-5">
         {current.sections.map((sec) => {
           const isHighlighted = highlightSec === sec.id;
           return (
             <section
               key={sec.id}
               id={`sec-${sec.id}`}
-              className={`rounded-2xl border bg-white p-5 shadow-xs transition-all sm:p-6 dark:bg-slate-900 ${
+              className={`scroll-mt-32 rounded-xl border bg-white p-3.5 shadow-xs transition-all sm:rounded-2xl sm:p-6 dark:bg-slate-900 ${
                 isHighlighted
                   ? 'section-jump-highlight border-teal-500 ring-2 ring-teal-500/40'
                   : 'border-slate-200 dark:border-slate-800'
@@ -237,6 +259,7 @@ export function WardBasicsPage() {
           </ul>
         </section>
       )}
+      <BackToTopButton />
     </div>
   );
 }

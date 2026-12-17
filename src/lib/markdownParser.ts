@@ -31,6 +31,9 @@ function slugifyHeading(heading: string): string {
 }
 
 function classifyHeading(heading: string): { tier: 'ward' | 'review'; kind: SectionKind } {
+  if (/red\s*flag/i.test(heading)) {
+    return { tier: 'ward', kind: 'red-flags' };
+  }
   for (const rule of TIER2_KEYWORDS) {
     if (rule.match.test(heading)) {
       return { tier: 'review', kind: rule.kind };

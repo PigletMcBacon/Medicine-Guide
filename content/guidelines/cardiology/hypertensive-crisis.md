@@ -44,19 +44,13 @@ references: []
 
 <!-- source: aha-acc-2025-htn -->
 
-## Red Flags & Immediate Stabilization
-
-- **BP ≥ 180/120 mmHg → เช็ก Acute Target Organ Damage ทันที**:
-  - **มี Organ Damage = Hypertensive Emergency** → Admit ICU + ให้ **IV Titratable Drug** ทันที
-  - **ไม่มี Organ Damage = Severe Asymptomatic HTN** → **ห้ามให้ยา IV หรือ Nifedipine SL!** พักเงียบๆ 30 นาทีแล้วปรับยากิน (และหาสาเหตุชั่วคราวเช่น ปวด, ปัสสาวะไม่ออก, ขาดยาเดิม)
-
 ## Diagnostic Criteria & Differential Diagnosis
 
 ### สรุปเกณฑ์วินิจฉัย (How to Diagnose)
-- **วินิจฉัยจากอะไร**: วัด **BP แขนทั้ง 2 ข้าง** + ตรวจคัดกรอง **Acute Target Organ Damage (5 ระบบ)** ด้วย Neuro exam/CT, ECG/Troponin, CTA Chest, BUN/Cr/UA/PBS+LDH, และ Fundoscopy
+- **วินิจฉัยจากอะไร**: วัด **BP แขนทั้ง 2 ข้าง** ร่วมกับตรวจคัดกรอง **Acute Target Organ Damage (5 ระบบ)** ด้วย Neuro exam/CT, ECG/Troponin, CTA Chest, BUN/Cr/UA/PBS+LDH และ Fundoscopy
 - **ค่า Cutoff ยืนยันโรค (AHA/ACC 2025)**:
   - **Hypertensive Emergency**: **BP ≥ 180/120 mmHg** ร่วมกับ **Acute Target Organ Damage ≥ 1 อวัยวะ** (เช่น Cr ขึ้น ≥ 0.3 หรือ ≥ 1.5×, Plt < 150,000 + Schistocytes, SBP ต่าง > 20 mmHg, Preeclampsia ≥ 160/110)
-  - **Severe Asymptomatic HTN**: BP ≥ 180/120 mmHg **โดยไม่มี** Acute Organ Damage (ห้ามให้ยา IV/Nifedipine SL!)
+  - **Severe Asymptomatic HTN**: BP ≥ 180/120 mmHg **โดยไม่มี** Acute Organ Damage (หลีกเลี่ยงยา IV และ Nifedipine SL)
   - **Chronic HTN (AHA/ACC 2025)**: Stage 1 **130–139 / 80–89**; Stage 2 **≥ 140 / ≥ 90 mmHg**
 
 ### 1. การจำแนกความดันโลหิต (AHA/ACC 2025) & เกณฑ์ Acute Target Organ Damage
@@ -111,17 +105,17 @@ flowchart TD
 ## Treatment & Practical Order Set
 
 ### 1. Immediate / ทำทันที
-- **แยก Emergency vs Severe Asymptomatic**: หากไม่มี Acute Organ Damage → **ห้ามลด BP ฮวบด้วยยา IV หรือ Nifedipine SL!** พักเงียบๆ 30 นาที แก้ปวด/ปัสสาวะคั่ง แล้วปรับยากิน
+- **แยก Emergency vs Severe Asymptomatic**: หากไม่มี Acute Organ Damage ให้หลีกเลี่ยงการลด BP ลงฉับพลันด้วยยา IV หรือ Nifedipine SL ควรให้พักเงียบๆ 30 นาที แก้ไขความปวดหรือปัสสาวะคั่ง แล้วปรับยารับประทาน
 - **เป้าหมายลด BP ใน Hypertensive Emergency (แยกตามอวัยวะ)**:
   - **ทั่วไป (Encephalopathy / AKI / TMA)**: ลด **MAP ≤ 20–25%** ใน 1 ชม. แรก → ~160/100 ใน 2–6 ชม.
-  - **Acute Aortic Dissection**: ลด **HR < 60 bpm ก่อน!** → **SBP < 120 ภายใน 20 นาที** (Esmolol ก่อน → เสริม Nicardipine)
+  - **Acute Aortic Dissection**: ลด **HR < 60 bpm** ก่อน แล้วลด **SBP < 120 ภายใน 20 นาที** (Esmolol ก่อน แล้วเสริม Nicardipine)
   - **SCAPE / Pulmonary Edema**: ลด SBP ~20–25% ทันที (เป้า < 140) ด้วย **NTG IV + Furosemide + NIV**
-  - **Acute ICH**: ลด SBP อย่างนุ่มนวลสู่ **130–140 mmHg** ใน 1 ชม. (**ห้าม < 130**)
-  - **Acute Ischemic Stroke**: ได้ IVT คุม **`< 185/110`**; ไม่ได้ IVT **ห้ามลด** เว้น ≥ 220/120
+  - **Acute ICH**: ลด SBP อย่างนุ่มนวลสู่ **130–140 mmHg** ใน 1 ชม. (หลีกเลี่ยงการลดลงต่ำกว่า 130)
+  - **Acute Ischemic Stroke**: ได้ IVT คุม **`< 185/110`**; ไม่ได้ IVT ไม่ควรลด เว้น ≥ 220/120
   - **Severe Preeclampsia / Eclampsia**: SBP **< 140–150** / DBP **< 90–100** (+ MgSO₄)
 
 ### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
-#### 2.1 ยา IV Titratable ที่ใช้จริงบนวอร์ดไทย (1 แถว = 1 ยา)
+#### 2.1 ยา IV Titratable ที่ใช้จริงบนวอร์ดไทย
 | ยา (Drug) | ระดับการเลือก (Line) | ขนาดเริ่มต้น → สูงสุด | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / ข้อห้าม |
 |---|---|---|---|---|
 | Nicardipine IV | 1st-Line (นิยมสุดในไทย) | 5 mg/hr → max 15 mg/hr (เพิ่มทีละ 2.5 mg/hr ทุก 5–15 นาที) | **Stroke (AIS/ICH), Encephalopathy, AKI, และผู้ป่วย Asthma/COPD** (ที่ใช้ Beta-blocker ไม่ได้) | ระวัง Reflex tachycardia & Phlebitis (เปลี่ยนเส้นทุก 12 ชม. หรือให้ Central line); **ห้ามให้เดี่ยวๆ ใน Aortic Dissection ก่อนลด HR** |
@@ -130,13 +124,13 @@ flowchart TD
 | Esmolol IV | 1st-Line (Aortic Dissection) | Load 500 mcg/kg → 50–300 mcg/kg/min IV infusion | **Acute Aortic Dissection** (ลด HR < 60 ก่อนเสริม Nicardipine) | ออกฤทธิ์สั้นมาก; ห้ามใช้ใน Asthma รุนแรง, Bradycardia, ADHF |
 | Hydralazine IV | 2nd-Line / Alternative (Pregnancy) | 5–10 mg IV ช้าๆ ซ้ำ q20–30min (max 20 mg) | **Severe Preeclampsia** เมื่อมี Asthma/Bradycardia ห้ามใช้ Labetalol | การลด BP คาดเดาได้ยากกว่า Nicardipine/Labetalol (ไม่ใช้เป็น First-line นอก Pregnancy) |
 
-#### 2.2 ยากินควบคุมความดันระยะยาว (Chronic HTN First-Line Selection — 1 แถว = 1 กลุ่มยา)
+#### 2.2 ยากินควบคุมความดันระยะยาว (Chronic HTN First-Line Selection)
 | กลุ่มยา (Oral Drug Class) | ระดับการเลือก (Line) | ตัวอย่างยาและขนาด (Adult) | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง / ทางเลือกกรณีแพ้ยา |
 |---|---|---|---|---|
 | Dihydropyridine CCB | 1st-Line | Amlodipine 5–10 mg PO OD | **ผู้สูงอายุ, Isolated systolic HTN, CKD, Asthma/COPD** | ระวังข้อเท้าบวม (ลดได้เมื่อใช้คู่ ACEi/ARB) |
-| ACEi / ARB | 1st-Line | Enalapril 5–20 mg/day หรือ Losartan 50–100 mg OD | **DM, CKD + Albuminuria, HFrEF, Post-MI** | เช็ก Cr + K⁺ ใน 2–4 สัปดาห์; หากไอจาก ACEi เปลี่ยนเป็น **ARB**; **ห้ามใช้ในหญิงตั้งครรภ์!** |
+| ACEi / ARB | 1st-Line | Enalapril 5–20 mg/day หรือ Losartan 50–100 mg OD | **DM, CKD + Albuminuria, HFrEF, Post-MI** | เช็ก Cr + K⁺ ใน 2–4 สัปดาห์; หากไอจาก ACEi เปลี่ยนเป็น **ARB**; ห้ามใช้ในหญิงตั้งครรภ์ |
 | Thiazide / Thiazide-like | 1st-Line | Indapamide 1.5 mg SR OD หรือ HCTZ 12.5–25 mg OD | **ผู้สูงอายุ, บวมน้ำ, ป้องกัน Stroke ซ้ำ** | เช็ก Na⁺, K⁺, Uric acid; หาก**แพ้ Sulfa รุนแรง** ให้เลือก CCB + ACEi/ARB แทน |
-| Pregnancy-Safe Oral Agents | 1st-Line (Pregnancy) | Methyldopa 250–500 mg BID–TID หรือ Nifedipine SR 30–60 mg OD | **หญิงตั้งครรภ์** (ห้ามใช้ ACEi, ARB, ARNI, MRA เด็ดขาด!) | เป้า BP ในตั้งครรภ์ < 140/90 mmHg |
+| Pregnancy-Safe Oral Agents | 1st-Line (Pregnancy) | Methyldopa 250–500 mg BID–TID หรือ Nifedipine SR 30–60 mg OD | **หญิงตั้งครรภ์** (ห้ามใช้ ACEi, ARB, ARNI, MRA) | เป้า BP ในตั้งครรภ์ < 140/90 mmHg |
 
 ### 3. Non-Pharmacologic & Procedures
 - **NIV (CPAP/BiPAP)**: เริ่มทันทีในราย Hypertensive Emergency ร่วมกับ Acute Pulmonary Edema (SCAPE)
@@ -155,11 +149,13 @@ flowchart TD
 - **ICU**: Hypertensive Emergency ทุกรายที่ต้องหยดยา IV
 - **OPD (Severe Asymptomatic HTN)**: ปรับยากินและนัดตรวจซ้ำใน 1–7 วัน
 
-<!-- source: esc-2024-htn -->
-
 ## Red Flags & Immediate Stabilization
 
-- แนวทางจัดการ Hypertensive Emergency เหมือนมาตรฐานสากล (ใช้ IV titratable drugs และห้ามลด BP ฉับพลันในผู้ป่วยที่ไม่มี Acute HMOD)
+- **BP ≥ 180/120 mmHg → ตรวจหา Acute Target Organ Damage ทันที**:
+  - **มี Organ Damage = Hypertensive Emergency**: Admit ICU และเริ่ม **IV Titratable Drug** ทันที
+  - **ไม่มี Organ Damage = Severe Asymptomatic HTN**: หลีกเลี่ยงยา IV และ Nifedipine SL ให้พักเงียบๆ 30 นาทีแล้วปรับยากิน พร้อมหาสาเหตุชั่วคราว เช่น อาการปวด ปัสสาวะไม่ออก หรือขาดยาเดิม
+
+<!-- source: esc-2024-htn -->
 
 ## Diagnostic Criteria & Differential Diagnosis
 
@@ -170,12 +166,12 @@ flowchart TD
   - **Elevated BP**: **`120–139 / 70–89 mmHg`** (เริ่มยาเมื่อ BP ≥ 130/80 + SCORE2/SCORE2-OP ≥ 10%, CVD, DM หรือ CKD)
   - **Hypertension**: **`≥ 140 / ≥ 90 mmHg`** (HBPM ≥ 135/85)
 
-### 1. การจำแนกความดันโลหิตใหม่ (ESC 2024 — 3 หมวดเรียบง่าย!)
+### 1. การจำแนกความดันโลหิตใหม่ (ESC 2024 — 3 หมวด)
 | หมวด (ESC 2024) | Office BP (mmHg) | แนวทางหลัก |
 |---|---|---|
 | **Non-elevated BP** | **< 120 / < 70** | ติดตามตามอายุ |
-| **Elevated BP** *(หมวดใหม่!)* | **120–139 / 70–89** | ประเมินความเสี่ยงหัวใจ (**SCORE2 / SCORE2-OP ≥ 10%**, CVD, DM, CKD) → หากเสี่ยงสูงและ BP ≥ 130/80 ให้เริ่มยา |
-| **Hypertension** | **≥ 140 / ≥ 90** | เริ่มยาทันทีคู่กับปรับพฤติกรรม (แนะนำ Low-dose 2-drug SPC!) |
+| **Elevated BP** *(หมวดใหม่)* | **120–139 / 70–89** | ประเมินความเสี่ยงหัวใจ (**SCORE2 / SCORE2-OP ≥ 10%**, CVD, DM, CKD) → หากเสี่ยงสูงและ BP ≥ 130/80 ให้เริ่มยา |
+| **Hypertension** | **≥ 140 / ≥ 90** | เริ่มยาทันทีคู่กับปรับพฤติกรรม (แนะนำ Low-dose 2-drug SPC) |
 
 ## Lab & Imaging Workup
 
@@ -191,7 +187,7 @@ flowchart TD
 ## Treatment & Practical Order Set
 
 ### 1. Immediate / ทำทันที
-- **แยก Hypertensive Emergency**: คัดกรอง Acute HMOD ทันทีเมื่อ BP ≥ 180/110–120 mmHg และให้ IV titratable drug เฉพาะรายที่มี Organ damage (ห้ามลดฉับพลันใน Severe Asymptomatic HTN)
+- **แยก Hypertensive Emergency**: คัดกรอง Acute HMOD ทันทีเมื่อ BP ≥ 180/110–120 mmHg และให้ IV titratable drug เฉพาะรายที่มี Organ damage (ไม่ลดความดันฉับพลันใน Severe Asymptomatic HTN)
 
 ### 2. Pharmacologic Therapy (1st-Line / 2nd-Line / Alternative)
 | สูตรยา (Regimen) | ระดับการเลือก (Line) | องค์ประกอบยา | เหมาะกับผู้ป่วยกลุ่มไหน (Patient Selection) | ข้อควรระวัง |
@@ -208,6 +204,10 @@ flowchart TD
 
 ### 5. Monitoring & Lab Follow-up
 - **Target SBP `120–129 mmHg`**: ประเมินซ้ำทุก 1–3 เดือนเพื่อ Step-up หากยังไม่ถึงเป้า พร้อมเช็ก **eGFR, Na⁺, K⁺** หลังปรับขนาดยา RASi/Diuretic/MRA
+
+## Red Flags & Immediate Stabilization
+
+- แนวทางจัดการ Hypertensive Emergency ตามมาตรฐานสากล: ใช้ IV titratable drugs เฉพาะรายที่มี Acute HMOD และหลีกเลี่ยงการลด BP ฉับพลันในผู้ป่วยที่ไม่มี Organ damage
 
 <!-- source: comparison -->
 
